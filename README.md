@@ -8,7 +8,23 @@
 
 **14 venues · 66 circuit and festival opponents · 11 campaign decks · 459 collectible items · 9 festivals · 51 puzzles**
 
-[Install](#install-and-play) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits and licence](#credits) · [Plain-text walkthrough](docs/walkthrough.txt)
+[Install](#install-and-play) · [Why I made it](#why-i-made-it) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits](#credits) · [Licence](#licence-and-third-party-material) · [Plain-text walkthrough](docs/walkthrough.txt)
+
+## Why I made it
+
+### Why Cassino?
+
+Because it’s a great card game. An eight can take another eight or a five and a three, and sometimes you can take all three in one play. The interesting bit is deciding what to leave on the table. Give away one easy capture and the cards you were saving for later might never pay off. I wanted a whole championship where a decision like that could cost you the cup.
+
+Cassino, also spelled *Casino*, turns up in English print by 1792. It became popular in the United States in the nineteenth century, where players developed more variants. That variety is part of what makes it fun to put different house rules in different rooms. [Franco Pratesi’s history of Cassino](https://www.naibi.net/A/57-CASINO%20-Z.pdf#page=3) · [Pagat’s rules and history](https://www.pagat.com/fishing/casino.html)
+
+### Why fishing?
+
+Cassino is a fishing game. You play a card from your hand to fish cards out of a shared pool on the table. Setting it in a harbour gave me an excuse to take that literally. At Sunset Pier you can put the cards away for a while, pick a bait and watch the float. Sometimes you bring back a fish for the Catch Book. Sometimes you bring back something you can use at the table. [Pagat’s guide to fishing card games](https://www.pagat.com/fishing/)
+
+### Why is Cloverleaf so weird?
+
+I love Lovecraft, RPGs, pixel art and old-school adventure games. I wanted the people and keepsakes I remember from RPGs, the rain and lamplight I love in pixel art, and the feeling an old adventure game gives you when a scrap of paper on a desk turns out to matter. That’s how I ended up with a town where the Gazette wants to know how you won your last hand and a stranger wants to know what came out of the prize case.
 
 ## Install and play
 
@@ -169,4 +185,11 @@ In the game, open **Settings → Audio → Audio Credits** for music and recordi
 
 ## Licence and third-party material
 
-The original game source code is released under the **GNU General Public License, version 3 or later**. Cassino After Hours is distributed free of charge as a non-commercial project. Third-party assets and references remain subject to their respective rights holders’ terms. [GNU GPL](LICENSE) · [Rights, credits and project notice](NOTICE.md)
+Cassino After Hours is a free, non-commercial release from its maintainers. The original game code is under the **GNU General Public License, version 3 or later**. Here’s what that means if you want to use it.
+
+- **Copy it or change it for yourself.** You can run the code, study it and make private changes. You can keep those changes private. [GNU GPL §2](https://www.gnu.org/licenses/gpl-3.0.html#section2)
+- **Share it or sell it.** You can charge for copies of the original code or a modified version. Keep the copyright and licence notices, include the GPL text, and mark and date any distributed changes. The modified work based on the GPL code must stay under the GPL, and your recipients keep the right to modify and redistribute it, including for free. [GNU GPL §§4–5 and 10](LICENSE) · [GNU FAQ on selling copies](https://www.gnu.org/licenses/gpl-faq.en.html#DoesTheGPLAllowMoney)
+- **Give people the source for the build you ship.** If you distribute a compiled build, provide the corresponding source as the GPL requires. For an online download, one way is to offer the exact source for that build alongside it at no extra charge. [GNU GPL §6](https://www.gnu.org/licenses/gpl-3.0.html#section6)
+- **Check the rights to the rest of the game.** Art, dialogue, music, fonts and third-party references have their own rights or licence terms. Check the notices for each work and get any separate permissions you need for the material you intend to redistribute or sell. [Rights, credits and project notice](NOTICE.md)
+
+If you want to make a game to sell, I’d encourage you to make something of your own. Take what you enjoy about playing cards and give it your own setting, characters, art and music. Use AI if it helps you prototype or develop original material, and ship work you have the rights to use commercially. A game you distribute using this project’s GPL code still has to follow the GPL.
