@@ -1,6 +1,6 @@
 # Player guide
 
-This guide covers play and preparation without revealing the endings. The [plain-text walkthrough](walkthrough.txt) lists every fixture and festival window, then gives the ending routes and puzzle solutions in marked spoiler sections.
+This guide covers play and preparation without revealing the endings. The [plain-text walkthrough](walkthrough.txt) follows every act, lists the cast, indexes every collectible and shows how to complete the profile. Ending routes and puzzle solutions are in marked spoiler sections.
 
 ## Start a career
 

@@ -79,7 +79,9 @@ At **Sunset Pier**, choose your water and bait, watch the float, and reel in whe
 
 ### Festivals and the Puzzle Book
 
-The Gazette tells you when each of the **nine festivals** opens and which title closes it. Enter the competition, try its separate puzzle and collect venue-specific prizes. Formats include a three-round Draw Cassino bracket at the Blackwater Scenic Railway, a Diamond Cassino challenge at Frost Baths and a points-claim event at Cable House. Puzzles you miss at festivals become available in the apartment’s Puzzle Book after the festival closes. The walkthrough lists the competition windows and one solution to each of the 51 puzzles. [Plain-text walkthrough](docs/walkthrough.txt)
+The Gazette tells you when each of the **nine festivals** opens and which title closes it. Enter the competition, try its separate puzzle and collect venue-specific prizes. Formats include a three-round Draw Cassino bracket at the Blackwater Scenic Railway, a Diamond Cassino challenge at Frost Baths and a points-claim event at Cable House. Puzzles you miss at festivals become available in the apartment’s Puzzle Book after the festival closes.
+
+The [plain-text walkthrough](docs/walkthrough.txt) is a 1990s-style FAQ with a full story guide, equipment recommendations for every act, a cast list, all 459 collectibles and a route to 637/637 profile completion. Ending and puzzle spoilers are marked. It includes one tested solution to each of the 51 puzzles.
 
 ## Learn Cassino
 
