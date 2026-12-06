@@ -1,0 +1,1004 @@
+{
+  "Ada Press": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’m counting what came back. Don’t try putting your shortage on my wages."
+    ]
+  },
+  "Agnes Roe": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Leave my tools where you found them. I don’t want your help."
+    ]
+  },
+  "Alf Wick": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I’ve enough walking to do without taking a turn to your table."
+    ]
+  },
+  "Alice Dyer": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I’m taking my girl home. I don't want you following us."
+    ]
+  },
+  "Alma Veil": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The ropes stay where they are. I’m through opening them for you."
+    ]
+  },
+  "Ambrose Flint": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Don’t ask me to shut down a line for you. Speak to the foreman."
+    ]
+  },
+  "Art Gale": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "You’ve made this room difficult enough for everybody else. Leave it."
+    ]
+  },
+  "Asylum cornet player": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "I'll play for the room. Don’t try to catch my eye for a request."
+    ]
+  },
+  "Avis Gale": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "There’s a stair. Use it."
+    ]
+  },
+  "Azathoth": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "romance": false
+  },
+  "Bea Finch": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Anything addressed to you can go by the regular post."
+    ]
+  },
+  "Beatrice Pike": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I have supper to get on. Find another chair.",
+      "Come for cards if the steward will seat you. My kitchen is closed to you."
+    ]
+  },
+  "Bess Snow": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "There's no need to tip me. I am not coming back to your seat."
+    ]
+  },
+  "Celeste": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I kept you one place. I've asked someone else to fill it."
+    ]
+  },
+  "Cellar cashier": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "You can take your receipt and keep your questions."
+    ]
+  },
+  "Connie Reed": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The board’s closed to you when I keep it."
+    ]
+  },
+  "Conrad Silk": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "I’m not lending out my good chips. Let the banker count yours."
+    ]
+  },
+  "Cora Keen": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Keep the coaster. I won’t put your name through the office."
+    ]
+  },
+  "Cress Vale": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "There’s no argument. I simply won’t take the meeting."
+    ]
+  },
+  "Cthulhu": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "romance": false
+  },
+  "Della North": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "My chart goes in a drawer when you come through the door."
+    ]
+  },
+  "Dev Malik": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "There’s room downstairs. Leave the toptable seats to the regulars."
+    ]
+  },
+  "Dora Slate": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Mind your own head. I’m through warning you about that beam."
+    ]
+  },
+  "Dorian Quill": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The public index is upstairs. I no longer lend you mine."
+    ]
+  },
+  "Dot Pike": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "Put that glass down. I’m through carrying it after you."
+    ]
+  },
+  "Edna Spur": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The next conductor can take your fare. I’m off duty as far as you’re concerned."
+    ]
+  },
+  "Edwin Glass": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The clock’s exactly right. It’s time you left."
+    ]
+  },
+  "Effie Ash": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "There’s nothing in that pot for you. Don't touch the damper either."
+    ]
+  },
+  "Elias Vane": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "We have nothing to say to one another.",
+      "I’ll put the account through a clerk. Leave my family out of it."
+    ]
+  },
+  "Ellis": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Leave by the dry stair. I won’t have you beside me on a job."
+    ]
+  },
+  "Elsie March": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "You've got your napkin. Leave me out of the rest of the evening."
+    ]
+  },
+  "Elspeth Vane": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I saved the chair for someone I trust. It’s spoken for."
+    ]
+  },
+  "Enid Rusk": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "This punch is for fares. You'll have to find another signature."
+    ]
+  },
+  "Ernie Nib": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I'll keep the witness register closed while you're here."
+    ]
+  },
+  "Etta Pail": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "There are no bottles of mine behind the scuttle for you."
+    ]
+  },
+  "Flora Wren": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I won't wrap a stem for you. If you want to apologise, use your own words."
+    ]
+  },
+  "Gallery porter": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Wait on the public side of the rope."
+    ]
+  },
+  "Gideon Slate": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "I counted the whole pack. There isn’t a card in it I’d play against you."
+    ]
+  },
+  "Gil Cross": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I'm counting from the other end of the room. Don’t follow me."
+    ]
+  },
+  "Gus Vale": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Off the step. My shift’s got enough trouble.",
+      "I’ve crossed you out of the bar book."
+    ]
+  },
+  "H. P. Lovecraft": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I am afraid you have mistaken my silence for an invitation.",
+      "Please leave your correspondence with the printer."
+    ]
+  },
+  "Hal Fold": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "There’s no claim ticket in your hand. I’ll keep the linen here."
+    ]
+  },
+  "Hester Bloom": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I’ve no ribbon for your buttonhole. Leave the flowers alone."
+    ]
+  },
+  "Hettie Pike": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "We rubbed your name off the copper-room board. Don’t ask me to put it back."
+    ]
+  },
+  "Hollis Park": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "If you want a price, ask somebody else. I don’t take your consignments."
+    ]
+  },
+  "Ian Shoal": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’m going to let you find your own soundings."
+    ]
+  },
+  "Ida Knuckles": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Sack of flour would make better company. Clear off."
+    ]
+  },
+  "Ida Sill": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "You’ll get nothing from my till. Try the door.",
+      "Your name’s off my account. Speak to the scorer if you’re here to play."
+    ]
+  },
+  "Iona": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "I’ll make the next bid myself. Keep your paddle down."
+    ]
+  },
+  "Iris Dune": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "You won't get a blank for that lock from me."
+    ]
+  },
+  "Ivy Ames": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’ll fetch the next table’s tray. Find someone else for yours."
+    ]
+  },
+  "Jean Clare": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Your name’s off my room book. There’s a bell at the public desk."
+    ]
+  },
+  "Jeanette Voerman": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "bisexual": true,
+    "refusal": [
+      "Go charm someone who hasn’t heard the story.",
+      "Darling, you won’t have another chair in my gallery."
+    ]
+  },
+  "Julian Bellis": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "When the reel turns you’re welcome to watch. Stay out of my booth."
+    ]
+  },
+  "June": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "My dance card’s closed to you.",
+      "I won’t carry a word upstairs for you."
+    ]
+  },
+  "Juno Maddox": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "The ward is quiet. I intend to keep it that way.",
+      "You may visit the patients during visiting hours. Leave my work alone."
+    ]
+  },
+  "Keeper": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The lamp goes this far. The rest of the stairs are yours to find."
+    ]
+  },
+  "Kit": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Get off my bench. I don't lend tools to people I wouldn't ask to hold the other end."
+    ]
+  },
+  "Len": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I’ve put my stamp away. Ask somebody else to vouch for your hand."
+    ]
+  },
+  "Lena Bond": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Keep your glass and the receipt. You won’t get my signature on either."
+    ]
+  },
+  "Leo Birch": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Lift the cards yourself. I won’t put my tray near your hand."
+    ]
+  },
+  "Leon Bellamy": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Listen to the piano. I don't have a thing to play for you."
+    ]
+  },
+  "Lev Solano": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Take the account to the other window. I won’t countersign it."
+    ]
+  },
+  "Lionel Ash": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "I’m taking the band out at the interval. Get somebody else to play your entrance."
+    ]
+  },
+  "Lionel Frost": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Put it on your own expenses. I’m not signing."
+    ]
+  },
+  "Lou Bray": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "It's a long walk through the shed. You can keep your own cup covered."
+    ]
+  },
+  "Lucy Wale": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "No fresh blotter. Keep anything you sign away from my register."
+    ]
+  },
+  "Mabel Reed": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Ask the next person who paints a board. I’m finished with your name."
+    ]
+  },
+  "Mae Orr": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I won’t print another word you give me. Speak to the scorer yourself."
+    ]
+  },
+  "Mae Tong": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The shelf sticks. It can stick all night before I ask you to shove it."
+    ]
+  },
+  "Mara": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Off my kitchen step. You know why.",
+      "I’ll ask the relief committee to send a different collector."
+    ]
+  },
+  "Marcel Finch": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Count your own chips. I’m closing my window."
+    ]
+  },
+  "Maris Venn": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Sit in somebody else’s chair. I don’t need a deck to tell me that."
+    ]
+  },
+  "Marnie Flint": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Your name isn’t on the docket. I won't open a cabinet for you."
+    ]
+  },
+  "Martin Fuse": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Last orders for you. I’ll decide when the door’s shut."
+    ]
+  },
+  "May Salter": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "I’ve stacked enough chairs for you. Leave mine where it is."
+    ]
+  },
+  "Mercy Fenn": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The kettle can boil for somebody else."
+    ]
+  },
+  "Milo Chen": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "The basin’s full and I’m done washing up after you."
+    ]
+  },
+  "Min Shaw": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’m off watch. Leave me to my supper."
+    ]
+  },
+  "Moss Calder": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "The pan’s off the fire. There’s no breakfast here for you."
+    ]
+  },
+  "Ned Sound": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Set the cup down. I don’t want to hear you ask twice."
+    ]
+  },
+  "Nell": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "Take the next tram. I’m walking home alone.",
+      "I’ll keep my fare and my name off your next entry."
+    ]
+  },
+  "Nikola Tesla": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Kindly remove your hand from my bench. We are finished.",
+      "The apprentice will deal with any request you bring to the gate."
+    ]
+  },
+  "Nora Hem": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I've taken the pins out. Find somebody else to fit the coat."
+    ]
+  },
+  "Nora Pym": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "romance": false,
+    "refusal": [
+      "I can hear the next count from here. Give me room to go and play it.",
+      "Ask the porter if you need something. I won’t hold the set up for you."
+    ]
+  },
+  "Nyarlathotep": {
+    "sex": "male",
+    "values": "care",
+    "manner": "open",
+    "romance": false
+  },
+  "Odette Bell": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "The next song has no dedication."
+    ]
+  },
+  "Odette March": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I’d rather work in an empty room than have you in the audience."
+    ]
+  },
+  "Osric Bell": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "You’re not opening my case again. Take your hand off the latch."
+    ]
+  },
+  "Otto Pines": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’ve given you all the time you’re getting. Next player, please."
+    ]
+  },
+  "Otto Reed": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "bisexual": true,
+    "refusal": [
+      "Save your breath. I don’t take requests from you."
+    ]
+  },
+  "Palace clerk": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Address the next question to my office. I won’t give you another deposition."
+    ]
+  },
+  "Pearl Finch": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "You won't be on a list I sign. Go round to the main door."
+    ]
+  },
+  "Percy Burr": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’ll be hanging the key back on its hook. Take your hands off the shelf."
+    ]
+  },
+  "Quinn": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The way out is over there. I make a point of marking it clearly."
+    ]
+  },
+  "Reg Cash": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Pull in your chair. I need to pass, and that's all."
+    ]
+  },
+  "Ren Navarro": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "bisexual": true,
+    "refusal": [
+      "I've set the type. Your name won’t be on my next bill."
+    ]
+  },
+  "Rook": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Take your coat and go. I’m through dressing up your excuses."
+    ]
+  },
+  "Rosa Wake": {
+    "sex": "female",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "You can argue with the tide. You’ve finished arguing with me."
+    ]
+  },
+  "Roy Mott": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Put your coat back on. I’m done trying to find you a chair."
+    ]
+  },
+  "Ruth Dyer": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "Send it through the laundry office. I don’t want you at my door."
+    ]
+  },
+  "Sable": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I wouldn’t mark a penny’s credit for you. Try another counter."
+    ]
+  },
+  "Shub-Niggurath": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "romance": false
+  },
+  "Sid Moss": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "refusal": [
+      "Move your elbow off the rail. Tonight you'll take your chances with everyone else."
+    ]
+  },
+  "Silas Key": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The duplicate is under seal. You won't get the key from me."
+    ]
+  },
+  "Silas Wick": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "You can follow the harbour light like everybody else."
+    ]
+  },
+  "Stan Bellows": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The vault's shut. You can wait till the public clerk comes on."
+    ]
+  },
+  "Suri Bellweather": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I won't put your version in proof. Ask another printer."
+    ]
+  },
+  "Sylvia Crane": {
+    "sex": "female",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "The lift goes down. I won’t take you up again."
+    ]
+  },
+  "Sylvie Day": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "Keep the spoon. You won't be needing it to call me again."
+    ]
+  },
+  "The Host": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The bell’s for the house. I’m done with you.",
+      "The house steward will deal with every request you make here."
+    ]
+  },
+  "The conductor": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Your fare pays for the crossing, not for the names in my parcel book."
+    ]
+  },
+  "The purser": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "The berth is in your name. My word isn’t."
+    ]
+  },
+  "Therese Voerman": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "bisexual": true,
+    "refusal": [
+      "The interview is over. The porter knows the way.",
+      "I have removed your name from the private gallery."
+    ]
+  },
+  "Tim Keel": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Leave the saucer on the table. This is the last crossing I’m serving you."
+    ]
+  },
+  "Tram schoolgirl": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "romance": false,
+    "refusal": [
+      "I’ve rubbed you out of my scorebook. Mum says I don’t have to put you back."
+    ]
+  },
+  "Ubbo-Sathla": {
+    "sex": "male",
+    "values": "ambition",
+    "manner": "direct",
+    "romance": false
+  },
+  "Vale": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I’ll put everything I have to say in the books. You can read it there."
+    ]
+  },
+  "Vera Lark": {
+    "sex": "female",
+    "values": "discretion",
+    "manner": "guarded",
+    "refusal": [
+      "I’m putting my glass down and going. Save your breath.",
+      "There’s no room on my account for your name. Ask the desk yourself."
+    ]
+  },
+  "Vi Croft": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "bisexual": true,
+    "refusal": [
+      "If you want chalk, buy your own. I’m taking my cue home."
+    ]
+  },
+  "Vic Pool": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "I’ll take the tray by the other aisle."
+    ]
+  },
+  "Violet Lake": {
+    "sex": "female",
+    "values": "care",
+    "manner": "open",
+    "refusal": [
+      "Use that door, please. It’s the one you came in by."
+    ]
+  },
+  "Will Lark": {
+    "sex": "male",
+    "values": "craft",
+    "manner": "measured",
+    "refusal": [
+      "Keep the aisle clear. I don’t want anything else from you."
+    ]
+  },
+  "Yog-Sothoth": {
+    "sex": "male",
+    "values": "discretion",
+    "manner": "guarded",
+    "romance": false
+  }
+}

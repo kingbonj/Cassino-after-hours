@@ -1,0 +1,403 @@
+{
+  "opening_date": "1927-10-03",
+  "events": [
+    {
+      "id": "buried_structures",
+      "year": null,
+      "period": "Before known human settlement",
+      "classification": "fact",
+      "event": "An unidentified civilisation builds structures beneath the future harbour. Their builders, age, purpose and relationship to the offshore site remain unknown."
+    },
+    {
+      "id": "offshore_lights",
+      "year": null,
+      "period": "Before the first harbour register",
+      "classification": "folklore",
+      "event": "Families tell of a lantern travelling seaward against the tide and voices imitating shore calls. Surviving written versions are later than the tales they claim to record."
+    },
+    {
+      "id": "common_stair",
+      "year": 1712,
+      "period": "1712",
+      "classification": "fact",
+      "event": "Fishing households and the ferry keeper obtain a charter for a common landing and weekly market. Its boundary stops at the upper ridge. The charter records a working settlement that already exists."
+    },
+    {
+      "id": "winter_hearth",
+      "year": 1746,
+      "period": "Winter 1746–47",
+      "classification": "fact",
+      "event": "A season of fishing losses leads households to establish a relief kitchen in a sail store. A chapel committee supplies fuel. The harbour ferry carries provisions at ordinary risk and makes no supernatural claim."
+    },
+    {
+      "id": "mariners_games",
+      "year": 1778,
+      "period": "1778",
+      "classification": "observation",
+      "event": "A lodging-house account records a replacement pack paid for jointly by visiting crews. Matching games travel with sailors, jugglers, shopkeepers and printed rule sheets. Cloverleaf claims no exclusive invention."
+    },
+    {
+      "id": "market_council",
+      "year": 1816,
+      "period": "1816",
+      "classification": "fact",
+      "event": "The market committee becomes a town council with authority to weigh cargo, repair drains and regulate public landings. Ratepayers initially dominate it. Fishing families retain a public right of passage at Common Stair."
+    },
+    {
+      "id": "widows_light",
+      "year": 1838,
+      "period": "1838",
+      "classification": "fact",
+      "event": "A local subscription supplements light dues to complete the fixed harbour beacon. The Widows’ Committee raises the final sum. The Wick family enters the service later."
+    },
+    {
+      "id": "whaling_charters",
+      "year": 1844,
+      "period": "1844–48",
+      "classification": "fact",
+      "event": "Longer whaling runs and improved cooperage make the lower harbour a major oil port. The Vanes finance hulls and storage, while incoming riggers, chandlers and caulkers settle behind the yards."
+    },
+    {
+      "id": "station_built",
+      "year": 1847,
+      "period": "1847",
+      "classification": "fact",
+      "event": "Merchant subscribers open the quay cutting station near the oil sheds. It employs seasonal crews and sells by-products to toolmakers and soap boilers."
+    },
+    {
+      "id": "infirmary_founded",
+      "year": 1852,
+      "period": "1852",
+      "classification": "fact",
+      "event": "A maritime subscription and chapel collections fund the Harbour Infirmary. Its charter promises treatment ashore to workers unable to put to sea."
+    },
+    {
+      "id": "reading_room",
+      "year": 1857,
+      "period": "1857",
+      "classification": "fact",
+      "event": "A widow of a pilot and the mutual insurance clerks open a Reading Room with newspapers, charts and night classes. Returned apprentices can teach navigation there."
+    },
+    {
+      "id": "gazette_foundation",
+      "year": 1861,
+      "period": "1861",
+      "classification": "fact",
+      "event": "Two jobbing printers pool a press and found the Harbour Gazette. Early editions combine freight notices, casualty lists, job advertisements and written Cassino scores."
+    },
+    {
+      "id": "pier_ridge_rail",
+      "year": 1866,
+      "period": "1866–69",
+      "classification": "fact",
+      "event": "The railway opens the goods branch and a station. Railway dining stops and cheaper fares broaden the competitive circuit. A separate timber landing later becomes the foot of Sunset Pier."
+    },
+    {
+      "id": "school_fund",
+      "year": 1870,
+      "period": "1870",
+      "classification": "fact",
+      "event": "Harbour subscriptions establish an elementary school and a line of evening lessons. Free slates are replaced less often than books. Warehouse workers contest the hours older children are expected to work."
+    },
+    {
+      "id": "organised_cassino",
+      "year": 1874,
+      "period": "1874",
+      "classification": "fact",
+      "event": "Public houses, the Reading Room and work canteens agree a rotating harbour league with neutral scorers and published appeals. The inaugural open final is held at the railway station."
+    },
+    {
+      "id": "palace_building",
+      "year": 1879,
+      "period": "1879",
+      "classification": "fact",
+      "event": "Upper-town shareholders fund a winter exhibition hall, later the Glass Palace. Merchants use it for launches, engineering shows and sponsored exhibitions."
+    },
+    {
+      "id": "meridian",
+      "year": 1884,
+      "period": "1884",
+      "classification": "fact",
+      "event": "The Meridian returns from northern waters with fewer than half its crew. Engraved plates resembling blackened ivory go ashore and pass through family collections. Its original voyage log is incomplete."
+    },
+    {
+      "id": "meridian_account",
+      "year": 1884,
+      "period": "Attributed to the captain after the 1884 return",
+      "classification": "testimony",
+      "event": "The captain describes the tide withdrawing to expose the offshore structure. Whether he saw that sequence and what happened to the missing sailors remain unresolved."
+    },
+    {
+      "id": "royal_rules",
+      "year": 1890,
+      "period": "1890s",
+      "classification": "fact",
+      "event": "Invitational clubs advertise court values of eleven, twelve and thirteen. Harbour title organisers later adopt the Royal game for head-to-head titles. Writers identify cards by rank rather than assuming a universal house rule."
+    },
+    {
+      "id": "bell_notebook",
+      "year": 1891,
+      "period": "1891",
+      "classification": "observation",
+      "event": "A school prize label dates the exercise book containing the E.M. bell verse. The label dates the book, and the initials do not establish the author or origin of the verse."
+    },
+    {
+      "id": "ferry_accident",
+      "year": 1893,
+      "period": "Winter 1893",
+      "classification": "fact",
+      "event": "A ferry strike against a pier wrecks a stern and kills two crew. The public inquiry finds rotten fenders and poor visibility. The replacement handrail carries their names."
+    },
+    {
+      "id": "fitted_streets",
+      "year": 1897,
+      "period": "1897",
+      "classification": "fact",
+      "event": "A tram line links the tram steps, station and upper halls. The council leaves a night-bus connection for laundry and late-yard workers. The steps and fare disparity keep the leisure districts socially distinct."
+    },
+    {
+      "id": "egg_commission",
+      "year": 1901,
+      "period": "c. 1901",
+      "classification": "fact",
+      "event": "An unnamed collector with access to plates commissions a Fabergé egg to model some of the engraved relationships. The commission record gives no account of what it might reveal."
+    },
+    {
+      "id": "ash_study",
+      "year": 1904,
+      "period": "c. 1904",
+      "classification": "fact",
+      "event": "Gideon Ash begins a correspondence study of religious and geometric interpretations of the plates. The wider public movement takes shape later."
+    },
+    {
+      "id": "egg_dispersal",
+      "year": 1908,
+      "period": "By 1908",
+      "classification": "fact",
+      "event": "Following the collector’s disappearance, the egg is dismantled and its surviving copper hinge, enamel shell, nine rim inlays and star sapphire enter separate custodial lines."
+    },
+    {
+      "id": "factory_decline",
+      "year": 1917,
+      "period": "1917 onward",
+      "classification": "fact",
+      "event": "Decline accelerates as oil orders, market demand and shipping finance shift away from Cloverleaf. The longest shifts disappear first. Time is converted to short jobs rather than shared evenly across households."
+    },
+    {
+      "id": "finch_house",
+      "year": 1918,
+      "period": "1918",
+      "classification": "fact",
+      "event": "Marcel Finch takes the operating lease of the Palace exhibition hall and builds a programme around ticketed Cassino. He runs the venue while Vane interests retain shares and other influence."
+    },
+    {
+      "id": "syndicate",
+      "year": 1920,
+      "period": "Autumn 1920",
+      "classification": "fact",
+      "event": "Edmund Vane brings together nine patrons to study the engraved plates. The Host arranges the setting and plays no hand as one of the nine."
+    },
+    {
+      "id": "palace_flood",
+      "year": 1921,
+      "period": "Autumn 1921",
+      "classification": "fact",
+      "event": "The private Palace tournament takes place. Len records ten results, disappears, and one of nine players is erased from verifiable history. The lower harbour floods. The Palace stays dry."
+    },
+    {
+      "id": "public_tide_account",
+      "year": 1921,
+      "period": "Autumn 1921",
+      "classification": "disputed",
+      "event": "The harbour authority attributes the flood to an exceptional tide. Contemporary readings from neighbouring settlements do not register a matching event. Leave open whether any official deliberately concealed evidence."
+    },
+    {
+      "id": "relief_and_prosperity",
+      "year": 1922,
+      "period": "1922",
+      "classification": "fact",
+      "event": "Rooms reopen upstairs, and temporary pumps and loans keep part of the lower town working. Patrons with failing businesses or serious illnesses see improbable recoveries. This does not lift lower-harbour wages."
+    },
+    {
+      "id": "asylum_gallery",
+      "year": 1923,
+      "period": "1923",
+      "classification": "fact",
+      "event": "The Voermans take possession of a former supper and dance hall and later reserve a small gallery for invited competitors. Their condition predates both the club and the Palace experiment."
+    },
+    {
+      "id": "study_diverges",
+      "year": 1923,
+      "period": "1923",
+      "classification": "fact",
+      "event": "The patrons disagree about repeating the tournament. Dorian retains incompatible records and Vale increasingly investigates facts that an inquiry about stolen relief funds cannot explain."
+    },
+    {
+      "id": "wireless_service",
+      "year": 1924,
+      "period": "1924",
+      "classification": "fact",
+      "event": "The Gazette and volunteer engineers launch the Circuit Wire results service. Announcers work from scores phoned or carried in by stewards. Hearers use shop windows when they have no wireless of their own."
+    },
+    {
+      "id": "repeat_trials",
+      "year": 1924,
+      "period": "1924–25",
+      "classification": "fact",
+      "event": "Restricted trials continue. June helps look for Len through them and witnesses the recovery of a sick child whose family history becomes disputed. The trials do not reproduce the first tournament."
+    },
+    {
+      "id": "new_institutions",
+      "year": 1925,
+      "period": "1925",
+      "classification": "fact",
+      "event": "Mutual-aid, scholarly and family groups turn separate private meetings into regular organisations. Mara trades on her own account at the Blind Door."
+    },
+    {
+      "id": "recurrence",
+      "year": 1926,
+      "period": "1926",
+      "classification": "fact",
+      "event": "Reports extend farther from the Palace. Sylvia identifies a recurrence due during the 1927 championship, while Dorian dates and preserves incompatible copies."
+    },
+    {
+      "id": "return_draw",
+      "year": 1927,
+      "period": "Weeks before the opening, 1927",
+      "classification": "fact",
+      "event": "A faction of the Syndicate plans another tournament. Sponsors approach several viable candidates; the protagonist need not be among their first choices."
+    },
+    {
+      "id": "opening",
+      "year": 1927,
+      "period": "Monday 3 October 1927",
+      "classification": "fact",
+      "event": "The new competitive season opens for the protagonist. Subsequent campaign dates follow the save’s night counter and venue appointments."
+    }
+  ],
+  "gazette": {
+    "common_stair": {
+      "title": "Market Rights at the Common Stair",
+      "source": "From the 1712 market charter, copied by the Gazette",
+      "text": "On Market Monday the first barrow still has to leave a path wide enough for two people to carry a fish basket. The 1712 charter names that path, the common landing and a place for the ferry to turn. When the oil merchants later wanted a fence, the council let them build one only beyond the stair. The fish sellers still drag their barrows through before dawn."
+    },
+    "widows_light": {
+      "title": "The Lamps Bought by Subscription",
+      "source": "Compiled from the pilotage dues book and the Widows’ Committee list, 1838",
+      "text": "The light dues paid for the stonework. The tower was still dark until the Widows’ Committee collected for a lamp and a spare pane of glass. The smallest subscription was a halfpenny. The keeper says it is the only donation in the book with the copper still stitched through the paper."
+    },
+    "gazette_foundation": {
+      "title": "The Score Beside the Shipping List",
+      "source": "From the Gazette’s first bound volume, 1861",
+      "text": "When two printers started this paper in 1861, the same column told readers whose ship had docked and who had taken Little Cassino at the Reading Room. A captain could get his name into print for bringing in a full hold. A clerk could get hers in by beating him. The two results were usually set by the same compositor."
+    },
+    "organised_cassino": {
+      "title": "The Station Final",
+      "source": "From the harbour league’s inaugural minute book, 1874",
+      "text": "The first league final took place at the station in 1874. Two clubs had refused to play in one another’s rooms after a row about a sweep. The railway offered a porter to carry the appeals and two scoreboards no player could reach from a chair. The fare book records six people who paid for a return journey solely to hear the result."
+    },
+    "royal_rules": {
+      "title": "When the Courts Learned to Count",
+      "source": "From the upper clubs’ surviving 1890s match circulars",
+      "text": "Old club circulars show the rule that made the Royal game’s court cards eleven, twelve and thirteen. Three players resigned over the change. One of them was back for the next final, where a queen took a seven and a five. The harbour championships eventually agreed that title matches should post the Royal rules at the door."
+    },
+    "wireless_service": {
+      "title": "The First Results on the Wireless",
+      "source": "From the Circuit Wire studio log, 1924",
+      "text": "The first results read out on Circuit Wire came from a porter who arrived without his coat. There was nobody left in the station office to answer the telephone, so he carried the slip himself. The announcer read both surnames twice. The next day the ironmonger asked for the names first and the score afterwards, so he could chalk them in order on his window."
+    },
+    "factory_decline": {
+      "title": "Seven Pigeonholes",
+      "source": "From the renewal ledger at the Tide Office",
+      "text": "There were seven firm names over the oil office pigeonholes before the run of closures that began in 1917. The clerk uses the vacant slots for fixture sheets now. Down at the loft, the menders cut small-mesh herring nets where their parents used to turn canvas large enough for an ocean voyage. The rent is still due by the same door."
+    }
+  },
+  "bar_history": {
+    "cellar": {
+      "question": "How did the harbour league get started?",
+      "reply": "After the quarrel about the sweep, neither club would go to the other’s room. They played the first league final at the station in ’74. Beatrice’s old cook taught her to post the results out here on the steps. You still don’t have to buy a drink to find out who won."
+    },
+    "boiler": {
+      "question": "What was this room before it had tables?",
+      "reply": "The night shift used to thaw their dinners against that wall. When orders fell away, Flint took a lease on the canteen. He kept the old hooks so a fitter could come in wearing the same coat as yesterday and have somewhere decent to hang it."
+    },
+    "billiards": {
+      "question": "Why is a Cassino room called the Green Rail?",
+      "reply": "It was a railway cue club first. The porters started playing cards while passengers waited for the return train. The brass rail by the board has a flat patch where generations of people rested their elbows to check the score."
+    },
+    "lock-in": {
+      "question": "How did Mara get her own kitchen?",
+      "reply": "Mara signed for the stove and paid it off feeding the late-yard shift. The Palace put in a big order when she was getting started. I delivered the pots myself. Her own regulars are what keep the place here now."
+    },
+    "speakeasy": {
+      "question": "Why run the games under a flower shop?",
+      "reply": "Hester’s mother used to keep wreath frames down here. Hester still sends a bunch to a funeral when someone can’t pay. The till upstairs is for flowers and the book down here is for the fixtures. It matters to her that the two accounts stay separate."
+    },
+    "jazz": {
+      "question": "Who paid for the piano?",
+      "reply": "The dance school couldn’t get the piano out through its front door, so it sat here all through the sale. The band bought it from the landlord one week at a time. Everyone remembers what share they paid whenever a key sticks."
+    },
+    "carriage": {
+      "question": "Who started playing on this train?",
+      "reply": "Travel made us do it. If you missed the dock connection the old return service left you an hour with nothing but a wooden seat. The porters found a board that fitted across the aisle. They only put it up once everyone had found a place to sit."
+    },
+    "salon": {
+      "question": "What sort of dancing did they have here?",
+      "reply": "The old dress school rented the floor on Fridays to pay for lessons on Mondays. June makes them leave room for the piano bench when they move the tables. She says all anybody has to dance to is what the band actually plays."
+    },
+    "casino": {
+      "question": "What did they use the Palace for before tournaments?",
+      "reply": "The summer trade fair could fit a section of a ship through those doors. Marcel put tables in the empty part of the hall and charged spectators for the good seats. You can still see the iron rings where they kept the exhibits from moving."
+    },
+    "penthouse": {
+      "question": "Was the roof built for the telescope?",
+      "reply": "The weather club had the roof first. They kept lifting the instruments whenever chimney smoke fouled the reading. Sylvia brought her telescope up one length at a time, then paid a fitter to put a separate footing under it. You can feel the difference by the stairs."
+    },
+    "vault": {
+      "question": "What did people count here?",
+      "reply": "Steamship shares, mostly. They once had a clerk in each window to make the books easier to check. Dorian still puts the least valuable papers under the brightest lamp. He says that’s the best light for spotting a wrong date."
+    },
+    "host": {
+      "question": "Why is there a side door behind the table?",
+      "reply": "It was the directors’ supper room. The dinner used to come in from the kitchen at the rear while guests came up the front stairs. The Host took over the room but kept both doors. Any steward in here can still go home by either."
+    }
+  },
+  "town_history": {
+    "whaling": {
+      "question": "What did people do when the oil work ran out?",
+      "reply": "My mother could make enough on the cutting floor to pay the coal man on Friday. Then the boats started coming in light. We laid small nets on the same bench and tried to make a month’s living from what used to be one family’s supper. The younger hands know that work better than I ever did."
+    },
+    "wire": {
+      "question": "How did the scores get onto the wireless?",
+      "reply": "The studio opened in 1924. The station sent a porter with the first slip because their telephone desk was empty. My trade is mostly getting people to tell me who stood by the table and who heard the story in the queue. It was like that at the paper too."
+    },
+    "light": {
+      "question": "Who paid for the light?",
+      "reply": "The dues paid for the stone. The Widows’ Committee raised enough for the lamp in 1838. Little sums, and one halfpenny sewn straight through the page. We still have to beg for a pane of glass when the weather takes one."
+    },
+    "tesla": {
+      "question": "What was the room built to supply?",
+      "reply": "The shop was built to look after local current. Next door they needed enough for a motor and upstairs they wanted a lamp for the reading class. The two orders have the same ink on them and very different prices. The switchboard has gained several tenants since."
+    },
+    "press": {
+      "question": "Who used to lodge above the press?",
+      "reply": "Printers on short contracts, mostly. If you paid by the week you heard every proof come off downstairs. One landlady tried charging extra for a quiet room. The printer took up washing the rollers at midnight until she gave the money back."
+    },
+    "ward": {
+      "question": "How did the infirmary get here?",
+      "reply": "The first subscriptions paid for beds where the men from the boats could get off a bad ankle. People still say “a bed for the shore” when we’re full. Most people I see tonight have had one bad shift or a week without sleep. They need a door they can come back through."
+    },
+    "reading": {
+      "question": "What did sailors come here to learn?",
+      "reply": "How to find their place on a chart and how to read a letter without borrowing somebody else’s eyes. The old insurance clerk taught both on the same slate. We still leave a chair by the window for anyone who’s come in with a letter."
+    },
+    "hotel": {
+      "question": "Who used to stay at the Packet House?",
+      "reply": "They used to let beds a night at a time, according to when the packet was expected. A long wait meant somebody spent their whole pay on a room. We keep a smaller weekly rate now. You learn quickly who can afford to wait and who can’t."
+    },
+    "cinema": {
+      "question": "What was here before the pictures?",
+      "reply": "A live bill, when enough people could afford the price. We keep a piano and room for a turn before the picture, which means somebody goes home paid on a night the big hall is shut. Nobody agrees on who ought to be first on the bill."
+    }
+  }
+}

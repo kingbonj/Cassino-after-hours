@@ -1,0 +1,609 @@
+{
+  "cast": {
+    "nell": {
+      "name": "Nell",
+      "beats": [
+        "I used to clean the midnight buses. You learn to tell what's rubbish and what's a note somebody meant to bring home.",
+        "My sister Ruth Hale took the same route every Thursday. We hadn't spoken all year, so I used to leave her seat alone until last.",
+        "The night she died she was on a different bus. For months I kept cleaning hers as if that distinction would do something.",
+        "Ruth's daughter sent me a photograph of a dreadful little garden she'd planted. I wrote back about the weeds. We're getting better at calling each other."
+      ]
+    },
+    "kit": {
+      "name": "Kit",
+      "beats": [
+        "People think I'm greedy because I take a whole pile. At home we had one good screw for three cupboard doors.",
+        "My father could repair anything he could take apart. He also used to take apart things that belonged to other people, without asking.",
+        "I made my first proper money sorting the contents of his workshop for an auction. I kept the stool. I thought I'd kept the least valuable thing.",
+        "I've got three apprentices now. They get paid for sweeping up, and they can use the stool. Took me years to work out which of those things I was proud of."
+      ]
+    },
+    "rook": {
+      "name": "Rook",
+      "beats": [
+        "I like a court card. You can see exactly what sort of trouble he's wearing.",
+        "I was a dresser at a theatre. The King had two wigs, one for his death and one for the matinee where he only got exiled.",
+        "Our leading man left me his wardrobe and a letter asking me to keep his daughter away from the stage. He hadn't spoken to her in eleven years.",
+        "She came for his shoes. I let her decide what the letter was worth. She paints scenery now and tells me when a king has the wrong trousers on."
+      ]
+    },
+    "mara": {
+      "name": "Mara",
+      "beats": [
+        "People say I close early. I close at the time I told the staff they'd be going home.",
+        "My mother used to run a room like this. She could remember your order from a year ago and forget she owed you for a week.",
+        "When she lost the lease, I bought the fittings through a middleman. She thought she was coming to help me choose chairs and recognised the cigarette burn on the bar.",
+        "She didn't forgive me that night. We started talking again when she asked to borrow the big soup pot. Now she makes soup here on Mondays and I stay out of her way."
+      ]
+    },
+    "ellis": {
+      "name": "Ellis",
+      "beats": [
+        "The best thing about a build is knowing which piece you will need to take it apart.",
+        "I made temporary footbridges for the council. My pleasure was seeing people cross without a thought for me.",
+        "I signed off on a repair I hadn't checked. Nobody died, but a cyclist lost the use of his left hand. I still catch myself leading with the first half of that sentence.",
+        "We met through a repair club. He asked me to show him how to true a wheel, then got annoyed when I tried to do it for him. I bring the right tools now and ask first."
+      ]
+    },
+    "iona": {
+      "name": "Iona",
+      "beats": [
+        "Someone leaves a good build overnight and calls it theirs. The rest of the room may have a different opinion.",
+        "When the dance hall shut, I bought the floorboards at the auction. I'd spent twelve years being told I wasn't the sort of person they hired.",
+        "There was a ledger under the stage. My aunt's name was in it, week after week. She'd told me she'd never danced there.",
+        "I gave her the book. She tore out one page and showed me the steps in socks. We sold most of the boards, but kept enough to do a turn in her kitchen."
+      ]
+    },
+    "vale": {
+      "name": "Vale",
+      "beats": [
+        "The dark suits are easier to see from the far end of the room. I started picking them as a boy.",
+        "I ran messages for a man who never used his own name. Sometimes what I carried was nothing but a photograph of an empty doorstep.",
+        "One evening I came back with an address wrong on purpose. I can't tell you whether I saved anyone. I know what the other messenger had to answer for.",
+        "I still send him a card on his birthday. He sent one back last winter with only the name of a café on it. I went. He was there, and we'd both arrived early."
+      ]
+    },
+    "june": {
+      "name": "June",
+      "beats": [
+        "My old dance partner always counted the first four beats aloud. I learnt to change direction before she got to three.",
+        "For years I said she left our act to get married. What happened was she asked for half the receipts and I handed her a suitcase.",
+        "I wrote her an apology last year. It was four pages long and still managed to ask her for something.",
+        "She sent it back with a price for teaching the old act to two new dancers. I paid it. Watching them, I finally saw which steps had always been hers."
+      ]
+    },
+    "sable": {
+      "name": "Sable",
+      "beats": [
+        "Big Cassino looks like money from across the table. In my old shop that would have cost me customers.",
+        "I tested coins for the morning market. The hardest customers were people who already suspected what I'd have to tell them.",
+        "A man once brought me a fake coin every Friday. I paid him a little less each week and called it a lesson. He called it the price of an hour indoors.",
+        "After he moved away I put a bench in the shop and stopped pretending the sitting was part of the transaction. I'm still too quick to pick up anything shiny."
+      ]
+    },
+    "quinn": {
+      "name": "Quinn",
+      "beats": [
+        "I used to draw the arrows on evacuation plans. Nobody reads the second-best way out.",
+        "The first place I inspected was the hotel where my brother worked. He hid a kettle behind the fire equipment and said it was the only place the manager didn't look.",
+        "I wrote everybody else up. Two years later another inspector found the door chained during a shift. My brother had left by then. That fact was a comfort for about five minutes.",
+        "I teach new stewards now. They sometimes argue for a way round a rule because the rule is bad. I try to hear them out before deciding which kind of excuse it is."
+      ]
+    },
+    "celeste": {
+      "name": "Celeste",
+      "beats": [
+        "I restore broken bowls. The wedding sets are awkward. Somebody always wants the crack left where they can see it.",
+        "My grandmother left me a box of bowls and no names for them. People thought she couldn't read. She could read perfectly well. She disliked labels.",
+        "I found out she'd made half the dishes she claimed to have inherited. She wanted to give us the feeling of coming from somewhere with enough plates.",
+        "I started signing my work on the underside. My daughter turns everything over at dinner parties. I'm getting used to how proud that makes me."
+      ]
+    },
+    "the_host": {
+      "name": "The Host",
+      "beats": [
+        "I answer to Host because every room asks for somebody to answer when the bell rings.",
+        "In the old house I used to keep my father's ledger. He wrote down what people owed in black and what he owed them in pencil.",
+        "He used to mark a debt paid if he thought there was no one left to collect. I inherited the house and made the same mistake on purpose. It's a good way to make a year look profitable.",
+        "I've begun writing cheques with the old ledger open. One came back with a note asking me to remember a name instead of sending money. There wasn't a column for that."
+      ]
+    },
+    "osric": {
+      "name": "Osric Bell",
+      "beats": [
+        "My sample case has three false compartments. Two are for spare shirts. The third was built for a purpose I can no longer afford.",
+        "I used to sell subscriptions to a book that hadn't been printed. It was an excellent book when I described it.",
+        "One subscriber turned out to be a printer. She asked me for the manuscript. I took the next train and spent twenty years imagining what she'd have said if I'd stayed.",
+        "Last winter I returned her deposit. She sent me enough money for a rail ticket and asked if I could sell books that already existed. Turns out I can."
+      ]
+    },
+    "maris": {
+      "name": "Maris Venn",
+      "beats": [
+        "A reading begins when someone decides which chair to sit in. The cards give them something to look at.",
+        "My mother taught me to read hands by making me wash hers. She was always more interested in what people did than what they said they'd do.",
+        "Once I told a woman the reunion she wanted was coming. She waited long after she should have been making her own plans. I was twenty and liked being thanked.",
+        "Now I ask what someone would do if the answer went either way. My regulars say I was more entertaining before. They come back with better questions."
+      ]
+    },
+    "gideon": {
+      "name": "Gideon Slate",
+      "beats": [
+        "The deck I learnt on had a torn ace. I learnt to play without needing the ace before I learnt to hide the tear.",
+        "I made a living letting men think they were winning because they were men. Sometimes they were actually winning, which was hard on my accounts.",
+        "My husband said he'd never ask what I brought home, and I thought that meant he approved. After he died I found every envelope still sealed.",
+        "I use that money to keep the club's practice night free. People bring broken decks. I show them how to spot the damaged cards before we start."
+      ]
+    },
+    "ida": {
+      "name": "Ida Knuckles",
+      "beats": [
+        "I started fighting because the grocer paid my brothers more to carry the same sacks.",
+        "In my last bout my corner stopped it while I was still on my feet. I didn't speak to him for two years.",
+        "He was the first man in my life to take me at my word when I said I was done, which is a rotten thing to realise when you'd rather be angry at him.",
+        "We run a boxing class now. He takes the loud ones. I take the children who pretend they only came along to watch."
+      ]
+    },
+    "cress": {
+      "name": "Cress Vale",
+      "beats": [
+        "I'm very good at giving somebody the feeling they've just won an argument. It works best if you let them win the argument.",
+        "My first mark was a park attendant. He knew exactly what I was doing and asked me to come back on a day he'd brought sandwiches.",
+        "When his daughter found out, she thought he'd been confused. He'd been lonely. I let her think I'd fooled him rather than tell her that.",
+        "She asked me to read at his funeral. I told the whole room he'd beaten me at cards. It was true once, and I let them supply the number of times."
+      ]
+    },
+    "vera": {
+      "name": "Vera Lark",
+      "beats": [
+        "I buy people drinks because I like being the one who asks. People have read entire novels into less.",
+        "I used to make wedding dresses. A bride once paid me to take hers apart and sew the pockets into a coat. She said she was still keeping the good parts.",
+        "I made myself the same coat after I left home. I didn't need to be rescued. I did need somebody to come with me to collect the sewing machine.",
+        "The woman from the bridal shop went with me. We still swap scraps of cloth. Last month she commissioned a dress for her own wedding, with enormous pockets."
+      ]
+    },
+    "silas": {
+      "name": "Silas Wick",
+      "beats": [
+        "The neat thing about keeping a light is that nobody on the other end has to know your name.",
+        "The night the trawler went ashore the light was working. I still used to climb the stairs twice to check after every change of watch.",
+        "My son was on the trawler. The official letter called him inexperienced. He'd been out in worse than that, but my first impulse was to correct the spelling.",
+        "The grandson says he wants to go to sea. I showed him how to repair a radio and told him everything I know about the coast. I managed to leave the decision with him."
+      ]
+    },
+    "elspeth": {
+      "name": "Elspeth Vane",
+      "beats": [
+        "The Fourth Lamp was the first room I ever went into where somebody had already saved me a chair.",
+        "There were good things about it. When someone was sick we brought food, and when somebody lost their job we passed the hat without asking how.",
+        "Then we started writing down the names of people who missed meetings. I wrote one of the lists. I remember thinking I had nice handwriting.",
+        "There are four of us who still have dinner on Wednesdays. Nobody calls if you miss one until Thursday morning, and even then we just ask if you want leftovers."
+      ]
+    },
+    "milo": {
+      "name": "Milo Chen",
+      "beats": [
+        "The sound of the last spoon hitting the washbasin is my favourite part of a shift.",
+        "My father used to pick me up on his bicycle. One winter I told him I was too old for it and spent forty minutes waiting for a bus that didn't come.",
+        "He stopped riding when his sight went. I bought him a tandem before it occurred to me to ask whether he wanted to spend his weekends attached to me.",
+        "He did. We go down to the market and he calls out the gears from the back. The very worst thing about getting good at something is that you can't pretend you don't enjoy it."
+      ]
+    },
+    "agnes": {
+      "name": "Agnes Roe",
+      "beats": [
+        "I never throw out an odd screw. In a week somebody will bring me the very odd hole it fits.",
+        "The firm paid me to design cheap lifts. At first cheap meant a nursery could afford one. The meaning narrowed over the years.",
+        "I left after they let the maintenance crew go and gave my name to the complaints desk. I had signed off on the drawings and stayed for longer than I like to say.",
+        "Now I take the apprentices out on call. The first thing I teach them is how to tell a customer to stop using something, even when we can't sell them a replacement."
+      ]
+    },
+    "otto": {
+      "name": "Otto Pines",
+      "beats": [
+        "A dealer should give everybody the same time to make a mistake.",
+        "I taught my son by saying yes to every move until he asked whether there was a right one. He was beating me by the time I told him.",
+        "When he stopped playing, I thought it was a verdict on me. Actually he'd learnt enough to want a quiet game without his father pointing at the felt.",
+        "He invited me to his Tuesday table last winter. I kept my mouth shut for a whole deal. He noticed, of course. Good dealer."
+      ]
+    },
+    "bea": {
+      "name": "Bea Finch",
+      "beats": [
+        "I deliver things people don't trust to the daylight post. Mostly it turns out they have the wrong postcode.",
+        "I once carried a letter from my own brother to my mother's old flat. Neither of us had been told where she'd moved.",
+        "We used to compete to be the one she told things first. That letter sat undelivered in my bag for weeks because I wanted to be able to say I'd found her myself.",
+        "We went together in the end. She was teaching a night class and put us both down as beginners. Now he helps me sort the parcels on Sundays."
+      ]
+    },
+    "hollis": {
+      "name": "Hollis Park",
+      "beats": [
+        "Objects arrive with a story already attached. I usually give a price before anybody can ask me to value the story.",
+        "A woman pawned a clarinet with me every autumn. She always redeemed it before the school concert. I knew more about her son's music than I did about my own child's.",
+        "Then she missed her date and I sold it. I was quite right by the terms on the slip. I repeated that to her until she stopped talking to me.",
+        "These days I ask people what they'd want me to do if they couldn't come back on time. Most have an answer. I should have asked her."
+      ]
+    },
+    "ren": {
+      "name": "Ren Navarro",
+      "beats": [
+        "The band knows when I breathe, so only an amateur listens for the downbeat.",
+        "I used to sing beside my sister. The agent could never tell us apart on the phone and we made quite a lot of trouble with that.",
+        "When her voice changed after surgery I kept booking both our names. I thought I'd be ready when she wanted to come back. She thought I was trying to keep her waiting.",
+        "She arranges for the band now. We argued about the third verse all afternoon yesterday. I can't remember the last time I enjoyed a row that much."
+      ]
+    },
+    "juno": {
+      "name": "Juno Maddox",
+      "beats": [
+        "People trust a uniform for about ten minutes. Everything after that depends on whether you listened in the first ten.",
+        "I transferred out of the children's ward after a winter I can't put into a neat story. I told everyone the night premium was better.",
+        "For years I kept a box of thank-you cards under the sink. I could remember the dates of the things I'd got wrong, but barely any of the names on the cards.",
+        "I went back as a visitor. The clerk remembered me for making terrible tea. I asked her to teach me how she makes it. She's much stricter than I was."
+      ]
+    },
+    "edwin": {
+      "name": "Edwin Glass",
+      "beats": [
+        "A watch that's two minutes fast is often telling you more about its owner than its maker.",
+        "My wife used to tell me the train left earlier than it did. She wanted time to look at the people on the platform with me.",
+        "After she died I took her watch apart. I had a ridiculous notion that she'd left it fast for my benefit. There was nothing wrong with it at all.",
+        "I still get to the station early. A boy who sells newspapers has been teaching me the names of the birds on the tracks. We're both very good at getting distracted."
+      ]
+    },
+    "marnie": {
+      "name": "Marnie Flint",
+      "beats": [
+        "The best bits of a cabinet are often underneath the bit somebody has varnished.",
+        "My dad could tell what decade a house was built in by looking at its nails. He couldn't tell you which of us had a birthday coming up.",
+        "The first time I brought him something I'd found myself, he estimated the price before telling me he'd been looking for one all his life. I only heard the price.",
+        "We have a stall together now. He tells whole stories to strangers, so I put the kettle on when he starts. Sometimes I hear the one he never told me."
+      ]
+    },
+    "lev": {
+      "name": "Lev Solano",
+      "beats": [
+        "When people say money went missing, what they usually mean is that it went somewhere with a name they knew.",
+        "I kept a second set of books so the night staff could see what they'd really earned. I also kept it so I'd have something to bargain with if it came to that.",
+        "I let the wrong person see the names. One of the women on that list still has to come into the casino through the service door.",
+        "I asked her what she'd like me to do with my guilt. She said she had no use for it and gave me a stack of wage claims to check instead."
+      ]
+    },
+    "odette": {
+      "name": "Odette March",
+      "beats": [
+        "A good illusion lets people decide how close they'd like to stand.",
+        "My first assistant was my aunt. She let me reverse the act every Thursday so she could spend a night getting applauded.",
+        "When I hired somebody new, I wanted him to sign away the right to leave before the end of the run. My aunt tore up the contract on his behalf.",
+        "I pay my assistants to practise their own acts now. The consequence is that they keep leaving for better work, and I have to get good at being pleased about it."
+      ]
+    },
+    "moss": {
+      "name": "Moss Calder",
+      "beats": [
+        "I used to cook breakfast in the station because it was the one part of the day I never had a plan for.",
+        "A railway porter taught me to make bread. We courted for twenty years because neither of us could work out which date counted as the first.",
+        "When she proposed I said I'd have to see what the rota looked like. I still don't know why she kept a straight face.",
+        "We married on a Sunday between two trains. The station was shut by then. All the same, she said I'd have to make us a timetable or nobody would know when to bring the cake."
+      ]
+    },
+    "iris": {
+      "name": "Iris Dune",
+      "beats": [
+        "The quickest locksmith in the room is often the person who knows the window has been left open.",
+        "I used to take any job where the customer could show me an address. One night I changed a lock while the woman who lived there was still at work.",
+        "Her papers turned out to be in order. So were her husband's. I had been counting how many forms there were instead of asking whose side of the door I was on.",
+        "Now I teach people how to check a lock themselves. A couple of them have started businesses that compete with mine. I know where they learnt to do it right."
+      ]
+    },
+    "suri": {
+      "name": "Suri Bellweather",
+      "beats": [
+        "I leave my mistakes in the first proof. If you scrape them out too soon you can forget how you got there.",
+        "My mother ran a press for a paper that printed things nobody was supposed to know. I thought it was heroic until I noticed how often my aunt made dinner.",
+        "I used to hide my name on my work because I thought that was how you made it matter. My aunt found the mark every time and asked why the mark was so small.",
+        "I made her a print with her name bigger than mine. She hung it in the kitchen and made me print another for my mother. Neither of them said a word about the second copy."
+      ]
+    },
+    "beatrice_pike": {
+      "name": "Beatrice Pike",
+      "beats": [
+        "Six dinners I put out every night. Five regulars and whoever has the least in their purse.",
+        "Someone paid me for six more dinners on flood night. Never came to eat them.",
+        "I kept the chit. If the house disputes who was here, they can start with my accounts.",
+        "I have put a seventh chair out. You know where the bowls are."
+      ]
+    },
+    "ambrose_flint": {
+      "name": "Ambrose Flint",
+      "beats": [
+        "Fifteen years on nights. When those pipes sing flat I can tell which valve is sticking.",
+        "That night the pump stood idle. I know because I could hear the match upstairs.",
+        "They asked me to sign for a repair I never made. My copy still has a blank signature line.",
+        "My apprentice runs the plant on Thursdays now. First time I have watched a whole final sitting down."
+      ]
+    },
+    "connie_reed": {
+      "name": "Connie Reed",
+      "beats": [
+        "My father let me mark the board before the club would let me play. Now they let me settle disputes.",
+        "Someone rubbed a name off the slate during the inquiry. Fresh chalk squeaks on a damp board.",
+        "I took the impressions off the slate with my sleeve. My good jacket too.",
+        "Next season the markers sign each result. We shall use ink this time."
+      ]
+    },
+    "hester_bloom": {
+      "name": "Hester Bloom",
+      "beats": [
+        "I deliver flowers round the back. You learn which doors take a wreath and which take a buttonhole.",
+        "Three clubs ordered black ribbon the morning before the flood. Same handwriting on all three orders.",
+        "I would give evidence about a signature. I would never guess who was wearing the flowers.",
+        "The clubs have gone back to buying carnations. I grow the violets for myself."
+      ]
+    },
+    "lionel_ash": {
+      "name": "Lionel Ash",
+      "beats": [
+        "Leon knows the solo. My job is knowing when to bring everybody else back in.",
+        "The wireless put applause over our second set. Strange thing to hear from an empty room.",
+        "Pearl kept our running order. Put it beside the broadcast and listen for the missing minute.",
+        "We let the room hear the chairs scraping now. That is part of a live set too."
+      ]
+    },
+    "enid_rusk": {
+      "name": "Enid Rusk",
+      "beats": [
+        "My father collected fares. I inspect the books. He could place a person by their stop; I can place a carriage by the punch.",
+        "A train stood here on a night the timetable calls an engineering closure.",
+        "I filed the carbon under lost property. Nobody thought to requisition that book.",
+        "They have put the stop back on the timetable. First passenger off it brought me a bun."
+      ]
+    },
+    "marcel_finch": {
+      "name": "Marcel Finch",
+      "beats": [
+        "When a gentleman claims he has been shorted, I count the chips back into his palm. Slowly.",
+        "One account here never touched the cash desk. Every loss went straight to the Palace.",
+        "The little notch on the counter is mine. I can tell you which till it passed through.",
+        "For the first time this season somebody has asked for a receipt before playing."
+      ]
+    },
+    "sylvia_crane": {
+      "name": "Sylvia Crane",
+      "beats": [
+        "I run the lift by hand. I know a passenger by where the car settles after they step aboard.",
+        "Four trips to a floor the owners say was empty. I charged them for every trip.",
+        "My overtime sheet has the dates. Let them refuse me the money in public.",
+        "There is a handle inside that lift now. Passengers can open the door themselves."
+      ]
+    },
+    "dorian_quill": {
+      "name": "Dorian Quill",
+      "beats": [
+        "We keep the index in a separate room. Fire is rarely kind enough to stop at one shelf.",
+        "Somebody removed the deposit book and left the index. One line tells me what ought to be there.",
+        "I can certify the gap under my own name. That carries more weight than a guess at what was stolen.",
+        "Two readers asked for the index this morning. Neither one wore a House badge."
+      ]
+    }
+  },
+  "origins": {
+    "returning": {
+      "name": "Returning Local",
+      "beats": [
+        "I used to walk past the Copper Cellar on my way home. Back then I could tell who was in by which windows were open.",
+        "Coming back, I kept a list of everything that looked wrong. At the Corner Room I found out how many of those changes somebody else had fought for.",
+        "I brought a person from the old neighbourhood to the Lantern Club. They remembered a different version of half my stories, and were right about most of them.",
+        "I used to think returning meant picking up where I left off. At the Palace I wrote down a few names I would have missed if that were true."
+      ],
+      "job": "Dock tally clerk",
+      "motive": "Find out who struck the relief shift from the payroll.",
+      "friend": "nell",
+      "foe": "the_host",
+      "easy": "haul",
+      "hard": "switch",
+      "room": 0,
+      "relic": "The Second Carbon",
+      "why": "Nell remembers you chalking in the men who worked through supper. The Palace remembers paying for the extra hour."
+    },
+    "traveller": {
+      "name": "Passing Through",
+      "beats": [
+        "I bought an onward ticket for the morning after my first deal. I like having the option to go, even in towns I like.",
+        "I missed that train on purpose. I told myself I was waiting for the next table, then caught myself asking what the baker did on Sundays.",
+        "I helped carry chairs after closing at the club. My ticket was still in my coat. I had stopped taking it out to show people.",
+        "There is another train in the morning. I know where the station is, and I know who to tell if I decide to take it."
+      ],
+      "job": "Railway courier",
+      "motive": "Make one delivery before the midnight train leaves.",
+      "friend": "vale",
+      "foe": "mara",
+      "easy": "switch",
+      "hard": "own_build",
+      "room": 2,
+      "relic": "The Unpunched Ticket",
+      "why": "Vale knows your route by the burn on your mailbag. Mara once kept a kettle hot for a courier who never came."
+    },
+    "searching": {
+      "name": "Following a Name",
+      "beats": [
+        "I came with a name on a scrap of paper. I told myself I only wanted to know whether it belonged to a real person.",
+        "At the Corner Room I heard the first story about them that didn't begin with how they'd left. I bought the teller a coffee and asked for the middle.",
+        "Someone at the Lantern Club offered me an address. I wrote a letter instead of going there. It took all night to make it one page.",
+        "I mailed the letter after the Palace. Then I sat down to write another one to a friend I had never meant to lose. That one was easier."
+      ],
+      "job": "Missing-persons clerk",
+      "motive": "Put a face to the signature on an unclaimed letter.",
+      "friend": "iris",
+      "foe": "rook",
+      "easy": "variety",
+      "hard": "streak",
+      "room": 6,
+      "relic": "The Brass Letter Knife",
+      "why": "Iris has lent you her address book before. Rook never wanted his second address in it."
+    },
+    "pianist": {
+      "name": "The Silent Bar",
+      "job": "Relief pianist",
+      "motive": "Recover the last eight bars of a tune your sister wrote.",
+      "friend": "ren",
+      "foe": "edwin",
+      "easy": "switch",
+      "hard": "haul",
+      "room": 3,
+      "relic": "The Ivory Damper",
+      "why": "Ren used to turn your pages. Edwin repaired the clock you stopped so the band could play past closing.",
+      "beats": [
+        "Ren leaves eight bars empty at rehearsal. I play the bass line alone.",
+        "The supper pianist has my sister’s pencilled fingering on his part.",
+        "We try her coda at the club. Nobody counts us in twice.",
+        "I write her name above the stave before the band goes home."
+      ]
+    },
+    "printer": {
+      "name": "The Erratum",
+      "job": "Compositor",
+      "motive": "Get a correction into print before the presses start.",
+      "friend": "ellis",
+      "foe": "the_host",
+      "easy": "haul",
+      "hard": "sweep",
+      "room": 5,
+      "relic": "The Reversed Sort",
+      "why": "Ellis kept your first proof. The Host bought the issue you had to pulp.",
+      "beats": [
+        "The stone is cold under the type. Somebody has lifted a whole line.",
+        "A pot of paste still holds the proof on the Cellar wall.",
+        "Ellis sets my correction in the same size as the lie.",
+        "I leave two copies on the step of the house we named."
+      ]
+    },
+    "nurse": {
+      "name": "Night Rounds",
+      "job": "District nurse",
+      "motive": "Trace the ward that vanished from the hospital accounts.",
+      "friend": "vera",
+      "foe": "lev",
+      "easy": "streak",
+      "hard": "switch",
+      "room": 1,
+      "relic": "The Enamel Ward Pin",
+      "why": "Vera boiled your instruments. Lev still has your refusal to charge interest on a bed.",
+      "beats": [
+        "Bed nine sent a Christmas card. According to my book it never existed.",
+        "The cook remembers nine bowls and the chip on the last one.",
+        "I borrow a chair to take the statement of a woman nobody discharged.",
+        "We sew a ninth pocket into the roll of ward cards."
+      ]
+    },
+    "diver": {
+      "name": "The Sounding",
+      "job": "Salvage diver",
+      "motive": "Return a wedding ring from a room now under the harbour.",
+      "friend": "silas",
+      "foe": "vale",
+      "easy": "sweep",
+      "hard": "variety",
+      "room": 4,
+      "relic": "The Soldered Wedding Ring",
+      "why": "Silas knows the knots on your line. Vale signed the order to fill the shaft.",
+      "beats": [
+        "I bring up a ring with a groove worn through the engraving.",
+        "The kitchen porter knows the hand that wore it.",
+        "Her daughter tries it on a piece of cord at the club.",
+        "She sends back the cord. She kept the ring."
+      ]
+    },
+    "tailor": {
+      "name": "The Inside Pocket",
+      "job": "Alterations tailor",
+      "motive": "Find the owner of a witness stub sewn into a sleeve.",
+      "friend": "agnes",
+      "foe": "june",
+      "easy": "own_build",
+      "hard": "haul",
+      "room": 1,
+      "relic": "The Gold Thimble",
+      "why": "Agnes recognised your blind stitch. June paid you to leave that pocket shut.",
+      "beats": [
+        "My needle hits paper beneath the silk. There is a number in blue.",
+        "I match the stitch to the supper coat in Mara’s cupboard.",
+        "The woman in the cloakroom asks me to open the other cuff.",
+        "I give her the stub and close the sleeve with ordinary thread."
+      ]
+    },
+    "actuary": {
+      "name": "The Missing Penny",
+      "job": "Insurance actuary",
+      "motive": "Prove the relief fund was solvent the night it closed.",
+      "friend": "edwin",
+      "foe": "mara",
+      "easy": "haul",
+      "hard": "streak",
+      "room": 5,
+      "relic": "The Audit Counter",
+      "why": "Edwin balanced his shop against your ledger. Mara had to feed the families your office turned away.",
+      "beats": [
+        "The account is a penny short. Every disputed claim ends on that penny.",
+        "Three families produce receipts with the same torn corner.",
+        "The club cashier lets me compare both sides of the carbon.",
+        "When I close the book, the penny is still there and so are the names."
+      ]
+    },
+    "bookie": {
+      "name": "Long Odds",
+      "job": "Racecourse bookie",
+      "motive": "Repay the widow whose winning slip you could never settle.",
+      "friend": "ida",
+      "foe": "gideon",
+      "easy": "streak",
+      "hard": "own_build",
+      "room": 0,
+      "relic": "The Uncashed Sovereign",
+      "why": "Ida saw you honour a bet after the bell. Gideon remembers who took the bet.",
+      "beats": [
+        "I keep her slip in the pocket where I once kept my stake.",
+        "Ida knows which bus the widow takes after work.",
+        "We meet at the club. She asks for the original odds.",
+        "She signs across the slip. For once the book closes square."
+      ]
+    },
+    "archivist": {
+      "name": "The Spare Negative",
+      "job": "Photograph archivist",
+      "motive": "Identify the dry street reflected in a flood photograph.",
+      "friend": "june",
+      "foe": "cress",
+      "easy": "variety",
+      "hard": "sweep",
+      "room": 3,
+      "relic": "The Silver Negative",
+      "why": "June let you catalogue her family plates. Cress has good reason to dislike a permanent likeness.",
+      "beats": [
+        "I file the print under water damage. Its reflection troubles me.",
+        "There is a shop number in the darkroom wash.",
+        "June lends me the lens she uses for her mother’s letters.",
+        "I put both prints in one sleeve and leave the catalogue entry unsigned."
+      ]
+    },
+    "fitter": {
+      "name": "Pressure Drop",
+      "job": "Boiler fitter",
+      "motive": "Find the engineer who kept the relief kitchen warm.",
+      "friend": "mara",
+      "foe": "osric",
+      "easy": "own_build",
+      "hard": "switch",
+      "room": 4,
+      "relic": "The Master Gauge",
+      "why": "Mara still uses the stove you mended. Osric lost a contract when you measured his pipe.",
+      "beats": [
+        "A pressure gauge came back with flour on its rim.",
+        "Mara describes how he warmed six plates on the return pipe.",
+        "His daughter brings a spanner to the club wrapped like cutlery.",
+        "I mount the gauge over the stove where the next shift can read it."
+      ]
+    }
+  }
+}

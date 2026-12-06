@@ -1,0 +1,2730 @@
+{
+  "agnes": {
+    "title": "Mud above the seal",
+    "owner": [
+      "Agnes Roe",
+      "boiler"
+    ],
+    "deputy": "Gus Vale",
+    "offer": "How’s work at the pump yard?",
+    "summary": "The pump yard has charged Agnes Roe for a burnt bearing. She found river mud above the seal and wants help establishing what happened before she loses another week at the bench.",
+    "account_subject": "when the washout sluice opened",
+    "progress_notes": {
+      "proof": "The inspector’s job card records silt inside the pump.",
+      "account": "You have a timing for the washout to compare with the damage report.",
+      "amend": "Gus has explained which part of the pump he actually checked."
+    },
+    "opening": "They say I left the relief pump running dry and burnt its bearing. I stopped it when the ammeter jumped. There was river mud above the seal. Ask Alf when they opened the washout sluice. He was carrying tea up from the bank. The inspector left the job card here. See if what he found fits Alf’s timing.",
+    "account": [
+      "Alf Wick",
+      "boiler",
+      "When did the washout sluice open?",
+      "I took two mugs up at half past five. The sluice was open before Agnes took the pump key. I saw the keeper let the brown water through. He was showing me how to clear the weed. I don’t know who asked him to flush it.",
+      "The sluice was already open when Agnes signed for the pump. I’ll say that much. I didn’t see the order.",
+      "The sluice book records the washout at 5:30 and Agnes taking the key at 5:45. The keeper and the yard checker signed their own entries."
+    ],
+    "proof": [
+      "boiler",
+      "Inspect the pump job card",
+      "The inspector drew silt above the inlet seal and wrote ‘seizure on wet intake’. A separate instruction says to flush the silt trap into the inlet while the bypass was shut. The relief foreman initialled it."
+    ],
+    "amend": [
+      "Gus Vale",
+      "boiler",
+      "The inspector found silt above the seal. Why does your report say the pump was dry?",
+      "I wrote ‘dry’ because the breaker was off and the outlet was empty. I never opened the casing. The foreman had me copy that word onto the damage slip. There, I’ve drawn a line under my signature so anybody can see which part I actually checked."
+    ],
+    "report": "I can tell you why the bearing seized.",
+    "findings": [
+      [
+        "What seized the pump?",
+        [
+          "River silt entered during a washout.",
+          "Agnes ran it dry.",
+          "Alf dropped a tool in the inlet."
+        ],
+        0
+      ],
+      [
+        "Who authorised the washout against the closed bypass?",
+        [
+          "Agnes Roe.",
+          "The relief foreman.",
+          "Alf Wick."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Send a signed account to the yard committee.",
+      "Take the damage charge to the cashier in private.",
+      "Give Agnes the copies and leave filing to her."
+    ],
+    "closing": "I need the bench back before my apprentice loses another week. If it goes before the committee, they’ll read the names out. We can ask the cashier to correct just the charge, or I can keep the copies.",
+    "outcomes": [
+      "The committee struck the repair charge and returned Agnes’s bench key. The foreman now needs a second signature before flushing a working inlet.",
+      "The committee upheld the charge. Agnes borrowed a bench for her apprentice and kept your report with the disputed invoice.",
+      "The cashier repaid the bearing charge. Agnes got the bench key back, and the foreman’s washout order stayed off the minutes.",
+      "The cashier kept the charge under review. Agnes can show her apprentice the inspection card, but she still has to rent bench hours.",
+      "Agnes rolled the copies inside her tool cloth. She is keeping the bench invoice separate and will decide when to contest it."
+    ],
+    "blame": [
+      0,
+      2,
+      "Alf Wick",
+      "The yard took Alf off pump deliveries after reading the report. His name disappeared from the paid rota for Sunday.",
+      "I still cook here. The pump round paid my Sunday rent. They said it was your report that got my name crossed off."
+    ],
+    "named_allegations": [
+      [0, 1, "Agnes Roe", "The yard committee kept Agnes’s bench key and entered the charge against her name. She paid for an hour at a borrowed vice so her apprentice could finish the repair.", "They’ve got my key. I paid for the lad to finish at another bench. If he asks what happened, I’ll show him the job card, same as I showed you."],
+      [1, 0, "Agnes Roe", "The yard committee kept Agnes’s bench key and entered the charge against her name. She paid for an hour at a borrowed vice so her apprentice could finish the repair.", "They’ve got my key. I paid for the lad to finish at another bench. If he asks what happened, I’ll show him the job card, same as I showed you."]
+    ],
+    "also_blames": [[1, 2]],
+    "success_actor": "Agnes Roe",
+    "success_line": "The apprentice’s bench is open again. I’ve put the inspection card above it so the next one can tell the inlet from the outlet.",
+    "private_line": "Here’s the bench key. I’ll give it back to the apprentice myself. The cashier settled the bearing charge quietly. The foreman’s order is still in my tool cloth.",
+    "sealed_line": "The apprentice comes on Sundays now. I lend him my own bench until the yard opens the other one. If he asks why I’ve got the invoice in a tool cloth, I’ll show him.",
+    "inconclusive_line": "I’ve still got to pay for a bench by the hour. My apprentice asked if I’d brought his inspection card. I let him have it. At least he can see what a proper job ought to look like.",
+    "follow_up": "Could you walk me through your tea round that day?",
+    "guarded_amendment": "The outlet was dry to the touch. That’s what I should’ve written. I never opened the casing. If you want someone to swear what was in there, take the inspector.",
+    "decline_account": "I’ve had my pay stopped on your word once. I’m keeping this tea round. The sluice book’s at the hatch. Ask the man who signed it.",
+    "protects": "Alf Wick",
+    "protective_amendment": "Alf showed me the pay he lost after you named him. I’ll answer for my own hands. The outlet was dry. I never opened the casing. If you want Alf’s name under anything else, you can put the paper down and go."
+  },
+  "elspeth": {
+    "required": ["boiler"],
+    "title": "The blank supper tally",
+    "owner": [
+      "Elspeth Vane",
+      "boiler"
+    ],
+    "deputy": "Gus Vale",
+    "offer": "How’s the Wednesday supper going?",
+    "opening": "The trustees rejected a supper tally with three blanks. The Cellar paid for those bowls out of the till and now Ida has to tell the cooks how many they can serve next week. Ask Dot what happened to the names before you ask anyone to replace them.",
+    "account": [
+      "Dot Pike",
+      "cellar",
+      "Did the three people on the blank lines eat?",
+      "Yes. Two came straight off the wash, and the third waited till I could sit her away from the window. I wrote the three names on a narrow strip and gave it to Ida. The kitchen tally only counts bowls. Nobody ate twice.",
+      "I served three bowls against three blank lines. The people who ate don’t owe the trustees their names.",
+      "The kitchen stub records three meals against the anonymous seats. Ida returned three used meal counters to the till that evening."
+    ],
+    "proof": [
+      "cellar",
+      "Inspect the soup club’s signed resolution",
+      "The previous year’s signed resolution sets aside three Wednesday meals without named vouchers. A new print run has an empty ‘name’ box on every line. No meeting minute revokes the resolution. The printer’s invoice calls this a standard stock form."
+    ],
+    "amend": [
+      "Ida Sill",
+      "cellar",
+      "These three seats were meant to stay anonymous. Did the trustees see the old form?",
+      "They only saw the new sheet. I sent Dot’s note back to her in a closed envelope when the treasurer started asking for addresses. I should’ve sent the resolution instead. The number of bowls was right. I’ll sign to that."
+    ],
+    "report": "I know what the missing names mean.",
+    "findings": [
+      [
+        "Were the three bowls actually served?",
+        [
+          "They were invented when the tally was made.",
+          "Three unnamed diners ate them.",
+          "They paid for a second helping."
+        ],
+        1
+      ],
+      [
+        "What made the trustees reject the tally?",
+        [
+          "Dot entered her own dinner as somebody else’s.",
+          "The cooks threw the authorisation away.",
+          "The replacement form required names on seats already authorised as anonymous."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Send the signed count and resolution to the subscribers’ meeting.",
+      "Ask the treasurer for a repayment without publication.",
+      "Leave the resolution and the tally with Elspeth."
+    ],
+    "closing": "The numbers have to be readable if people are paying for supper. The names don’t. I can send your account to the whole meeting, show it just to our treasurer, or keep the copies here.",
+    "outcomes": [
+      "The meeting reinstated the three meals and printed a separate anonymous column. The names never went into the subscription book.",
+      "The subscribers refused repayment on that account. The Cellar cut the unnamed seats to one while the cooks decide whether to appeal.",
+      "The treasurer repaid the Cellar for the three bowls. Elspeth copied the resolution into next Wednesday’s book without circulating a list of diners.",
+      "The treasurer refused to release funds on the account. The kitchens are using two donated meals for now.",
+      "Elspeth locked the papers with the accounts. The Cellar paid for this week’s bowls, and the subscribers have yet to decide about the next tally."
+    ],
+    "blame": [
+      1,
+      0,
+      "Dot Pike",
+      "The trustees removed Dot from the paid supper count. She won’t be passing on names or kitchen notes to you again tonight.",
+      "I serve the same people. I’m not allowed to see the till sheet since you told them I made up a name."
+    ],
+    "success_actor": "Dot Pike",
+    "success_line": "Look at the end of the tally. Three lines and nowhere to write a name. I can take a bowl out before the soup goes cold.",
+    "private_line": "The Cellar’s been paid for three bowls. When I take the tray out on Wednesday, I’ll lift my pencil at those three places and go on counting.",
+    "sealed_line": "We set out the three bowls again. There’s just enough in the tin for another Wednesday. I’m taking the closed book to the subscribers myself before it comes to choosing who eats.",
+    "inconclusive_line": "No money came back for the bowls. I went round before supper to see what the cooks could spare. It’s hard to keep a place open if you have to go round asking for it every Wednesday.",
+    "follow_up": "Could you tell me about serving those suppers?",
+    "guarded_amendment": "I can put three bowls on the kitchen copy for you. That note of Dot’s belongs to Dot. If the trustees want somebody’s address they can begin with mine."
+  },
+  "bea": {
+    "title": "A bag on the parcels shelf",
+    "owner": [
+      "Bea Finch",
+      "lock-in"
+    ],
+    "deputy": "Martin Fuse",
+    "offer": "Why are you carrying two postbag tags?",
+    "opening": "Two bags left from the river step and only one came back. Everyone wants to ask the lad who collected them whether he opened the second. I counted two sealed mouths. Ask Edna where she put the goods copy before anybody sacks him.",
+    "account": [
+      "Edna Spur",
+      "carriage",
+      "Where did the second postbag go?",
+      "I saw a cut in the canvas beside the strap. The bag went to the parcels shelf with the seal closed. The relief clerk copied the tag onto a canvas-repair slip. Nobody at the counter opened it while I had charge of it.",
+      "It was set aside with the seal on. I didn’t sign for anything it contained.",
+      "The relief clerk’s signed shelf slip records one bag, seal intact, sent to the canvas repair shelf. A second stamp records transfer to the locked parcels cage."
+    ],
+    "proof": [
+      "carriage",
+      "Read the locked-cage handover book",
+      "The tag in the locked parcels cage matches Bea’s spare tag, 74. The seal number matches the river despatch list. The closed bag still stands upright inside. The repair slip has a goods stamp, so the post return sheet never picked it up."
+    ],
+    "amend": [
+      "Leo Birch",
+      "carriage",
+      "Bag 74 is on the parcel list. Why did you report it missing?",
+      "I put ‘not returned’ against both stamps. I’d only checked the post return book. I didn’t ask Edna for the goods copy. Give me a pencil. I’ll write which book I checked below the old entry."
+    ],
+    "report": "I found the second bag’s handover record.",
+    "findings": [
+      [
+        "Why did only one bag return on the post sheet?",
+        [
+          "The relief clerk moved the torn bag into goods custody.",
+          "The collection boy left it on the boat.",
+          "Edna opened it and divided the letters."
+        ],
+        0
+      ],
+      [
+        "What establishes whether anyone opened it?",
+        [
+          "Bea recognised the string.",
+          "The returned bag weighed more.",
+          "The matching numbered seal is intact in the parcels cage."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Put a signed correction on the carriers’ board.",
+      "Arrange to return the sealed bag through Edna.",
+      "Leave the tags and your copies in Bea’s care."
+    ],
+    "closing": "Those letters are still in somebody’s charge. We can correct the carrier’s public list, or leave the board alone and get the bag back with the seal still on. Do you want me to hold the papers instead?",
+    "outcomes": [
+      "The carriers checked both signatures, set the second bag back on the post route and added a column for goods transfers. The collection lad kept his round.",
+      "The carriers left the bag in the cage while they investigated the report. The Friday post went without its contents.",
+      "Edna returned the sealed bag against both tags. The recipients got their letters and the carriers never named the collection lad.",
+      "The clerk refused to move the bag against that account. Bea kept the numbered tags for a second application.",
+      "Bea left the tags in separate envelopes. The bag stayed under lock and no fault was entered against the carrier."
+    ],
+    "blame": [
+      0,
+      2,
+      "Edna Spur",
+      "Edna lost her paid parcel checks while the carriers considered the accusation.",
+      "I handed in my parcel keys after your account. Now I pour tea while somebody else checks the seals."
+    ],
+    "success_actor": "Edna Spur",
+    "success_line": "Every transfer gets a post number and a goods number now. Putting both on the card takes less time than looking for one lost bag.",
+    "private_line": "I put both tags under the string before the carrier took the bag out. The letters got through. The collection lad asked if he ought to put his name to anything. I told him no.",
+    "sealed_line": "Nobody’s claimed the goods tag. I’ve asked the carriers to check it at the start of their round. I won’t cut the string just to see which letter’s at the top.",
+    "inconclusive_line": "I checked the cage before Friday’s collection. The bag was on its own shelf. The clerk won’t send it without a release that matches both tags.",
+    "follow_up": "What condition was the bag in when you last held it?",
+    "guarded_amendment": "Look at the heading over my initials. Post returns. I can swear it wasn’t in that book. If you take a copy, take the heading too.",
+    "decline_account": "I’ve already had to answer for one of your reports. Bag 74 has its own entry on the shelf slip. Read the goods copy. I’m keeping my hands on this counter."
+  },
+  "otto": {
+    "title": "Four years of Sundays",
+    "owner": [
+      "Otto Pines",
+      "billiards"
+    ],
+    "deputy": "Vi Croft",
+    "offer": "Which Sundays have they left off your pension?",
+    "opening": "I dealt Sundays for four years down at the Blind Door. The trustees say the Sunday relief dealer was somebody called Pines Junior. Never met him. I took the same tram as the tea carrier every week. Will was on those shifts.",
+    "account": [
+      "Will Lark",
+      "lock-in",
+      "Who dealt Sundays when you took the tea round?",
+      "Otto Pines. I watched him lay his coat across the draught and play in his sleeves. The replacement pay slips say ‘Pines Jr’ because the booking clerk copied the first label after the cash box broke. I never saw a second man collect the money.",
+      "Otto dealt while I carried the tea. I can give you the Sunday dates. Ask the office who typed the pay label.",
+      "The tea round sheet lists O. Pines as relief dealer and gives the same staff number on the disputed Sundays and the preceding full-name entry."
+    ],
+    "proof": [
+      "lock-in",
+      "Compare the Sunday pay counterfoils",
+      "Three consecutive pay books list staff number 46. The first gives Otto Pines. The next two print Pines Jr. All the signed envelopes show Otto’s signature and the same deduction. No separate pension account was opened for another dealer."
+    ],
+    "amend": [
+      "Martin Fuse",
+      "lock-in",
+      "Both entries use staff number 46. Did you ever meet a second dealer?",
+      "I signed the reference copying the printed name, and I shouldn’t have. I signed for one packet every Sunday and it always went to Otto. I’ve got the old and new labels here. I’ll initial both so the trustees can see how I made the mistake."
+    ],
+    "report": "I’ve compared your Sunday records.",
+    "findings": [
+      [
+        "Did a second dealer collect the Sunday pay?",
+        [
+          "Yes. Otto took only the weekday rounds.",
+          "No. Both names refer to staff number 46 and the same dealer.",
+          "Will took the money in Otto’s name."
+        ],
+        1
+      ],
+      [
+        "What evidence establishes the missing contributions?",
+        [
+          "The signed counterfoils show the same staff number and deductions.",
+          "Otto remembers how many fair days there were.",
+          "The tea carrier drank at Otto’s table."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Ask the trustees to correct the ledger at their public meeting.",
+      "Ask the clerk to amend the account from the signed slips.",
+      "Let Otto keep the copies and decide when to use them."
+    ],
+    "closing": "I want my Sundays counted. I don’t need my name on a banner. Would you put it to the meeting, ask the clerk for a correction, or let me take the book home?",
+    "outcomes": [
+      "The trustees combined the entries, restored Otto’s four years and began checking other relief dealers’ unmatched staff numbers.",
+      "The trustees refused the account and suspended the adjustment pending a new statement. Otto’s disputed Sundays still don’t appear on the pension sheet.",
+      "The clerk attached the counterfoils and combined the accounts. Otto’s credit was restored without a public review of other names.",
+      "The clerk needed signed evidence that your account did not supply. The ledger still holds Otto’s Sundays under a separate name.",
+      "Otto took the copies home in his coat. He’ll decide which trustee gets to see them."
+    ],
+    "blame": [
+      0,
+      2,
+      "Will Lark",
+      "The hall took Will off paying out the relief envelopes while the trustees investigated.",
+      "They leave the pay envelopes with Martin now. After what you put in the minutes, I only get the tea round."
+    ],
+    "success_actor": "Otto Pines",
+    "success_line": "Four winters of paying the same fare, and now they’ve put the Sundays where they go. I’ve kept the two labels in my coat.",
+    "private_line": "One account now. Look how thick they’ve made it with paste. The clerk did mine privately. I couldn’t tell you how many other names he’s got twice.",
+    "sealed_line": "I set two cups out and laid the counterfoils between them. There’s one trustee I’d trust to read both before asking whose handwriting it is. I’m waiting for his answer.",
+    "inconclusive_line": "My Sundays are still under the other name. The clerk gave me a bit of string to tie the papers together and asked me to come back with something signed.",
+    "follow_up": "What do you remember about those Sunday games?",
+    "guarded_amendment": "One envelope a Sunday went through my hands. Two labels, yes. You’d have to ask the fellow who printed them how many men he thought he had.",
+    "decline_account": "My name’s already cost me a shift in one of your accounts. I won’t give you anybody else’s. The Sunday numbers are in the clerk’s copy."
+  },
+  "rook": {
+    "title": "Coat forty-two",
+    "owner": [
+      "Rook",
+      "billiards"
+    ],
+    "deputy": "Vi Croft",
+    "offer": "Why is the cloakroom boy being summoned?",
+    "opening": "A guest took a grey coat out of the room and brought it back after the late call. The board shows it coming in twice under forty-two. The steward says the boy gave it to a stranger. Ivy stood at the stairs. Ask whether she remembers the blue stitching inside the collar.",
+    "account": [
+      "Ivy Ames",
+      "billiards",
+      "Who took the coat back upstairs?",
+      "I saw the owner come back with it over his arm. He turned it inside out to show me where he’d mended the collar in blue wool. He said he’d been out to the upstairs gallery without paying. I told him to get the boy’s first ticket before handing it over again.",
+      "I recognised the coat by the blue mend. The man who brought it back was the first man to check it in.",
+      "The signed stair report identifies the owner by his original ticket and blue collar mend. It records the same man returning with the coat."
+    ],
+    "proof": [
+      "billiards",
+      "Compare the cloakroom tickets",
+      "Both halves of ticket 42 are clipped to the same check-in slip. The steward’s first ticket book records an issue and a return. The second entry says ‘same coat returned after the late call’. Nobody signed for a different coat."
+    ],
+    "amend": [
+      "Vi Croft",
+      "billiards",
+      "The first ticket was closed. What made you call the second entry a theft?",
+      "I read the two times down the column and thought there were two claimants. I never unfolded the first slip. The owner put the coat back, and the boy just used the same hook. I’ll write that under the summons."
+    ],
+    "report": "I can account for both check-ins.",
+    "findings": [
+      [
+        "Who took the coat out of the cloakroom?",
+        [
+          "The owner, using his own closed ticket.",
+          "Ivy, without permission.",
+          "A stranger who picked up a lost ticket."
+        ],
+        0
+      ],
+      [
+        "Why were there two check-ins against number 42?",
+        [
+          "The boy sold two claim tickets.",
+          "The same coat came back and went on the same hook.",
+          "Two grey coats were swapped at the stair."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Give the steward a public correction and name the gallery visitor.",
+      "Clear the boy using the tickets. Leave the owner’s gallery visit out.",
+      "Return the tickets to Rook. Let him decide whether to file."
+    ],
+    "closing": "The boy’s got a letter telling him to be here before the first bell. I’d get that letter withdrawn. The gallery’s between the owner and the steward. Do you want it read out with the tickets?",
+    "outcomes": [
+      "The steward withdrew the summons and barred the owner from the upstairs gallery for a week. The cloakroom boy kept his paid shifts.",
+      "The steward kept the summons on the boy’s record and asked the club to review the public allegation.",
+      "The two ticket halves cleared the boy without exposing the owner’s gallery visit. The boy got his cloakroom Saturday back.",
+      "The steward would not cancel the summons on the private account. Rook kept the tickets for a further hearing.",
+      "Rook put the tickets into the boy’s hand. The boy says he’ll take them to the steward himself if he’s allowed someone in with him."
+    ],
+    "blame": [
+      0,
+      1,
+      "Ivy Ames",
+      "Ivy was taken off the paid gallery rounds while the steward investigated.",
+      "They gave my gallery round to somebody who wasn’t there. I’ve got no more to add to your account."
+    ],
+    "success_actor": "Rook",
+    "success_line": "Number forty-two has its own envelope now. The boy takes an extra shift next Saturday. I’m minding the bell so he can get there on time.",
+    "private_line": "My lad’s got his Saturday back. The gentleman whose ticket it was can fetch his own coat next time. Nobody at the rail needs to be told why.",
+    "sealed_line": "He’s still got the two halves. He came round on Saturday in his good coat and asked if I’d go to the steward with him next week. I said I’d hold his place in the queue.",
+    "inconclusive_line": "The boy asked if he could take a Saturday. I had to tell him the summons still stands. I gave him the two halves of the ticket before he went.",
+    "follow_up": "What do you remember of the man who brought the coat back?",
+    "guarded_amendment": "There were two times against the one hook. I read it as two claimants. You can have the slip to unfold yourself. Mind that torn corner.",
+    "decline_account": "Last time you put my name forward it cost me wages. I signed what I saw on the stair. The clerk can let you read it."
+  },
+  "suri": {
+    "title": "The red bar on the bill",
+    "owner": [
+      "Suri Bellweather",
+      "speakeasy"
+    ],
+    "deputy": "Pearl Finch",
+    "offer": "What can you read on the old bill from outside?",
+    "opening": "Across the street it says the fair was cancelled. Come in and you can read ‘wet entrance closed’ under the red bar. The carriers lost their afternoon hire because someone crossed out the wrong line. Ask Sylvie whether the bill had that bar when she pinned it up.",
+    "account": [
+      "Sylvie Day",
+      "speakeasy",
+      "Was the red bar there when you pinned up the bill?",
+      "It was dry and black when I carried it out. There was no red bar. I saw the entrance steward paint the bar on after the rain. He meant to point people towards the dry door. I never saw the reverse of his next notice.",
+      "The bill I put up was black. The red paint went on after I'd hung it. I can’t tell you what anybody meant by it.",
+      "Sylvie signed for a black-only bill. Her rain rounds record the entrance steward borrowing the bar brush after the bill went up."
+    ],
+    "proof": [
+      "speakeasy",
+      "Compare the proof and entrance bill",
+      "The black proof prints a fair and a wet-weather entrance instruction on separate lines. Red paint overlaps the paper tack on the posted copy. The entrance steward’s signed instruction to the doorkeepers says ‘Fair continues. Use north door.’"
+    ],
+    "amend": [
+      "Pearl Finch",
+      "speakeasy",
+      "The paint comes over the tack. Why did you tell the carriers it was the printer’s cancellation?",
+      "I saw it across the road and sent them home. Then I saw the steward opening the north doors. I should have paid the carriers then. I’ll amend the hire sheet, if the club will take it from my door purse instead of the server’s tips."
+    ],
+    "report": "I’ve checked where the cancellation came from.",
+    "findings": [
+      [
+        "Was the fair cancelled?",
+        [
+          "Yes, the printer cancelled it.",
+          "No. The entrance changed and the fair went ahead.",
+          "It stopped until the following morning."
+        ],
+        1
+      ],
+      [
+        "Who added the red marking?",
+        [
+          "The entrance steward, after the bill was hung.",
+          "Sylvie Day, before she hung the bill.",
+          "Suri Bellweather at the press."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Print an account of the missed hire and identify the steward’s marking.",
+      "Give Pearl a copy to settle the hire privately.",
+      "Leave the proofs with Suri and keep them out of the press."
+    ],
+    "closing": "I’d like the carriers paid as much as I’d like a proper proof to go up. We can put their case in print, take the two bills to Pearl, or leave the copy with me.",
+    "outcomes": [
+      "The fair paid the carriers and ordered two separate signs for the next wet day. The correction named the entrance instruction and did not blame the printer.",
+      "The committee rejected the printed claim. The carriers lost a second booking while it considered the allegation.",
+      "Pearl used the door purse to pay the carriers. Suri made the steward a separate wet-weather sign and the error stayed out of print.",
+      "Pearl left the hire dispute with the committee because the private account could not establish what changed after printing.",
+      "Suri kept the proof and the signed entrance instruction. The carriers have a copy if they want to pursue the hire."
+    ],
+    "blame": [
+      1,
+      1,
+      "Sylvie Day",
+      "Sylvie lost the paid notice round after the account named her. The committee posted its own copy after that.",
+      "I used to put the bills out for two extra pennies. I haven’t been given the brush or the notices since you put my name in print."
+    ],
+    "named_allegations": [
+      [1, 2, "Suri Bellweather", "The fair committee returned Suri’s next paid proof unsigned and left her name against the cancellation in its minutes. The carriers’ pay stayed in dispute.", "Look where the tack goes through the paper. The red’s on top of it. My proof had already left the shop. I’d have shown the committee the sheet if they’d asked me to bring it."]
+    ],
+    "success_actor": "Pearl Finch",
+    "success_line": "North door on its own board now. I paid the carriers before I ordered the paint.",
+    "private_line": "The carriers have been paid. I’ve cut a board that says NORTH DOOR. The steward can turn it round when it rains. No need for the paper to print his name.",
+    "sealed_line": "One of the carriers borrowed my copy and traced the old arrow. He wants the steward to see where it sent them in the rain. I left him to decide whether to put his name below it.",
+    "inconclusive_line": "The hire’s still with the committee. One of the carriers came for the money while I was writing out the next bill. I’d have rather had to explain the arrow to him again.",
+    "follow_up": "Could you take me through hanging that bill?",
+    "guarded_amendment": "I saw the red across it and sent the carriers off. From this door I couldn’t have told you whose brush it was. I ought to have gone over.",
+    "decline_account": "I’ll hang a bill for you, but I won’t give you another name for a report. My rain round’s in the hatch book if you want to see what I carried."
+  },
+  "moss": {
+    "title": "A dozen hot breakfasts",
+    "owner": [
+      "Moss Calder",
+      "carriage"
+    ],
+    "deputy": "Edna Spur",
+    "offer": "Why won’t the station honour twelve meal counters?",
+    "opening": "I served twelve breakfasts after the ballast shift should have gone home. Their tokens were warm from the pan where they put them. The booking office took the cost out of my wages. Ask Leo whether he let anybody else use those counters.",
+    "account": [
+      "Leo Birch",
+      "carriage",
+      "Which shift used the meal counters?",
+      "The same twelve men came off the ballast train after a wheel cracked. I counted them when I took the meal counters up. The porter changed the board from the men’s names to the train number so the relief crew could find it. There were never two gangs.",
+      "Twelve handed back counters. I’ve no proof on me about the delay. Ask for the guard’s copy.",
+      "The guard’s signed return records twelve ballast workers leaving the disabled train after the change of engine. Twelve breakfast counters were checked back against that return."
+    ],
+    "proof": [
+      "carriage",
+      "Inspect the relief-engine docket",
+      "A cracked wheel held the ballast train until 6:10. The dispatcher’s order extends the original shift into the breakfast allowance. The kitchen has one entry for twelve counters. The pay clerk marked the top sheet ‘shift ended’ using the time on the original timetable."
+    ],
+    "amend": [
+      "Edna Spur",
+      "carriage",
+      "Why did the kitchen get charged if the shift was extended?",
+      "I entered the timetable hour when the counters came down. It was the wrong sheet. The dispatcher’s order was already clipped behind it. I’ll strike through my time and put the order number in. Keep a copy before it goes through payroll."
+    ],
+    "report": "I can account for the twelve breakfasts.",
+    "findings": [
+      [
+        "Who ate the breakfasts?",
+        [
+          "A replacement crew using the first crew’s counters.",
+          "The original ballast crew, held by a cracked wheel.",
+          "Passengers who found counters on the platform."
+        ],
+        1
+      ],
+      [
+        "Why was Moss charged?",
+        [
+          "Leo did not return the counters.",
+          "Moss claimed twice for the same meals.",
+          "The office used the scheduled finish time instead of the extended shift order."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Send the corrected hire and meal record to the union meeting.",
+      "Ask the kitchen cashier to repay Moss from the shift order.",
+      "Let Moss keep the docket and decide what to do."
+    ],
+    "closing": "Can you get the breakfasts paid without making the men stand up and count their own meals? I’d take the books to the meeting if that’s what it needs. The kitchen cashier has the same order number.",
+    "outcomes": [
+      "The station restored the meal charge and added a place for amended shifts on the kitchen tally. The crew now gets breakfast if a relief engine leaves them late.",
+      "The union referred the incorrect report to the station and the charge remained. Moss cut the early pot while the matter was open.",
+      "The cashier refunded Moss and initialled the dispatcher’s extension. Moss put the repayment into the next morning’s bread.",
+      "The cashier would not repay the charge from that account. Moss kept the signed docket to appeal again.",
+      "Moss put the docket in his counter drawer. He kept breakfast going for the next ballast shift on his own credit."
+    ],
+    "blame": [
+      1,
+      0,
+      "Leo Birch",
+      "The station gave Leo’s paid meal-counter round to the goods porter after reading the report.",
+      "I take the trays up all the same. The counter round's gone since that report said I didn't bring them back."
+    ],
+    "named_allegations": [
+      [1, 1, "Moss Calder", "The station stopped accepting Moss’s batch meal counts and held the disputed payment. At the early hatch, each worker now has to sign before Moss can serve the bowl.", "A man off the permanent way used to get a bowl with a nod. Now he puts his name down before I take the lid off. The porridge doesn’t get any warmer while he’s writing."]
+    ],
+    "success_actor": "Moss Calder",
+    "success_line": "I’ve put a pot on for any gang waiting on a relief engine. There’s room in the wage book for a changed shift now.",
+    "private_line": "They put the money back without changing what went on the public sheet. I bought bread with it. I know which gang will be hungry if the relief engine stops again.",
+    "sealed_line": "I put the second pot on before the ballast men came through. Still my money. One of them brought a loaf and asked if I’d keep the dispatcher’s number with it. That much I can keep.",
+    "inconclusive_line": "There’s no repayment. The relief men still come to the hatch with their spoons. I asked the station to tell me when it means to pay for a pot.",
+    "follow_up": "What do you remember about serving those breakfasts?",
+    "guarded_amendment": "That’s the timetable hour beside my initials. Yes, I put it there. The guard has his own copy of when they actually came in.",
+    "decline_account": "I was still counting the cost the last time you reported me. The guard kept the counter sheet. Let him do the talking this time."
+  },
+  "hollis": {
+    "title": "Thirty blankets in one book",
+    "owner": [
+      "Hollis Park",
+      "billiards"
+    ],
+    "deputy": "Vi Croft",
+    "offer": "How did thirty blankets come in on the same morning?",
+    "opening": "The hostel counted thirty blankets into my shop as one pledge. Now the hostel’s manager says he can collect them all if he pays one ticket. His name’s on the delivery, but I can’t find it on the ownership leaves. Ask Vi who came to redeem the first one.",
+    "account": [
+      "Vi Croft",
+      "billiards",
+      "Who brought the first redemption ticket?",
+      "A washerwoman came down before opening. Her own number matched her blanket. The hostel manager came later with the porter’s delivery copy. He asked me to put all the blankets in his name so he could sell the unclaimed ones for coal.",
+      "The woman carried a numbered redemption ticket. The manager brought a delivery copy with no individual numbers.",
+      "The counter receipt records a woman signing for her own blanket against an individual ticket. The manager’s request is marked ‘delivery receipt only’."
+    ],
+    "proof": [
+      "billiards",
+      "Read the pledge counterfoils",
+      "The porter presented one delivery list for thirty individually numbered tickets. The pledge terms let each bearer redeem one blanket. Four of the covers had already been repaired for named residents. The porter signed the transport receipt and nothing in the pledgor column."
+    ],
+    "amend": [
+      "Ivy Ames",
+      "billiards",
+      "The porter signed for carrying them. Why did you mark the manager as owner?",
+      "I copied his name across the sheet when he paid for the barrow. I never asked who owned what was on it. Bring me the thirty numbers and I’ll put the individual redemptions back where they belong."
+    ],
+    "report": "I’ve looked at the delivery and the pledges.",
+    "findings": [
+      [
+        "Who had the right to redeem the blankets?",
+        [
+          "Each holder of an individual ticket.",
+          "The hostel manager, because he had one delivery receipt.",
+          "Vi, because she accepted the first payment."
+        ],
+        0
+      ],
+      [
+        "What did the porter’s signature establish?",
+        [
+          "He bought the covers.",
+          "He carried the bundle to the shop.",
+          "He was pledging them for his own debt."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Post the individual redemption terms and object to the manager’s claim.",
+      "Send the ticket holders word without publishing the manager’s request.",
+      "Give Hollis the original terms and leave the question with him."
+    ],
+    "closing": "Some of those people still need their beds at the hostel. I can put the terms on the window, send word to each holder or keep the sheets till somebody asks. What are you willing to sign?",
+    "outcomes": [
+      "The window notice blocked a bulk withdrawal. Individual holders collected their blankets and the council bought coal separately rather than using the pledges.",
+      "The manager disputed the notice and the shop held the remaining blankets. The ticket holders had to wait for the council to compare the books.",
+      "The ticket holders received individual redemption times. The manager’s attempt to take the bundle stayed out of the public notice.",
+      "Hollis could not send a lawful claim on that account. The blankets stayed on the rack under their own numbers.",
+      "Hollis put the porter’s delivery copy and the pledge counterfoils in different drawers. He told the manager he would need to bring a ticket for each blanket."
+    ],
+    "blame": [
+      0,
+      2,
+      "Vi Croft",
+      "Vi was taken off the paid Friday redemption counter when the manager lodged a complaint about the account.",
+      "My name’s still on the tea board. The Friday counter paid better before your account went up."
+    ],
+    "success_actor": "Vi Croft",
+    "success_line": "One woman came back with the square corner of her old ticket. The number was still there. I gave her her own blanket.",
+    "private_line": "I told her to come with her square-cornered ticket at six. They gave her a time of her own. No one had to ask the manager for the bundle.",
+    "sealed_line": "The manager brought one ticket for all thirty. I opened the drawer as far as the first envelope and told him whose it was. He hasn’t brought that person in.",
+    "inconclusive_line": "The shop still has the blankets. I keep a list of the ticket holders by the door so I can tell them where theirs is if they come back.",
+    "follow_up": "What do you remember about the blankets coming back over the counter?",
+    "guarded_amendment": "He paid for the barrow. That’s why his name is in my hand. I can give you a receipt for the cartage. The woman can show you her own ticket if she wants."
+  },
+  "iris": {
+    "title": "Two doors on number seven",
+    "owner": [
+      "Iris Dune",
+      "vault"
+    ],
+    "deputy": "Min Shaw",
+    "offer": "Why have two tenants brought you the same key?",
+    "opening": "They have one key between them and an order for a locksmith who swears he cut two. Both doors are numbered seven. One person has been told the other took his spare. Silas ferried the second box over. Ask him what was written on the lid before you try the locks.",
+    "account": [
+      "Silas Key",
+      "vault",
+      "What did the second lockbox say?",
+      "Seven, East Bank. The first had a West Bank address. I checked both names on the quay before I loaded them. They’re alike enough to swap on a bench, but I carried two boxes and neither tenant was there.",
+      "I signed for two boxes with opposite-bank labels. I didn’t see what the locksmith put in them.",
+      "Silas’s landing receipt records box 7 East and box 7 West. Both had passed through the locksmith’s works under one job number."
+    ],
+    "proof": [
+      "vault",
+      "Compare the locksmith’s fitted cylinders",
+      "Both cylinders have identical pin heights and accept the same sample key. The East invoice specifies a fresh cut. The bench carbon has ‘copy from West 7’ written under two different addresses with one job number."
+    ],
+    "amend": [
+      "Min Shaw",
+      "vault",
+      "The cylinders match. Who said one tenant had taken the spare?",
+      "I took the duplicate from the clerk’s story. The tenant only asked whether his key had turned up. The bench carbon makes it plain. I'll put both addresses under the entry instead of a theft allegation."
+    ],
+    "report": "I’ve checked what fits both doors.",
+    "findings": [
+      [
+        "Why does the same key open both houses?",
+        [
+          "A tenant stole the spare.",
+          "The locksmith copied the same cut for both jobs.",
+          "The porter swapped the boxes at the landing."
+        ],
+        1
+      ],
+      [
+        "What were the tenants charged for?",
+        [
+          "Two distinct lock cuts.",
+          "One shared lock.",
+          "Two copies of a single key."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Send the test and both invoices to the tenants’ committee.",
+      "Ask Iris to have both locks recut without naming either address publicly.",
+      "Let the tenants keep the test notes and decide which lock to replace."
+    ],
+    "closing": "I can have two new cylinders fitted. If the committee hears how to open the old ones before that happens, both tenants will need to be home. Do you want a public claim or just a repair?",
+    "outcomes": [
+      "The committee got both cylinders changed before releasing the invoice correction. The locksmith paid for the two cuts and withdrew the theft allegation.",
+      "The committee could not authorise the replacement from that account. Both tenants obtained temporary bolts at their own expense.",
+      "Iris arranged two separate cylinders and got the extra costs struck off. Neither address was printed.",
+      "Iris kept both samples but could not bill the locksmith from your account. She offered the tenants temporary bolts.",
+      "Both tenants took the notes. Iris put aside two replacement cylinders until they tell her which way they want it handled."
+    ],
+    "blame": [
+      0,
+      2,
+      "Silas Key",
+      "The quay office withdrew Silas’s paid lockbox runs after he was named.",
+      "They still trust me with a rope. They’ve given the lockbox run to another boat since your account."
+    ],
+    "success_actor": "Iris Dune",
+    "success_line": "The labels give the full addresses now. I tried the East key in the West cylinder myself before anyone got home.",
+    "private_line": "Both tenants have their new keys. I wrapped the screws in two sorts of paper so nobody would lay the cylinders down together again. The addresses stay in my book.",
+    "sealed_line": "The spare cylinders are in two paper bags under my bench. One tenant has agreed to the new lock. I’m waiting until the other has somewhere to put the old key.",
+    "inconclusive_line": "I fetched a pair of bolts while everyone waits. One tenant screwed hers into a door she can’t close without lifting it. We’ll still have to put in the right cylinder.",
+    "follow_up": "What do you remember about the boxes when you collected them?",
+    "guarded_amendment": "It was the clerk who said somebody had taken the spare. I didn’t hear the tenant say that. I’ll have the theft line struck before the next shift reads it."
+  },
+  "lev": {
+    "title": "Interest on six sheets",
+    "owner": [
+      "Lev Solano",
+      "casino"
+    ],
+    "deputy": "Conrad Silk",
+    "offer": "Why is the laundry paying interest on sheets it already washed?",
+    "opening": "The charity paid the Palace for six sheets. The laundry’s bill has six separate interest charges, all stamped with the same hour. I can’t find the loan in the cash book. Ask Conrad which receipt he copied across the till before you let the charity sign another one.",
+    "account": [
+      "Conrad Silk",
+      "casino",
+      "Which receipt did you copy for the laundry payment?",
+      "I copied one receipt for a linen dispatch, not six cash advances. The Palace factor rang the total on its own account. He told me the interest went with every piece because that’s where he could get the signatures.",
+      "It was one dispatch receipt, paid together. I didn't sign for lending money to the laundry.",
+      "The till duplicate shows one dispatch payment from the charity to the Palace factor. No money went to the laundry as an advance."
+    ],
+    "proof": [
+      "casino",
+      "Compare the linen invoice with the cash book",
+      "Six signed delivery stubs carry the same dispatch number. The factor posted a separate interest line beside every signature. The charity’s cash book shows the factor had already taken the full payment before delivery. The laundry’s advance column is empty."
+    ],
+    "amend": [
+      "Roy Mott",
+      "casino",
+      "The factor was paid before delivery. Why did you sign for six advances?",
+      "I signed for six sheets, one on each stub. The interest boxes were blank when I carried them. Put the docket alongside my signature and I’ll mark exactly what I took."
+    ],
+    "report": "I’ve matched the linen charges to the cash entry.",
+    "findings": [
+      [
+        "What did the charity pay the factor for?",
+        [
+          "Six loans to the laundry.",
+          "One linen dispatch.",
+          "A replacement for six missing items."
+        ],
+        1
+      ],
+      [
+        "Why are there six interest entries?",
+        [
+          "Roy borrowed the laundry’s money six times.",
+          "The laundry took six cash advances.",
+          "The factor added an interest entry to every delivery signature."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Send the full account to the relief committee.",
+      "Collect the overcharge privately from the factor.",
+      "Leave the ledger copies with Lev."
+    ],
+    "closing": "I’ll add it twice if that gives the laundry some peace. We can give the committee the complete account, or get the invoice corrected at the till. Those are different signatures.",
+    "outcomes": [
+      "The relief committee struck the six additions and took the factor off linen accounting. The laundry got paid for the whole order.",
+      "The committee found the account did not support a correction and froze the remainder of the laundry payment.",
+      "The factor reversed the six charges and the laundry was paid. No public finding was entered against him.",
+      "The factor refused a private correction. Lev kept the counterfoils for the committee.",
+      "Lev left the ledger open at the six entries. He let the laundry decide whether it could risk having the payment held."
+    ],
+    "blame": [
+      1,
+      0,
+      "Roy Mott",
+      "The factor stopped paying Roy for extra dispatch rounds while the committee considered the allegation.",
+      "I still carry linen for the bar. That factor’s extra round went to a man with no name in your account."
+    ],
+    "success_actor": "Lev Solano",
+    "success_line": "Six deliveries, one payment. It fits on one line now that no one is selling a loan beside it.",
+    "private_line": "The money reached the laundry. I waited till I heard the coins in the runner’s envelope. We’ll have to read the next invoice just as carefully.",
+    "sealed_line": "The laundry signed for its delivery in pencil this time, beside a blank space for the charge. They’ll ink it in when the factor puts a single amount against it.",
+    "inconclusive_line": "I couldn’t tell the laundry what day it would see its money. I put the counterfoils back in order and asked the runner to come straight to me next delivery.",
+    "follow_up": "How did one delivery leave the laundry owing six charges?",
+    "guarded_amendment": "Put a sheet of linen on each of these six stubs and you’ve got my delivery. They were blank where you see the interest now. I’ll sign for the linen again."
+  },
+  "marnie": {
+    "title": "Lead under the empty lighter",
+    "owner": [
+      "Marnie Flint",
+      "vault"
+    ],
+    "deputy": "Min Shaw",
+    "offer": "Why is the empty lighter sitting so low?",
+    "opening": "The surveyor inspected the lighter on good water. After the cargo came out, her bow dropped lower. The charge is against the unloading crew. Min was on shore watch while they moved the town’s flood weights. Ask which barge they used before you settle that charge.",
+    "account": [
+      "Min Shaw",
+      "vault",
+      "Where did the flood weights go after unloading?",
+      "I saw a second crane lift after the crew signed off. The yard foreman lowered six lead blocks into the forward well. He wanted the vessel trim for a tow past the breakwater. Nobody on the loading gang was aboard by then.",
+      "There was a second lift after the gang came ashore. The yard foreman signed it. I don’t know why he wanted that weight forward.",
+      "The shore watch logged six lead weights moved into the lighter after the completion of cargo unloading. The foreman signed that separate movement."
+    ],
+    "proof": [
+      "vault",
+      "Inspect the cargo and ballast sheets",
+      "The last cargo sheet weighs zero after unloading. A separate ballast order moves six lead weights into the forward well before the tow. The forward freeboard reading was taken after that order and entered alongside the earlier empty-cargo figure."
+    ],
+    "amend": [
+      "Silas Key",
+      "vault",
+      "The forward reading was after the ballast order. Was the well empty when you looked?",
+      "The cargo hatch was empty. I never lifted the boards over the forward well. I made the two entries share a time because they were on the same page. I’ll copy the actual reading above my signature."
+    ],
+    "report": "I’ve put the ballast order beside the survey.",
+    "findings": [
+      [
+        "What made the bow sit lower?",
+        [
+          "Cargo remained under the deck boards.",
+          "The survey was done at a lower tide.",
+          "Six lead ballast blocks were put into the forward well."
+        ],
+        2
+      ],
+      [
+        "When was the extra weight put aboard?",
+        [
+          "After the unloading crew signed off.",
+          "Before the most recent cargo was unloaded.",
+          "While Min was checking the first freeboard reading."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Ask the board to correct the survey and cancel the crew’s charge.",
+      "Tell the yard cashier to remove the charge using the signed ballast order.",
+      "Give Marnie both figures and leave the board papers to her."
+    ],
+    "closing": "The bow won’t come up by blaming the men ashore. If the survey goes on the board it has to carry the second time. The cashier can take the money off the gang even if the board keeps quiet.",
+    "outcomes": [
+      "The board cancelled the deductions and now separates cargo figures from ballast readings. The foreman has to log future weights before launch.",
+      "The board kept the deduction and asked for a new survey. The unloading gang waited another week for its wages.",
+      "The cashier cancelled the deduction using the signed order. Marnie left an amended copy with the next tow crew.",
+      "The cashier could not undo the charge from the private account. Marnie kept the receipt for the crew’s dispute.",
+      "Marnie put both figures into her own notebook. The gang will have the copies at the next wage count."
+    ],
+    "blame": [
+      1,
+      2,
+      "Min Shaw",
+      "The board moved Min off the paid lighter watches pending a review of the accusation.",
+      "They took the lighter watch away from me. At least put the actual time on the next sheet you sign."
+    ],
+    "success_actor": "Marnie Flint",
+    "success_line": "This time there are two figures and two times. It’s a lot cheaper than taking a week’s money off a whole gang.",
+    "private_line": "The gang has its wages. I passed the next crew a copy under the oilcloth at breakfast. They’ll have the unloading time if they’re asked to sign.",
+    "sealed_line": "I gave the men the sheet with the unloading time on it. They put it by the wage hatch. The cashier counted the envelopes twice and still didn’t put the difference back.",
+    "inconclusive_line": "The men came to the wage hatch. You can tell by the way they fold the envelope if the weight’s wrong. I’ve kept the receipt where any of them can ask to see it.",
+    "follow_up": "What could you see from shore that evening?",
+    "guarded_amendment": "I looked down the cargo hatch. Call that empty if you like. My boots stayed on the boards over that well. I couldn’t see through them.",
+    "decline_account": "I’ve had to stand down while men read one of your reports. Get the lifting order from the hatch. My name’s staying out of this one."
+  },
+  "odette": {
+    "title": "A key behind the glass",
+    "owner": [
+      "Odette March",
+      "host"
+    ],
+    "deputy": "Alma Veil",
+    "required": [
+      "vault"
+    ],
+    "offer": "Whose key was left behind the mirror cabinet?",
+    "opening": "A man asked me to open the cabinet after the porter had locked the gallery. A work order says there’s a service key in the back. Alma says it opens the linen stair. I want that checked before anyone puts my name on a list of people letting strangers down there.",
+    "account": [
+      "Alma Veil",
+      "host",
+      "Who asked for the cabinet key after closing?",
+      "A man with a gallery guest card told me he was expected by the repair crew. I showed him where the work order was kept. He read ‘emergency stair’ and asked if it went upstairs to the sponsors. I shut the cabinet. Odette hadn’t given him anything.",
+      "The visitor had an ordinary gallery card. I saw no repair authorisation. I kept the cabinet shut.",
+      "The gallery daybook records a guest asking about the stair, no repair authority being shown and Alma refusing to hand over the key."
+    ],
+    "proof": [
+      "host",
+      "Read the cabinet’s inspection card",
+      "The card lists a numbered key for the linen stair and emergency exit. It has no lift or gallery access. The repair section shows no approved work that evening. The porter signed for the same key at opening and at closing."
+    ],
+    "amend": [
+      "Sid Moss",
+      "host",
+      "The key was signed back at closing. Why did you write that Odette admitted him?",
+      "I saw her talking at the cabinet, and I put the two things together myself. The porter never gave me a report of an entry. I’ll strike my line and put the key number beside it."
+    ],
+    "report": "I’ve checked where the cabinet key leads.",
+    "findings": [
+      [
+        "What does the cabinet key open?",
+        [
+          "The sponsors’ lift.",
+          "The linen stair and emergency exit.",
+          "The entire gallery."
+        ],
+        1
+      ],
+      [
+        "Was the key handed to the guest?",
+        [
+          "No. The signed key count and the daybook both record it staying in custody.",
+          "Yes. Alma lent it out while the porter was away.",
+          "Odette took it to meet the repair crew."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Correct the gallery incident record and report the guest’s attempt.",
+      "Correct the key count privately. Leave the guest’s name out.",
+      "Give Odette the copies to hold until the porter asks."
+    ],
+    "closing": "I’ll sign for where I stood. I won’t tell the gallery a man went through a door he never opened. Do you want the porter to identify him, or just correct what was written about me?",
+    "outcomes": [
+      "The porter corrected Odette’s record and cancelled the guest’s gallery card. Emergency staff kept access to the linen stair.",
+      "The steward asked for a new key count and kept the disputed account under review. Odette refused all unscheduled cabinet repairs.",
+      "The porter corrected the report and kept the guest’s name out of the public book. Odette agreed to finish the cabinet work on the booked shift.",
+      "The porter rejected the private correction. Odette kept a copy of the shift record for the next scheduled inspection.",
+      "Odette kept the papers in her own tool case. She will only open the cabinet with the porter present."
+    ],
+    "blame": [
+      1,
+      1,
+      "Alma Veil",
+      "The gallery took Alma off the paid key checks while reviewing your account.",
+      "The porter does both checks now. I took the only copy out of the book for you, and that’s the shift I lost."
+    ],
+    "named_allegations": [
+      [1, 2, "Odette March", "The gallery put Odette on the restricted repair list while it reviewed the key count. She had to surrender her booked rehearsal hour to a session she could attend only with the porter.", "I had an hour with that room to myself. It takes a little quiet to get a trick wrong often enough to make it work. Now the porter has to stop his rounds to watch me do it."]
+    ],
+    "success_actor": "Odette March",
+    "success_line": "The porter puts the emergency key up himself now. I can work on the hinges without anybody treating the cabinet like a back door.",
+    "private_line": "I worked on the hinges with the porter standing there. He checked his own key before I packed up. Nobody at the dinner tables heard a guest’s name from me.",
+    "sealed_line": "I oil the outside hinge while I’m waiting for the porter. If the works office wants the inside one done, it can send him up with his own key.",
+    "inconclusive_line": "The key count’s still disputed. I’ll be there when the porter opens the cabinet. Anyone who calls me down between shifts can wait till he’s in.",
+    "follow_up": "What do you remember of the visitor at the cabinet?",
+    "guarded_amendment": "I saw Odette speak to him at the cabinet. My post has no view up that stair. I couldn’t say from here who went up."
+  },
+  "palace_clerk": {
+    "title": "One band of blue silk",
+    "owner": [
+      "Palace clerk",
+      "vault"
+    ],
+    "deputy": "Min Shaw",
+    "required": [
+      "salon"
+    ],
+    "offer": "Why is the attendant blamed for two signatures on one wristband?",
+    "opening": "The receipts say two people wore blue band 18. I issued only one. The attendants are being charged for the extra seat. Ask Min which name was on the second slip when it came back from the supper rail.",
+    "account": [
+      "Min Shaw",
+      "vault",
+      "Whose name was written on the second slip?",
+      "The same one as the first. The guest signed again for a supper re-entry and put his score name down instead of his full name. I saw the silk was still tied to his wrist. The copyist split them into two men in the later book.",
+      "One man signed at the supper rail. His blue band was tied on when I checked it.",
+      "Min’s supper-rail sheet identifies one re-entry on band 18. The abbreviated score name is cross-referenced to the original issue entry."
+    ],
+    "proof": [
+      "vault",
+      "Compare the wristband register and supper return",
+      "Issue and supper re-entry slips use the same scarred ink stamp. The admission register cross-references the abbreviated name. Band 18’s spare is still tied to the numbered strip, unused. The copyist billed the re-entry as an additional seat."
+    ],
+    "amend": [
+      "Silas Key",
+      "vault",
+      "The spare band is still on the strip. Did you see two admissions?",
+      "I signed the delivery of the bands, and I saw the two entries later. I never saw two bodies go through. I shouldn't have written that I’d counted them myself. I’ll sign for delivery only."
+    ],
+    "report": "I’ve matched the two signatures to band eighteen.",
+    "findings": [
+      [
+        "What made the second entry?",
+        [
+          "The clerk issued the spare wristband.",
+          "A guest signed again on return from supper.",
+          "Min gave a new guest an unused number."
+        ],
+        1
+      ],
+      [
+        "Who charged the attendants for an additional seat?",
+        [
+          "The copyist billed a re-entry as a new admission.",
+          "The guest paid extra and was refused change.",
+          "Silas ordered a replacement wristband."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Send the attendants’ account to the gallery committee.",
+      "Ask the cashier to correct the charge from the issue sheet.",
+      "Let the clerk keep the signed copies for the attendants."
+    ],
+    "closing": "We can have the bill taken off their pay without reading the guest’s score name to the committee. The public minutes would stop another copyist doing it again. Which copy should I give them?",
+    "outcomes": [
+      "The committee restored the attendants’ pay and separated new seats from supper returns on its forms.",
+      "The committee refused the account and held the deduction for another week.",
+      "The cashier reimbursed the attendants directly. The issue sheet and guest’s name remained at the desk.",
+      "The cashier kept the charge in review. The clerk offered the attendants the signed copy for a further hearing.",
+      "The clerk preserved the original receipts. The attendants can choose whether to bring them to the committee."
+    ],
+    "blame": [
+      0,
+      2,
+      "Min Shaw",
+      "The gallery withdrew Min’s paid supper-rail shift while the claim was investigated.",
+      "I don't work the supper rail now. They gave my wristband tray to somebody who wasn’t even there."
+    ],
+    "named_allegations": [
+      [1, 2, "Silas Key", "The committee put the wristband checks under a second clerk and held Silas’s fee for the issue count. His signed return remained in the book with the allegation against it.", "I signed bands back in. I didn’t order any. In the return book my signature’s in the right column. The committee has put your account across both."]
+    ],
+    "success_actor": "Palace clerk",
+    "success_line": "Blue bands have an issue column and a supper column now. The attendants were paid from the correct one.",
+    "private_line": "The attendants got the rest of their pay at this desk. I put the two slips together and turned the guest’s name over before calling the next person.",
+    "sealed_line": "There are two receipts in the drawer in case the attendants choose to take this up. I’ve told them I’ll be at the desk when the committee comes down. They can speak for themselves.",
+    "inconclusive_line": "The deduction’s still in the attendants’ pay columns. I laid the signed copy out for them before I shut the drawer. Nobody ought to have to guess what to dispute.",
+    "follow_up": "What do you remember about the band at supper?",
+    "guarded_amendment": "I delivered the strip. Then I read two names in the book. You can put me down for the delivery. Somebody on the rail would have to vouch for the rest.",
+    "decline_account": "I know what happens to my pay when you put my name on paper. The supper return is signed. Read that."
+  },
+  "the_host": {
+    "title": "The bell on the new wire",
+    "owner": [
+      "Alma Veil",
+      "host"
+    ],
+    "deputy": "Sid Moss",
+    "required": [
+      "vault"
+    ],
+    "offer": "Is that the same bell the Host heard after the wire was cut?",
+    "opening": "I heard the Host say he knew the room by its bell. The surveyor cut one wire at midday. They’ve stopped Rosa’s paid evening checks for ringing it after that. Ask Sid what the electrician changed by the stair. He helped clear the steps. Rosa has supper here on Thursdays when the cabin’s shut, if you want to ask her yourself.",
+    "account": [
+      "Sid Moss",
+      "host",
+      "Which wire did the electrician change?",
+      "He cut the old drawing-room wire under the clock. Then he ran a loose blue wire from the linen stair to the same bell. I carried the ladder back. The old room had no call after that but the linen stair did.",
+      "He took down the old wire and ran a blue test lead past the linen stair. Look at his circuit card before putting it in writing.",
+      "The electrician’s signed work copy lists the drawing-room wire disconnected and a temporary call from the linen stair connected to the same bell."
+    ],
+    "proof": [
+      "host",
+      "Inspect the bell circuit card",
+      "The circuit card names the original drawing-room connection and a temporary linen-stair key on the same bell. The porter marked one test from the stair at 7:10. The separate check rota puts Rosa at the outside landing at that time."
+    ],
+    "amend": [
+      "Rosa Wake",
+      "host",
+      "The old room was disconnected. Was it you who made the test call?",
+      "No. I was on the landing with the open register. I heard it the same as the Host, but the porter was at the linen stair. I said ‘I heard the test’ and the overseer wrote that I made it. I’ll sign where I was."
+    ],
+    "report": "I’ve traced the evening bell to its key.",
+    "findings": [
+      [
+        "Which connection rang the bell at 7:10?",
+        [
+          "The old drawing-room wire.",
+          "Rosa’s landing key.",
+          "The temporary call from the linen stair."
+        ],
+        2
+      ],
+      [
+        "What did Rosa do?",
+        [
+          "She heard the test from the outside landing.",
+          "She reconnected the drawing-room wire.",
+          "She rang the bell from the linen stair."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Put the corrected circuit and check rota into the public service record.",
+      "Ask the steward to restore Rosa’s checks privately.",
+      "Let Alma retain the circuit card for the electrician."
+    ],
+    "closing": "Upstairs wants the old account filed. I want Rosa’s checks back. If you correct the service record, everyone who heard the first story can read it. We can also take it just to the steward.",
+    "outcomes": [
+      "The steward corrected the room named in the service record. Rosa returned to the paid checks, and the linen-stair wire was given a separate bell.",
+      "The steward refused to settle the discrepancy from the public report. The next inspection was postponed and Rosa stayed off the checks.",
+      "The steward restored Rosa’s shift and amended the works copy. He left the half-heard story out of the public record.",
+      "The steward would not change the cheque from the private account. Alma retained the test card for the electrician.",
+      "Alma kept the electrician’s card and the two signed times. No fresh account was filed."
+    ],
+    "blame": [
+      1,
+      2,
+      "Rosa Wake",
+      "Rosa lost the remaining evening checks when the public account named her.",
+      "It’s the same bell, whichever wire you pull. The steward took every evening off my rota after your account."
+    ],
+    "named_allegations": [
+      [1, 1, "Rosa Wake", "The overseer entered Rosa’s name beside the disconnected wire and gave away her remaining evening checks. The electrician’s card went back into the service file without settling the complaint.", "There’s one key fewer against my name every Thursday. I never had the electrician’s. Ask for the return book and have them show you which one they think I handed back."]
+    ],
+    "success_actor": "Rosa Wake",
+    "success_line": "The linen stair rings twice now. I can keep my own check sheet without being told a bell has put me in the wrong room.",
+    "private_line": "My shift’s on the board again. The steward showed me where he changed the works copy. I don’t want him reading the half I heard across a supper room.",
+    "sealed_line": "I asked Rosa to keep her own check sheet for Thursday supper. I keep the electrician’s times here. Nobody will have to guess which bell she meant if she decides to come and ask again.",
+    "inconclusive_line": "The steward hasn’t changed what he pays for that shift. I’ve put the electrician’s card beside it and asked him to come down and ring the two bells himself.",
+    "follow_up": "Where did the electrician take the wire once it was down?",
+    "guarded_amendment": "I had the book open on the landing. I heard a bell and turned my head. Nobody gets to put me at a bell pull on the strength of that."
+  },
+  "kit": {
+    "required": ["billiards"],
+    "title": "Three cupboard doors",
+    "owner": [
+      "Kit",
+      "boiler"
+    ],
+    "deputy": "Gus Vale",
+    "offer": "What have you been mending lately?",
+    "opening": "See that brass shaving in my pocket? It came off one hinge on the coal cupboard at Three Anchor Court. Three families sent me bills for three new locks. Before anybody pays for work I never did, ask Alf what I asked him to hold while I drilled.",
+    "account": [
+      "Alf Wick",
+      "boiler",
+      "What was Kit mending at Anchor Court?",
+      "I held the top flap up with the broom handle while Kit drilled the brass. There are three compartments underneath, one for each family. The three old locks worked. I carried the spare screws back to the yard and signed the packet back in.",
+      "I held one flap open and saw him put one hinge on it. I didn’t go through the accounts.",
+      "Alf’s signed store return says ‘one brass hinge used on shared top flap, other fittings returned’. It lists three existing compartment locks."
+    ],
+    "proof": [
+      "boiler",
+      "Compare the Anchor Court repair bills",
+      "The job card sketches one top flap above three keyed doors. Each bill uses the same job number, H14, yet each charges the full price of a new lock. A printed order from the estate office instructs the clerk to convert any repair involving several households into separate lock replacements."
+    ],
+    "amend": [
+      "Gus Vale",
+      "boiler",
+      "The three bills share Kit’s one job number. Why did you vouch for the charges?",
+      "I vouched that the doors closed. I tried each one from the passage. I never said the locks were new. The estate man took my initials off the job card and put them beside the full account. I’ll write what I actually checked."
+    ],
+    "report": "I’ve checked the Anchor Court repair and the three bills.",
+    "findings": [
+      [
+        "What did Kit fit?",
+        [
+          "Three compartment locks.",
+          "One hinge on the shared top flap.",
+          "A replacement key for each household."
+        ],
+        1
+      ],
+      [
+        "Who ordered the full lock charge copied to each account?",
+        [
+          "Alf Wick.",
+          "Kit.",
+          "The estate office."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Challenge the three charges at the guild meeting.",
+      "Ask the cashier to replace the bills with one shared charge.",
+      "Let Kit keep the bills for the three households."
+    ],
+    "closing": "The families want the bill off their doors before the rain takes it. I can go to the guild or get the cashier alone at his window. If we wait, I’d rather give the bills to the people whose money is on them.",
+    "outcomes": [
+      "The guild struck all three lock charges and required the next estate repair to show parts and labour separately.",
+      "The guild let the estate bills stand. One household paid to keep its cupboard key while the others asked to see the job card.",
+      "The cashier replaced three full invoices with one shared hinge charge. The next repair at the court will still go through the same clerk.",
+      "The cashier refused an adjustment without a repair that matched your account. Kit offered to wait for his own wages while the households sort it out.",
+      "Kit returned a bill to each household with a tracing of the job card. They agreed to knock on each other’s doors before paying."
+    ],
+    "blame": [
+      1,
+      0,
+      "Alf Wick",
+      "The yard manager stopped letting Alf sign out fittings. He lost the paid Saturday stock count.",
+      "I still hold the ladder for Kit. Nobody trusts me with the stock book since you gave the estate my name."
+    ],
+    "named_allegations": [
+      [1, 1, "Kit", "The guild held Kit’s fitting fee while it checked whether he ordered the charges. One household put off its next repair until the price could be signed in advance.", "There’s a woman keeping a cupboard shut with a length of string now. I could fix it before supper. She wants a signed price first, and I can’t say I blame her."]
+    ],
+    "success_actor": "Kit",
+    "success_line": "The three keys all turn like they used to. I’ve written ‘one hinge’ under the flap so they won’t sell the families another set of locks.",
+    "private_line": "One charge for the hinge, and somebody at the court has put a dab of oil on it since. I’ve kept a copy for each of the three households. We’ll still have to deal with the same clerk next time.",
+    "sealed_line": "The woman in the end house has started using the good front door again. She keeps her bill in the sugar tin. If the clerk comes back, she’s to put the kettle on and fetch the other two.",
+    "inconclusive_line": "The bills still say three. I’ve told them nobody can take the flap off till I’m there to show them the hinge. One of the families asked me if it ever paid to get something repaired.",
+    "follow_up": "Could you show me how the three cupboard doors fitted together?",
+    "guarded_amendment": "I shut each door and gave it a tug. They held. That little G on the job card pays for my opinion about a catch. I wouldn’t know the price of a lock.",
+    "decline_account": "I’m still paying for the last time you wrote my name down. My store return’s at the hatch. Read what I took back. I’ve a tray to get upstairs.",
+    "protects": "Alf Wick",
+    "protective_amendment": "Alf brought me his short pay after your report. He’s earned the right to carry a tray through here in peace. I tried three doors. The catches held. Write my name beside that if you need one."
+  },
+  "mara": {
+    "title": "A supper for six",
+    "owner": [
+      "Mara",
+      "lock-in"
+    ],
+    "deputy": "Martin Fuse",
+    "offer": "Why has the supper fund docked your cook’s wages?",
+    "opening": "Six bowls through this hatch. Five paid for. Will carried the last bowl out after I shouted through the door. The fund says my cook took it home, and now they want names. Find out what happened to that bowl before anybody asks my staff to empty their pockets again.",
+    "account": [
+      "Will Lark",
+      "lock-in",
+      "Who was waiting for the sixth bowl?",
+      "A woman with both hands bandaged. Her metal meal counter was inside her purse, so I held the purse open and she tipped it out. I dropped the counter into the locked box and carried the bowl as far as the bench. I don’t know her name. I know she ate.",
+      "The sixth bowl went as far as the bench. The diner gave me a counter. I won’t go looking for her address.",
+      "Will’s signed closing slip lists six bowls and six counters. The water carrier initialled that he took the empty sixth bowl from the passage bench."
+    ],
+    "proof": [
+      "lock-in",
+      "Read the relief counters and the fund’s copy",
+      "Six numbered counters are pasted inside the closing slip. The fund returned one to Mara’s envelope with ‘Tuesday issue only’ beside it. A notice signed the week before allows the relief clinic to pass its unused Tuesday counters to the kitchen on later nights when dressings run long. The clinic stamp is still on the returned counter."
+    ],
+    "amend": [
+      "Martin Fuse",
+      "lock-in",
+      "The clinic counter was valid later in the week. Why did the fund count five?",
+      "I sent the numbers across as I always do. Their clerk never asked to see the stamps. I took him the counter after he sent it back, and he said a person’s name would settle it quicker. I’ll take the notice to him myself. He’s had enough chances to ask the right question."
+    ],
+    "report": "I’ve counted all six counters and found why one was rejected.",
+    "findings": [
+      [
+        "Who received the sixth supper?",
+        [
+          "A diner from the relief clinic.",
+          "Mara’s cook took it home.",
+          "Will carried it to his own supper table."
+        ],
+        0
+      ],
+      [
+        "Why did the fund pay for five?",
+        [
+          "The kitchen sent an unnumbered counter.",
+          "The treasurer mistook the special clinic counter for an expired issue.",
+          "The opening till was one token short."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Ask the fund to correct its public count using the clinic notice.",
+      "Return the counter and request the missing payment at the cashier’s window.",
+      "Give Mara the papers to defend her cook herself."
+    ],
+    "closing": "They can read the notice to a roomful of people if they like. Nobody needs to read out who ate. If you'd sooner let the fund pay quietly, I’ll have the cook’s wages in her hand before the next supper.",
+    "outcomes": [
+      "The committee restored the sixth payment and told the other kitchens to keep honouring stamped clinic counters. The cook kept every paid shift.",
+      "The fund refused the claim as filed. Mara paid the cook the difference out of her own takings and told the auditor to make an appointment before returning.",
+      "The cashier paid the missing supper against the stamp. Mara put the full wage in the cook’s envelope and nobody at the fund received a diner’s name.",
+      "The cashier kept the counter but refused payment on that account. The kitchen put the disputed bowl on its own sheet.",
+      "Mara pinned a copy over the hatch, put the original in the cook’s hand and told her they would go to the fund together if she wanted."
+    ],
+    "blame": [
+      0,
+      2,
+      "Will Lark",
+      "The fund refused to count Will’s paid relief deliveries. Mara kept him on service, but the extra rounds went to the porter.",
+      "They still let me fetch the empty bowls. Your account cost me the extra rounds, and I can’t make them up handing out soup at this hatch."
+    ],
+    "success_actor": "Mara",
+    "success_line": "Six counters tonight. I told the cook to go home with her wages before that auditor comes back.",
+    "private_line": "I put the cook’s money in with her wages before she went home. The stamp was good enough for the cashier. I haven’t written a diner’s name on it.",
+    "sealed_line": "I put the receipt above the hatch where my cook can reach it. I’ll go to the fund with her if she asks. Until then there’s supper in the pot and no names on the bench.",
+    "inconclusive_line": "The fund hasn’t paid for that bowl. I can tell the cook what I owe her even if nobody else will put it on a sheet. We’ll count it here.",
+    "follow_up": "What did you see when you took the supper to the bench?",
+    "guarded_amendment": "I gave the fund the count. They asked me to fetch a name. They can have the stamped counter back if they’ve forgotten how to read one.",
+    "decline_account": "She ate her supper in peace. I remember what happened when you filed my name. The counter book’s there. Leave her to her tea."
+  },
+  "nell": {
+    "title": "The depot’s duplicate",
+    "owner": [
+      "Nell",
+      "cellar"
+    ],
+    "deputy": "Ida Sill",
+    "offer": "Why has the depot charged the laundry cleaners for two books of tickets?",
+    "opening": "Four laundry cleaners pooled six shillings for a book of tickets. The depot wants twelve. It says my envelope paid for a second book and the women owe for the first. I folded the dispatch myself. Ask Hettie what was in it, then look at the copies behind the Cellar till. This is about what those women owe, not where the bus stops.",
+    "account": [
+      "Hettie Pike",
+      "cellar",
+      "How many ticket books came through the door?",
+      "One blue book. I broke the depot seal in front of Nell. The receipt fell into her lap with a thinner blue sheet underneath. She sent them back in two separate envelopes because one said ‘accounts’ and one said ‘relief’. The women divided the book on the bench. I saw every strip come out of that one cover.",
+      "One book came in the envelope. I saw the women share it. I can’t speak for the entries the depot made.",
+      "Hettie signed a receipt for ticket book B318 only and noted both countersigned slips enclosed. The ticket strips run from 01 to 24."
+    ],
+    "proof": [
+      "cellar",
+      "Compare the two laundry fare slips",
+      "The relief slip and the accounts slip show book B318 and the same serial range, 01–24. A red ‘received’ stamp appears through the carbon on both. Only the accounts sheet has an embossed issue number. The depot’s demand lists both paper copies as separate book issues."
+    ],
+    "amend": [
+      "Ida Sill",
+      "cellar",
+      "The two receipts both cover B318. What was on the outside of Nell’s envelopes?",
+      "‘Accounts’ on one, ‘relief’ on the other, just as the printed slips say. I called them two returns when the depot man asked. Two pieces of paper, one book. I’ll tell him that with the women in the room if they want me to."
+    ],
+    "report": "I’ve matched the laundry tickets to the slips the depot billed.",
+    "findings": [
+      [
+        "How many ticket books did the women receive?",
+        [
+          "Two separate books.",
+          "No book reached the Cellar.",
+          "One book, divided into four strips."
+        ],
+        2
+      ],
+      [
+        "What produced the extra charge?",
+        [
+          "The depot billed the carbon slip as a second issue.",
+          "Hettie opened a separate book and returned the cover.",
+          "Nell filed an application under a different shift."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Read the book number at the depot accounts meeting.",
+      "Request a corrected invoice without naming the women.",
+      "Leave the duplicates for the women to challenge together."
+    ],
+    "closing": "They’ve paid once. That’s the bit I want written on the desk. We can put it on the meeting’s books, or just ask the clerk to bring out an invoice they can show their gaffer.",
+    "outcomes": [
+      "The depot removed the charge and checked its other relief book invoices for duplicate issue numbers. Only the serial was entered in the public minutes.",
+      "The depot refused to amend the charge on that account. The laundry club used its spare fares while the women asked the office for another hearing.",
+      "The clerk cancelled the extra six shillings with a private credit note. The women kept their places in the fare club and the depot’s other invoices went unchecked.",
+      "The clerk held payment pending an answer that accounted for the book number. The laundry club raised a whip-round before Friday’s shift.",
+      "Nell made four copies and gave one to each cleaner. They agreed that none of them would sign a payment alone."
+    ],
+    "blame": [
+      1,
+      1,
+      "Hettie Pike",
+      "The laundry fare club struck Hettie off its paid collections while it considered the charge.",
+      "They’ve handed the fare tin to the foreman. I’m still allowed to buy my own tickets if I take a witness."
+    ],
+    "named_allegations": [
+      [1, 2, "Nell", "The fare club took Nell’s name off the list allowed to collect the depot book. The women put another cleaner’s name on the next application to keep their late fares covered.", "I can still give the women the copies. One of them must fetch the book now, which means getting to the depot before her work starts. It was my errand until you filed that account."]
+    ],
+    "success_actor": "Nell",
+    "success_line": "The credit slip says B318 just once. Good. I’ll take it across before somebody from the depot offers to do the women a favour.",
+    "private_line": "The depot gave us the six shillings back on a slip folded small enough to go in my glove. The women can keep their fares paid. I’d like to see the next invoice before we pass the hat.",
+    "sealed_line": "One of the cleaners can read the invoice without her glasses now she knows where the carbon goes. The four of them are taking the next payment up together.",
+    "inconclusive_line": "The depot’s still holding the money. We put the fares in a bowl that usually holds safety pins. Come Friday, everybody has to be able to get to work.",
+    "follow_up": "What happened to the ticket book once it came in?",
+    "guarded_amendment": "Two envelopes went out past my till. I called them two returns. Nell filled in what the depot sent her. I never counted a second book."
+  },
+  "osric": {
+    "title": "The third compartment",
+    "owner": [
+      "Osric Bell",
+      "cellar"
+    ],
+    "deputy": "Ida Sill",
+    "offer": "Whose pay packet is in the lining of your case?",
+    "opening": "That case holds two shirts and an envelope. The envelope’s been there longest. The old ferry pay clerk asked me to keep it dry on a crossing and never came for it. It says ‘47’ without a name. Ask Kit about the strapping I paid him to keep on. Then see whether the Night Mail keeps its ferry transfer books.",
+    "account": [
+      "Kit",
+      "cellar",
+      "What did you see when you fixed Bell’s case?",
+      "The cash wrapper was sewn in under the buckle when I got it. Bell made me keep the old blue cord. I cut the strap off round the stitches. He paid for a new hinge, and I asked him if he wanted to carry a purse instead. He wouldn’t let me open the envelope.",
+      "One job, one hinge. The parcel was already under the old stitches. I didn’t put it there.",
+      "The fitter’s receipt dates the repair and says ‘old wage wrapper and blue cord left intact at owner’s request’. Kit’s work sketch marks the stitches outside the hinge."
+    ],
+    "proof": [
+      "carriage",
+      "Compare Bell’s packet with the old ferry transfer book",
+      "Pay number 47 belongs to dock hand Matthew Rusk. The entry says it was collected for him by the ferry clerk and handed to O. Bell for dry carriage, never cashed. The countersigned instruction names his sister Ada at the East Steps as the payee if he misses the return. The serial and the blue-cord knot both match Bell’s parcel."
+    ],
+    "amend": [
+      "Edna Spur",
+      "carriage",
+      "Bell’s name is on the transfer, and Ada Rusk is the named payee. Why did you say he could cash it?",
+      "I read the bearer line and mistook it for an endorsement. The corner had stuck to the page. I turned it properly when you read me the number. His sister’s name is printed under that fold. Give her a copy so she doesn’t have to take the cashier’s word for it."
+    ],
+    "report": "I found the authorised payee and the ferry clerk’s transfer.",
+    "findings": [
+      [
+        "Why did Bell have the unopened packet?",
+        [
+          "Kit slipped it into the case during the repair.",
+          "Bell was asked to carry it dry on the ferry.",
+          "Bell collected his own wages under Matthew’s number."
+        ],
+        1
+      ],
+      [
+        "Who can claim under the signed instruction?",
+        [
+          "Any bearer with the blue cord.",
+          "Matthew’s sister Ada Rusk.",
+          "Whichever clerk can show the current cashbook."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Record the transfer and Ada’s receipt at the public pay window.",
+      "Deliver the packet to Ada with a witnessed receipt.",
+      "Give Bell the copies and let Ada decide when to collect."
+    ],
+    "closing": "I’ve tried showing people the buckle for years. First thing they ask is what I want for the case. If Ada can put her own hand to a receipt, I’ll bring the envelope wherever you say.",
+    "outcomes": [
+      "Ada received the wages under her own name. The pay office added a separate carriage column to its list so future carriers could no longer be mistaken for claimants.",
+      "The pay office kept the packet under seal while it checked the public account. Ada got a claim reference and no money that week.",
+      "Ada opened the parcel at home with the witness beside her. Bell kept her receipt, and the packet’s number never went on the public board.",
+      "Ada did not sign for a transfer that did not match her brother’s note. Bell took the packet home with the return slip.",
+      "Bell put Ada’s copy in the inside sleeve and waited for her to send word."
+    ],
+    "blame": [
+      0,
+      0,
+      "Kit",
+      "The pay clerk removed Kit from the approved repairs list while he checked the accusation.",
+      "The pay office sent the latch work elsewhere. Bell’s the only one who’s brought a case back since you gave that report."
+    ],
+    "named_allegations": [
+      [0, 2, "Osric Bell", "The pay clerk held Bell’s carrier fee and required a second signature on his next delivery. Matthew’s packet stayed at the window while the clerk checked the allegation.", "The receipt says what I carried. The pay book says who was owed. You’ve put my name in the wages column, and the clerk is charging me for the difference in patience."]
+    ],
+    "success_actor": "Osric Bell",
+    "success_line": "Shirts above, shirts below. I’ve put the receipt in the little sleeve. It weighs just enough to feel when I put the case down.",
+    "private_line": "Ada had a witness with her when she opened it at home. I’ve put her receipt in the inside sleeve. If anyone asks for the packet number, they can ask her first.",
+    "sealed_line": "No word from Ada yet. I took the big case out for shirts and left the inside sleeve fastened. She can have somebody else come for it if she’d rather.",
+    "inconclusive_line": "I put the packet away without a signature. Ada’s entitled to see the part her brother wrote before anyone asks her to sign against a number.",
+    "follow_up": "What did Bell let you handle when you mended the case?",
+    "guarded_amendment": "I read the bit that says bearer. There’s another name under that turned corner. Take the page flat to the cashier. Don’t have him pay it out on my say-so."
+  },
+  "gideon": {
+    "title": "The marked cuff",
+    "owner": [
+      "Gideon Slate",
+      "billiards"
+    ],
+    "deputy": "Vi Croft",
+    "offer": "Why did the Green Rail suspend the novice who beat you?",
+    "opening": "The cuff was mine. I left it on the chair while I washed chalk off my hands, and the boy put it on because the room was cold. He won by counting the eights. Ask Ivy what she could see when the steward stopped the game. If he has a better view than she did, I’ll buy him better spectacles.",
+    "account": [
+      "Ivy Ames",
+      "billiards",
+      "What could you see from the steward’s rail?",
+      "A black stitch on the cuff, and the back of the boy’s hand. The serving pillar cuts off the tabletop from that spot. He asked to finish his hand with both sleeves rolled up. The steward sent him out before he could take the last count.",
+      "I saw the mark on the cloth. I never saw a loose card up his sleeve.",
+      "The steward’s rail diagram puts the serving pillar between the signatory and the novice’s wrist above the table. Ivy initialled the restricted sight line and the stopped count."
+    ],
+    "proof": [
+      "billiards",
+      "Compare the complaint with the draw and see the cuff",
+      "The complaint names the boy and has the secretary’s pre-draw stamp at seven. The fixture started at half past. A margin note signed by the committee chair asks for the boy’s seat to be held for a subscriber. The mark on the borrowed cuff is a darn: its thread goes through the lining and there is no pocket behind it."
+    ],
+    "amend": [
+      "Vi Croft",
+      "billiards",
+      "Why does the steward call this a report from the end of play? It was stamped before the draw.",
+      "He came in for a date and I put it on. He hadn’t given me a score. When the chairman came for the bench slip, I saw the boy’s name already in the charge. I should’ve copied that slip too. I’ll sign to the time in front of the boy."
+    ],
+    "report": "I know what was visible at the rail and when the complaint was prepared.",
+    "findings": [
+      [
+        "What does the mark on the cuff establish?",
+        [
+          "The boy could signal to Ivy from his chair.",
+          "Gideon hid a loose card in the lining.",
+          "Only that the borrowed cuff had been repaired."
+        ],
+        2
+      ],
+      [
+        "Why was the boy named before the deal?",
+        [
+          "The chair wanted the seat held for a subscriber.",
+          "Ivy reported a card switch after the first capture.",
+          "The boy entered another player’s name on his slip."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Read the date and seat note to the full membership.",
+      "Ask for reinstatement in private without printing the novice’s name.",
+      "Return the cuff and complaint to Gideon and the novice."
+    ],
+    "closing": "I can show the membership a sleeve switch if they ask. This one’s a darn. The boy didn’t ask for a demonstration, and he shouldn’t have to earn his seat twice in front of the people who wanted it.",
+    "outcomes": [
+      "The club reinstated the novice and removed the chair’s power to hold a player’s seat after registration. The notice omitted the novice’s address.",
+      "The club kept the novice off the draw pending a fresh hearing. Its thanks to the steward stayed in the minutes.",
+      "The secretary restored the place and pulled the complaint off the board. The novice returned to an ordinary draw without a public apology.",
+      "The steward declined to withdraw the complaint from that account. Gideon booked the novice a practice table while they waited for another hearing.",
+      "The boy put the cuff in his pocket. He told Gideon he’d take it out when he was ready to ask for his place back."
+    ],
+    "blame": [
+      1,
+      1,
+      "Ivy Ames",
+      "The steward removed Ivy from the paid rail and made her carry drinks behind the pillar instead.",
+      "Look where he put me after that report. I can see less of the table now than I could the night I wouldn’t claim to see it."
+    ],
+    "named_allegations": [
+      [0, 1, "Gideon Slate", "The steward withheld Gideon’s next exhibition fee and kept the cuff for the committee. The boy’s stopped hand remained on the books.", "I can put a sixpence up a sleeve with nowhere to hide it. That darn goes through both layers. You could have asked to see the back before you put my name down."]
+    ],
+    "success_actor": "Gideon Slate",
+    "success_line": "He won again. Borrowed nobody’s clothes this time. I showed him how to darn his own cuff while they set up the rematch.",
+    "private_line": "He’s back in the ordinary draw. He waited till the names were called before he took the cuff out of his pocket. We can leave the complaint where the secretary put it.",
+    "sealed_line": "He still turns the cuff in when he passes the board. I offered to walk him up to the secretary. He asked me to wait until he could do it without watching for the chairman.",
+    "inconclusive_line": "The novice isn’t back on the draw. He’s practising at the end of the room where he can see the board. I wish the steward had given him a date.",
+    "follow_up": "What could the boy do while the rail was watching him?",
+    "guarded_amendment": "The steward asked me for the date. I stamped it. There wasn’t a score on that bench slip then. You can put my name to the hour.",
+    "decline_account": "I know what it costs to have my name read aloud at that rail. The steward kept the bench copy. You’ll have to use it."
+  },
+  "vera": {
+    "title": "A room with hot water",
+    "owner": [
+      "Vera Lark",
+      "speakeasy"
+    ],
+    "deputy": "Pearl Finch",
+    "offer": "Why did Rose refuse the room on that lodging card?",
+    "opening": "Rose asked me for a night’s privacy, not a bed somebody can let himself into. Another house quoted her three shillings and took an extra payment under the counter. I’ve brought its tariff and her old receipt to the Lantern. Ask Sylvie what she carried back from the lodging desk. We can do this without announcing where Rose sleeps now.",
+    "account": [
+      "Sylvie Day",
+      "speakeasy",
+      "What did you collect at the lodging desk?",
+      "The porter gave me the bill and asked me to take a separate envelope to a visiting agent. I didn’t deliver it. Rose’s room number showed through the window. The desk clerk put it in front of me, but he said the manager priced all the outside deliveries. I never saw any clothes go to a laundry.",
+      "I took a bill for the room. I kept the other envelope because I could see the room number through it.",
+      "Sylvie’s signed receipt lists a lodging bill and undelivered Room 6 envelope. Its window shows the guest’s address and room number, with the manager’s red despatch initials."
+    ],
+    "proof": [
+      "speakeasy",
+      "Compare Rose’s receipt and the forwarded carbon",
+      "The three-shilling room tariff lists hot water but says nothing about an address service. Rose’s receipt adds a shilling for ‘private lock’. Her returned key only fits the bath. An agent’s envelope held at the Lantern has her address in reversed carbon from the guest sheet. The manager’s despatch list records a payment from the agent, with Rose’s room number."
+    ],
+    "amend": [
+      "Pearl Finch",
+      "speakeasy",
+      "Rose paid for a lock she couldn’t use. Why did the referral say ‘private room’?",
+      "The card said ‘private bath’ when I got it. The lodging manager sent his own card with the new words in capitals. I put it up because people kept asking. The one on our board now says who has the key. Rose can check that herself before I send another person down there."
+    ],
+    "report": "I know what Rose paid for and who sent out her address.",
+    "findings": [
+      [
+        "What was Rose charged for but never given?",
+        [
+          "A key that locked her bedroom against callers.",
+          "Hot water in the shared bath.",
+          "An extra night on the booking."
+        ],
+        0
+      ],
+      [
+        "Who authorised a copy of her address to go outside?",
+        [
+          "Sylvie Day sold it after her shift.",
+          "The house manager authorised the paid despatch.",
+          "Rose agreed to forward her lodging card."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Report the false tariff and address sales with Rose’s particulars covered.",
+      "Get Rose her shilling back and book a room she can inspect herself.",
+      "Give Rose the papers and leave the forwarding field blank."
+    ],
+    "closing": "What I’m offering Rose is a room she can say no to. If you want a public correction, it can say what the manager sold without telling his buyer where to look. I can also get the shilling back quietly before she takes her coat downstairs.",
+    "outcomes": [
+      "The lodging office withdrew the house from its public referral sheet and required a corrected tariff. Rose’s address stayed out of the finding.",
+      "The lodging office let the misleading card stand on that account. Vera stopped using it herself and found Rose another door for the night.",
+      "Rose got her shilling back and tried her own room key before paying again. The referral board carries no story about her.",
+      "The manager would not refund a charge that did not match the receipt. Vera gave Rose a night from her own spare room instead.",
+      "Rose took her papers in a plain envelope. Vera brought her to a room she could inspect without entering a forwarding address in the old book."
+    ],
+    "blame": [
+      1,
+      0,
+      "Sylvie Day",
+      "The lodging desk stopped trusting Sylvie with its paid messenger rounds. Pearl kept her regular floor work.",
+      "I’m still on the floor at the Lantern. The lodging desk gave the paid errands to a runner who’s never seen the front of that envelope."
+    ],
+    "success_actor": "Vera Lark",
+    "success_line": "She tried the lock from the inside twice, then came down and paid for the night herself. I’ve put the price on a card anyone can read.",
+    "private_line": "Rose gave me the shilling herself after she tried the key from the inside. The board only says what the room costs. The rest can stay between her and me.",
+    "sealed_line": "She asked for a room she could pay for a night at a time. I took her upstairs and let her try the key before I put a shilling in the drawer. No address to carry back to the old house.",
+    "inconclusive_line": "Rose’s out of that room. I found her a door she could shut. I can do that much while the old lodging account’s still open.",
+    "follow_up": "Could you take me through the errand from the lodging desk?",
+    "guarded_amendment": "The lodging card I first put up said private bath. The manager sent the second one. I never put a key to that door. Rose would know who kept it.",
+    "decline_account": "You’ve had me answer for one report already. I’m not walking another lady’s address down to a desk for you. Read the lodging copy."
+  },
+  "cress": {
+    "title": "The envelope trick",
+    "owner": [
+      "Cress Vale",
+      "casino"
+    ],
+    "deputy": "Conrad Silk",
+    "offer": "Why is that widow asking for her envelope back?",
+    "opening": "She put her own half-crown in that envelope. An agent brought it back sealed and it had a penny inside. I used to work with double flaps. He’s selling a blessing I can demonstrate with the change in my own pocket. Ask Roy what came off the printer’s van and let her keep hold of her envelope.",
+    "account": [
+      "Roy Mott",
+      "casino",
+      "What did you collect for the agent’s office?",
+      "A parcel marked ‘flat stock, two hundred’. The corner tore on the van latch. I saw both flaps lying flat, cut at the same crooked angle. The agent signed and told me to put the parcel in the room he uses behind the funeral parlour. I didn’t see anybody paying for a blessing.",
+      "I delivered two hundred blanks to the agent. The printer gave me the weight and the agent signed for the parcel.",
+      "Roy’s signed delivery receipt gives the printer’s order number, the funeral parlour’s back room and the agent’s name as recipient."
+    ],
+    "proof": [
+      "casino",
+      "Fit the printer’s offcut to the two flaps",
+      "A spare offcut fits both of the widow’s flap edges. Folding the envelope around a penny puts the penny on top while a second coin slides behind the false seam. The printer’s order calls for two hundred double flaps and bears the agent’s signature. A separate receipt shows the widow paid him for a sealed deposit."
+    ],
+    "amend": [
+      "Conrad Silk",
+      "casino",
+      "The order has the agent’s signature. Why did you tell the widow that Cress had supplied the paper?",
+      "He’d shown me the switch years before. I thought recognising the fold was as good as recognising the man. Cress hadn’t even seen the widow before she came to this bar. The agent did collect the post here. I’ll sign to that much, and no more."
+    ],
+    "report": "I’ve matched the fold to the printer and found who paid for the batch.",
+    "findings": [
+      [
+        "How was the half-crown taken out?",
+        [
+          "It was shifted behind a false seam as the penny appeared above it.",
+          "Roy stopped the van and opened the widow’s envelope.",
+          "The widow counted a brass token as a half-crown."
+        ],
+        0
+      ],
+      [
+        "Who bought the printed blanks and accepted the deposit?",
+        [
+          "Cress Vale.",
+          "The funeral parlour’s visiting agent.",
+          "The widow bought blanks herself."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Show the fold at the magistrate’s public sitting and seek the deposits.",
+      "Give the clerk the receipt privately and let the widow demonstrate the fold herself.",
+      "Return the paper and the receipt to the widow to decide whether to proceed."
+    ],
+    "closing": "If I show a roomful how it works, I can’t ever sell them the surprise again. That’s my trouble. Ask the woman what she wants done before you make her pay for the pleasure of watching me go straight.",
+    "outcomes": [
+      "The magistrate ordered the agent to return the deposits against his signed receipts. Cress demonstrated the false seam in public, losing a paid booking to perform the trick.",
+      "The sitting adjourned without ordering repayment. The agent cancelled his next meeting before the other customers could give their receipts to the clerk.",
+      "The clerk returned the widow’s money against her own receipt. She showed two neighbours how to check an envelope while the general complaint stayed under seal.",
+      "The clerk would not order a payment from your account. The widow kept her receipt and declined the agent’s invitation to another sitting.",
+      "The widow took the papers home beneath the envelope she had brought in. She arranged to check the other widows’ receipts before answering anyone."
+    ],
+    "blame": [
+      0,
+      1,
+      "Roy Mott",
+      "The funeral parlour withdrew Roy’s paid delivery round while it disputed the public account.",
+      "I dropped off a bundle of blank paper. Your report’s made me go round with a van full of room for somebody else’s work."
+    ],
+    "named_allegations": [
+      [1, 0, "Cress Vale", "The magistrate put Cress’s stall receipts under review. The market steward held his Saturday place, leaving his ordinary priced stock unsold.", "Everything on that stall has the price written on it. I did that so a woman could buy a pin without hearing a story. The steward says I can set up again when the magistrate’s read the receipts."]
+    ],
+    "success_actor": "Cress Vale",
+    "success_line": "She makes a better fold than I do. I charged her nothing to learn it, and she made me write that down.",
+    "private_line": "The widow got her own money. She showed me how she tests a sealed flap now. She means to teach the woman next door before the next visitor comes round.",
+    "sealed_line": "She brought a second envelope round with the first widow’s name left off. She’s checking the receipts with them one house at a time. I gave her the use of my lamp.",
+    "inconclusive_line": "The widow hasn’t been paid. I expect the agent will hear of it when she starts reading the receipts with the woman next door. She left his invitation on the mantel.",
+    "follow_up": "Could you describe the parcel as it came off the van?",
+    "guarded_amendment": "Cress once showed me how the fold worked. That’s how I knew the trick. I told the widow it was his paper. I didn’t see who cut it.",
+    "decline_account": "I’ve lost paid work over what you signed. I gave the clerk a delivery receipt with the agent’s name on it. You can read that."
+  },
+  "ellis": {
+    "title": "The door after midnight",
+    "owner": [
+      "Ellis",
+      "lock-in"
+    ],
+    "deputy": "Martin Fuse",
+    "offer": "Why have the relief shift lost an hour’s wages?",
+    "opening": "I was repairing the latch and signed the relief men in while the doorman tested it. There are leaving times beside their names now. I never wrote them. Will Lark brought the night shift’s tea. Ask him when he got his empties back.",
+    "account": [
+      "Will Lark",
+      "lock-in",
+      "When did you collect the relief men’s mugs?",
+      "I carried six mugs upstairs at the quarter past and brought six down. They were all there. Three had the pump plates off and couldn’t have left without lying down in the water. Put the hour down if you like. Leave my brother’s name out of it. He’s on that shift.",
+      "I took six teas up after midnight. You may have my time. You can ask the men for their names yourself.",
+      "The shift runner signed six teas out at 12:15. All six men initialled the quarter-past relief check on the reverse."
+    ],
+    "proof": [
+      "lock-in",
+      "Compare the door-book leaf with its carbon",
+      "Ellis’s arrival entries run through both sheets. The leaving entries occur only on a tipped-in leaf with five stitch holes instead of four. The office docket says the wages clerk copied the leaf from the trade entrance’s closing bell at 11:55."
+    ],
+    "amend": [
+      "Martin Fuse",
+      "lock-in",
+      "When you said you locked the place at five to twelve, which door did you mean?",
+      "The trade entrance. I rang the bell for the street and came back for the men’s coats after the pump stopped. There was still a service door. I signed the bell sheet. Show me where I signed a man out."
+    ],
+    "report": "The bell and the door book tell different stories.",
+    "findings": [
+      [
+        "Were the relief men working after midnight?",
+        [
+          "Will’s signed tea and check sheet puts all six at work.",
+          "They had all left when the street bell rang.",
+          "Will made up the teas to claim a gratuity."
+        ],
+        0
+      ],
+      [
+        "How did 11:55 become a leaving time?",
+        [
+          "Ellis duplicated the leave entries on his carbon.",
+          "The wages clerk copied the trade entrance’s closing time.",
+          "The shift runner added an hour to the clock."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Read out the signed check and docket at the wage committee.",
+      "Ask the cashier to put back the hour against the shift numbers.",
+      "Give Ellis both sheets to keep for the shift."
+    ],
+    "closing": "A correction to the money needn’t name the men. If you want the written method struck out, the committee will require a named account. I can keep the sheets with the new lock’s invoice, if you’re leaving it to them.",
+    "outcomes": [
+      "The committee put the hour back and barred the clerk from using closing bells to reckon wages. The men kept their shifts.",
+      "The foreman left the deduction in place. The shift had to petition again with its original sheets.",
+      "The cashier put an hour into each envelope. The clerk still has custody of the door book.",
+      "The cashier refused to adjust the envelopes against that account. The men kept their original tea check for a further claim.",
+      "Ellis put both sheets behind the latch invoice and let the men decide which of them could afford to sign."
+    ],
+    "blame": [
+      0,
+      2,
+      "Will Lark",
+      "The manager charged Will for the whole tray and took him off the paid late run.",
+      "I can take you a glass. I can’t go upstairs with the tea any more. Your words went straight into the wage book."
+    ],
+    "named_allegations": [
+      [1, 0, "Ellis", "The wages committee struck Ellis’s carbon from the tally and held his fee for checking the workshop clock. The relief men still needed another signed record to claim the missing time.", "The clock runs within half a minute. They’ll use it tomorrow, but they won’t pay me for checking it. I kept the carbon if you want to see which numbers I actually wrote."]
+    ],
+    "success_actor": "Ellis",
+    "success_line": "The account’s one hour longer. I put the old leaf under glass while the ink was still fresh, just in case anybody remembers another bell.",
+    "private_line": "The men tipped their envelopes on the bench. An hour in each. The clerk still has the book, so I’ve told them to put their own time down before they go through the gate.",
+    "sealed_line": "Two of the men want to sign. The rest are waiting to see if there’s work next week. I’ve put the sheets flat behind my invoice so nobody has to carry them through the gate.",
+    "inconclusive_line": "The cashier hasn’t put the hour back. The men kept the original tea check, and I’ve told them to bring it down to the gate in pairs when they ask again.",
+    "follow_up": "Could you talk me through the late tea round?",
+    "guarded_amendment": "I turned the street key myself. Came in again for the coats later. You can put down when that door shut. I never counted men off shift.",
+    "decline_account": "You’ve put my pay on the line before. Those men need their hours. Take the clerk’s copy and leave me out of what you file."
+  },
+  "iona": {
+    "title": "A borrowed foundation",
+    "owner": [
+      "Iona",
+      "jazz"
+    ],
+    "deputy": "Otto Reed",
+    "offer": "Whose ground is the practice club being asked to buy?",
+    "opening": "I watched that house go into the river. The lender offers to sell our practice club its footings, and his pegs stand in a working washhouse. Bess collects the band’s towels there. Ask her which peg the survey men put in while she was waiting.",
+    "account": [
+      "Bess Snow",
+      "jazz",
+      "Where was the fourth boundary peg set?",
+      "It went down alongside the copper’s waste. I was holding the laundry basket up while they levered the grate. The survey man read ‘house footing’ off his sheet. The washhouse keeper uses that drain three times before I come to collect.",
+      "I saw the fourth peg go beside the working drain. I never signed anything about what stood there before.",
+      "The towel collection receipt is signed at the washhouse’s fourth peg, next to an annotated complaint that the peg obstructed its open drain."
+    ],
+    "proof": [
+      "boiler",
+      "Compare the brickmaker’s tally with the lender’s boundary copy",
+      "The old house’s footings end at a brickmaker’s number below the pre-flood bank. The next number belongs to the washhouse drain, with its broken-corner cover marked in the tally. The lender’s draught copy crosses out ‘drain’ and puts ‘footing’ above it. The retained survey has no such change."
+    ],
+    "amend": [
+      "Otto Reed",
+      "jazz",
+      "Why did you tell the practice club the fourth peg marked the old wall?",
+      "I read its number down the lender’s offer. I thought the number went with the bricks. The washhouse keeper asked me to read the same offer to her and I never went. Let me write down whose pen supplied that word."
+    ],
+    "report": "The fourth peg marks the washhouse drain.",
+    "findings": [
+      [
+        "What did the fourth peg mark?",
+        [
+          "The place the old house’s north wall met its chimney.",
+          "The washhouse’s working drain.",
+          "A new location Bess chose for the washhouse."
+        ],
+        1
+      ],
+      [
+        "Where did the boundary move on paper?",
+        [
+          "The lender’s copy substituted a footing for the drain.",
+          "The brickmaker mistook two numbers in his tally.",
+          "Iona shifted the survey mark after the flood."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Lodge an objection in the public boundary book.",
+      "Ask for a quiet correction with the washhouse keeper present.",
+      "Let Iona hold the plan while the washhouse decides."
+    ],
+    "closing": "The women at the copper already have one bailiff to feed. A public objection will stop the transfer, if our facts hold. They might prefer a signed correction before the address goes on the board.",
+    "outcomes": [
+      "The clerk posted a corrected boundary and stopped the conveyance. The washhouse kept the yard and the practice club kept its deposit.",
+      "The objection stood under the wrong description and the transfer was suspended. The lender locked the outer gate pending a new survey.",
+      "The lender gave the keeper a corrected plan. Iona got the club’s deposit back without drawing an audience to the washhouse.",
+      "The lender refused to sign that plan without a new survey. The washhouse can work in the meantime, with the yard still disputed.",
+      "Iona told the club to bring its chairs elsewhere for now. She gave the keeper a key to the drawer where she left the tally."
+    ],
+    "blame": [
+      0,
+      2,
+      "Bess Snow",
+      "The washhouse’s proprietor cancelled Bess’s paid towel round after the objection named her.",
+      "Next time the trumpet’s loud enough, say what you like. I don’t collect their washing any more."
+    ],
+    "named_allegations": [
+      [1, 2, "Iona", "The lender attached the allegation to Iona’s objection and required a fresh countersignature before hearing her measurements. The washhouse waited behind the locked gate.", "I’ll take the same measurement with someone watching. I’m not paying the lender for a second telling of a number he didn’t like the first time."]
+    ],
+    "success_actor": "Iona",
+    "success_line": "They’ve brushed paint off the drain cover. I put two of our club chairs in the yard while the keeper had her tea. Didn’t have to buy the ground to do it.",
+    "private_line": "I handed the keeper the corrected plan and took our deposit home. The club can find another yard for its chairs. I’d sooner the washhouse had a drain it could use.",
+    "sealed_line": "We carried the chairs out of the washhouse yard. The keeper can get her handcart round the drain again. When she wants the tally back she knows which drawer I left it in.",
+    "inconclusive_line": "The lender wants another survey. I’ve told the washhouse keeper I won’t put the club’s name on her yard while she’s still waiting to know which bit she can use.",
+    "follow_up": "Could you point out the fourth peg as you saw it?",
+    "guarded_amendment": "‘House footing’ is what the lender wrote against that number. I read it out. I didn’t put a spade in the ground.",
+    "decline_account": "I paid for the last time you put my name in a report. Ask for the towel receipt. I marked where the peg was on that. I’ve a basket to get home."
+  },
+  "vale": {
+    "title": "A signal at danger",
+    "owner": [
+      "Vale",
+      "carriage"
+    ],
+    "deputy": "Edna Spur",
+    "offer": "Why are you carrying a piece of red signal glass?",
+    "opening": "I helped change a cracked lens after the midnight train pulled in. The old glass was red. The register says the crew passed a green signal. Before we decide whose hand moved a lever, ask Edna on which side she saw the lamp.",
+    "account": [
+      "Edna Spur",
+      "carriage",
+      "From which side did you see the midnight signal?",
+      "I was on the down platform, level with the driver’s cab. It was red, so he stopped. The yard light behind it was green. The relief clerk was up by the yard gate. From there the bracket hides the red pane.",
+      "I stood on the down platform and watched the driver stop at the red. I couldn’t see what the clerk wrote.",
+      "The crew’s slip records an unscheduled stop at the red on the down platform. Its driver and fireman signed before the relief clerk completed the register."
+    ],
+    "proof": [
+      "carriage",
+      "Check the signal fitting and the two sight lines",
+      "The old red lens seats in the down-line bracket with its burn ring unbroken. The yard admission lamp has a smaller green glass and stands directly behind it from the yard gate. The register’s correction is initialled by the relief clerk against the gate report."
+    ],
+    "amend": [
+      "Leo Birch",
+      "carriage",
+      "Your message said green. Which lamp could you see from the gate?",
+      "The little one over the yard. He asked me for ‘the light’ and I answered without asking him which. My messenger’s slip never had the word ‘down’ until it came back from his desk."
+    ],
+    "report": "I can distinguish the two lights in the register.",
+    "findings": [
+      [
+        "What stopped the train?",
+        [
+          "A red indication on the down line.",
+          "The yard lamp, which was red.",
+          "A faulty lever that showed a green down light."
+        ],
+        0
+      ],
+      [
+        "Why did the register say green?",
+        [
+          "Edna reported green and later changed her mind.",
+          "The relief clerk entered a yard-gate sighting as the track signal.",
+          "The driver crossed out danger himself."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Ask the railway examiner to correct the public report.",
+      "Take a joint correction to the keeper before the next shift.",
+      "Leave both sighting records with Vale."
+    ],
+    "closing": "I can get the keeper to warn the next crew. The examiner can make the railway distinguish the two lamps on every shift, but he’ll call for the names on your report. Which account do you want to commit?",
+    "outcomes": [
+      "The examiner restored the red entry and ordered separate reporting columns. The keeper kept the apprentice through the next examination.",
+      "The railway logged a suspected mechanical fault and took the apprentice off the lever until a new test.",
+      "The keeper corrected the down register before shift change. The examiner received a short notice without naming a messenger.",
+      "The keeper refused to sign and took the lamp out of service pending an examination.",
+      "Vale kept both copies in his notebook. The crew received a caution until the railway decided which register to trust."
+    ],
+    "blame": [
+      1,
+      0,
+      "Edna Spur",
+      "The railway stopped sending Edna the paid Sunday parcels tally. The relief clerk kept his signed register.",
+      "I was in the cab’s line of sight. They took my Sunday tally away on the strength of yours."
+    ],
+    "success_actor": "Vale",
+    "success_line": "Two headings now. I had them written on opposite pages in case some efficient fellow thought one would do.",
+    "private_line": "The signal keeper showed me the corrected line. I copied the time. The notice went upstairs without the messenger’s name, and I mean to leave it that way.",
+    "sealed_line": "The two registers still go to different desks. The keeper told the men to stop before the yard gate and ask him which line they’re on. He hasn’t been paid for the extra watch.",
+    "inconclusive_line": "They’re testing the signal again. I left my times with the keeper and asked him to tell the crew himself when the lamp’s fit to follow.",
+    "follow_up": "Where could you stand to see what the driver saw?",
+    "guarded_amendment": "Stand here by the gate. That green one over the yard is the light I answered for. You can’t see what the driver saw from here.",
+    "decline_account": "I’ve had a shift taken off me over your account. The driver and fireman both signed the stop slip. Their copy’s at the hatch."
+  },
+  "june": {
+    "title": "The fourth beat",
+    "owner": [
+      "June",
+      "salon"
+    ],
+    "deputy": "Flora Wren",
+    "offer": "Why have the stewards called back your dancing partner?",
+    "opening": "Ada held us on four. I knew she meant to do it because I felt her move my weight before the band got there. They want to take her licence for spoiling the trial. Jean was at the tea cart with a view of the service gap. Ask what crossed it.",
+    "account": [
+      "Jean Clare",
+      "salon",
+      "Who crossed the service gap when June and Ada waited?",
+      "The porter went across with a tin and a dress cloth over his arm. I heard a child crying beyond the service door first. Nobody carried him off the floor and he didn’t touch a judge. He came back and fetched hot water from my cart.",
+      "The porter crossed on the pause. He was carrying a tin, and I know where he came back for hot water.",
+      "Jean’s signed service incident note puts the porter through the gap at bar four. The call for hot water is numbered on the reverse."
+    ],
+    "proof": [
+      "salon",
+      "Read the first-aid book beside the dance count",
+      "The porter took the licensed first-aid tin to a page with a scald. A nurse signed the dressing entry, and the head steward signed the same time on the service alarm. The marked heel on the count points across the service gap. None of the judges' allocations changed at that bar."
+    ],
+    "amend": [
+      "Flora Wren",
+      "salon",
+      "You told them he was carrying drink. What did you actually see?",
+      "The tin under a cloth. I’d heard it was drink at the committee table and repeated it to the chairman as if I’d unwrapped it. Give me the number of the nurse’s entry. I’ll tell him exactly how far I could see from this end."
+    ],
+    "report": "I know who used the pause and what he carried.",
+    "findings": [
+      [
+        "What did Ada’s pause do?",
+        [
+          "It held the line open for the porter.",
+          "It gave a judge time to change a mark.",
+          "It gave Jean cover to sell a drink."
+        ],
+        0
+      ],
+      [
+        "What was the porter carrying across?",
+        [
+          "A bottle taken from the bar.",
+          "A judge’s mark book.",
+          "First aid for a scalded page."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Read the incident and dance records at the stewards’ meeting.",
+      "Show the chairman the duty entry without naming the page.",
+      "Return both copies to June for Ada."
+    ],
+    "closing": "Ada ought to get her pay. There’s a child who’ll be reciting that scald for the rest of his life if we put it in the newspaper. The stewards can hear the account in public, or the chairman can see the duty book without his name.",
+    "outcomes": [
+      "The stewards restored Ada’s licence and established a signal for clearing the crossing. The page had to give his account once.",
+      "The stewards suspended Ada’s licence pending a full hearing. June gave up their next booking.",
+      "The chairman reinstated Ada and paid her trial fee. The page’s name stayed in the duty book.",
+      "The chairman kept Ada off the public bill while he reviewed the statement. June hired the floor by the hour so they could still practise.",
+      "June gave Ada the two copies after rehearsal. The stewards kept the question open."
+    ],
+    "blame": [
+      0,
+      2,
+      "Jean Clare",
+      "The stewards took the tea cart off Jean’s paid round after the account accused her of selling liquor.",
+      "They let me wait at tables still. The tea cart went to a cousin of one of the stewards after that business."
+    ],
+    "success_actor": "June",
+    "success_line": "Ada leads us this evening. If she stops on four again, the band knows enough to wait.",
+    "private_line": "Ada came to collect her fee before rehearsal. She’s got another trial on Friday. I told her the page can have her tea by the piano if she burns her hand again.",
+    "sealed_line": "Ada took both copies and asked if I’d hold the piano stool till her next trial. I’ll keep it for her. The stewards haven’t settled whose name goes on the bill.",
+    "inconclusive_line": "Ada hasn’t got her next public set. There’s a piano she can practise at before we hear from the stewards. I’ve asked the page to leave the cloth off the keys.",
+    "follow_up": "What do you remember hearing during the pause?",
+    "guarded_amendment": "I saw a tin under a cloth. Drink was what they were saying at the committee table. I never lifted the cloth."
+  },
+  "sable": {
+    "title": "The shop without change",
+    "owner": [
+      "Sable",
+      "casino"
+    ],
+    "deputy": "Conrad Silk",
+    "offer": "Why are three shops quarrelling over one half-sovereign?",
+    "opening": "I used to turn away a half-sovereign with a filed edge. It’s come back as a deduction on three shop accounts. One shop might accept it in a hurry. Three can’t be short the same coin at the same time. Roy took the returns to the cashier. Ask how many packets he carried.",
+    "account": [
+      "Roy Mott",
+      "casino",
+      "How many packets held a coin when you collected them?",
+      "The first shop wrapped one coin and I brought it back. At the next two I delivered notices, no coin. The cashier made me carry the little brown wrapper out both times so they’d see it. Ask the last woman whether I let her touch the contents.",
+      "I signed for one coin. The other two deliveries were paperwork. That’s what I can answer for.",
+      "The runner’s signed route book lists one returned coin at the first shop and two delivered notices, each with ‘no goods’ in the return column."
+    ],
+    "proof": [
+      "casino",
+      "Weigh the half-sovereign and read the till slips",
+      "The test weight tips the scale against the coin, which has a single deep nick where the edge was filed. The transfer numbers on all three slips point to the same return envelope. The third shop paid its account by bank draft and had no cash transaction that night."
+    ],
+    "amend": [
+      "Conrad Silk",
+      "casino",
+      "All three slips use one envelope number. How did you enter the other two?",
+      "The cashier sent me two fresh deductions with the same number and told me to carry the shortage forward. I took that to mean one unpaid balance, not money to take from each shop. Show me those cleared totals. I’ll put my initial beside the duplicate entries."
+    ],
+    "report": "I can account for the missing weight and the three deductions.",
+    "findings": [
+      [
+        "Was the returned coin actually short?",
+        [
+          "It passed the standard test weight.",
+          "It was too light, and the edge had been filed.",
+          "Its wrapper, rather than the coin, was damaged."
+        ],
+        1
+      ],
+      [
+        "Why were all three shops debited?",
+        [
+          "The first shop passed the coin to its neighbours.",
+          "Roy returned a coin from each shop.",
+          "The same return envelope was charged three times."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Send the account to the merchants’ public meeting.",
+      "Ask the cashier to settle each balance without printing the shop names.",
+      "Give Sable the weight slip and let the shops take their time."
+    ],
+    "closing": "They’ll call one of these people a forger if we give them only a shop name. We can put both records before the merchants, settle the bills at the grille, or give each shop the figures to use when it pleases.",
+    "outcomes": [
+      "The merchants reversed the extra deductions and adopted a shared test weight. No shop was listed as the maker of the coin.",
+      "The meeting left the accounts disputed and kept the three names on its caution sheet.",
+      "The cashier repaid the two duplicate deductions and agreed the first return separately. The shop names stayed off the board.",
+      "The cashier withheld repayment against that account. Sable drew up a new balance for each shop to check.",
+      "Sable supplied a copy to each shop and did the next day’s change on his own test weight."
+    ],
+    "blame": [
+      1,
+      1,
+      "Roy Mott",
+      "The cashier took Roy off collections and made him hand in his keys.",
+      "I do glasses now. The runner’s book says one coin, and the street committee says you saw three."
+    ],
+    "success_actor": "Sable",
+    "success_line": "There’s a true weight by each counter now. Anybody can ask to use it before they have to put their name to a shortage.",
+    "private_line": "They repaid two deductions. I asked for a separate entry for the first one and checked the shillings before I left. The shop names can stay in my book.",
+    "sealed_line": "I weighed today’s change myself. The baker put my copy by the scale and the other shop kept theirs under the till. If the cashier asks for both, he can do a walk.",
+    "inconclusive_line": "The shopkeepers still want their money. I brought them my weights so they can put down a balance of their own while the cashier waits for the books.",
+    "follow_up": "Would you take me through the errands in the order you did them?",
+    "guarded_amendment": "He sent two more deductions. I copied the same number both times. Let me see the cleared sums before you put a third shop’s money against my name.",
+    "decline_account": "I’m still carrying parcels for a living. I can’t afford another of your reports. You’re welcome to the route book."
+  },
+  "quinn": {
+    "title": "The other stair",
+    "owner": [
+      "Quinn",
+      "vault"
+    ],
+    "deputy": "Silas Key",
+    "offer": "Where did the second staircase go on the framed plan?",
+    "opening": "The lower landing will fill first. I drew a second route because staff brought a pram down it on washing days. Now the displayed plan has a wall where my pencil drew a door. Min carries trays along that passage. Ask who put the rack there.",
+    "account": [
+      "Min Shaw",
+      "vault",
+      "When did the coat rack go across the second door?",
+      "An agent’s porter brought it up to clear the other landing for viewing. I held it while he turned the bolt. There was still room if you shifted the rack, until he put the tray chest against the feet. Nobody downstairs had asked us to close it.",
+      "The rack and chest went there on the agent’s orders. I held the rack. I didn’t agree to lock anything.",
+      "A removal docket records delivery of the hall rack and tray chest to the second landing at the agent’s request. The filing slot has the tenants’ original complaint."
+    ],
+    "proof": [
+      "vault",
+      "Compare both plans with the door fitting",
+      "The inspection copy shows the second stair and a bolt accessible from the hall. The showroom tracing replaces it with a ruled line. Scrapes continue around the bolt arc and end where the rack’s feet still stand. The property agent signed the showroom tracing."
+    ],
+    "amend": [
+      "Silas Key",
+      "vault",
+      "You said the tenants had the key. Can they reach the bolt from the landing?",
+      "A key from their ring opens the yard gate. I checked that much. I did not go upstairs with them. When the agent said the stair was their responsibility I let the man finish his drink without asking which key he meant."
+    ],
+    "report": "The stair is usable if the agent clears his furniture.",
+    "findings": [
+      [
+        "Is there still a second stair?",
+        [
+          "The inspection copy and fitting show a usable stair behind the rack.",
+          "The building never had one.",
+          "The tenants bricked up the door after the inspection."
+        ],
+        0
+      ],
+      [
+        "Who obstructed it?",
+        [
+          "Min decided to use the landing for storage.",
+          "The agent’s porter moved in the rack and chest at the agent’s direction.",
+          "Quinn drew the passage over a closed cupboard."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Show the inspector the path and publish the corrected plan.",
+      "Get the rack shifted and issue the plan to tenants first.",
+      "Leave the drawings with Quinn pending the next drill."
+    ],
+    "closing": "I want a person on each landing to test the route before anyone frames another drawing. We can have the inspector walk it with the whole house or go door to door with a correct copy first. The rack can’t stay where it is whichever you do.",
+    "outcomes": [
+      "The inspector put the clearance on the agent’s docket and pinned the second stair up for both landings.",
+      "The agent billed the house for an alteration. The inspector kept the second passage closed while he traced the complaint.",
+      "The porter cleared the landing and the tenants each received a corrected plan. The agent paid for the removal without a public finding.",
+      "The agent offered to clear the stair only if the tenants covered the cost. Quinn arranged a separate walk-through before agreeing.",
+      "Quinn took the route from door to door with a pencil copy. The formal plan still waited for the inspector."
+    ],
+    "blame": [
+      1,
+      0,
+      "Min Shaw",
+      "The agent withheld Min’s porter allowance and gave another server custody of the trays.",
+      "I still carry both lots of glasses. They’re paying someone else to tell me where to put them."
+    ],
+    "named_allegations": [
+      [1, 2, "Quinn", "The inspector set aside Quinn’s drawings and held their fee for the survey. The tenants’ printed route still sent them past the obstructed landing while the office ordered another plan.", "Take the passage at night with a basket and see where it stops. I put that turn on the plan because people use it. The inspector wants another sheet and hasn’t asked for a wider door."]
+    ],
+    "success_actor": "Quinn",
+    "success_line": "Watch the turn at closing. Somebody brought a pram up while two waiters went down. Nobody put anything back across their way.",
+    "private_line": "I carried the new plan to each tenant. There’s room for a pram on that landing again. If the agent wants to put anything back, he’ll have four people asking to see the drawing.",
+    "sealed_line": "A man on the top landing asked to borrow my pencil plan to show his mother. I made him another. If the inspector wants the formal drawing he’s still got to ask the agent for it.",
+    "inconclusive_line": "The agent still wants somebody else to pay for the landing. Next time he comes up I’ll ask him to bring whatever drawing he used to decide where the stair went.",
+    "follow_up": "What do you remember about moving that rack upstairs?",
+    "guarded_amendment": "I put their key to the yard gate. It turned. I never tried the upstairs bolt. The agent can go up and try that himself.",
+    "decline_account": "I know what it costs when you write my name against a job. The removal docket’s in the hatch. It says who ordered the rack."
+  },
+  "celeste": {
+    "title": "The older mend",
+    "owner": [
+      "Celeste",
+      "penthouse"
+    ],
+    "deputy": "Avis Gale",
+    "offer": "Why is the wedding bowl still in the assessor’s cupboard?",
+    "opening": "I repaired it before the flood. The assessor treated the old crack as a new loss and won’t let my aunt take it home. She never put in for a penny on the bowl. Elsie carried the household things upstairs. Ask who attached the claim number.",
+    "account": [
+      "Elsie March",
+      "penthouse",
+      "Who put the damage label on the bowl?",
+      "The assessor found the staple while I was unwrapping it. He thought the brown mark was river dirt. I watched him loop his string through the handle. Celeste’s aunt had written ‘store above the lift’ on the wrapper, and she’d sent three parcels under the same name.",
+      "The assessor supplied the string and number. The woman’s own slip says store it above the lift.",
+      "The receipt lists a dry-store parcel with Celeste’s aunt named as depositor. The assessor added a claims label at inspection. No signed bowl claim accompanies it."
+    ],
+    "proof": [
+      "penthouse",
+      "Compare the porcelain staple with the repair ticket",
+      "The edges of the staple holes have been polished by use and tea has stained the old fracture underneath. Celeste’s pre-flood job ticket sketches this exact gap and a chip beneath the foot. The assessor’s clerk has copied ‘cracked’ from the case into the flood-loss column."
+    ],
+    "amend": [
+      "Avis Gale",
+      "penthouse",
+      "You said a relative signed for flood damage. Whose signature is on the wrapper?",
+      "Her own, for dry storage. I saw it through the cupboard glass and told the assessor to look at the signature. I didn’t read the bit above it. I'll go with you while he copies the top line."
+    ],
+    "report": "I found the original mend and the dry-store receipt.",
+    "findings": [
+      [
+        "When did the bowl crack?",
+        [
+          "Before the flood, as the dated repair and worn staple show.",
+          "During the flood, when the cupboard filled.",
+          "Elsie cracked it during unpacking."
+        ],
+        0
+      ],
+      [
+        "How did it become a flood claim?",
+        [
+          "Celeste’s aunt signed a compensation form.",
+          "The assessor entered a stored parcel as damaged property.",
+          "Celeste priced the old repair as flood loss herself."
+        ],
+        1
+      ]
+    ],
+    "filings": [
+      "Publish the wrongly classified item and request a review of the street’s list.",
+      "Supply the repair date in confidence and ask for the bowl’s release.",
+      "Put the papers back with Celeste for her aunt."
+    ],
+    "closing": "There’s a whole street’s money in that book. A public objection can show how easily he got this wrong and put honest claims under a second inspection. I can give him the date on its own, if you want her to get her bowl quietly.",
+    "outcomes": [
+      "The reviewer released the bowl and audited the other stored goods separately. Claims already supported by damage receipts continued to be paid.",
+      "Payments paused while the assessor reviewed the street list. Celeste’s aunt still had to show her original deposit slip.",
+      "The assessor corrected the date in confidence and released the bowl. The other households’ payments ran on schedule.",
+      "The assessor refused a release without an account of the numbered label. The aunt kept her original deposit receipt.",
+      "Celeste brought the receipt to her aunt and asked how long she wished to leave her bowl in the cupboard."
+    ],
+    "blame": [
+      0,
+      2,
+      "Elsie March",
+      "The assessor removed Elsie from the paid handling rota for parcels from the flooded street.",
+      "I wrapped all three parcels in dry cloth. They’ve taken me off the parcel work for the crack you put against me."
+    ],
+    "named_allegations": [
+      [1, 2, "Celeste", "The assessor added the allegation to Celeste’s workshop file and held payment for her other restoration estimates until they could be retallied. The bowl stayed on the shelf.", "I mark a mend on the underside, where it can still be found. Now they want me to price the same three jobs twice. I’ll do that much before letting anyone chip the staple out of this one."]
+    ],
+    "success_actor": "Celeste",
+    "success_line": "My aunt drank tea from it before she let me breathe. She asked whether the assessor would like to pay for the next mend himself.",
+    "private_line": "She wanted a little tea in the bowl as soon as it came home. I folded the assessor’s correction under the saucer so there’d be time for that first.",
+    "sealed_line": "My aunt’s put the bowl above the cupboard with the receipt inside. She isn’t ready to let the assessor have another look. I brought her a cup she can use in the meantime.",
+    "inconclusive_line": "She still hasn’t had her bowl back. I sat with her while she looked out the deposit slip. Her name’s nearly worn off the fold from taking it out so often.",
+    "follow_up": "What do you remember about unpacking the bowl?",
+    "guarded_amendment": "I saw her name through the glass. I didn’t read what she’d signed for. I wouldn’t be asking that woman to pay on my eyesight."
+  },
+  "ren": {
+    "title": "A song in the benefit book",
+    "owner": [
+      "Ren Navarro",
+      "jazz"
+    ],
+    "deputy": "Otto Reed",
+    "offer": "Who wrote ‘The Last Lamp on the Quay’?",
+    "opening": "Odette bought a programme to send home. The title’s right, ‘The Last Lamp on the Quay’. The name over it belongs to the publisher. Ask Odette what she took to the first rehearsal. I want to settle the fee before I set a single line of type.",
+    "deputy_opening": "That tune you set on the piano last week, ‘The Last Lamp on the Quay’, is in print. The programme puts the publisher’s name above it. Ask Odette what she brought to the first rehearsal. I’ve kept the printer’s return proof behind the bar.",
+    "account": [
+      "Odette Bell",
+      "jazz",
+      "What did you bring to the first rehearsal of ‘The Last Lamp’?",
+      "I brought the melody and the eight bars in the middle. I left the first beat of the answer empty for the singer. The publisher wanted something to fill it. He bought permission to print the words after the benefit. I still have the slip in my music case.",
+      "I took in a tune with a rest where the singer comes back. There’s a licence for the words. Read what that licence says before you print anything about me.",
+      "The rehearsal sheet credits the music to Odette Bell and leaves an empty beat at the start of her answer phrase. The separate publication licence covers the words for one printing."
+    ],
+    "proof": [
+      "jazz",
+      "Inspect the benefit printer’s return proof",
+      "The original heading reads ‘Music by Odette Bell’. The publisher’s signed order covers it with his own name and tells the secretary to move the reserved composer’s fee to his account. The final type still carries the empty beat in Odette’s manuscript."
+    ],
+    "amend": [
+      "Lionel Ash",
+      "jazz",
+      "The printer kept an order to change the credit. Why did you countersign the old proof?",
+      "I signed for the number of programmes. I counted two hundred. They used that signature under ‘approved’ when the order went back to the printer. Leave my name on the receipt if you like. Cross it out under ‘music’."
+    ],
+    "report": "I can account for the credit and the missing fee.",
+    "findings": [
+      [
+        "Who composed the tune credited to the publisher?",
+        [
+          "The publisher.",
+          "Odette Bell.",
+          "Lionel Ash."
+        ],
+        1
+      ],
+      [
+        "What did the publisher buy the right to print?",
+        [
+          "One printing of the words.",
+          "The melody and all future editions.",
+          "Both the words and music in the band’s touring book."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Print the correction and fee transfer in the next benefit book.",
+      "Take the proof to the secretary and settle the fee privately.",
+      "Give Odette the proof and let her decide whether to act."
+    ],
+    "closing": "The fee comes out of the same drawer as the benefit money. A printed correction lets every buyer ask after it. We can put the money right in the office, or give Odette the proof and leave her to pick her own night.",
+    "outcomes": [
+      "The benefit book corrects the credit and itemises the composer’s payment. Odette performs the tune under her own name in the next set.",
+      "The committee prints the proposed correction but cannot support it with the licence. Odette withdraws the tune from the next benefit instead of singing under someone else’s credit.",
+      "The secretary gives Odette the composer’s fee from the publisher’s account. She keeps the next performance out of the programme until the committee agrees how to bill her.",
+      "The secretary returns the claim unopened. Odette keeps the publication licence and plays another number at the next benefit.",
+      "Odette folds the proof beside her licence. She decides the tune is hers to play on the road and leaves the local printing question open."
+    ],
+    "blame": [
+      0,
+      2,
+      "Lionel Ash",
+      "The committee takes Lionel off the next benefit rehearsal while it reviews his countersignature. The relief player gets the paid call.",
+      "My signature was there for two hundred copies. After your account, they gave the rehearsal and the fee to the relief. I hope he has the parts."
+    ],
+    "success_actor": "Odette Bell",
+    "success_line": "That fee will pay for a trial date under my own name. Come and hear the tune when I’ve found a room that gives the piano a proper lamp.",
+    "private_line": "The fee arrived in a plain envelope. I’ve left the tune off the next programme till they decide how to print my name. I can still try it here at the piano.",
+    "sealed_line": "Odette’s taking the proof on the road. They asked what to put on the board here. She told them to wait until she’d decided how she wanted it billed.",
+    "inconclusive_line": "Odette left that tune out of the next benefit. The promoters won’t have to decide whose name to print tonight. They’ll have the same question when they book her again.",
+    "deputy_offer": "Ask what the benefit programme got wrong.",
+    "follow_up": "Could you show me where the singer comes back in?",
+    "guarded_amendment": "I counted two hundred programmes. That’s what I was asked to sign. If the printer wants a musician to vouch for the tune he can take it to rehearsal."
+  },
+  "maris": {
+    "title": "The parlour photograph",
+    "owner": [
+      "Maris Venn",
+      "jazz"
+    ],
+    "deputy": "Otto Reed",
+    "offer": "Why did you ask the mother to wait before buying another sitting?",
+    "opening": "A mother showed me a portrait she’d bought of her dead girl. I knew the young woman in it. She sells gloves three doors from the studio. Bess was in for her own photograph that morning. Ask what she saw at the screen, and let the mother see the glass before you tell her what to believe.",
+    "deputy_opening": "I held the order like you asked. She called again about the portrait of her daughter. I told her we needed a little time with the glass. Bess was in for an ordinary photograph that morning. Ask her what she saw at the screen.",
+    "account": [
+      "Bess Snow",
+      "jazz",
+      "What happened behind the portrait studio’s screen?",
+      "I waited on the landing. The proprietor paid the glove girl a shilling to sit with a borrowed ribbon, then sent her out before the family came. She asked what the portrait was for. He told her it was an example for his window. I heard him offer the mother a second ‘visit’ for another half crown.",
+      "I saw the proprietor pay a glove-shop girl for a sitting before the mother came up. I won’t send anybody after the shop. What the proprietor charged is in his book.",
+      "The studio receipt records a shilling paid by the proprietor for a model and a separate half-crown charge to the mother for a return portrait. The model signed only the window-sample receipt."
+    ],
+    "proof": [
+      "jazz",
+      "Inspect the glass plate and its exposure sleeve",
+      "The sleeve lists two exposures in the proprietor’s hand. The sample negative puts the ribboned sitter beside a narrow stool. The family print carries the same stool leg, even though the chair was empty when the mother sat. The proprietor’s sales slip promises a single sitting with no prepared image."
+    ],
+    "amend": [
+      "Odette March",
+      "jazz",
+      "The sample shows the same stool leg. Why did you think the mother brought the model?",
+      "I saw the girl go out with a ribbon in her hand and afterwards saw the mother come in carrying a ribbon. I joined them up when I told Bess. The one on the plate was ours from wardrobe. The mother brought a plain blue one in her purse."
+    ],
+    "report": "I can explain what is on the plate and what the model was told.",
+    "findings": [
+      [
+        "How was the figure made?",
+        [
+          "The mother brought a finished portrait of her daughter.",
+          "Bess put a cut-out behind the chair.",
+          "The proprietor exposed a sitting model and used the same plate for the family."
+        ],
+        2
+      ],
+      [
+        "What did the model authorise?",
+        [
+          "One shop-window sample.",
+          "Advertising private spirit sittings.",
+          "The sale of copies to the bereaved family."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Show the method to the other families without naming the model.",
+      "Return the papers privately and request the family’s refund.",
+      "Seal the plate and let the family decide what to do."
+    ],
+    "closing": "I can speak outside the shop after closing. People should recognise the trick before they pay for it. Or we could find one half crown and put the rest of the papers in the mother’s hands. She asked me to let her sit with the picture first.",
+    "outcomes": [
+      "Two families collect their plates and the studio takes spirit sittings off its price list. The glove-shop model keeps her name and place at the counter.",
+      "The public complaint goes up with the wrong account. The proprietor challenges it and keeps offering sittings to people who saw the argument outside.",
+      "The mother gets her half crown and a clean packet containing the plate. She keeps the picture with its explanation and asks the studio to leave her alone.",
+      "The proprietor refuses the refund. Maris leaves the glass with the mother anyway, along with the address of a maker who can take an ordinary portrait.",
+      "The mother takes the sealed glass home. She stops the second sitting and keeps the receipt in case she wants to go back."
+    ],
+    "blame": [
+      0,
+      1,
+      "Bess Snow",
+      "The studio owner crosses Bess off the list for staff photographs and makes her forfeit the deposit she was saving for her family portrait.",
+      "I saw the girl from a landing. Now they’ve kept the deposit for a photograph with my sister. You could have asked where I stood."
+    ],
+    "success_actor": "Maris Venn",
+    "success_line": "I’ve printed ‘tricks shown’ on my own bill, right beneath the price. The woman who had the photograph brought a friend. They both knew what they were paying for.",
+    "private_line": "She took the plate and the half crown. I wrapped the glass twice. She said her family could decide what to do with it without anybody from the shop calling again.",
+    "sealed_line": "The mother came to collect the glass in the brown paper she’d brought from home. She carried it flat on both hands. I put a fresh bill over the sample in the window after she went.",
+    "inconclusive_line": "The studio won’t give the mother her money. I showed her where she could get an ordinary portrait done. She asked to see the man’s whole bill first.",
+    "deputy_offer": "Ask why the portrait order is on hold.",
+    "follow_up": "Could you tell me what you saw and heard at the sitting?",
+    "guarded_amendment": "I saw each of them carrying a ribbon. At the time I took it for the same one. That’s as much as I had when I spoke to Bess.",
+    "decline_account": "You put my wages in question once. I’m keeping the shop girl out of it. The studio made a receipt for her sitting. Ask for their copy."
+  },
+  "silas": {
+    "title": "The unlit buoy",
+    "owner": [
+      "Silas Wick",
+      "carriage"
+    ],
+    "deputy": "Edna Spur",
+    "offer": "What happened to the winter buoy in the fog?",
+    "opening": "Face me when you speak. A pilot heard the bell before the fog. Inside it he couldn’t find a bearing, and the bar light went out early. Ask the purser when he came in. I left my readings here with the tank docket. If you saw a light on shore, put down where you were standing.",
+    "deputy_opening": "I put your readings under the bill after the pilot came in. The purser heard the winter bell before he lost it. Ask him where he was when it went quiet. The contractor’s docket is here beside the readings.",
+    "account": [
+      "The purser",
+      "carriage",
+      "Where were you when the winter buoy stopped ringing?",
+      "Outside the bar it rang twice. As we came abreast of the new pleasure-line mooring it stopped. The slack from their chain pulled across the buoy’s shackle. I steered by the shore light till that went out. I’ve put my cross on the chart. The bright lamp further east belongs to the pleasure boats.",
+      "We heard it outside the bar. At the new mooring, silence. Here’s the bearing I wrote down. I won’t tell you I was close enough to see a man on either deck.",
+      "The pilot sheet records the bell outside the bar and silence abreast of the new pleasure mooring. An inspection sketch shows the new mooring’s chain pinning the buoy’s clapper shackle."
+    ],
+    "proof": [
+      "carriage",
+      "Compare the keeper’s dip readings and contractor’s docket",
+      "Four cans filled the bar-light tank to the lip. The invoice charges six cans to the bar. The supplier’s retained tally directs the last two to the pleasure-line lamp. It carries the contractor’s own stamp. The keeper’s dip sheet shows the light ran from the four he actually received."
+    ],
+    "amend": [
+      "Enid Rusk",
+      "carriage",
+      "The dip record accounts for four cans. Where did your note put the other two?",
+      "My note says ‘bar’ because the cans arrived on the bar delivery. I watched the contractor send the last pair round to the pleasure lamp. Here’s the tally with my mark under the place I actually saw them go. I can’t say who paid him to do it."
+    ],
+    "report": "I have separate answers for the bell and the oil.",
+    "findings": [
+      [
+        "What silenced the bell?",
+        [
+          "The new mooring chain trapped the bell’s shackle.",
+          "Fog quietened a bell that still moved freely.",
+          "The purser ordered the clapper lifted."
+        ],
+        0
+      ],
+      [
+        "Where did the two charged cans go?",
+        [
+          "Into the keeper’s tank above the full mark.",
+          "Into stores beside the winter buoy.",
+          "To the pleasure-line lamp."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Register both failures with the harbourmaster and publish the warning.",
+      "Give the keeper the readings and request an urgent repair privately.",
+      "Leave the signed measurements with Silas to pursue himself."
+    ],
+    "closing": "I can put a night watcher out with a lantern. The harbourmaster can move the chain and check his supplier. I need the lead written plainly. Somebody may follow it in weather I can’t see through.",
+    "outcomes": [
+      "The harbourmaster closes the pleasure mooring until its chain is shifted and splits the oil orders. Silas gets relief on the next two fog watches.",
+      "The harbourmaster posts an unconfirmed warning instead of closing the mooring. Pilot boats wait for daylight, and Silas has another full watch on the bar.",
+      "Silas gets the mooring chain lifted and four cans delivered directly to the light. The contractor’s accounting stays in the keeper’s file.",
+      "Stores sends a spare lamp while the office checks the report. The bell remains off the winter approach and pilots take the long bearing.",
+      "Silas ties the measurements to his dip. He borrows a lantern for the next watch and keeps the question of filing for the morning."
+    ],
+    "blame": [
+      0,
+      2,
+      "The purser",
+      "The company takes the purser off the night approach while it examines the public allegation. He loses his night allowance.",
+      "My hand is on the pilot sheet where I held the pencil. It was never on the bell. They stopped my night allowance all the same."
+    ],
+    "success_actor": "Silas Wick",
+    "success_line": "We rang it twice from the pilot boat with the chain clear. I’ve got a relief keeper to sign on. I’d forgotten how much of supper a man can eat when he’s off watch.",
+    "private_line": "Four cans came to the light and the bell rang clear when we lifted the chain. I put the contractor’s account in my drawer before I took the next watch.",
+    "sealed_line": "I borrowed a lamp before the wind picked up. The bell’s still a poor sound across the water. The measurements stay by my dip until I’ve decided who’s going to read them.",
+    "inconclusive_line": "The bell isn’t guiding anyone in yet. I watched a pilot take the long bearing from the bar. There’s a good deal of water between a warning and a serviceable light.",
+    "deputy_offer": "Ask whether the pilot brought a bearing for the winter bell.",
+    "persona_filings": [
+      "Register both failures with the harbourmaster and publish the warning.",
+      "Request the repair in confidence using my readings.",
+      "Take my measurements back to the light and file nothing tonight."
+    ],
+    "follow_up": "Could you lay out the buoy’s bearing for me?",
+    "guarded_amendment": "Four cans went on the bar tally. I saw the other pair go towards the pleasure lamp. I had no part in who paid. Best put those on separate lines."
+  },
+  "len": {
+    "title": "The fish in the margin",
+    "owner": [
+      "Len",
+      "lock-in"
+    ],
+    "deputy": "Martin Fuse",
+    "offer": "Will you show me the sheet you brought back?",
+    "opening": "I said I’d bring the sheet when I came by. I drew a fish for each sweep they paid me to check. Six sweeps, five fish. I was back on Sunday by the date on the salary envelope, though I can’t tell you when the days went. The night’s cash is something I can count. Ask Will if he saw the last envelope leave.",
+    "deputy_opening": "Len came in after he got back and left the sheet he told you about. Six sweeps, five marks for payment. He asked if Will saw the last envelope leave. He wants the date in every sentence where you know it.",
+    "account": [
+      "Will Lark",
+      "lock-in",
+      "Did you see what happened to Len’s sixth payment?",
+      "I took the tray over when the clerk called sweep six. The clerk pulled Len’s envelope and handed it to the treasurer. He told me there was a broken glass to charge to the scorer. The glass was a cracked house jug we’d already entered in the breakage book before Len came in. I can show you the bill if you leave my wages out of it.",
+      "The treasurer took the envelope. I’d already sent the jug away before Len arrived. I won’t speak to the treasurer on your behalf.",
+      "Will’s dated tray slip records the clerk handing the unpaid envelope to the treasurer after sweep six. The closed breakage sheet dates the cracked jug before Len’s shift."
+    ],
+    "proof": [
+      "lock-in",
+      "Check the old payment foil against the breakage entry",
+      "The sixth check is signed and marked payable. The treasurer’s foil strikes out its payee and credits the amount against a jug. The earlier breakage book records the same chipped stock number and attributes the damage to an unpaid house loss before the shift handover."
+    ],
+    "amend": [
+      "Martin Fuse",
+      "lock-in",
+      "The same jug was written off before Len arrived. Why does the evening slip list it against him?",
+      "I brought out the breakage book while the clerk was taking down the envelopes. He asked what had chipped. I said ‘the house jug’. I’ll sign where I put it away at six. I didn’t give him a man’s name to put against it."
+    ],
+    "report": "I can show you what your sixth fish would have meant.",
+    "findings": [
+      [
+        "Which entry accounts for the missing fish?",
+        [
+          "The sixth sweep was never verified.",
+          "Will took the envelope for his own work.",
+          "The treasurer stopped a verified payment."
+        ],
+        2
+      ],
+      [
+        "When did the jug break?",
+        [
+          "Before Len’s shift began.",
+          "While Len took the sixth sweep down.",
+          "After Will took the tray out."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Put the stopped wage and dated breakage in the public club minutes.",
+      "Recover only the wage through a private correction.",
+      "Give Len the paperwork and leave a public claim up to him."
+    ],
+    "closing": "I can mark it paid if it’s paid. If we read my name out, I want Will’s name left where he left it. A man can wait for an answer about wages. I’ve had enough of waiting to see whether I was ever there.",
+    "outcomes": [
+      "The club reads the correction and pays the old wage. It ends deductions against the scorer’s envelope without a signed breakage receipt.",
+      "The club reads the report but keeps the deduction. Len supplies a signed tally to the next fixture, where the committee now insists a second clerk check his work.",
+      "The treasurer pays Len the original amount through the house cashier. Len puts a sixth fish on his personal copy and keeps the old foil unchanged.",
+      "The cashier sends Len away with only a receipt for his claim. He uses a different club’s slate for the children he is teaching.",
+      "Len pockets the foil and leaves the sixth space empty. He takes his exercise slate to teach two children how a payment mark differs from a sweep."
+    ],
+    "blame": [
+      0,
+      1,
+      "Will Lark",
+      "The club removes Will from the paid closing rota while it considers the missing-envelope allegation. He keeps only the earlier shift.",
+      "They gave my closing to another man for an envelope I never handled. The work’s still here. The hours I need are gone."
+    ],
+    "success_actor": "Len",
+    "success_line": "The children can tell a sweep from a payment now. I gave them a red pencil for the money. I’ll try one more page of that handbook next week.",
+    "private_line": "The house cashier paid me what was on the foil. I drew a sixth fish on my own copy. There’s no reason to make the old pencil say it was there all along.",
+    "sealed_line": "The children have a new mark for an unpaid sum. It’s a little open mouth. I showed them where I’d left the sixth fish off my own copy, and now they keep asking what it would take to put it back.",
+    "inconclusive_line": "The deduction’s still there. I took the signed tally out of my pocket for the children and they asked what a tally was worth if the club could leave a line off.",
+    "deputy_offer": "Ask whether Len left the sheet with the fish.",
+    "follow_up": "Could we go over the jug and the envelope in order?",
+    "guarded_amendment": "It was chipped when I put it away at six. That’s the mark I made in the breakage book. I didn’t name Len to anybody.",
+    "decline_account": "I know what comes of being named in one of your accounts. I signed the tray slip. You can have the clerk’s copy."
+  },
+  "alice_dyer": {
+    "title": "The ferry rope",
+    "owner": [
+      "Alice Dyer",
+      "carriage"
+    ],
+    "deputy": "Edna Spur",
+    "offer": "Tell me what happened on the relief boat.",
+    "opening": "Back on dry steps, and there’s still work to do. I told you we could have taken another person on the relief boat. One place on the return list went down to a coil of rope. Ask Leo who carried the lists between landings. This was before the Night Mail. I want a boat count somebody can use on the next job.",
+    "deputy_opening": "Alice stopped at the rail after she came back, with a relief-boat list and a question about a coil of rope. She asked that you speak to Leo about the copies. The ferry run was before the Night Mail.",
+    "account": [
+      "Leo Birch",
+      "carriage",
+      "Which copy of the relief list reached the lower landing?",
+      "I carried the blue copy down after the first launch. It showed one berth for a waiting passenger and a coil entered as gear on the reverse. The dispatch clerk handed me the white copy on my way back. The rope had moved to the passenger line. The white copy was the one the signalman read back.",
+      "I carried two copies. The rope was gear on the blue copy and appeared in a berth on the white one. The dispatch clerk gave me the white sheet already amended.",
+      "The signed dispatch return lists Leo collecting the blue original and then the amended white copy from the shore dispatch desk. The blue reverse identifies the coil as gear."
+    ],
+    "proof": [
+      "carriage",
+      "Compare the two launch manifests and the landing bell book",
+      "The blue manifest reserves one berth from the lower landing. On the corrected white copy the dispatch clerk moved a coil from ‘gear’ onto the berth line and signed the boat full. The landing bell book records that the signalman cancelled the stop after receiving that full count. No passenger’s name was entered against the empty berth."
+    ],
+    "amend": [
+      "The conductor",
+      "carriage",
+      "The bell book says the signalman cancelled the lower stop. What did you mean by ‘no one came’?",
+      "No one came aboard. I hadn’t seen the queue on the lower landing. I put my initials on the step book for a stop we didn’t make. I’ll write the distinction in before somebody uses it to say those people weren’t there."
+    ],
+    "report": "I know why the lower landing missed its stop.",
+    "findings": [
+      [
+        "Who moved the rope into the passenger tally?",
+        [
+          "Alice Dyer.",
+          "The shore dispatch clerk.",
+          "Leo Birch."
+        ],
+        1
+      ],
+      [
+        "What did that change do to the relief boat’s route?",
+        [
+          "The boat was signalled full and skipped the lower landing.",
+          "The boat stopped and an unnamed child boarded.",
+          "The passengers at the lower landing had already been taken to safety."
+        ],
+        0
+      ]
+    ],
+    "filings": [
+      "Lodge a signed complaint about the tally and cancelled stop.",
+      "Ask the crew to correct the procedure without making a public accusation.",
+      "Let Alice keep the copies and choose when to file them."
+    ],
+    "closing": "Names first on the next list. Then the rope in a different column. I can ask the crews to do that. If you want it in the official book, mind you’re accusing the person who wrote it.",
+    "outcomes": [
+      "The relief board corrects the old record and sends a different clerk to the landing. The crews adopt a signed passenger count at each stop.",
+      "The board publishes the claim as contested. The lower landing gets a notice saying its stop was ‘at discretion’, and Alice starts asking waiting passengers to keep their own count.",
+      "The crews agree on separate lists and leave a signed copy at the lower landing. Alice gets the procedure she asked for without making the dispute public.",
+      "The boatmaster takes the two copies but changes only the heading. Alice gets another dock worker to check the berth tally at the next landing.",
+      "Alice folds the papers with her pay slip. She takes a pencil and a fresh sheet to the lower landing to start her own passenger tally."
+    ],
+    "blame": [
+      0,
+      2,
+      "Leo Birch",
+      "The company takes Leo off paid waterside errands while it reviews the allegation. His route goes to the spare porter.",
+      "The clerk put the sheets in my hand. It’s the first time I ever lost a round of wages for bringing the paper where I was told."
+    ],
+    "named_allegations": [
+      [0, 0, "Alice Dyer", "The company withheld Alice’s loading supplement while the complaint was examined and sent the next tally to the shore office. Her ordinary dock shift remained on the books.", "I can still load a boat. They won’t let me sign for what went aboard. That was the extra pay, and it was the part Mum and I counted on this week."]
+    ],
+    "success_actor": "Alice Dyer",
+    "success_line": "We checked the boat before they rang her away. Every berth had a name and the rope had a place of its own. That’s what I wanted out of the old sheet.",
+    "private_line": "There’s a signed list at the lower landing now. I watched the shore clerk take it out himself before he sent the boat off. The crews can use it without the papers getting a story out of us.",
+    "sealed_line": "Three women came down to the lower landing and read my tally before the boat sailed. We counted each other aboard. I’m keeping the sheet beside my pay slip.",
+    "inconclusive_line": "The lower landing hasn’t got a reliable count. I’ve asked another dock hand to keep numbers with me. Next time someone says the boat’s full we’ll be able to tell them how full.",
+    "deputy_offer": "Ask about the relief list Alice brought to the rail.",
+    "follow_up": "Could you take me through your errand with those two lists?",
+    "guarded_amendment": "I meant nobody came aboard. I couldn’t see who was waiting down there. Leave room after that line and I’ll write those two words in myself.",
+    "decline_account": "A complaint of yours has already taken paid work off me. I signed for both lists in the dispatch return. Read my entry if you need it."
+  },
+  "vane": {
+    "title": "The guarantor’s pencil",
+    "owner": [
+      "Elias Vane",
+      "salon"
+    ],
+    "deputy": "Jean Clare",
+    "offer": "What did you sign to enter the fixture?",
+    "opening": "Father gave me his pencil and said he needed a signature to guarantee my next entry fee. He turned the sheet over when I put it down. Flora saw it go to the salon clerk. I’d like to know which part I signed and why my own entry card came back.",
+    "deputy_opening": "I found two things under Elias’s saucer. An entry card turned down without a reason, and a guarantee he says he had only a moment to read. Flora saw it go in to the salon clerk. Ask her who collected the envelope.",
+    "account": [
+      "Flora Wren",
+      "salon",
+      "Who sent the guarantee through the Salon?",
+      "I lent Edmund a pencil. He signed at the bottom of the undertaking. Elias signed a line above it before the heading was completed. Edmund came back to have the family account number copied onto the entry wrapper. I put the separate entry card under Elias’s tea saucer. The scorer handed that back unused.",
+      "Edmund brought the undertaking. The unused open entry was returned to Elias. I’ll tell you what I saw pass the tea table. The words they added afterwards are for the office to account for.",
+      "The Salon receipt lists Edmund’s undertaking, an entry fee prepaid on the Vane account, and the return of Elias’s unsigned open-entry card. The scorer signed both copy numbers."
+    ],
+    "proof": [
+      "salon",
+      "Read the guarantee’s carbon and the rejected entry receipt",
+      "The carbon records Edmund guaranteeing only the fee. Elias’s signature sits under a rider entered later: acceptance of the house’s right to enter him as a sponsored reserve. The clerk’s docket cites the rider when returning his separate open entry. There is no undertaking to cover another player’s losses."
+    ],
+    "amend": [
+      "Jean Clare",
+      "salon",
+      "The carbon dates the rider after Elias signed. You saw it while you were clearing tea. Is that right?",
+      "I saw the pencil leave his hand. After he went, the secretary came back with the long ruler and asked Edmund what heading to put above the second signature. I’d thought they were correcting the price. Now that I’ve seen your copy I can say which line he measured."
+    ],
+    "report": "I know what the fee guarantee covered and why your open entry came back.",
+    "findings": [
+      [
+        "What did Edmund’s undertaking cover?",
+        [
+          "The entry fee.",
+          "Elias’s debts at other tables.",
+          "Any shortfall in the winner’s purse."
+        ],
+        0
+      ],
+      [
+        "What changed Elias’s standing with the scorer?",
+        [
+          "Flora withdrew his entry at dinner.",
+          "Elias lost an open qualifier.",
+          "A later rider entered him as a sponsored reserve."
+        ],
+        2
+      ]
+    ],
+    "filings": [
+      "Put the late rider on the record at the Salon committee.",
+      "Have the scorer remove the rider and return the open entry privately.",
+      "Return the carbon to Elias so he can decide how to confront Edmund."
+    ],
+    "closing": "I wanted a chair I could lose honestly. I don’t need Father’s name read out if the scorer will take my own entry. I’m also rather tired of agreements that everybody is supposed to keep quiet about.",
+    "outcomes": [
+      "The committee removes the rider and accepts the open entry on its merits. A copy of the complaint goes to Edmund; Elias pays his own fee and forgoes the reserve place.",
+      "The committee keeps the sponsored entry. Elias declines his reserve place and has to wait for the next public list.",
+      "The scorer reopens the ordinary entry and returns the guarantee. Elias lets Edmund hear about it from him over breakfast.",
+      "The scorer refuses to change the list without a signed correction. Elias leaves his entry fee in his coat rather than accept the guaranteed place.",
+      "Elias folds the carbon with his first open-entry card. He keeps both for a conversation with Edmund on a night of his choosing."
+    ],
+    "blame": [
+      1,
+      0,
+      "Flora Wren",
+      "The committee removes Flora from taking paid bookings while it investigates the report. She is left serving the tea she used to arrange the fixtures around.",
+      "I returned the card where he could see it. Now I serve his tea while the secretary takes the booking money. You gave them the wrong hand to look at."
+    ],
+    "success_actor": "Elias Vane",
+    "success_line": "I paid the fee out of my other pocket. If I’m last, tell me I’m last. I’ve had sufficient practice being mentioned in a different column.",
+    "private_line": "The scorer put me back in the ordinary draw. I told Father over breakfast. He folded his paper very exactly before asking who’d paid my entry.",
+    "sealed_line": "I’ve put both cards on the breakfast table once. Father moved his cup onto the newer one and asked if I’d slept. I’ll put them out again when he has time to listen.",
+    "inconclusive_line": "I’m still on the sponsored sheet. I gave the scorer my place back and kept the fee in my pocket. I’ll come when I can put my own name on the list.",
+    "deputy_offer": "Ask why Elias left a guarantee under his tea saucer.",
+    "follow_up": "Would you tell me what you remember of the signing?",
+    "guarded_amendment": "I cleared the saucer after Elias put his pencil down. They were still ruling lines in that book. I saw that much. I didn’t stay to read the heading."
+  }
+}

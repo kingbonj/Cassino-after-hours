@@ -1,0 +1,392 @@
+{
+  "milo": {
+    "origin": "returning",
+    "terms": "sealed",
+    "action": "Rebuild the crate count from the wash tickets",
+    "reason": "I run the empties back myself. A chipped bottle goes on a different ticket from a broken one. I'll sort them, but keep the lad who dropped the tray off the copy.",
+    "change": "Milo’s deduction still stands on this week’s pay slip. He keeps the names off the copy and puts a breakage book beside the washbasin so the next crew can check what they’re charged.",
+    "finding": "Milo lays the wash ticket over the loading slip. The three chipped empties have been charged once going out and again coming back.",
+    "dispute": "stay",
+    "refusal": "Milo puts his sister's housekeeping jar back on the shelf. “I'll still take the brewery on with you. Next time you can tell her yourself why you wanted names.”"
+  },
+  "elspeth": {
+    "origin": "archivist",
+    "terms": "sealed",
+    "action": "Compare the supper roll with the serving slips",
+    "reason": "I used to take the names of people who missed meetings. I enjoyed having a tidy list. I'll count the bowls; nobody gets another list of absentees from me.",
+    "change": "The supper secretary puts out numbered bowl slips. Late families can eat without signing the membership roll.",
+    "finding": "Elspeth puts the serving slips in time order. The last two bowls went to one girl carrying supper home. Two meals became two subscriptions.",
+    "dispute": "stop",
+    "refusal": "Elspeth takes the attendance book off the desk. The supper club will find its own messenger."
+  },
+  "agnes": {
+    "origin": "fitter",
+    "terms": "open",
+    "action": "Strip the relief pump with its maintenance crew",
+    "reason": "That packing holds grit from below the intake. I designed lifts and let the firm put my name on repairs I never saw. This time the mechanics sign beside me, in public.",
+    "change": "The maintenance crew keeps a labelled jar of packing and gets its own line in the inspection book.",
+    "finding": "Agnes opens the packing on a clean rag. The grit is on the intake side, where it could only have lodged while the impeller was drawing water.",
+    "dispute": "second",
+    "refusal": "Agnes puts the pump tracing back in her toolbox. “Get the people who actually heard it running to put their account beside yours. Then we'll talk delivery.”"
+  },
+  "otto": {
+    "origin": "bookie",
+    "terms": "open",
+    "action": "Reconstruct the Sunday rota with a dealer's cut",
+    "reason": "Dealers cut for the bad Sunday shift. My son remembers because he used to wait for me. Put my name on the example; let the young dealers check my count.",
+    "change": "At the staff table the retired dealer teaches the pension clerk to reconstruct a missing shift from the cut book.",
+    "finding": "Otto cuts the four Sunday rotas beside the pension sheet. His relief dealer signed every fourth Sunday. All the intervening shifts have been left blank.",
+    "dispute": "stay",
+    "refusal": "Otto sets another chair beside the pension desk. “You've dealt that one. Sit down. There's still a Sunday missing.”"
+  },
+  "ida": {
+    "origin": "nurse",
+    "terms": "sealed",
+    "action": "Time the ringside count from the corner",
+    "reason": "A corner can stop a bout while the fighter's still on her feet. Mine did. I'll call the count again; leave the boy's medical chit out of the sporting edition.",
+    "change": "At ringside the doctor keeps the original attendance slips. The scorer gets the times alone.",
+    "finding": "Ida puts her bucket on the chair shown on the doctor's chit. From the corner she can reach her boy and the towel. There's nowhere for a doctor to sit.",
+    "dispute": "stop",
+    "refusal": "Ida steps between the novice and the press door. His corner will choose who carries his chit."
+  },
+  "bea": {
+    "origin": "traveller",
+    "terms": "sealed",
+    "action": "Run the second bag over the night route",
+    "reason": "I once left a family letter in my bag for weeks to be the first to find the address. I'll walk you through the missed delivery. The person at the other end keeps their door private.",
+    "change": "The courier leaves a second stub at the collecting hatch. A family can trace its letter without publishing an address.",
+    "finding": "Bea lays the wax impressions together. The second bag picked up the parcels hatch seal after the post office had already closed its ledger.",
+    "dispute": "second",
+    "refusal": "Bea buttons her postbag. “Someone at the purser's end has to own their part before I give you another sealed thing.”"
+  },
+  "ren": {
+    "origin": "pianist",
+    "terms": "open",
+    "action": "Have the arranger play the missing pickup",
+    "reason": "I kept booking my sister's voice after she stopped singing. I won't claim somebody else's arrangement again. Print the pianist's credit where the band can see it.",
+    "change": "The bandstand carries an arranger's credit beside the singer's billing.",
+    "finding": "Ren hums the pickup and stops. The pianist supplies the extra beat without looking at the score. It's there in the first proof, before the advertised composer joined the band.",
+    "dispute": "second",
+    "refusal": "Ren leaves the proof on the piano. “Bring me a second account from the bandstand. One voice on a bill was the trouble in the first place.”"
+  },
+  "edwin": {
+    "origin": "traveller",
+    "terms": "open",
+    "action": "Check the pay clock against a watch carried on the train",
+    "reason": "My wife's watch kept perfectly good time. I used to blame it for how early we arrived. Take my reading twice and print both times under my shop name.",
+    "change": "The watchmaker's two readings hang beside the pay clock for the next shift to compare.",
+    "finding": "Edwin brings the watch round twice. The booked quarter hour disappears between the platform reading and the pay stamp; his watch loses nothing on either trip.",
+    "dispute": "second",
+    "refusal": "Edwin closes his watch case. “Bring me the tea tickets from the carriage. If the times agree I'll let you carry the stubs.”"
+  },
+  "silas": {
+    "origin": "diver",
+    "terms": "open",
+    "action": "Sound the buoy against the keeper's tank readings",
+    "reason": "They called my son inexperienced before they asked me about the light. Write down the fog, the tank level and my name. A skipper should be able to challenge all three.",
+    "change": "The harbour board posts the keeper's test beside the sailing notices.",
+    "finding": "Silas marks the tank level with a thumbnail. The fog reading shows the lamp drew fuel. It says nothing about the separate buoy bell.",
+    "dispute": "second",
+    "refusal": "Silas hangs the soundings back on their nail. “A second pair of wet boots, please. Has anyone at the Observatory actually taken the depth?”"
+  },
+  "hollis": {
+    "origin": "searching",
+    "terms": "sealed",
+    "action": "Match the pledges by their redemption dates",
+    "reason": "I sold a boy's clarinet the day the ticket expired. Quite within my rights. I've no wish to see thirty families in my window for the price of their blankets.",
+    "change": "The pawnbroker keeps a redemption calendar behind the counter where owners can consult it privately.",
+    "finding": "Hollis fans out the pawn tickets. The redemption dates were filled in before the blankets arrived; the same nib scratch runs through the stack.",
+    "dispute": "stop",
+    "refusal": "Hollis draws the pawnshop blind. Owners can collect their tickets through the side door; the player gets no bundle to carry."
+  },
+  "juno": {
+    "origin": "nurse",
+    "terms": "sealed",
+    "action": "Trace the oxygen cylinder between shifts",
+    "reason": "Serials travel with cylinders. The patient's name stays at the bedside. I left the ward once because I couldn't bear another winter of people reading those names aloud.",
+    "change": "The night nurse puts serial numbers on the public oxygen account. The bedside cards stay in the ward.",
+    "finding": "Juno reads the number off the neck of the cylinder and checks the orderly’s sheet. Seven beds, eight charges. The spare cylinder on the bill never crossed the ward door.",
+    "dispute": "stop",
+    "refusal": "Juno wheels the screen round bed seven. She takes the delivery slip off your clipboard herself."
+  },
+  "suri": {
+    "origin": "printer",
+    "terms": "open",
+    "action": "Pull a proof before the cancelled type is broken up",
+    "reason": "My mother could bury a correction in the furniture of a page. This one carries the printer's mark at reading height. Mine.",
+    "change": "The cancelled notice hangs beside Suri's signed impression so readers can compare both editions.",
+    "finding": "Suri inks the nicked f in ‘former’. One proof carries the damaged letter. The earlier notice has a clean space of quite a different width.",
+    "dispute": "stay",
+    "refusal": "Suri leaves room in the margin for your initials. “I want the readers to know whose decision it was. You can still take the proof.”"
+  },
+  "moss": {
+    "origin": "returning",
+    "terms": "sealed",
+    "action": "Compare the breakfast stubs with the station oven sheet",
+    "reason": "A porter taught me bread and married me between trains. I can tell you which shift ate. I'm not handing management a list of people who shared a breakfast.",
+    "change": "The cook files portions against shifts. The parcels-room porters can share a plate without appearing on a charge sheet.",
+    "finding": "Moss folds the meal stubs on the egg stains. Twelve tickets come back through the hatch. The grease marks show some of yesterday's breakfasts being charged again.",
+    "dispute": "stay",
+    "refusal": "Moss turns the account face down and puts a breakfast on it. “I'm cross with you. Sit down before it gets cold.”"
+  },
+  "vera": {
+    "origin": "tailor",
+    "terms": "sealed",
+    "action": "Read the pocket seam on Rose's coat",
+    "reason": "I took wedding dresses apart for women who wanted a coat they could walk out in. I'll identify the seam. Rose chooses who knows which room she walked to.",
+    "change": "A sewing basket goes behind the bar. Vera sews a room key inside a coat only when its owner asks.",
+    "finding": "Vera turns the coat pocket inside out. Rose signed through the lining with the carbon underneath. The porter can identify the signature without learning her new room.",
+    "dispute": "stop",
+    "refusal": "Vera unpicks the key pocket rather than give up the coat. Rose will choose her own messenger."
+  },
+  "cress": {
+    "origin": "bookie",
+    "terms": "sealed",
+    "action": "Run the envelope exchange with an empty purse",
+    "reason": "I've worked that switch. A mark once asked me back for sandwiches because he enjoyed the company. Show the widow the fold in private; don't make her the entertainment.",
+    "change": "At the counter Cress demonstrates the empty-envelope switch to customers one at a time.",
+    "finding": "Cress has the widow mark her own half-crown. When she opens the envelope there is a penny in it. He lets her unfold the mitred flap herself and take her half-crown back.",
+    "dispute": "stay",
+    "refusal": "Cress slips the penny back into your hand. “I can't afford to be precious about second chances. But you owe her an explanation.”"
+  },
+  "lev": {
+    "origin": "actuary",
+    "terms": "sealed",
+    "action": "Separate the linen account into wages and interest",
+    "reason": "Last time I let somebody copy my second ledger, a woman lost the right to use the front door. Take the arithmetic. Leave the wage names with me.",
+    "change": "Workers check the apportionment against a second ledger with a covered name column.",
+    "finding": "Lev carries the interest into its own column. Once it is separated, the supposed linen loss comes to precisely one woman's wages.",
+    "dispute": "second",
+    "refusal": "Lev closes his second ledger. He will release the slip to someone who can bring him an independent staff count, with the workers' names covered."
+  },
+  "iris": {
+    "origin": "fitter",
+    "terms": "sealed",
+    "action": "Test the duplicate keys with both tenants present",
+    "reason": "I've locked a woman out on the strength of perfectly good papers. Both tenants get to watch the test. Neither address belongs in a public key book.",
+    "change": "Two tenants witness each new lock test before the locksmith releases a key.",
+    "finding": "Both tenants try both keys. The wards match; the rub marks do not. Two doors were cut to the same order.",
+    "dispute": "second",
+    "refusal": "Iris takes the key back. “Get the people who checked it in and out to sign together. Two people, two sides of the door.”"
+  },
+  "odette": {
+    "origin": "tailor",
+    "terms": "open",
+    "action": "Block the cabinet escape with the assistant directing",
+    "reason": "My aunt made me take the hidden stair while she took the bow. This time the assistant calls the sight lines and gets a billing on the diagram.",
+    "change": "A signed diagram by the assistant hangs backstage where every new act can inspect the escape.",
+    "finding": "Odette steps into the cabinet and lets the assistant call the cues. From the buyer's mark on the floor, the concealed stair looks exactly like a solid wall.",
+    "dispute": "stop",
+    "refusal": "Odette gives the tracing to her assistant. “You've picked the billing. She gets to pick the courier.”"
+  },
+  "marnie": {
+    "origin": "diver",
+    "terms": "open",
+    "action": "Weigh the lighter twice and chalk its draft",
+    "reason": "Dad could price a find before he'd ask where I got it. Put my name on both weights. This find's worth more if nobody can sell a story about it.",
+    "change": "The salvagers chalk both loaded and empty draft beside the weighbridge ticket.",
+    "finding": "Marnie marks the draft, checks the dry hold, then sets the spelling on the weighbridge ticket beside the old nameboard. The ticket and the present loading cannot describe the same weighing.",
+    "dispute": "stay",
+    "refusal": "Marnie chalks a question mark beside the ticket. “I'm coming back with my scales. You can carry the other end.”"
+  },
+  "gideon": {
+    "origin": "bookie",
+    "terms": "open",
+    "action": "Deal the novice's hand again wearing the marked cuff",
+    "reason": "I made my living on people thinking they could read me. That boy beat me fairly. I'll wear my own cuff and sign the reconstruction at the rail.",
+    "change": "The novice keeps his win in the fixture list beside Gideon's signed demonstration.",
+    "finding": "Gideon wears the cuff on the dealing arm. The boy sits where he won. From that chair the mark is inside the sleeve.",
+    "dispute": "second",
+    "refusal": "Gideon folds the fixture list into his cuff. “Someone in the lounge handled the loan cuffs. Bring me a second account first.”"
+  },
+  "maris": {
+    "origin": "archivist",
+    "terms": "sealed",
+    "action": "Separate the portrait sitter from the second exposure",
+    "reason": "I once told a woman to wait for somebody who never came. I'll show the sleeve to the family. I won't exhibit the girl who posed.",
+    "change": "The sitter can collect her negative in a plain envelope without entering the parlour window.",
+    "finding": "Maris draws the negative halfway out of the sleeve. The girl's shoulder moves; the supposed spirit room stays still.",
+    "dispute": "stop",
+    "refusal": "Maris turns the photograph to the wall. The model gets her negative back by hand."
+  },
+  "nell": {
+    "origin": "traveller",
+    "terms": "sealed",
+    "action": "Walk the cleaning round after the last bus",
+    "reason": "I left my sister's seat till last every Thursday. I know which punch scraps stay wedged behind it. Take the time off the scrap; leave the passengers their privacy.",
+    "change": "The depot saves its sweepings until the night conductor has checked the missing fares.",
+    "finding": "Nell lifts the seat rather than the fare box. A punched scrap is caught under the spring, from a run the depot marked empty.",
+    "dispute": "stay",
+    "refusal": "Nell still saves you a seat on the late bus. She asks you to face the conductor yourself before you put anything else in print."
+  },
+  "kit": {
+    "origin": "fitter",
+    "terms": "open",
+    "action": "Lift the hinge plates with the apprentices watching",
+    "reason": "Dad could dismantle anybody's cupboard without asking. Get the tenants' leave first. The apprentices should see my name on the repair and be able to call me back.",
+    "change": "The repair shop tags the shared hinge with all three door numbers and Kit's workshop address.",
+    "finding": "Kit seats a screw in each old hole. Three bills describe three new hinges. Only one frame has the countersink for the new plate.",
+    "dispute": "second",
+    "refusal": "Kit shuts the tool roll. “Bring me a count from the people who kept the screws. Then I'll trust that hinge to you.”"
+  },
+  "rook": {
+    "origin": "tailor",
+    "terms": "sealed",
+    "action": "Turn the court coat on the dresser's table",
+    "reason": "I used to dress a king for two different endings. The lining tells me which performance this was. Leave the boy who wore it out of the programme.",
+    "change": "The cloakroom keeps reversible tickets so the dresser can identify a costume without naming its wearer.",
+    "finding": "Rook reverses the coat. A single costume number joins the two cloakroom tickets. The boy could not have taken a second coat.",
+    "dispute": "second",
+    "refusal": "Rook hangs the coat inside out. The cloak ticket stays in the wardrobe until someone from the fitting room corroborates the lining."
+  },
+  "mara": {
+    "origin": "returning",
+    "terms": "sealed",
+    "action": "Set six places against the kitchen pay envelopes",
+    "reason": "My mother remembered orders better than wages. I know what that costs a cook. Count every place with me; my staff's names stay behind the hatch.",
+    "change": "The kitchen staff keep the sixth place set until its wage envelope is counted.",
+    "finding": "Mara sets out all six bowls. A serviceman turns the chipped lip away before she says a word. The sixth bowl was in service on the shift the auditor paid as five.",
+    "dispute": "second",
+    "refusal": "Mara takes the envelope off the hatch. “Get Ida and Dot to count the places themselves. I won't put a cook on the spot for your word alone.”"
+  },
+  "ellis": {
+    "origin": "fitter",
+    "terms": "open",
+    "action": "Examine the pressure marks before certifying the carbon",
+    "reason": "I once signed off a bridge I hadn't checked. A cyclist still lives with my signature. Fetch the door book. I'll examine it myself and put my name under the correction.",
+    "change": "The door clerk now asks for a second inspection before a whole shift can be signed out.",
+    "finding": "Ellis holds the carbon across the grain. The incoming marks go through both sheets. Somebody signed the shift out after lifting the top copy.",
+    "dispute": "second",
+    "refusal": "Ellis puts the door book back on the hook. He wants somebody who handled the paper at the Lantern to sign before he hands over the carbon."
+  },
+  "iona": {
+    "origin": "archivist",
+    "terms": "sealed",
+    "action": "Trace the maker's marks under the dance floor",
+    "reason": "My aunt tore a page out of her own dance ledger. She had the right. I'll lift a board and trace its stamp; nobody takes the names from under the stage.",
+    "change": "The club keeps a rubbing of the brick stamp and returns the dance ledger to the family.",
+    "finding": "Iona lifts a board at the joist. The brick stamp underneath matches the maker's tally for the drowned house, down to a broken corner of the mould.",
+    "dispute": "stop",
+    "refusal": "Iona puts the ledger back in her aunt's hands. The club can arrange its own delivery."
+  },
+  "vale": {
+    "origin": "traveller",
+    "terms": "open",
+    "action": "Carry the signal lens back over the messenger route",
+    "reason": "Once I changed an address on purpose. The other runner had to answer for it. Put my name on this route and give him a copy.",
+    "change": "The signal box keeps a receipt signed by the returning messenger for each lens.",
+    "finding": "Vale fits the lens back into its ring. The filed edge sits flush only on the danger side. The sheet calling the signal green was copied elsewhere.",
+    "dispute": "stay",
+    "refusal": "Vale gives you the signalman's address once more. “Another runner paid for my mistake. I won't make somebody carry yours in the dark.”"
+  },
+  "june": {
+    "origin": "pianist",
+    "terms": "open",
+    "action": "Dance the fourth beat with your partner calling the count",
+    "reason": "I sent my partner packing when she asked for half. She can teach you the step for her own fee, under her own name. I can wait my turn.",
+    "change": "The partners' two names share a billing at the benefit rehearsal.",
+    "finding": "June dances to the missing beat and stops. Her partner points from the dent left by her heel to the staff door. There's time in that gap for the porter to cross.",
+    "dispute": "second",
+    "refusal": "June leaves the heel plate with her partner. She wants the callers at the Salon to sign the count before she sends you anywhere with it."
+  },
+  "sable": {
+    "origin": "bookie",
+    "terms": "open",
+    "action": "Ring the half-sovereign against a known market weight",
+    "reason": "I used to charge a fellow for bringing the same dud back every Friday. It's the bench he wanted. Let him sit while I test this one; I'll sign the result myself.",
+    "change": "A public test weight and a free bench stand beside the morning market till.",
+    "finding": "Sable rings the half-sovereign on the market weight. Each shop scratched a different edge, but all three receipts describe the same short coin.",
+    "dispute": "second",
+    "refusal": "Sable closes the till. “Get a second counter to weigh the coin. Then I'll know it's the weight we're arguing about.”"
+  },
+  "quinn": {
+    "origin": "fitter",
+    "terms": "open",
+    "action": "Walk both exits with the inspector and the shift",
+    "reason": "I let my brother's hotel pass with the fire gear covered. I want this plan pinned on the street side. Anyone on shift must be able to contradict me.",
+    "change": "The workers hang Quinn's signed plan beside the public exit and test the second door.",
+    "finding": "Quinn walks the plan with the cleaner. The scratches from the missing bolt are on the staff side. The framed plan hides the only way out from there.",
+    "dispute": "second",
+    "refusal": "Quinn keeps the plan pinned up. A second account from the service stair will settle whether you can carry it to the hearing."
+  },
+  "celeste": {
+    "origin": "archivist",
+    "terms": "sealed",
+    "action": "Read the staple holes under the old glaze",
+    "reason": "Grandmother made dishes she said she'd inherited. She wanted us to have a history. I can date a mend without selling a bride's family story to the papers.",
+    "change": "The restorer gives the assessor a repair date and returns the bowl's history to its owner.",
+    "finding": "Celeste wets the old staple hole. The glaze has worn smooth inside the repair. The bowl was already mended before the assessor dated the break.",
+    "dispute": "stop",
+    "refusal": "Celeste wraps the repaired bowl. The family gets its staple back in the same parcel, without a courier."
+  },
+  "the_host": {
+    "origin": "actuary",
+    "terms": "open",
+    "action": "Enter the cost of the bell on the debit side",
+    "reason": "Father put what we owed in pencil. I rubbed debts out after the claimants left town. If you want my evidence, put my own name in ink where the next clerk can read it.",
+    "change": "The bell account carries the Host's name in the debit column.",
+    "finding": "The Host opens his father's ledger flat. The bell is inked as paid on the house side; on the staff side the same entry will rub off with a thumb.",
+    "dispute": "stop",
+    "refusal": "The Host turns the bell over to a servant. Your name has been rubbed off the delivery order."
+  },
+  "osric": {
+    "origin": "searching",
+    "terms": "open",
+    "action": "Open the sample case before the subscribers",
+    "reason": "I once sold a book that existed only in my pitch. A printer asked to see it. Put the false bottom on the counter. Let the subscribers see what I actually carried.",
+    "change": "The travelling case is opened at the counter before anyone takes a deposit.",
+    "finding": "Bell removes the false bottom with his shirt stud. The rivet number appears on the ferry list beneath a pay packet no one signed for.",
+    "dispute": "stay",
+    "refusal": "Bell opens the third compartment again. “Somebody gave me a second chance with a deposit. I'll need a proper receipt from you.”"
+  },
+  "vane": {
+    "origin": "printer",
+    "terms": "open",
+    "action": "Take impressions of both initials on the guarantee",
+    "reason": "Father can rub out pencil. He can't rub out every impression once the sheets are apart. I'll initial the tracing myself; don't let him sign for me.",
+    "change": "The registrar keeps Elias's own initialled impression beside the family guarantee.",
+    "finding": "Elias draws the pencil sideways over the guarantee. Both initials show through the top sheet. Only his father's carries through to the clean copy underneath.",
+    "dispute": "second",
+    "refusal": "Elias pockets the pencil. “Ask at the Vault of Claims for the blotter. I'll send my initials with you once someone else has seen them.”"
+  },
+  "alice_dyer": {
+    "origin": "diver",
+    "terms": "open",
+    "action": "Pay the ferry line out against the marked deck",
+    "reason": "I worked that rope. Give me the coil and a clear bit of deck. If they counted it as a person I want the crew to hear whose place they took.",
+    "change": "The crew makes the count on deck before the purser closes the manifest.",
+    "finding": "Alice stretches the splice from cleat to cleat. The space the purser assigned a passenger is where the crew must stand to pay the line out.",
+    "dispute": "second",
+    "refusal": "Alice keeps hold of the line. “Get the chart-room crew to count it with me. Then you can take the splice.”"
+  },
+  "ruth_dyer": {
+    "origin": "tailor",
+    "terms": "sealed",
+    "action": "Wash a control strip with the laundry workers",
+    "reason": "I've rinsed enough Palace linen to know when a blue mark went in. I'll give you the strip. You won't put a girl's shift address on the back of it.",
+    "change": "The laundry keeps an undyed strip from every disputed load with the addresses folded under.",
+    "finding": "Ruth rinses the control strip in plain water. The Palace blue is under the tally mark; somebody marked the load after the dye was in.",
+    "dispute": "second",
+    "refusal": "Ruth puts the kettle on for you anyway. The ribbon stays in her basket until the people who handled the load sign their own account."
+  },
+  "len": {
+    "origin": "returning",
+    "terms": "open",
+    "action": "Chalk the unpaid sweep in a separate column",
+    "reason": "The scorer's fish means I got paid. A sweep means somebody won. Give me the chalk and I'll show them how the office made those mean the same thing.",
+    "change": "The Cellar has separate columns for a player's sweeps and the scorer's pay.",
+    "finding": "Len chalks one fish for each wage payment. The sixth sweep earns a player's point; nobody paid the scorer for writing it down.",
+    "dispute": "stay",
+    "refusal": "Len wipes the slate and starts a fresh column. “I'd rather you stayed to see what the next score costs.”"
+  },
+  "palace_clerk": {
+    "origin": "searching",
+    "terms": "sealed",
+    "action": "Compare the wristband against the borrowed uniform register",
+    "reason": "The cuff number stayed at the desk when the shift changed. I'll show you the handover book if you don't print where the junior clerks sleep.",
+    "change": "The desk files its cuff register by shift and keeps lodgings out of the public index.",
+    "finding": "The clerk lays the cuffs over the handover book. One button has been resewn twice. Both deposition numbers belong to the desk's spare.",
+    "dispute": "second",
+    "refusal": "The clerk buttons the cuff. He wants the people who set the hearing table to sign before you carry it out of the office."
+  }
+}

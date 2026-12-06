@@ -1,0 +1,30 @@
+{
+  "pieces": [
+    {"id":"egg/copper_hinge", "name":"Engraved copper hinge", "source":"lock-in", "text":"The fixing holes are worn smooth. The engraving runs right round the pin."},
+    {"id":"egg/enamel_shell", "name":"Blue enamel shell", "source":"salon", "text":"Blue enamel over curved gold. Five marks have been scratched through the glaze from the inside."},
+    {"id":"egg/aperture", "name":"Pierced gold aperture", "source":"box", "text":"The openings are too uneven for a clock face. Each one is finished as carefully as the last."},
+    {"id":"egg/key", "name":"Silver winding key", "source":"box", "text":"A square-shafted key with a curved handle made to lie flat against a larger object."},
+    {"id":"egg/wheel", "name":"Brass tide wheel", "source":"box", "text":"A small wheel stamped with alternating high- and low-water marks. It has a spare tooth."},
+    {"id":"egg/rim", "name":"Engraved brass rim", "source":"box", "text":"Three eyes are worked into the rim. The third looks towards the hinge."},
+    {"id":"egg/lens", "name":"Smoked lens", "source":"box", "text":"The glass has a hairline flaw. It follows the same curve from either side."},
+    {"id":"egg/catch", "name":"Salt-stained ivory catch", "source":"pier", "text":"The latch still works. A little salt shakes out each time you open it."},
+    {"id":"egg/sapphire", "name":"Star sapphire", "source":"host", "text":"A narrow gold stem fits into the crown of the egg. In a steady light the stone throws a moving point."}
+  ],
+  "introduction": "You played the fitter tonight. He used to keep a little brass thing on his watch chain. I asked if I could borrow it, and he changed the subject.\n\nIf anyone puts something like that in your hands, look at the underside. I collect pieces with marks where the maker wouldn’t expect anybody to look. I pay for the trouble, too.",
+  "offers": {
+    "egg/copper_hinge": "May I see the copper hinge? Turn the pin a little. Yes, that’s it. Would you take cash and a good surveyor’s gauge?",
+    "egg/enamel_shell": "Could you hold that enamel up a moment? There are scratches on the inside. I’ll pay you for it. I’ve brought a gauge to sweeten the offer.",
+    "egg/aperture": "May I borrow that gold disc for a moment? I’d like to see what the light does through it. You can keep the gauge if we settle on a price.",
+    "egg/key": "See how the handle lies flat? It was made to sit flush. I’d buy it off you. Have a look at the gauge while you think.",
+    "egg/wheel": "Might I look at the brass wheel? I make it one tooth too many. Leave it as it is, please. I can pay you for it now.",
+    "egg/rim": "There’s a third eye on that rim. I’d have missed it if you hadn’t turned it. Shall I get the money out?",
+    "egg/lens": "Would you hold that smoked glass by the edge? The line runs right through it. I’d buy it as it stands.",
+    "egg/catch": "May I see what you pulled up at Sunset Pier? The ivory catch. Listen, it still clicks. I can pay you for it now."
+  },
+  "sale_reply": "Here’s the money. The gauge is in its case. I’ll wrap this one myself, if you don’t mind.",
+  "encore_offer": "You went all the way down with it, then. I watched the skiff come back.\n\nName anything you want for the egg. Money, a passage out, somebody’s chair at the Palace. Let me worry about getting it.",
+  "encore_refusal": "A woman asked me for your address this morning. I told her I’d speak to you first.\n\nI’ll tell her which door. We’ll meet again. I’m quite sure of that.",
+  "arrival": "The tide dial stands behind a shutter marked CLOSED. You turn the assembled egg until its point meets the mark on the shutter. The catch lifts from the other side. There are two places laid at the table. One chair is already wet.",
+  "ending_title": "The morning count",
+  "ending": "You put the last card beside the score. Across the table something moves, and the water runs off the far edge without touching your shoes. You wait for the other hand to reach for the pack. It stays where it is.\n\nAt the top of the stair a fish cart is blocking the lane. The woman pushing it asks you to take the other handle. You put the egg in your pocket and help her. When you go back for the cards, there’s a brick wall at the bottom of the stair."
+}

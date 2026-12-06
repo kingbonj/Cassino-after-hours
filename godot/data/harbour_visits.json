@@ -1,0 +1,337 @@
+{
+  "whaling": {
+    "id": "whaling",
+    "name": "Old Whaling Station",
+    "actor": "May Salter",
+    "days": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "rank": 0,
+    "street": "cellar",
+    "mode": "foot",
+    "approach": "Past the slip, a line of coats steams beside the cutting shed. Somebody deals a hand on an upturned oil drum.",
+    "title": "The empty chair",
+    "opening": "We kept his chair by the stove for seventeen years. Last night a girl from the packet asked to sit there. I nearly said yes. The crew left their inventory at the Mariners’ Reading Room. Would you see whether they put his name against the chair?",
+    "errand": "Read the crew’s chair inventory at the Mariners’ Reading Room.",
+    "target": "reading",
+    "field": "Read the chair inventory",
+    "decision": "The pencil entry reads “one chair, for the hand coming off watch.” No name. Shall we pass it on or keep it for the old hands?",
+    "choices": [
+      "Seat the next relief hand",
+      "Save it for crew night"
+    ],
+    "outcomes": [
+      "The packet girl pulls off her wet boots beside the stove. On Thursdays she deals the first hand.",
+      "On crew nights the oldest hand deals from the warm seat. The packet girl brings a stool of her own."
+    ],
+    "item": "Brass watch token",
+    "weekly": "Score the crew’s practice hand",
+    "scenes": [
+      "The cook shuffles with one hand and stirs the chowder with the other.",
+      "A retired flenser has mended the split in the old scoring board.",
+      "The packet crew play for the first dry pair of socks."
+    ],
+    "homeward": "The last crewman padlocks the mess. You follow the raised tram rails until the tar gives way to paving stones."
+  },
+  "wire": {
+    "id": "wire",
+    "name": "Circuit Wire Studio",
+    "actor": "Mae Orr",
+    "days": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "rank": 1,
+    "street": "billiards",
+    "mode": "cycle",
+    "approach": "Upstairs at the tram exchange the red lamp comes on. The announcer holds his breath until a trolley passes.",
+    "title": "Ten seconds of dead air",
+    "opening": "My announcer called Big Cassino for the home side. The visiting captain says we gave her best play to the wrong team. Julian had his camera on the table. Ask him who took the ten of diamonds.",
+    "errand": "Ask the projectionist at the Picture House to run the last frame.",
+    "target": "cinema",
+    "field": "Freeze the last frame",
+    "decision": "The striped cuff! That’s the visiting captain. We owe her those two points on the wireless. Will you read the correction, or shall I put the scorer on?",
+    "choices": [
+      "Read the correction on air",
+      "Give the scorer the microphone"
+    ],
+    "outcomes": [
+      "The next bulletin opens with your careful call. A tram guard recognises your voice at the crossing.",
+      "The scorer stammers over his own name. His call comes out clear. Mae has him back for the next fixture."
+    ],
+    "item": "Wire microphone pass",
+    "weekly": "Call a hand before the bell",
+    "scenes": [
+      "Mae hangs a blanket over the tram-side window before the late bulletin.",
+      "A school team sends in a score on the back of a spelling test.",
+      "The typist leaves a gap for the score and sets the rest of the bulletin first."
+    ],
+    "homeward": "At the crossing a tram guard whistles the station interval signal. Once you hear it, you can’t get it out of your head."
+  },
+  "light": {
+    "id": "light",
+    "name": "Widow’s Light",
+    "actor": "Silas Wick",
+    "days": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "rank": 1,
+    "street": "carriage",
+    "mode": "ferry",
+    "approach": "The relief boat sets you ashore under a black iron stair. A lamp moves across the keeper’s kitchen wall.",
+    "title": "The relief boat",
+    "opening": "We missed the boat twice. From up here the tender’s lamp looks exactly like the light in the station mess. Will you stand in their doorway and take a bearing?",
+    "errand": "Sight the tender lamp from the Old Whaling Station.",
+    "target": "whaling",
+    "field": "Take the harbour bearing",
+    "decision": "From the mess door the two lights line up. We can shade the mess window or give the tender a second lamp. Which would you rather look for in fog?",
+    "choices": [
+      "Fit the mess window shade",
+      "Hang two tender lamps"
+    ],
+    "outcomes": [
+      "The mess draws a green shade at relief time. The keeper has time for a hand while the next watch climbs the steps.",
+      "Two yellow lights bob on the water. The relief crew keep their supper hot for the boatman."
+    ],
+    "item": "Keeper’s relief whistle",
+    "weekly": "Keep score on the relief watch",
+    "scenes": [
+      "An enamel kettle rattles on the gallery stove.",
+      "The keeper wipes the prism with a strip of old shirting.",
+      "The relief man ties his launch up early to hear the last deal."
+    ],
+    "homeward": "The relief launch drops you on the quay. The beam goes over your shoulder twice on the walk uphill."
+  },
+  "tesla": {
+    "id": "tesla",
+    "name": "Tesla’s Generating Room",
+    "actor": "Nikola Tesla",
+    "days": [
+      1,
+      3,
+      6
+    ],
+    "rank": 0,
+    "street": "lock-in",
+    "mode": "train",
+    "approach": "Behind the generating station a single row of test lamps blinks out, then comes up in order.",
+    "title": "The skipped beat",
+    "opening": "Listen. Six clicks at this end and only five at the quay. Everyone blames my relay. Would you count the marks at the receiving end before I take it apart?",
+    "errand": "Inspect the receiving strip at Circuit Wire Studio.",
+    "target": "wire",
+    "field": "Count the marks on the strip",
+    "decision": "Six marks! The relay worked. It is the indicator that sticks. I can fit a lamp, or send a second audible beat. Which would serve a scorer in a crowded room?",
+    "choices": [
+      "Fit the signal lamp",
+      "Give the signal a second beat"
+    ],
+    "outcomes": [
+      "The sixth lamp burns steady. The scorer can follow the machine through the roar of the crowd.",
+      "Two crisp beats cut through the clatter. The scorer catches the last signal without looking up."
+    ],
+    "item": "Numbered relay key",
+    "weekly": "Test the electric score indicator",
+    "scenes": [
+      "Tesla chalks the running total on his cuff.",
+      "An apprentice has polished all six lamp sockets.",
+      "The station cat sleeps through every click but the last."
+    ],
+    "homeward": "The station hum fades under the elevated line. At your own door you can hear the clock in your pocket again."
+  },
+  "press": {
+    "id": "press",
+    "name": "Lovecraft’s Press Lodgings",
+    "actor": "H. P. Lovecraft",
+    "days": [
+      0,
+      2,
+      5
+    ],
+    "rank": 0,
+    "street": "vault",
+    "mode": "foot",
+    "approach": "Four flights up from the jobbing press, a shaded lamp shines under the attic door. The stair rail trembles with every impression downstairs.",
+    "title": "A borrowed sentence",
+    "opening": "There is a line about a bell in my harbour piece of which I was inordinately proud. The landlady knew it word for word. I suspect I have been quoting somebody. She remembers copying it at school. The Mariners’ Reading Room kept the old exercise books. Would you look there?",
+    "errand": "Trace the bell verse in the Mariners’ Reading Room.",
+    "target": "reading",
+    "field": "Find the pencilled verse",
+    "decision": "A schoolgirl signed it in 1891, thirty years before my walk. Shall we put her initials beside the sentence, or print the whole verse in her own right?",
+    "choices": [
+      "Credit her beside the line",
+      "Give her verse its own column"
+    ],
+    "outcomes": [
+      "The corrected galley carries E.M. in the margin. Her grandson takes a copy to school.",
+      "The editor lifts four lines of harbour description. The girl’s verse goes in whole, with room beneath it for her name."
+    ],
+    "item": "Corrected galley proof",
+    "weekly": "Proofread the sports column",
+    "scenes": [
+      "The printer returns a slug with an upside-down nine.",
+      "A fresh letter comes from a reader who heard the same bell inland.",
+      "The landlady folds the proofs before she sets down the tea."
+    ],
+    "homeward": "The press starts up below the attic. A boy with the first damp sheets takes the corner at a run."
+  },
+  "ward": {
+    "id": "ward",
+    "name": "Harbour Infirmary · Ward Seven",
+    "actor": "Juno Maddox",
+    "days": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "rank": 0,
+    "street": "speakeasy",
+    "mode": "bus",
+    "approach": "The night porter oils a squeaky wheel on the medicine trolley. A scorecard hangs from its handle.",
+    "title": "Bedside edition",
+    "opening": "The wireless wakes the whole ward. By the time we get the paper the sports page is under somebody’s fish. The packet boats get the scores on little slips. Could you ask at the Packet House desk whether they have any to spare?",
+    "errand": "Collect the spare sports slips at the Packet House.",
+    "target": "hotel",
+    "field": "Collect a bundle of sports slips",
+    "decision": "Just the size. I can leave a slip by every bed, or read the result round the stove for the ones who can’t see the print. Which shall we try?",
+    "choices": [
+      "Deliver the bedside slips",
+      "Read the results aloud"
+    ],
+    "outcomes": [
+      "Small folded scores appear beside the water jugs. One patient annotates each capture for the next bed.",
+      "After rounds the chairs draw up to the stove. The night nurse reads each capture slowly enough for the back row to challenge the count."
+    ],
+    "item": "Enamel ward pin",
+    "weekly": "Score a bedside hand",
+    "scenes": [
+      "A patient balances the score slate across two hot-water bottles.",
+      "The night nurse sharpens the ward’s score pencils after rounds.",
+      "Somebody has stitched four suits into the corner of a blanket."
+    ],
+    "homeward": "The porter stacks the visitors’ chairs. Down the street you can still hear the little bell above the trolley."
+  },
+  "reading": {
+    "id": "reading",
+    "name": "Mariners’ Reading Room",
+    "actor": "Edwin Glass",
+    "days": [
+      0,
+      1,
+      2,
+      4,
+      6
+    ],
+    "rank": 0,
+    "street": "cellar",
+    "mode": "foot",
+    "approach": "The librarian has wedged the door with last year’s tide tables. Wet caps hang over the radiator.",
+    "title": "The missing season",
+    "opening": "One whole season of dock league results is missing. The crews never bought scrapbooks. They chalked the winners on whatever stood still. Take a look in the cutting shed.",
+    "errand": "Copy the chalk tally at the Old Whaling Station.",
+    "target": "whaling",
+    "field": "Copy the beam tally",
+    "decision": "A season of scores on one beam! The figures are sound. Some of the players used nicknames. File the tally as they wrote it or leave room for their names?",
+    "choices": [
+      "Keep the dockside nicknames",
+      "Invite the crews to sign"
+    ],
+    "outcomes": [
+      "Children look up their grandparents under Kettle and Two Thumbs. The original tally stays intact.",
+      "An open signature book sits beside the tally. A different hand fills another gap each week."
+    ],
+    "item": "Readers’ brass ticket",
+    "weekly": "Check the ledger’s card problem",
+    "scenes": [
+      "A pilot measures distances with a divider worn blunt.",
+      "A boy turns the league ledger sideways to read the pencilled marginal scores.",
+      "The librarian keeps the last reading lamp for the night ferry crew."
+    ],
+    "homeward": "The librarian pulls the chapel door to. A warm square of light follows you down three worn steps and stops."
+  },
+  "hotel": {
+    "id": "hotel",
+    "name": "The Packet House",
+    "actor": "Vera Lark",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rank": 0,
+    "street": "salon",
+    "mode": "hansom",
+    "approach": "An empty trunk trolley rolls beneath the awning. The porter at the revolving door catches it with the toe of his boot.",
+    "title": "Room for a qualifier",
+    "opening": "A young qualifier wants a bed before the early boat. By the time I find a sponsor every fan in the lobby will know her room. Would May take a note round the crew, in confidence?",
+    "errand": "Take the sealed note to May at the Old Whaling Station.",
+    "target": "whaling",
+    "field": "Hand May the sealed note",
+    "decision": "The crew paid for the room. Their only question is what to do with the extra. Two beds next time, or a ferry fare for this girl?",
+    "choices": [
+      "Keep a second room ready",
+      "Pay her passage home"
+    ],
+    "outcomes": [
+      "A second key hangs behind the desk. The next visitor can come and go by the side stair.",
+      "An envelope with the return fare goes under the qualifier’s door. The register gives no number beside her name."
+    ],
+    "item": "Packet House bell check",
+    "weekly": "Settle the lobby’s practice score",
+    "scenes": [
+      "The boots boy chalks a winning hand on the sole of an unclaimed shoe.",
+      "Two travelling salesmen share a pencil and disagree about spades.",
+      "A late arrival asks for a quiet room and the loudest table."
+    ],
+    "homeward": "The night porter sets one more pair of boots outside. Your cab pulls away before he has finished polishing the first."
+  },
+  "cinema": {
+    "id": "cinema",
+    "name": "Bellis’s Picture House",
+    "actor": "Julian Bellis",
+    "days": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "rank": 1,
+    "street": "casino",
+    "mode": "cab",
+    "approach": "The pianist plays to a white square while Julian changes reels. In the front row a child deals shadows on the screen.",
+    "title": "The missing title",
+    "opening": "My harbour reel jumps from a crowded quay to an empty chair. The old title just says “Defeat”. The Mariners’ Reading Room kept the exhibition ledger. Will you check the result before I put that word up in front of the town?",
+    "errand": "Check the score ledger at the Mariners’ Reading Room.",
+    "target": "reading",
+    "field": "Check the exhibition result",
+    "decision": "A draw. They shared the gate. I’ve six feet of film for a better title. Shall we show the score, or the two players splitting the takings?",
+    "choices": [
+      "Show the official draw",
+      "Show the shared gate"
+    ],
+    "outcomes": [
+      "The new slide holds long enough for the back row to read the draw. The pianist ends on two equal chords.",
+      "Two hands divide a pile of coppers on screen. At the next showing a boy counts them aloud."
+    ],
+    "item": "Hand-tinted lantern slide",
+    "weekly": "Check the chalkboard intertitle",
+    "scenes": [
+      "The usher saves the aisle seat for a scorer with a stiff leg.",
+      "Julian tests red lettering against the pianist’s white cuffs.",
+      "Between reels the front row reconstructs the last trick with ticket stubs."
+    ],
+    "homeward": "Outside, the pianist is still playing to the last reel. It takes you half a block to stop walking to the beat."
+  }
+}

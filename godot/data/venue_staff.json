@@ -1,0 +1,281 @@
+{
+  "cellar": {
+    "bar": "Ida Sill",
+    "server": "Dot Pike",
+    "welcome": "Hang your coat by the stove. Steam brings out the blue on a copying pencil. Half the dockers here carry one behind an ear.",
+    "rumour": "The relief kitchen counted bowls, not mouths. A child sent back for her brother looked like two suppers on the books.",
+    "delivery": "Mind the saucer. I keep the chipped edges towards me; these lads play in shirtsleeves.",
+    "offer": "There’s room to lean on the settle. I could see a corner if you want me to look.",
+    "comp": true,
+    "advice": "Count pairs before you put a card down. Two loose small ones can be worth more together than either looks alone.",
+    "score_advice": "I’ve counted twice. You lead, but the house wants %d more. Look for a pour that pays for a capture.",
+    "place_advice": "The house score’s in the bag. Watch who gets the spades. A tactics drink might buy you an opening."
+  },
+  "boiler": {
+    "bar": "Gus Vale",
+    "server": "Alf Wick",
+    "welcome": "Tea or talk? Pick quick. That whistle gives me four minutes to feed a shift.",
+    "rumour": "They say the whistle failed on flood night. Funny how the laundry girls three streets off all heard it.",
+    "delivery": "I take the stairs two at a time. If the tea’s too strong, blame the stairs.",
+    "offer": "I go behind their chair to get the empties. Tell me if you want a look.",
+    "advice": "If you make a build, keep the card that can lift it. A promise is expensive down here.",
+    "score_advice": "You’re first. Still %d short on the dial. Check what a scoring drink pays before the whistle goes.",
+    "place_advice": "That’s enough on the house dial. It’s the other chair you have to catch. See what the tactics pours do."
+  },
+  "billiards": {
+    "bar": "Vi Croft",
+    "server": "Ivy Ames",
+    "welcome": "Elbows off the baize, darling. That rail once fed more people than this kitchen ever did.",
+    "rumour": "A chalk mark washed off meant supper collected. Only the clerk thought it meant a debt discharged.",
+    "delivery": "Lift the glass for me. Last fellow left a ring where the chalk ought to go.",
+    "offer": "Players check their cards in the brass lamp. I polish it.",
+    "advice": "Look at the rail before you lift a single. Can another pair on the felt make that same number?",
+    "score_advice": "You’re ahead on the cloth, darling. Another %d for the house. Read the scoring line before I fetch a glass.",
+    "place_advice": "Your house score’s fine. The chair with the most Cassino points takes it. Have a look at the tactics list."
+  },
+  "lock-in": {
+    "bar": "Martin Fuse",
+    "server": "Will Lark",
+    "welcome": "Last orders means the door is locked. It says nothing about which side you’re on.",
+    "rumour": "Of course the lock was changed after the inquiry. I sold the old key for good money. Make what you like of that.",
+    "delivery": "Keep the aisle clear, please. Even the owner has to let my tray through.",
+    "offer": "They have to lift their cards when I set down the ashtray.",
+    "stock": {
+      "name": "Filed latch key",
+      "price": 14,
+      "finding": "There are teeth on both sides. The lock-in door could be opened from the passage."
+    },
+    "advice": "A clean table scores a sweep. Count every last card before you leave one for the landlord.",
+    "score_advice": "I chalk you first. %d shy on the other board. A scoring drink might cover it if it gets here in time.",
+    "place_advice": "One board says you’ve qualified. The other still wants an outright lead. Have a look at the tactics pours."
+  },
+  "speakeasy": {
+    "bar": "Pearl Finch",
+    "server": "Sylvie Day",
+    "welcome": "A wedding downstairs, if the police ask. Has been for nineteen months. You’ll take the bride’s health?",
+    "rumour": "Anyone can buy a place on the guest list. Ask who paid for the carbon underneath it.",
+    "delivery": "Your glass, in a teacup. Put the spoon through the handle if you need me.",
+    "offer": "Those cups need collecting. I might catch what’s in a hand.",
+    "advice": "Remember who last took cards. The loose ones at the end go home with that chair.",
+    "score_advice": "I’d leave the card count alone. You lead it. It’s the %d on the house ticket I’d look to cover with a scoring drink.",
+    "place_advice": "You’ve paid the house score in full. Keep your eye on the rivals now. A tactics drink may change their next play."
+  },
+  "jazz": {
+    "bar": "Otto Reed",
+    "server": "Bess Snow",
+    "welcome": "I used to take requests. Now I take cash. Same men asking for the same old tune.",
+    "rumour": "The band played through the siren. Ask the drummer where the extra beat came from before you call him a liar.",
+    "delivery": "Wait for the trumpet before you speak. Sound runs straight to the bandstand.",
+    "offer": "They fan their cards wider when they clap. I can take the long way back.",
+    "advice": "Count the spades in a catch as well as the pips. A small black card can decide the hand.",
+    "score_advice": "You’ve got the lead, love. The house wants %d more. Check the scoring drinks and count the turns till they arrive.",
+    "place_advice": "House score’s done. To finish ahead you’ll need Cassino points. Tactics drinks can change what gets left for you."
+  },
+  "carriage": {
+    "bar": "Edna Spur",
+    "server": "Leo Birch",
+    "welcome": "If this carriage ever moves again I’ll spill precisely one glass. Which of you is paying for it?",
+    "rumour": "A ticket tells you where somebody meant to go. Look for the punch before you swear they got there.",
+    "delivery": "Here you are. I still brace my knee for a curve that never comes.",
+    "offer": "I’ve punched tickets in a moving train. I can read a card in a stationary one.",
+    "comp": true,
+    "advice": "Count what’s left after your capture. One loose card is a very easy ticket for the next player.",
+    "score_advice": "First on cards. Your ticket’s %d short on house score. Check the scoring pours and their arrival time.",
+    "place_advice": "Your ticket clears the house score. Nobody boards on a shared lead, though. A tactics drink could change a rival’s play."
+  },
+  "salon": {
+    "bar": "Flora Wren",
+    "server": "Jean Clare",
+    "welcome": "I could give you the scandal or the date. The date will cost you less in the end.",
+    "rumour": "Nobody here remembers signing the subscription. Remarkable how well they remember what everybody else gave.",
+    "delivery": "I moved your coaster. It was sticking to the lace.",
+    "offer": "From the tea cart I see hands. From this end all I see are cuffs.",
+    "advice": "If they’ve just built a number, assume they kept a card that takes it. Don’t add to their supper for free.",
+    "score_advice": "You lead the table. The house requires another %d. I’d check the scoring line before ordering anything expensive.",
+    "place_advice": "The house has its score. You still need the table outright. If you order, read what each tactics drink changes."
+  },
+  "casino": {
+    "bar": "Conrad Silk",
+    "server": "Roy Mott",
+    "welcome": "Count the change yourself. Nothing spoils a fine bar like a customer who takes my word for things.",
+    "rumour": "The house calls it a relief dividend. Look for the man who counts the rake before anybody gets relieved.",
+    "delivery": "Drink on the left. House rules keep my right hand above the cloth.",
+    "offer": "There’s a mirror for watching my till. It works both ways.",
+    "stock": {
+      "name": "Cancelled house die",
+      "price": 22,
+      "finding": "Under the cancellation stamp sits the old relief committee seal."
+    },
+    "advice": "Ten of diamonds and two of spades. Know where both are before you start admiring a big pile.",
+    "score_advice": "You’ve got first. It’s the house target costing you, %d to go. See what a scoring pour pays on your next take.",
+    "place_advice": "House target met. Spend for an edge over the other chairs if you like. Tactics are on the list."
+  },
+  "penthouse": {
+    "bar": "Avis Gale",
+    "server": "Elsie March",
+    "welcome": "I pour from the left on this floor. Apparently gravity changes somewhere above the lift.",
+    "rumour": "They swear the water never came this high. Ask who laundered the mud from the lift carpet.",
+    "delivery": "The napkin’s clean. The monogram belongs to the previous tenant.",
+    "offer": "From the service lift their chairs face away from me. Shall I go round?",
+    "advice": "Keep an eye on the quiet chair. The player who took last may be happy to let everybody else trail.",
+    "score_advice": "You’re ahead on Cassino points. I make it %d still due on the house score. Check what the scoring drinks pay per capture.",
+    "place_advice": "The house figure is settled. See who’s even with you or ahead. A tactics pour can change which cards they leave."
+  },
+  "vault": {
+    "bar": "Silas Key",
+    "server": "Min Shaw",
+    "welcome": "Sign for the glass. You can put it down under a false name if that makes you feel important.",
+    "rumour": "Two keys for every box. If somebody tells you the depositor worked alone, ask what the bank clerk was doing.",
+    "delivery": "I’ve counted the spoons. Nobody ever asks me to count the people.",
+    "offer": "I’ll fetch the receipt. Their cards face the grille from my side.",
+    "stock": {
+      "name": "Embargoed carbon roll",
+      "price": 30,
+      "finding": "The reverse bears a second set of initials beside every withdrawal."
+    },
+    "advice": "Check the number on a build before adding loose cards to your selection. The whole packet lifts together.",
+    "score_advice": "Here are the two sums. You lead on cards. House score, %d still owing. Look at the forecast on a scoring drink.",
+    "place_advice": "Your house column balances. The Cassino column doesn’t give you first yet. Check the tactics forecasts before you spend."
+  },
+  "host": {
+    "bar": "Alma Veil",
+    "server": "Sid Moss",
+    "welcome": "The Host reserved every stool but that one. I kept it for whoever came with papers in their pocket.",
+    "rumour": "Before you sign anything, ask for a glass of water. A surprising number of agreements can’t bear a minute’s silence.",
+    "delivery": "Your water. I’ve left space on the tray if anything needs carrying out.",
+    "offer": "They don’t turn their heads for staff at this table. Once, I can make that useful.",
+    "comp": true,
+    "advice": "A sweep is a point. If your choice is between two catches, look for the one that clears the cloth.",
+    "score_advice": "First on the cards. %d short on the house requirement. Order for the score if there are enough turns left for delivery.",
+    "place_advice": "House score passed. The best Cassino hand wins the chair. The tactics list tells you what each drink can change."
+  },
+  "observatory": {
+    "bar": "Mercy Fenn",
+    "server": "Ned Sound",
+    "welcome": "The clock has no minute hand. I boil the kettle by counting my pulse.",
+    "rumour": "No tide table gives the height of the water inside a house. Somebody has to go in and mark the wall.",
+    "delivery": "Set this down gently. The cups ring a little before the saucers here.",
+    "offer": "If a hand casts a shadow, I can generally make something of it.",
+    "advice": "Count the cards they’ve played before you risk a build. Even at this table a discarded card stays gone."
+  },
+  "The Cellar": {
+    "bar": "Etta Pail",
+    "server": "Vic Pool",
+    "welcome": "I keep the good bottles behind the coal scuttle. Even Bell has to ask.",
+    "rumour": "There used to be three brass counters. Guess which one the bank weighed.",
+    "delivery": "Keep your elbows in. That ceiling showers grit when somebody upstairs wins.",
+    "offer": "Shift your glass an inch. I can count the pips from here.",
+    "advice": "Say you hold a seven. There’s a loose seven on the felt and a three and a four. Put all three on your saucer. Each lot makes seven.",
+    "background": "I used to sort counters for Bell. Slide one across a saucer and I can hear the bent ones. Cards I still have to see."
+  },
+  "Executive Lounge": {
+    "bar": "Lionel Frost",
+    "server": "Cora Keen",
+    "welcome": "If the chairman asks, you were drinking mineral water.",
+    "rumour": "Nobody signed for the silver tray. Four directors signed for its insurance.",
+    "delivery": "Your glass. Give me the coaster and I can put this on expenses.",
+    "offer": "Wave your coaster when you want me. The chairman hates the sound of a snapped finger.",
+    "advice": "Before you take a crowd of little cards, look for the two of spades. It scores a point all by itself. I’ve seen directors leave it for the boot boy.",
+    "background": "I let out dinner cuffs by the night. I could tell you who’s been here twice today, even if they changed their shirt."
+  },
+  "Sealed Chart Room": {
+    "bar": "Della North",
+    "server": "Ian Shoal",
+    "welcome": "Don’t set a wet glass on that coast. The blue ink still runs.",
+    "rumour": "Someone scraped a berth off the manifest. Hold the page sideways and you can count the strokes.",
+    "delivery": "I put the tray on the soundings. It’s the one place they never consult.",
+    "offer": "Want me to take a bearing on that build before I go?",
+    "advice": "A build marked eight stays together. If you hold an eight, you can take the build and a loose eight in the same pass.",
+    "background": "I spliced ropes before they put me on trays. Still count in pairs on the walk back to the hatch."
+  },
+  "Archive Vault": {
+    "bar": "Stan Bellows",
+    "server": "Lucy Wale",
+    "welcome": "We tried serving red wine. The clerks mistook the rings for seals.",
+    "rumour": "There’s a pay column under that strip of brown paper. Somebody went out and bought glue.",
+    "delivery": "I’ve folded a blotter under your cup. Pass it back dry.",
+    "offer": "Slide the blotter over. There’s room in the margin to count your catch.",
+    "advice": "A face-down pile hides a lot. Keep count of the aces as they go in. Each one’s a point at the reckoning.",
+    "background": "Got my start trimming spoiled folios into drinks slips. Still wince when a man folds a good corner to mark a score."
+  },
+  "Underfloor Room": {
+    "bar": "Dora Slate",
+    "server": "Reg Cash",
+    "welcome": "Duck. The people above like a high ceiling too.",
+    "rumour": "The carpenter charged for a window down here. Paid in full. Show me the daylight.",
+    "delivery": "Slide your chair in. I walk this whole floor sideways.",
+    "offer": "I can crouch here a minute. Standing up’s out of the question.",
+    "advice": "Before you trail a six, look for a loose four. Someone with the ten of diamonds could take both and pocket Big Cassino besides.",
+    "background": "Used to send the supper orders upstairs on a string. They widened the hatch when a pie came back sideways."
+  },
+  "Vault of Claims": {
+    "bar": "Ernie Nib",
+    "server": "Lena Bond",
+    "welcome": "A double? The house counts that as two witnesses.",
+    "rumour": "I watched a claimant refuse. Strange how nobody can find his form.",
+    "delivery": "Keep the receipt. The empty glass proves surprisingly little.",
+    "offer": "Want a second count? That much comes with the glass.",
+    "advice": "Count the spades in two equal catches. If one tips the majority your way, you’ll be grateful for it at the count.",
+    "background": "They once docked me for a pencil I’d worn to a stub. I ask for a receipt now, even on a glass of water."
+  },
+  "Witness Room": {
+    "bar": "Violet Lake",
+    "server": "Art Gale",
+    "welcome": "Sit facing the door. Everybody deserves to see who’s coming to hear them.",
+    "rumour": "I washed seven glasses after a hearing with six signatures. One had lipstick inside the rim.",
+    "delivery": "Here’s water. Take a breath before you answer anybody.",
+    "offer": "I can stay till your hand’s steady. The others can fetch their own water.",
+    "advice": "Remember who made the last capture. My dad turned his final card over smiling once. He knew whose pile the loose cards were going in.",
+    "background": "I set a glass down before they ask the first question. Dry lips once cost my dad his turn to speak."
+  },
+  "The Stoker’s Bench": {
+    "bar": "Effie Ash",
+    "server": "Lou Bray",
+    "welcome": "Warm your hands on the pot. Keep them off the damper.",
+    "rumour": "The stoker cut his tally marks before he punched the clock. The order matters.",
+    "delivery": "I covered the cup for the walk through the coke shed.",
+    "offer": "There’s time for a word before I put the next kettle on.",
+    "advice": "Hold a five and two eights? Put the five on a loose three to build eight. Keep an eight to lift it. Somebody else may have one too.",
+    "background": "I packed pump glands on the relief shift. The kettle lid still chatters a half beat before a pressure drop."
+  },
+  "The Key Cupboard": {
+    "bar": "Percy Burr",
+    "server": "Mae Tong",
+    "welcome": "Tea goes by the locks; spirits by the blanks. It’s alphabetical in my head.",
+    "rumour": "You can cut two keys at once. You can’t make them wear alike afterwards.",
+    "delivery": "Give the shelf a push. It sticks every time it rains.",
+    "offer": "I’ve got a minute before the next lot come in for their keys.",
+    "advice": "Two separate pairs that each make nine can both go with your nine. Count each card once, same as keys going back on the hooks.",
+    "background": "I can cut a blank, but they still pay me tea wages. Go on, give me a hand worth picking apart."
+  },
+  "The Purser’s Cabin": {
+    "bar": "Rosa Wake",
+    "server": "Tim Keel",
+    "welcome": "If you spill, say the tide turned. Works even in dry dock.",
+    "rumour": "A passenger with two cancellations gets one refund. Somebody claimed two.",
+    "delivery": "The saucer’s wedged for a crossing. Pull upwards.",
+    "offer": "I can see your end of the cloth from the hatch. Want a second pair of eyes?",
+    "advice": "The ten of diamonds is worth two points. A plain ten can take it straight off the cloth. Don’t wait for a prettier haul.",
+    "background": "I sewed the mailbags on the packet. The lads sent the last score ashore in the bread bag so the purser couldn’t read it first."
+  },
+  "The Fitting Room": {
+    "bar": "Nora Hem",
+    "server": "Gil Cross",
+    "welcome": "Try that cordial. Same violet the tailor uses to mark a borrowed sleeve.",
+    "rumour": "They could cut the monogram off a cuff. The laundry mark was inside the turn.",
+    "delivery": "Mind the pins. I counted four before I put the tray down.",
+    "offer": "I can give you a cue if you’ve lost your place.",
+    "advice": "Before you take a pair that adds up, see what stays behind. One loose card can give the next chair a very cheap sweep.",
+    "background": "My first job was sewing the understudy into his coat while he listened for his cue. I can keep an eye on the table and pour."
+  },
+  "The Linen Office": {
+    "bar": "Hal Fold",
+    "server": "Ada Press",
+    "welcome": "There’s a clean square for your glass. I took it off the unclaimed pile.",
+    "rumour": "Palace linen weighed more coming in than going out that week. Mud is heavy.",
+    "delivery": "I’ll have the napkin back. They stop shortages out of our pay.",
+    "offer": "Let me see the cloth before you play. I’m quicker counting spots than the lads at the laundry.",
+    "advice": "Three loose cards, two, three and five. A five in hand takes the lot. You get the sweep as well. That one used to fit on the bottom of our door.",
+    "background": "My mother kept the wash list in chalk on the door. On match nights we left the bottom half for the street to keep score."
+  }
+}

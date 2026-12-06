@@ -1,0 +1,1095 @@
+{
+  "version": 2,
+  "preparation_sets": [
+    {
+      "id": "boiler_shift",
+      "name": "Boiler Shift",
+      "deck": "blue",
+      "outfits": [
+        3,
+        9,
+        13,
+        30,
+        43
+      ],
+      "keepsakes": [
+        "table_docket",
+        "builder_s_thumb_rule",
+        "dealer_s_reversal",
+        "personas/kit/reward",
+        "personas/ambrose_flint/reward"
+      ],
+      "drinks": [
+        "tea",
+        "brandy",
+        "sidecar",
+        "moscow_mule"
+      ],
+      "trigger": "redeeming your own build",
+      "expansion": "taking a rival’s build"
+    },
+    {
+      "id": "encore",
+      "name": "After the Encore",
+      "deck": "green",
+      "outfits": [
+        15,
+        20,
+        32,
+        36,
+        42
+      ],
+      "keepsakes": [
+        "second_chorus",
+        "four_count_note",
+        "rooftop_rhythm",
+        "personas/mara/reward"
+      ],
+      "drinks": [
+        "coffee",
+        "gin",
+        "negroni",
+        "sparkling"
+      ],
+      "trigger": "making a third consecutive capture",
+      "expansion": "making a second consecutive capture"
+    },
+    {
+      "id": "counting_house",
+      "name": "Counting House",
+      "deck": "white",
+      "outfits": [
+        23,
+        25,
+        33,
+        34,
+        40,
+        44
+      ],
+      "keepsakes": [
+        "witness_statements/milo/exhibit",
+        "asylum/GIFTS/therese",
+        "palace/key",
+        "tide/egg"
+      ],
+      "drinks": [
+        "port",
+        "penicillin",
+        "sazerac"
+      ],
+      "trigger": "capturing cards of three suits",
+      "expansion": "capturing the fourth suit during the deal"
+    }
+  ],
+  "asylum": {
+    "fee": 27,
+    "target": 154,
+    "purse": 19,
+    "shoal_purse": 10,
+    "loss_purse": 0,
+    "trophy": "The Asylum Gallery Cup",
+    "attire": 31,
+    "staff": {
+      "bar": "Bess Snow",
+      "server": "Gallery porter",
+      "delivery": "I'll put that here, clear of the score slip.",
+      "comp": false
+    },
+    "bosses": {
+      "jeanette": {
+        "intro_line": "I asked for the chair where I could see the band. Of course the porter gave it to you.",
+        "skill": 0.68,
+        "won_line": "Oh, take the scent bottle. I never wore it on my throat anyway. Do put the stopper back properly, darling.",
+        "lost_line": "Stay for the next number, if you like. I don't know who'll be upstairs when you come back."
+      },
+      "therese": {
+        "intro_line": "Sit here, please. On the other side you’ll have people reading your score over your shoulder.",
+        "skill": 0.72,
+        "won_line": "You may have the little ledger. If anyone asks why the same names are still in it, say I value regular customers.",
+        "lost_line": "Leave the fee slip with the porter. You’ve paid for the chair, and it will be here tomorrow."
+      }
+    },
+    "after_hours": {
+      "jeanette": {
+        "offer": "The band’s packing up. Stay upstairs with me till morning? I can give you something a little harder to put down than a scent bottle. It lasts. There’s a perfectly good cab outside if you’d rather go.",
+        "letter": "Come upstairs when you next pass the Asylum. I’ve got something for the person who beat me. Tell the porter it’s a private matter. He’ll pretend he hasn’t already read this. Jeanette.",
+        "return_offer": "You came. I’d just told myself I didn’t mind either way. Stay upstairs till morning? What I can give you will last. You can take the stairs back down any time tonight.",
+        "decline": "Oh. I’d put another pillow out. Never mind. Take the cab on the corner. The other fellow drives over the cobbles on purpose.",
+        "waking": "That’s the porter turning the lock. Three floors down. Yes, I can hear it too. You’ve been turned, darling. Next time you play, wait a second before you put a card down. When a sweep’s coming, you’ll feel it. I’ve seen you pull a hand back before. Do it again."
+      },
+      "therese": {
+        "offer": "The porter has cleared the upstairs room. I’d like you to stay the night. There is something I can offer you there. If you take it, it’s permanent. Think it over before you answer. I’ve kept your coat here.",
+        "letter": "I owe you a private word following your match. Ask the porter to show you upstairs when you have an evening free. I shall leave the room at your disposal. Therese Voerman.",
+        "return_offer": "Thank you for coming. I meant to ask you this when you won. Would you stay the night? What I intend to offer is permanent. If you’d prefer to leave, your coat can stay on.",
+        "decline": "Very well. I had hoped you would stay. Here’s your coat. I’ll see you down myself.",
+        "waking": "Leave the curtains drawn a moment. You’re hearing the milk cart in the next street. I turned you last night. At the table you’ll sometimes know when you’ve left someone a sweep. Take your hand off the card and look at the cloth again. You have time."
+      }
+    },
+    "prizes": {
+      "jeanette": {
+        "name": "The garnet scent bottle",
+        "tier": 4,
+        "condition": "face",
+        "value": 24,
+        "art_path": "res://assets/art/asylum_prizes/garnet_scent_bottle.png",
+        "provenance": "There’s violet perfume on the stopper. The red inside smells faintly of pennies."
+      },
+      "therese": {
+        "name": "The red-edged ledger",
+        "tier": 4,
+        "condition": "build",
+        "value": 29,
+        "art_path": "res://assets/art/asylum_prizes/red_edged_ledger.png",
+        "provenance": "The entries go back to 1874. The same hand signs every page. Two initials alternate beside each night’s tally, and the amounts are in ounces."
+      }
+    }
+  },
+  "fixture_biographies": {
+    "Agnes Roe": "An engine-yard mechanic who restores broken toy boats when the workbench is free. She’d like the yard to set aside a bench for apprentices.",
+    "Ambrose Flint": "The Boiler Room’s champion went into engineering at fifteen. He studied pressure tables at night and still weighs what failed before he blames who was on shift.",
+    "Beatrice Pike": "A lower-harbour cook who learnt her quantities feeding a boarding house. She keeps enough aside for the butcher before she stakes anything at the Copper Cellar.",
+    "Celeste": "A ceramics restorer who learnt the trade mending her family’s pots. She can spot a concealed repair by touch and is saving for a kiln with a proper vent.",
+    "Connie Reed": "A railway porter and the Green Rail’s champion. She kept score for her father before the cue club let her take a turn.",
+    "Della North": "The bartender at the Sealed Chart Room. Her aunt taught her coastal bearings, and Della reckons the official chart school could stand to admit a few more pupils.",
+    "Dorian Quill": "A private archivist who served a binder’s apprenticeship. He bought his first rare book by mending ledgers after hours.",
+    "Elias Vane": "An ambitious young competitor from a family accustomed to directors’ lunches. A retired yard clerk taught him bookkeeping, and he wants to earn a seat under his own name.",
+    "Ellis": "A workshop repairer whose old master made him take apart a clock after he got it working. He’d like to take on an apprentice and pay them a proper wage.",
+    "Enid Rusk": "A railway inspector who trained on the longest shift. The Night Mail’s champion is just as particular about the score slip as she is about the passengers’ tickets.",
+    "Hester Bloom": "The Paper Lantern’s champion grew up helping with funeral flowers. She paid for a commercial course by selling spare stems at the market.",
+    "Iona": "A circuit regular who learnt by replaying other people’s missed captures on a borrowed board. These days she’s as happy showing a beginner a good build as taking it herself.",
+    "Iris Dune": "A locksmith who was made to repair the first lock she ever broke. She takes house calls from her key-cutting shop and prefers a chair that faces the door.",
+    "Jeanette Voerman": "An Asylum proprietor with a performer’s ear for a room. She books acts she wants to hear again and will argue for paying the band on a quiet night.",
+    "June": "The Velvet Salon’s champion once earned dance lessons by working for her teacher. She’d like younger dancers to have somewhere they can afford to rehearse.",
+    "H. P. Lovecraft": "A visiting writer from Providence. He keeps a pencil handy in case he hears a turn of phrase worth saving, and counts his cards with the same care.",
+    "Kit": "A fitter who left school for a workshop apprenticeship. He carves wooden birds in his spare time and calls them practice cuts.",
+    "Lionel Ash": "The Blue Note’s champion learnt harmony from a choirmaster and band work from borrowed parts. Watch his heel when he’s keeping count.",
+    "Mae Orr": "A Circuit Wire reporter who started on shipping news and the results column. She’ll keep the printer waiting to get a name right.",
+    "Mara": "The Blind Door’s proprietor learnt to buy meat and keep wages in a working kitchen. When she says a shift is over, she means the staff are going home.",
+    "Marcel Finch": "The Glass Palace proprietor started as a cashier’s runner. He made Cassino a public attraction and wants an open junior cup ordinary families can afford.",
+    "Nikola Tesla": "A visiting inventor who has come to compare notes with Sylvia Crane. He favours early builds at the table and keeps cups well away from the Observatory instruments.",
+    "Nell": "A former midnight-bus cleaner who hopes to make a living at Cassino. She hunts for sweeps and keeps the fare home apart from her stake.",
+    "Odette Bell": "A visiting pianist from New Orleans, booked at the Blue Note. She learnt to accompany by ear before she could read a band part.",
+    "Quinn": "A technical draughtsperson who started by copying evacuation plans. At an unfamiliar table, Quinn takes the chair that leaves a passage.",
+    "Ren Navarro": "An independent journalist and occasional back-room singer. Ren learnt typesetting on returned proofs and timing on a bandstand.",
+    "Rook": "A journeyman card player with a taste for old theatre matinees. He’d like a regular turn calling fixtures and already has the cufflinks for it.",
+    "Sable": "A former shopkeeper and a steady hand on the circuit. He used to train assistants to count change aloud and still takes his time over a pile of cards.",
+    "Suri Bellweather": "A printmaker who began by carrying proofs across town. She wants a press of her own and always stops to look at a loud railway poster.",
+    "Sylvia Crane": "An astronomer who works from the Observatory. She hopes to publish an observing table that somebody with an ordinary wage can afford.",
+    "The Host": "Known to the Palace staff by his title. He arranges the private tables, remembers how people take their tea and keeps every draft of a seating plan.",
+    "Therese Voerman": "An Asylum proprietor who handled wages and bookings before the club opened. She wants the club to keep wages in reserve against a thin week at the door.",
+    "Vale": "A former investigator who came to the work through a clerk’s training. He still takes notes in polished shoes and would like to teach an evening class in accounts.",
+    "Ida Knuckles": "A boxer and the proprietor of the Scarlet Ring. She learnt to fight after discovering how much more her brothers were paid for the same dock work. At the Ring the fees are posted by the door.",
+    "Gideon Slate": "An exhibition player who earns his keep from deft hands. At the Scarlet Ring he plays under the same rules as his audience.",
+    "Moss Calder": "A publican and patient low-stakes player. He runs the reduced-price morning pot and will ask the scorer to count a disputed hand twice.",
+    "Milo Chen": "A brewery barback who learnt his sums keeping track of other people’s stock. At Cassino he likes taking the small combinations other players leave.",
+    "Otto Pines": "A retired dealer who teaches young scorers how to count out loud. He always gives an unsettled opponent time to finish a hand."
+  },
+  "starting_credits": 6,
+  "box_prices": {
+    "standard": 14,
+    "uncommon": 42,
+    "rare": 110,
+    "epic": 260,
+    "legendary": 600
+  },
+  "box_contents": {
+    "standard": {
+      "keepsake": 80,
+      "attire": 20
+    }
+  },
+  "cash_prizes": {
+    "standard": {
+      "name": "Till change",
+      "credits": 3
+    },
+    "uncommon": {
+      "name": "Dock wages",
+      "credits": 6
+    },
+    "rare": {
+      "name": "Cloverleaf bank draft",
+      "credits": 11
+    },
+    "epic": {
+      "name": "Treasurer’s bond",
+      "credits": 28
+    },
+    "legendary": {
+      "name": "Harbour reserve gold",
+      "credits": 65
+    }
+  },
+  "title_box_weights": {
+    "standard": 35,
+    "uncommon": 15,
+    "rare": 30,
+    "epic": 15,
+    "legendary": 5
+  },
+  "fishing_box_weights": {
+    "standard": 55,
+    "uncommon": 24,
+    "rare": 12,
+    "epic": 6,
+    "legendary": 3
+  },
+  "venues": [
+    {
+      "venue": "cellar",
+      "fee": 0,
+      "trophy": "The Copper Cellar Cup",
+      "attire": 3,
+      "keepsake_reward": "table_docket",
+      "festival": "",
+      "arrival": {
+        "speaker": "Nell",
+        "text": "Two heats to get at Beatrice. You can practise your speech for the cup on Kit."
+      },
+      "qualifiers": [
+        {
+          "id": "cellar-heat-1",
+          "intro_line": "Have you got a pencil? Kit lent mine to Beatrice, which means it’s hers now.",
+          "won_line": "Go on, put your own score up. Kit will only rub it out if he thinks you’ve written his name.",
+          "lost_line": "I’ll leave your name on the slate. Come back before Kit decides he’s run out of room.",
+          "target": 105,
+          "opponents": [
+            "Nell",
+            "Kit"
+          ],
+          "skills": [
+            0.3,
+            0.32
+          ]
+        },
+        {
+          "id": "cellar-heat-2",
+          "intro_line": "If that chair wobbles, wedge a beer mat under the short leg. I lost a whole packet finding that out.",
+          "won_line": "Leave the good chair for Beatrice. She’s been watching from the stairs.",
+          "lost_line": "That’s my count. Have a look at it before you go. I got his wrong last week.",
+          "target": 285,
+          "opponents": [
+            "Rook",
+            "Suri Bellweather"
+          ],
+          "skills": [
+            0.34,
+            0.36
+          ]
+        }
+      ],
+      "boss": {
+        "id": "cellar-title",
+        "intro_line": "Nell said you’d be along. Take the chair that doesn’t wobble. I want the count to be the only thing we argue about.",
+        "target": 355,
+        "opponents": [
+          "Beatrice Pike"
+        ],
+        "skills": [
+          0.52
+        ],
+        "won_line": "Put the chalk down, Kit. They've won it.",
+        "lost_line": "Don't get up on my account. You've still got the seat."
+      },
+      "purse": 6,
+      "heat_purse": 4,
+      "shoal_purse": 4,
+      "loss_purse": 1,
+      "deck_reward": "orange"
+    },
+    {
+      "venue": "boiler",
+      "exhibition_target": 119,
+      "fee": 12,
+      "trophy": "The Boiler Room Cup",
+      "attire": 9,
+      "festival": "big_top",
+      "arrival": {
+        "speaker": "Ambrose Flint",
+        "text": "Watch where you put your coat. Della hung hers on that pipe and had to go home in a blanket."
+      },
+      "qualifiers": [
+        {
+          "id": "boiler-heat-1",
+          "focus": "hold_build",
+          "intro_line": "Two minutes till they shut off the steam. We can hear one another perfectly after that, and most of us wish we couldn’t.",
+          "won_line": "Flint’ll want that slip. You’ll find him at the scale, trying to get coal dust off his cuffs.",
+          "lost_line": "Hang on. That smudge is a seven. I’ll copy the count before you go.",
+          "target": 362,
+          "opponents": [
+            "Della North",
+            "Iris Dune"
+          ],
+          "skills": [
+            0.34,
+            0.36
+          ]
+        },
+        {
+          "id": "boiler-heat-2",
+          "focus": "take_build",
+          "intro_line": "The men on the late shift have lent us their bench. They reckon it’ll be back by eleven.",
+          "won_line": "You’d best show Flint. He’s told half the shift nobody was getting past this heat.",
+          "lost_line": "I’ll put the bench back. There was an argument about it last time and I’d sooner play you again than have another.",
+          "target": 337,
+          "opponents": [
+            "Kit",
+            "Rook"
+          ],
+          "skills": [
+            0.29,
+            0.3
+          ]
+        }
+      ],
+      "boss": {
+        "id": "boiler-title",
+        "intro_line": "If there’s a whistle during the deal, let it go. There’s nothing we can fix from this side of the table.",
+        "target": 385,
+        "opponents": [
+          "Ambrose Flint"
+        ],
+        "skills": [
+          0.55
+        ],
+        "won_line": "Della, turn it round. Let them see whose name used to be on it.",
+        "lost_line": "I'll be here tomorrow. They haven't paid me for tonight yet."
+      },
+      "purse": 9,
+      "heat_purse": 7,
+      "shoal_purse": 5,
+      "loss_purse": 1,
+      "deck_reward": "yellow"
+    },
+    {
+      "venue": "billiards",
+      "fee": 15,
+      "trophy": "The Green Rail Cup",
+      "attire": 11,
+      "festival": "floating_exchange",
+      "arrival": {
+        "speaker": "Connie Reed",
+        "text": "The scorer needs two wins before he puts you down against me. He'll have the book open by the clock."
+      },
+      "qualifiers": [
+        {
+          "id": "billiards-heat-1",
+          "intro_line": "Connie put the little table by the clock so the billiard men could keep an eye on us without admitting it.",
+          "won_line": "There. Even the chap chalking his cue saw that sweep.",
+          "lost_line": "Want me to leave the pack here? They’re about to turn the big lamps out.",
+          "target": 343,
+          "opponents": [
+            "Ren Navarro",
+            "Enid Rusk"
+          ],
+          "skills": [
+            0.19,
+            0.21
+          ]
+        },
+        {
+          "id": "billiards-heat-2",
+          "intro_line": "I can sit under the clock or with my back to it. If I sit under it, everyone who checks the time looks straight at my hand.",
+          "won_line": "Your score goes on the small slate. Mind the cue propped under it.",
+          "lost_line": "I’ll tell Connie the count. She’ll be less interested in my excuse than yours.",
+          "target": 336,
+          "opponents": [
+            "Della North",
+            "Vale"
+          ],
+          "skills": [
+            0.23,
+            0.25
+          ]
+        }
+      ],
+      "boss": {
+        "id": "billiards-title",
+        "intro_line": "There’s a cue match on the big table. We shall know how close ours is by how many of them forget to look over there.",
+        "target": 420,
+        "opponents": [
+          "Connie Reed"
+        ],
+        "skills": [
+          0.59
+        ],
+        "won_line": "Could you hold the cup a bit lower? Mr Bell's trying to take the photograph.",
+        "lost_line": "I can stay for another. I've already missed the last train."
+      },
+      "purse": 11,
+      "heat_purse": 9,
+      "shoal_purse": 6,
+      "loss_purse": 0,
+      "deck_reward": "green",
+      "exhibition_skills": [
+        0.39,
+        0.41
+      ],
+      "exhibition_target": 300
+    },
+    {
+      "venue": "lock-in",
+      "fee": 18,
+      "trophy": "The Blind Door Cup",
+      "attire": 13,
+      "festival": "frost_baths",
+      "arrival": {
+        "speaker": "Mara",
+        "text": "If you're here for the table, come this way. The others are rehearsing and I promised them five minutes."
+      },
+      "qualifiers": [
+        {
+          "id": "lock-in-heat-1",
+          "intro_line": "Mara’s put us next to the rehearsals. If you hear somebody shout ‘again’, it’s the tenor, not the scorer.",
+          "won_line": "They’ve started the speech from the top again. You may get to your second heat before he finishes.",
+          "lost_line": "Leave me the stub of that pencil. I’ll have to do the count on my knee when they want the table back.",
+          "target": 337,
+          "opponents": [
+            "Nell",
+            "Sable"
+          ],
+          "skills": [
+            0.23,
+            0.25
+          ]
+        },
+        {
+          "id": "lock-in-heat-2",
+          "intro_line": "Mara asked me to watch the door. If I look away while you’re cutting, she meant the actual door.",
+          "won_line": "Show her the slip yourself, will you? If I leave my post she’ll have me doing it all week.",
+          "lost_line": "There’s the count. Mind the latch on your way back out. It bites if you pull it hard.",
+          "target": 338,
+          "opponents": [
+            "Ellis",
+            "Iona"
+          ],
+          "skills": [
+            0.28,
+            0.29
+          ]
+        }
+      ],
+      "boss": {
+        "id": "lock-in-title",
+        "intro_line": "I’ve told the company they can use the front half of the room. If anyone tries to rehearse at this end, send them to me.",
+        "target": 445,
+        "opponents": [
+          "Mara"
+        ],
+        "skills": [
+          0.62
+        ],
+        "won_line": "Wait a moment. I promised them upstairs they'd hear it from me.",
+        "lost_line": "Would you mind giving me a minute? I've got three people waiting to be paid."
+      },
+      "purse": 13,
+      "heat_purse": 11,
+      "shoal_purse": 7,
+      "loss_purse": 0,
+      "deck_reward": "blue",
+      "exhibition_skills": [
+        0.43,
+        0.45
+      ],
+      "exhibition_target": 280
+    },
+    {
+      "venue": "speakeasy",
+      "fee": 21,
+      "trophy": "The Paper Lantern Cup",
+      "attire": 17,
+      "festival": "blackwater_railway",
+      "arrival": {
+        "speaker": "Hester Bloom",
+        "text": "The back table is ours until the pianist comes in. Pull your chair clear of his stool, would you?"
+      },
+      "qualifiers": [
+        {
+          "id": "speakeasy-heat-1",
+          "intro_line": "Move your glass over a little, would you? The piano lid hits the table if we put the stand any closer.",
+          "won_line": "That’ll give the pianist something to ask about when he gets in.",
+          "lost_line": "I’m putting the chairs back. The piano player blames us if he has to walk round one.",
+          "target": 361,
+          "opponents": [
+            "Iona",
+            "Rook"
+          ],
+          "skills": [
+            0.28,
+            0.29
+          ]
+        },
+        {
+          "id": "speakeasy-heat-2",
+          "intro_line": "Don’t put the score by the flowers. Someone tipped a vase over it last Saturday and we played the whole deal again.",
+          "won_line": "Keep hold of the slip until Hester sees it. Her coat’s the one on the piano stool.",
+          "lost_line": "I’ll keep the slip dry, at any rate. We can try again under the same lamp.",
+          "target": 336,
+          "opponents": [
+            "Ellis",
+            "H. P. Lovecraft"
+          ],
+          "skills": [
+            0.33,
+            0.34
+          ]
+        }
+      ],
+      "boss": {
+        "id": "speakeasy-title",
+        "intro_line": "The pianist wants the chair back after the title. Do you mind if we give him the rickety one?",
+        "target": 493,
+        "opponents": [
+          "Hester Bloom"
+        ],
+        "skills": [
+          0.66
+        ],
+        "won_line": "I left room on the bill for the winner. Spell it for me before the printer starts.",
+        "lost_line": "You had me looking at the wrong end of the table. Shall we set up again?"
+      },
+      "purse": 15,
+      "heat_purse": 13,
+      "shoal_purse": 8,
+      "loss_purse": 0,
+      "deck_reward": "indigo",
+      "exhibition_skills": [
+        0.48,
+        0.49
+      ],
+      "exhibition_target": 286
+    },
+    {
+      "venue": "jazz",
+      "exhibition_target": 175,
+      "fee": 24,
+      "trophy": "The Blue Note Cup",
+      "attire": 15,
+      "festival": "tallow_stage",
+      "arrival": {
+        "speaker": "Odette Bell",
+        "text": "We’ll get the first heat in before the drummer comes back. Mind the stand by your chair."
+      },
+      "qualifiers": [
+        {
+          "id": "jazz-heat-1",
+          "focus": "stay_in_time",
+          "intro_line": "If the drummer knocks twice, he means he wants his coat. We can finish this packet before I let him through.",
+          "won_line": "The next number’s a slow one. It’ll give you time to get that count through the crowd.",
+          "lost_line": "Give me half a minute with the pencil. I can hear the tune but I can’t add to it.",
+          "target": 437,
+          "opponents": [
+            "Odette Bell",
+            "Ellis"
+          ],
+          "skills": [
+            0.29,
+            0.31
+          ]
+        },
+        {
+          "id": "jazz-heat-2",
+          "focus": "long_run",
+          "intro_line": "They wanted the table nearer the trumpet. I told them there were limits to what an opponent ought to have to put up with.",
+          "won_line": "Take it to Lionel while he’s still got both hands free. They’ll have him carrying music in a minute.",
+          "lost_line": "I’ll be here for the next heat. If they shift us again, look for whoever’s furthest from the trumpet.",
+          "target": 414,
+          "opponents": [
+            "Iona",
+            "Vale"
+          ],
+          "skills": [
+            0.37,
+            0.38
+          ]
+        }
+      ],
+      "boss": {
+        "id": "jazz-title",
+        "intro_line": "I told them I’d be back on the stand after the title. Somebody’s set a clock out for me, which was quite unnecessary.",
+        "target": 470,
+        "opponents": [
+          "Lionel Ash"
+        ],
+        "skills": [
+          0.69
+        ],
+        "won_line": "Leave the score slip with me. The Asylum takes our winner upstairs for a Royal game before the Night Mail. Ask at the gallery door. I’ll send your name over with the band’s account.",
+        "lost_line": "You can have another game after the set. We've only learnt the one ending."
+      },
+      "purse": 17,
+      "heat_purse": 15,
+      "shoal_purse": 9,
+      "loss_purse": 0,
+      "deck_reward": "violet",
+      "exhibition_skills": [
+        0.49,
+        0.51
+      ]
+    },
+    {
+      "venue": "carriage",
+      "fee": 30,
+      "trophy": "The Night Mail Cup",
+      "attire": 16,
+      "festival": "lantern_cinema",
+      "arrival": {
+        "speaker": "Enid Rusk",
+        "text": "Set your glass on the shelf. I'll need the whole table when the sorting starts."
+      },
+      "qualifiers": [
+        {
+          "id": "carriage-heat-1",
+          "intro_line": "The keeper’s chalked a line for the bags. As long as all four legs stay this side of it he can’t move us.",
+          "won_line": "I’ll get the count up to Enid before they start on the sacks.",
+          "lost_line": "We can do it again tomorrow if the same carriage comes back. I’ll ask which one it is.",
+          "target": 354,
+          "opponents": [
+            "Mae Orr",
+            "Sable"
+          ],
+          "skills": [
+            0.37,
+            0.39
+          ]
+        },
+        {
+          "id": "carriage-heat-2",
+          "intro_line": "The drawer under your knee is for the waybills. If it sticks open, give it a little lift.",
+          "won_line": "Hold the paper down with something. We’ll get a draught when they open the far door.",
+          "lost_line": "I’ll leave the spare stool by the window for tomorrow. It was an awful business finding it tonight.",
+          "target": 355,
+          "opponents": [
+            "Vale",
+            "Quinn"
+          ],
+          "skills": [
+            0.42,
+            0.43
+          ]
+        }
+      ],
+      "boss": {
+        "id": "carriage-title",
+        "intro_line": "Leave that passage clear. They can fetch the mail off while we play, if nobody tries to be helpful.",
+        "target": 448,
+        "opponents": [
+          "Enid Rusk"
+        ],
+        "skills": [
+          0.72
+        ],
+        "won_line": "Put the cup in your bag. They'll make you buy it a ticket if they see it.",
+        "lost_line": "You can leave the score sheet there. Just keep it out of the post."
+      },
+      "purse": 21,
+      "heat_purse": 19,
+      "shoal_purse": 11,
+      "loss_purse": 0,
+      "deck_reward": "black",
+      "exhibition_skills": [
+        0.57,
+        0.59
+      ],
+      "exhibition_target": 315
+    },
+    {
+      "venue": "salon",
+      "fee": 33,
+      "trophy": "The Velvet Salon Cup",
+      "attire": 23,
+      "festival": "low_water_pavilion",
+      "arrival": {
+        "speaker": "June",
+        "text": "You can hear us quite well from the stairs. If anyone asks, I'm taking an interval."
+      },
+      "qualifiers": [
+        {
+          "id": "salon-heat-1",
+          "intro_line": "That’s June’s chair by the fire. I moved it three inches and a woman I’ve never met came over to put it back.",
+          "won_line": "I can hear them asking how you did. I shall make them wait till you’ve seen the slip.",
+          "lost_line": "That’s enough arithmetic for a room with curtains like these. Shall I leave your copy by your coat?",
+          "target": 337,
+          "opponents": [
+            "Elias Vane",
+            "Iona"
+          ],
+          "skills": [
+            0.51,
+            0.53
+          ]
+        },
+        {
+          "id": "salon-heat-2",
+          "intro_line": "We’re allowed a tablecloth on the little table, but only if the cards don’t catch in it. The steward and I put in the pins ourselves.",
+          "won_line": "Give June the signed copy. She’ll have a different total if she tries to add it while she’s taking the applause.",
+          "lost_line": "I’ve taken your pencil out of the cloth. There’s room to try again when they’ve finished upstairs.",
+          "target": 331,
+          "opponents": [
+            "Vale",
+            "Celeste"
+          ],
+          "skills": [
+            0.46,
+            0.48
+          ]
+        }
+      ],
+      "boss": {
+        "id": "salon-title",
+        "intro_line": "I asked for two chairs by the window. They brought the pair from the stage. Do sit, or someone will introduce us.",
+        "target": 500,
+        "opponents": [
+          "June"
+        ],
+        "skills": [
+          0.76
+        ],
+        "won_line": "Would you bring the cup up to the piano? I want the girls to see it before they go.",
+        "lost_line": "I'll play you again. Let me get this pin out of my shoe first."
+      },
+      "purse": 23,
+      "heat_purse": 21,
+      "shoal_purse": 12,
+      "loss_purse": 0,
+      "deck_reward": "white",
+      "exhibition_skills": [
+        0.61,
+        0.63
+      ],
+      "exhibition_target": 313
+    },
+    {
+      "venue": "casino",
+      "fee": 36,
+      "trophy": "The Glass Palace Floor Cup",
+      "attire": 28,
+      "keepsake_reward": "palace/key",
+      "festival": "cable_house",
+      "arrival": {
+        "speaker": "Marcel Finch",
+        "text": "We persuaded them to leave the front row in. Apparently someone has sold tickets."
+      },
+      "qualifiers": [
+        {
+          "id": "casino-heat-1",
+          "intro_line": "That front row’s full of people who have come to see Finch. We can make them watch us for a bit first.",
+          "won_line": "Well, that got the second row’s attention too.",
+          "lost_line": "They’ll want the chairs in a minute. We can get the same table before the doors open next time.",
+          "target": 329,
+          "opponents": [
+            "Sable",
+            "Elias Vane"
+          ],
+          "skills": [
+            0.56,
+            0.57
+          ]
+        },
+        {
+          "id": "casino-heat-2",
+          "intro_line": "One of the men at the rail asked which of us was Finch. I told him the one who was late.",
+          "won_line": "I don’t think they’ll ask which of us is Finch again. He’s just seen your tally.",
+          "lost_line": "The man at the rail stayed to count the last packet. He’s welcome to it, if you want to go.",
+          "target": 326,
+          "opponents": [
+            "Quinn",
+            "Celeste"
+          ],
+          "skills": [
+            0.3,
+            0.33
+          ]
+        }
+      ],
+      "boss": {
+        "id": "casino-title",
+        "intro_line": "They’ve put my name on the board already. I imagine the chap with the chalk would be glad of an excuse to climb back up.",
+        "target": 414,
+        "opponents": [
+          "Marcel Finch"
+        ],
+        "skills": [
+          0.79
+        ],
+        "won_line": "Stay there. I want the photograph with your cards exactly as you left them.",
+        "lost_line": "Must we have another photograph? At least let our guest win one first."
+      },
+      "purse": 25,
+      "heat_purse": 23,
+      "shoal_purse": 13,
+      "loss_purse": 0,
+      "exhibition_skills": [
+        0.66,
+        0.67
+      ],
+      "exhibition_target": 305
+    },
+    {
+      "venue": "penthouse",
+      "fee": 39,
+      "trophy": "The Observatory Cup",
+      "attire": 33,
+      "festival": "last_oil",
+      "arrival": {
+        "speaker": "Sylvia Crane",
+        "text": "Leave your coat on. The stove comes on when the dome closes, if I remember to close it."
+      },
+      "qualifiers": [
+        {
+          "id": "penthouse-heat-1",
+          "intro_line": "I’ve put the slips under the lamp. The keeper can see his instruments from the dark side of the table and we can see our figures.",
+          "won_line": "Sylvia’ll see that figure from the steps. I’ve used the large pencil.",
+          "lost_line": "Let me turn the lamp. You ought to be able to read a loss without holding it up to the window.",
+          "target": 372,
+          "opponents": [
+            "Dorian Quill",
+            "Nikola Tesla"
+          ],
+          "skills": [
+            0.5,
+            0.52
+          ]
+        },
+        {
+          "id": "penthouse-heat-2",
+          "intro_line": "Don’t put your cards on the brass rim. It’s warm enough to make them curl.",
+          "won_line": "I’ll put that where Sylvia can find it without turning all the lamps on.",
+          "lost_line": "I’ve left your slip flat under the weight. You can have the same place when you come back.",
+          "target": 365,
+          "opponents": [
+            "Celeste",
+            "Quinn"
+          ],
+          "skills": [
+            0.65,
+            0.67
+          ]
+        }
+      ],
+      "boss": {
+        "id": "penthouse-title",
+        "intro_line": "The dome can stay shut another half-hour. I’ve put a note on the winding handle in case anyone takes me literally.",
+        "target": 470,
+        "opponents": [
+          "Sylvia Crane"
+        ],
+        "skills": [
+          0.83
+        ],
+        "won_line": "I put the cup out of the way so it wouldn't get knocked. Give me a chair, would you?",
+        "lost_line": "I've enough oil for one more. Go on and put your cards back."
+      },
+      "purse": 27,
+      "heat_purse": 25,
+      "shoal_purse": 14,
+      "loss_purse": 0,
+      "exhibition_skills": [
+        0.7,
+        0.72
+      ],
+      "exhibition_target": 319
+    },
+    {
+      "venue": "vault",
+      "fee": 42,
+      "trophy": "The Counting Room Cup",
+      "attire": 30,
+      "festival": "",
+      "arrival": {
+        "speaker": "Dorian Quill",
+        "text": "There's room at this table. I'll put the accounts away once I've counted the receipts."
+      },
+      "qualifiers": [
+        {
+          "id": "vault-heat-1",
+          "intro_line": "Quill says the table’s level. Bring a marble down here and he’ll ask you why you own a marble.",
+          "won_line": "Put the slip in his hand. He’ll tidy it away unopened if you leave it on the counter.",
+          "lost_line": "I’ll put your copy under the weight. The drawer underneath’s got a nail waiting to take skin off.",
+          "target": 371,
+          "opponents": [
+            "Agnes Roe",
+            "Elias Vane"
+          ],
+          "skills": [
+            0.45,
+            0.48
+          ]
+        },
+        {
+          "id": "vault-heat-2",
+          "intro_line": "The two slips are for the same deal. I have had to say that more often than you would think.",
+          "won_line": "Take one of those. I’ll leave the other on Quill’s desk, if I can find a corner he hasn’t numbered.",
+          "lost_line": "We’ll rule a clean space for your next count. I can do that here at the light.",
+          "target": 349,
+          "opponents": [
+            "Vale",
+            "Celeste"
+          ],
+          "skills": [
+            0.7,
+            0.71
+          ]
+        }
+      ],
+      "boss": {
+        "id": "vault-title",
+        "intro_line": "I’ve brought the good ink. Two names go above the count and both will still be legible in the morning.",
+        "target": 413,
+        "opponents": [
+          "Dorian Quill"
+        ],
+        "skills": [
+          0.86
+        ],
+        "won_line": "Sign by the amount, please. You can count it first if you like.",
+        "lost_line": "You'll get the same chair next time. I've already written your name in."
+      },
+      "purse": 29,
+      "heat_purse": 27,
+      "shoal_purse": 15,
+      "loss_purse": 0,
+      "exhibition_skills": [
+        0.65,
+        0.68
+      ],
+      "exhibition_target": 327
+    },
+    {
+      "venue": "scarlet_ring",
+      "deck_reward": "red",
+      "fee": 45,
+      "trophy": "Scarlet Corner Cup",
+      "attire": 45,
+      "festival": "",
+      "room": {
+        "id": "scarlet_ring",
+        "name": "The Scarlet Ring",
+        "type": "Dockside boxing hall",
+        "champion": {
+          "name": "Ida Knuckles",
+          "id": "scarlet-ring-title",
+          "style": "sweeper",
+          "tell": "Favours a single clean rank match.",
+          "challenge": "Clean Count",
+          "rule": "×1.35 for taking one loose card of the same rank."
+        }
+      },
+      "arrival": {
+        "speaker": "Ida Knuckles",
+        "text": "Leave your coat by the scales. The fee’s on the board where you can read it. I’ll have you play two heats before I put my cup up."
+      },
+      "qualifiers": [
+        {
+          "id": "scarlet-ring-heat-1",
+          "intro_line": "Ida’s given us the good lamps. She says if I make a card disappear she’ll charge me for it.",
+          "won_line": "That’s worth putting on the slate. Get Otto to leave room for the next count.",
+          "lost_line": "I’ll stay for another hand. I’ve nowhere to be until the benches go up.",
+          "target": 429,
+          "opponents": [
+            "Gideon Slate",
+            "Milo Chen"
+          ],
+          "skills": [
+            0.72,
+            0.74
+          ]
+        },
+        {
+          "id": "scarlet-ring-heat-2",
+          "intro_line": "We took the chairs from the front row. There are still numbers on the backs if someone comes looking.",
+          "won_line": "Take that slip to Ida. The cup’s beside her coat tonight.",
+          "lost_line": "I’ve marked the totals in pencil. We can start with a clean slip next time.",
+          "target": 427,
+          "opponents": [
+            "Otto Pines",
+            "Moss Calder"
+          ],
+          "skills": [
+            0.53,
+            0.56
+          ]
+        }
+      ],
+      "boss": {
+        "id": "scarlet-ring-title",
+        "intro_line": "I keep my best pack in my pocket. Beat me under the lamps and you can take it home. I’ll get another.",
+        "won_line": "Good hand. Here, put the red pack inside your coat. You’ve still got the Host to see and it’s coming down hard outside.",
+        "lost_line": "Come round again when your hands are warm. We’ll use the same lamps.",
+        "target": 528,
+        "opponents": [
+          "Ida Knuckles"
+        ],
+        "skills": [
+          0.875
+        ]
+      },
+      "purse": 31,
+      "heat_purse": 29,
+      "shoal_purse": 16,
+      "loss_purse": 0,
+      "exhibition_target": 260
+    },
+    {
+      "venue": "host",
+      "fee": 48,
+      "trophy": "The Host’s Room Cup",
+      "attire": 32,
+      "festival": "",
+      "arrival": {
+        "speaker": "The Host",
+        "text": "You are expected at the first table. Someone will bring you to me after the second."
+      },
+      "qualifiers": [
+        {
+          "id": "host-heat-1",
+          "intro_line": "The last time I sat at this table somebody asked me to speak for the benefit of the people in the passage. I’m going to disappoint them.",
+          "won_line": "That deserves a proper signature. You sign first, then I’ll have the clerk bring it up.",
+          "lost_line": "You can come back through the front on another night. I saw where they sent you this time.",
+          "target": 342,
+          "opponents": [
+            "Marcel Finch",
+            "Sylvia Crane"
+          ],
+          "skills": [
+            0.79,
+            0.81
+          ]
+        },
+        {
+          "id": "host-heat-2",
+          "intro_line": "The clerk has fetched the title book already. I told him there was a heat to finish, and he fetched it all the same.",
+          "won_line": "We can open his title book now. I’ll wait until you’ve read the count.",
+          "lost_line": "I’ll take the book back to the clerk. You can still ask for this table.",
+          "target": 342,
+          "opponents": [
+            "Dorian Quill",
+            "Quinn"
+          ],
+          "skills": [
+            0.64,
+            0.65
+          ]
+        }
+      ],
+      "boss": {
+        "id": "host-title",
+        "intro_line": "The staff have laid out another pack in case I object to this one. I’d rather you cut it now and spare them the trouble.",
+        "target": 430,
+        "opponents": [
+          "The Host"
+        ],
+        "skills": [
+          0.89
+        ],
+        "won_line": "Would you take the cup out through the front? They've waited long enough to see who got it.",
+        "lost_line": "You may leave the cards where they are. I'll be here when you come back."
+      },
+      "purse": 32,
+      "heat_purse": 31,
+      "shoal_purse": 17,
+      "loss_purse": 0,
+      "exhibition_target": 308
+    }
+  ]
+}

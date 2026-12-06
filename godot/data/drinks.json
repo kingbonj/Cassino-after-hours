@@ -1,0 +1,936 @@
+{
+  "drinks": [
+    {
+      "id": "soda",
+      "name": "Lime Soda",
+      "glass": "tumbler",
+      "group": "Soft drinks & coffee",
+      "duration": 4,
+      "cost": 3,
+      "effect": "base",
+      "value": 7,
+      "venues": [
+        "cellar",
+        "casino"
+      ],
+      "unlock": "",
+      "text": "+7 base on each capture",
+      "delay": 1
+    },
+    {
+      "id": "coffee",
+      "name": "Black Coffee",
+      "glass": "mug",
+      "group": "Soft drinks & coffee",
+      "duration": 4,
+      "cost": 5,
+      "effect": "streak",
+      "value": 0.24,
+      "venues": [
+        "cellar",
+        "speakeasy",
+        "jazz",
+        "penthouse",
+        "asylum",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "+0.24 to the multiplier at a streak of 2 or higher",
+      "delay": 1
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger Fizz",
+      "glass": "tumbler",
+      "group": "Soft drinks & coffee",
+      "duration": 3,
+      "cost": 7,
+      "effect": "base",
+      "value": 16,
+      "venues": [
+        "lock-in",
+        "jazz",
+        "host",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "+16 base on each capture",
+      "delay": 1
+    },
+    {
+      "id": "tonic",
+      "name": "Bitter Tonic",
+      "glass": "tumbler",
+      "group": "Soft drinks & coffee",
+      "duration": 3,
+      "cost": 5,
+      "effect": "ai_capture",
+      "value": -2.6,
+      "venues": [
+        "billiards",
+        "salon",
+        "host",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "Rivals give captures 2.6 less weight and pay less attention to aces and Cassinos",
+      "delay": 1
+    },
+    {
+      "id": "tea",
+      "name": "Strong Tea",
+      "glass": "mug",
+      "group": "Soft drinks & coffee",
+      "duration": 4,
+      "cost": 5,
+      "effect": "build",
+      "value": 16,
+      "venues": [
+        "boiler",
+        "carriage",
+        "vault"
+      ],
+      "unlock": "",
+      "text": "+16 base when you capture a build",
+      "delay": 1
+    },
+    {
+      "id": "lager",
+      "name": "House Lager",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 4,
+      "cost": 5,
+      "effect": "base",
+      "value": 9,
+      "venues": [
+        "cellar",
+        "casino"
+      ],
+      "unlock": "",
+      "text": "+9 base on each capture",
+      "delay": 1
+    },
+    {
+      "id": "amber",
+      "name": "Amber Ale",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 4,
+      "cost": 7,
+      "effect": "add",
+      "value": 0.22,
+      "venues": [
+        "penthouse",
+        "host"
+      ],
+      "unlock": "",
+      "text": "+0.22 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "stout",
+      "name": "Dry Stout",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 5,
+      "cost": 9,
+      "effect": "low",
+      "value": 24,
+      "venues": [
+        "lock-in",
+        "jazz",
+        "vault"
+      ],
+      "unlock": "",
+      "text": "+24 base when you capture an ace or two",
+      "delay": 1
+    },
+    {
+      "id": "porter",
+      "name": "Smoked Porter",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 5,
+      "cost": 6,
+      "effect": "ai_build",
+      "value": 4.8,
+      "venues": [
+        "boiler",
+        "carriage",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "Rivals spot more build opportunities and give builds 4.8 more weight",
+      "delay": 1
+    },
+    {
+      "id": "pilsner",
+      "name": "Crisp Pilsner",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 4,
+      "cost": 7,
+      "effect": "face",
+      "value": 21,
+      "venues": [
+        "billiards",
+        "host"
+      ],
+      "unlock": "",
+      "text": "+21 base when you capture with a court card",
+      "delay": 1
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat Beer",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 5,
+      "cost": 10,
+      "effect": "variety",
+      "value": 0.24,
+      "venues": [
+        "speakeasy",
+        "penthouse"
+      ],
+      "unlock": "",
+      "text": "+0.24 to the multiplier when your capture includes at least 2 suits",
+      "delay": 1,
+      "suits": 2
+    },
+    {
+      "id": "ipa",
+      "name": "Citrus IPA",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 3,
+      "cost": 9,
+      "effect": "add",
+      "value": 0.34,
+      "venues": [
+        "jazz",
+        "casino"
+      ],
+      "unlock": "ten-captures",
+      "text": "+0.34 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "apple",
+      "name": "Dry Apple Cider",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 4,
+      "cost": 5,
+      "effect": "low",
+      "value": 16,
+      "venues": [
+        "billiards"
+      ],
+      "unlock": "",
+      "text": "+16 base when you capture an ace or two",
+      "delay": 1
+    },
+    {
+      "id": "pear",
+      "name": "Pear Cider",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 4,
+      "cost": 7,
+      "effect": "ai_memory",
+      "value": -0.3,
+      "venues": [
+        "carriage",
+        "salon"
+      ],
+      "unlock": "",
+      "text": "Rivals are less attentive to sums and give 30% less weight to remembered plays and exposed builds",
+      "delay": 1
+    },
+    {
+      "id": "scrumpy",
+      "name": "Orchard Scrumpy",
+      "glass": "pint",
+      "group": "Beer & cider",
+      "duration": 3,
+      "cost": 10,
+      "effect": "sweep",
+      "value": 35,
+      "venues": [
+        "lock-in",
+        "vault"
+      ],
+      "unlock": "three-sweeps",
+      "text": "+35 base when you sweep",
+      "delay": 1
+    },
+    {
+      "id": "red",
+      "name": "House Red Wine",
+      "glass": "wine",
+      "group": "Wine",
+      "duration": 4,
+      "cost": 9,
+      "effect": "add",
+      "value": 0.24,
+      "venues": [
+        "cellar",
+        "boiler",
+        "lock-in",
+        "casino",
+        "vault",
+        "asylum",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "+0.24 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "white",
+      "name": "House White Wine",
+      "glass": "wine",
+      "group": "Wine",
+      "duration": 4,
+      "cost": 7,
+      "effect": "variety",
+      "value": 0.23,
+      "venues": [
+        "billiards",
+        "jazz",
+        "carriage",
+        "host"
+      ],
+      "unlock": "",
+      "text": "+0.23 to the multiplier when your capture includes 3 or more suits",
+      "delay": 1
+    },
+    {
+      "id": "rose",
+      "name": "Dry Rosé",
+      "glass": "wine",
+      "group": "Wine",
+      "duration": 4,
+      "cost": 5,
+      "effect": "ai_build",
+      "value": 3.8,
+      "venues": [
+        "speakeasy",
+        "salon",
+        "penthouse"
+      ],
+      "unlock": "",
+      "text": "Rivals spot more build opportunities and give builds 3.8 more weight",
+      "delay": 1
+    },
+    {
+      "id": "sparkling",
+      "name": "Sparkling Wine",
+      "glass": "wine",
+      "group": "Wine",
+      "duration": 4,
+      "cost": 14,
+      "effect": "factor",
+      "value": 1.34,
+      "venues": [
+        "jazz",
+        "casino",
+        "penthouse"
+      ],
+      "unlock": "monthly-host",
+      "text": "×1.34 on each capture",
+      "delay": 2
+    },
+    {
+      "id": "port",
+      "name": "Tawny Port",
+      "glass": "wine",
+      "group": "Wine",
+      "duration": 3,
+      "cost": 14,
+      "effect": "face",
+      "value": 38,
+      "venues": [
+        "salon",
+        "vault",
+        "host"
+      ],
+      "unlock": "court-five",
+      "text": "+38 base when you capture with a court card",
+      "delay": 1
+    },
+    {
+      "id": "whisky",
+      "name": "Shot of Whisky",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 9,
+      "effect": "factor",
+      "value": 1.75,
+      "venues": [
+        "cellar",
+        "host",
+        "scarlet_ring"
+      ],
+      "unlock": "",
+      "text": "×1.75 on each capture",
+      "delay": 1
+    },
+    {
+      "id": "bourbon",
+      "name": "Bourbon Shot",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 9,
+      "effect": "base",
+      "value": 48,
+      "venues": [
+        "boiler"
+      ],
+      "unlock": "",
+      "text": "+48 base on each capture",
+      "delay": 1
+    },
+    {
+      "id": "rye",
+      "name": "Rye Shot",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 9,
+      "effect": "ai_capture",
+      "value": -5.5,
+      "venues": [
+        "billiards",
+        "salon"
+      ],
+      "unlock": "",
+      "text": "Rivals give captures 5.5 less weight and pay less attention to aces and Cassinos",
+      "delay": 1
+    },
+    {
+      "id": "scotch",
+      "name": "Peated Scotch",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 14,
+      "effect": "cassino",
+      "value": 98,
+      "venues": [
+        "vault"
+      ],
+      "unlock": "high-silver",
+      "text": "+98 base when you capture Big or Little Cassino",
+      "delay": 1
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "glass": "tumbler",
+      "group": "Spirits",
+      "duration": 2,
+      "campaign_duration": 5,
+      "cost": 15,
+      "effect": "face",
+      "value": 51,
+      "venues": [
+        "salon",
+        "casino",
+        "penthouse",
+        "scarlet_ring",
+        "host"
+      ],
+      "unlock": "court-five",
+      "text": "+51 base when you capture with a court card",
+      "delay": 1
+    },
+    {
+      "id": "brandy",
+      "name": "Apple Brandy",
+      "glass": "tumbler",
+      "group": "Spirits",
+      "duration": 2,
+      "cost": 10,
+      "effect": "build",
+      "value": 38,
+      "venues": [
+        "carriage"
+      ],
+      "unlock": "builder",
+      "text": "+38 base when you capture a build",
+      "delay": 1
+    },
+    {
+      "id": "gin",
+      "name": "Dry Gin",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 8,
+      "effect": "variety",
+      "value": 0.76,
+      "venues": [
+        "speakeasy",
+        "jazz",
+        "penthouse"
+      ],
+      "unlock": "",
+      "text": "+0.76 to the multiplier when your capture includes 3 or more suits",
+      "delay": 1
+    },
+    {
+      "id": "rum",
+      "name": "Dark Rum",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 10,
+      "effect": "add",
+      "value": 0.9,
+      "venues": [
+        "lock-in",
+        "vault"
+      ],
+      "unlock": "",
+      "text": "+0.90 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "tequila",
+      "name": "Blanco Tequila",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 8,
+      "effect": "ai_build",
+      "value": 8.8,
+      "venues": [
+        "casino"
+      ],
+      "unlock": "",
+      "text": "Rivals spot more build opportunities and give builds 8.8 more weight",
+      "delay": 1
+    },
+    {
+      "id": "mezcal",
+      "name": "Mezcal",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 16,
+      "effect": "sweep",
+      "value": 95,
+      "venues": [
+        "vault"
+      ],
+      "unlock": "three-sweeps",
+      "text": "+95 base when you sweep",
+      "delay": 1
+    },
+    {
+      "id": "vodka",
+      "name": "Vodka Shot",
+      "glass": "shot",
+      "group": "Spirits",
+      "duration": 1,
+      "cost": 9,
+      "effect": "ai_memory",
+      "value": -0.75,
+      "venues": [
+        "carriage"
+      ],
+      "unlock": "",
+      "text": "Rivals are less attentive to sums and give 75% less weight to remembered plays and exposed builds",
+      "delay": 1
+    },
+    {
+      "id": "absinthe",
+      "name": "Absinthe",
+      "glass": "tumbler",
+      "group": "Spirits",
+      "duration": 3,
+      "cost": 22,
+      "effect": "factor",
+      "value": 1.7,
+      "venues": [
+        "host"
+      ],
+      "unlock": "live-wire",
+      "text": "×1.70 on each capture",
+      "delay": 2
+    },
+    {
+      "id": "amaro",
+      "name": "Bitter Amaro",
+      "glass": "tumbler",
+      "group": "Spirits",
+      "duration": 4,
+      "cost": 6,
+      "effect": "credit",
+      "value": 4,
+      "venues": [
+        "casino",
+        "host"
+      ],
+      "unlock": "regular",
+      "text": "+4 credits per capture while served, paid when you win the match",
+      "delay": 1
+    },
+    {
+      "id": "highball",
+      "name": "House Highball",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 11,
+      "effect": "add",
+      "value": 0.36,
+      "venues": [
+        "cellar",
+        "lock-in",
+        "vault"
+      ],
+      "unlock": "",
+      "text": "+0.36 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "old_fashioned",
+      "name": "Old Fashioned",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 2,
+      "cost": 14,
+      "effect": "factor",
+      "value": 1.5,
+      "venues": [
+        "speakeasy",
+        "casino"
+      ],
+      "unlock": "",
+      "text": "×1.50 on each capture",
+      "delay": 1
+    },
+    {
+      "id": "martini",
+      "name": "Dry Martini",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 13,
+      "effect": "ai_capture",
+      "value": -5.0,
+      "venues": [
+        "salon",
+        "penthouse"
+      ],
+      "unlock": "",
+      "text": "Rivals give captures 5 less weight and pay less attention to aces and Cassinos",
+      "delay": 1
+    },
+    {
+      "id": "negroni",
+      "name": "Negroni",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 12,
+      "effect": "streak",
+      "value": 0.48,
+      "venues": [
+        "speakeasy"
+      ],
+      "unlock": "live-wire",
+      "text": "+0.48 to the multiplier at a streak of 2 or higher",
+      "delay": 1
+    },
+    {
+      "id": "daiquiri",
+      "name": "Daiquiri",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 2,
+      "campaign_duration": 4,
+      "cost": 12,
+      "effect": "low",
+      "value": 45,
+      "venues": [
+        "billiards"
+      ],
+      "unlock": "",
+      "text": "+45 base when you capture an ace or two",
+      "delay": 1
+    },
+    {
+      "id": "manhattan",
+      "name": "Manhattan",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 2,
+      "campaign_duration": 5,
+      "cost": 18,
+      "effect": "face",
+      "value": 60,
+      "venues": [
+        "salon"
+      ],
+      "unlock": "court-five",
+      "text": "+60 base when you capture with a court card",
+      "delay": 1
+    },
+    {
+      "id": "sazerac",
+      "name": "Sazerac",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 24,
+      "effect": "factor",
+      "value": 1.9,
+      "venues": [
+        "vault",
+        "scarlet_ring",
+        "host"
+      ],
+      "unlock": "house-beater",
+      "text": "×1.90 on each capture",
+      "delay": 2
+    },
+    {
+      "id": "sidecar",
+      "name": "Sidecar",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 2,
+      "cost": 13,
+      "effect": "build",
+      "value": 47,
+      "venues": [
+        "carriage"
+      ],
+      "unlock": "builder",
+      "text": "+47 base when you capture a build",
+      "delay": 1
+    },
+    {
+      "id": "gimlet",
+      "name": "Gimlet",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 12,
+      "effect": "variety",
+      "value": 0.43,
+      "venues": [
+        "jazz"
+      ],
+      "unlock": "",
+      "text": "+0.43 to the multiplier when your capture includes 3 or more suits",
+      "delay": 1
+    },
+    {
+      "id": "moscow_mule",
+      "name": "Ginger Mule",
+      "glass": "mug",
+      "group": "Cocktails",
+      "duration": 4,
+      "cost": 12,
+      "effect": "ai_build",
+      "value": 6.2,
+      "qualifier": {
+        "effect": "haul",
+        "value": 26,
+        "text": "+26 campaign base when you take at least two cards off the table."
+      },
+      "venues": [
+        "boiler",
+        "carriage"
+      ],
+      "unlock": "",
+      "text": "Rivals spot more build opportunities and give builds 6.2 more weight",
+      "delay": 1
+    },
+    {
+      "id": "tom_collins",
+      "name": "Tom Collins",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 14,
+      "effect": "base",
+      "value": 29,
+      "venues": [
+        "jazz"
+      ],
+      "unlock": "",
+      "text": "+29 base on each capture",
+      "delay": 1
+    },
+    {
+      "id": "whisky_sour",
+      "name": "Whisky Sour",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 2,
+      "campaign_duration": 4,
+      "cost": 13,
+      "effect": "sweep",
+      "value": 55,
+      "venues": [
+        "lock-in",
+        "scarlet_ring"
+      ],
+      "unlock": "three-sweeps",
+      "text": "+55 base when you sweep",
+      "delay": 1
+    },
+    {
+      "id": "french_75",
+      "name": "French 75",
+      "glass": "wine",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 18,
+      "effect": "add",
+      "value": 0.68,
+      "venues": [
+        "penthouse"
+      ],
+      "unlock": "monthly-host",
+      "text": "+0.68 to the multiplier on each capture",
+      "delay": 1
+    },
+    {
+      "id": "penicillin",
+      "name": "Smoke & Ginger",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 15,
+      "effect": "cassino",
+      "value": 66,
+      "venues": [
+        "vault"
+      ],
+      "unlock": "high-silver",
+      "text": "+66 base when you capture Big or Little Cassino",
+      "delay": 2
+    },
+    {
+      "id": "last_word",
+      "name": "Last Word",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 3,
+      "campaign_duration": 9,
+      "cost": 12,
+      "effect": "ai_pressure",
+      "value": -0.72,
+      "qualifier": {
+        "effect": "streak",
+        "value": 0.38,
+        "text": "+0.38 to the multiplier from the second consecutive capture."
+      },
+      "venues": [
+        "host"
+      ],
+      "unlock": "house-beater",
+      "text": "Boss cards generate 72% less pressure in title matches",
+      "delay": 1
+    },
+    {
+      "id": "velvet_rope",
+      "name": "Velvet Rope",
+      "glass": "coupe",
+      "group": "Cocktails",
+      "duration": 3,
+      "cost": 13,
+      "effect": "ai_memory",
+      "value": -0.56,
+      "venues": [
+        "casino"
+      ],
+      "unlock": "tourist",
+      "text": "Rivals are less attentive to sums and give 56% less weight to remembered plays and exposed builds",
+      "delay": 2
+    },
+    {
+      "id": "black_lantern",
+      "name": "Black Lantern",
+      "glass": "tumbler",
+      "group": "Cocktails",
+      "duration": 1,
+      "cost": 20,
+      "effect": "risk",
+      "value": 2.4,
+      "venues": [
+        "host"
+      ],
+      "unlock": "night-legend",
+      "text": "×2.40 on a sweep. Other captures score ×0.65",
+      "delay": 2
+    }
+  ],
+  "achievements": {
+    "ten-captures": [
+      "Table Regular",
+      "captures",
+      10
+    ],
+    "three-sweeps": [
+      "Clean Counter",
+      "sweeps",
+      3
+    ],
+    "monthly-host": [
+      "Made the List",
+      "clears",
+      5
+    ],
+    "court-five": [
+      "Royal Company",
+      "faces",
+      5
+    ],
+    "high-silver": [
+      "Good Silver",
+      "cassinos",
+      3
+    ],
+    "builder": [
+      "Back-Room Architect",
+      "builds",
+      5
+    ],
+    "live-wire": [
+      "Live Wire",
+      "streak",
+      5
+    ],
+    "regular": [
+      "The Usual",
+      "served",
+      5
+    ],
+    "house-beater": [
+      "Beat the House",
+      "bosses",
+      1
+    ],
+    "tourist": [
+      "Seen the Circuit",
+      "venues",
+      6
+    ],
+    "night-legend": [
+      "After-Hours Legend",
+      "best_capture",
+      1000
+    ]
+  }
+}

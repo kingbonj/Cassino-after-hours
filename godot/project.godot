@@ -1,0 +1,31 @@
+config_version=5
+
+[application]
+config/name="Cassino After Hours"
+config/version="0.2"
+run/max_fps=120
+run/low_processor_mode=true
+run/main_scene="res://scenes/front.tscn"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.05, 0.04, 0.08, 1)
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+ControlHints="*res://scripts/control_hints.gd"
+Gamepad="*res://scripts/gamepad.gd"
+MouseCursor="*res://scripts/mouse_cursor.gd"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=600
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.05, 0.04, 0.08, 1)

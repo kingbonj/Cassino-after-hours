@@ -1,0 +1,6573 @@
+{
+  "Nell": {
+    "accent": "#ec9875",
+    "sweep": "Chairs up!",
+    "build": "Keep me %s.",
+    "take_build": "I’ll clear that.",
+    "table": {
+      "lost": [
+        "You caught me saving that build. Good eye!",
+        "Oh, give a girl her build back."
+      ],
+      "haul": [
+        "Look what you took! I’d brag about that.",
+        "Just my luck you can count."
+      ],
+      "big": [
+        "I’d sooner drop my fare than that ten."
+      ],
+      "little": [
+        "Oh, I wanted that little two."
+      ],
+      "ace": [
+        "I brought that ace all this way!"
+      ],
+      "steal": [
+        "Lovely build. I’ll have it, ta."
+      ],
+      "sweep": [
+        "Look! I’ve cleared the whole table."
+      ],
+      "good": [
+        "Show me those cards again. I missed that.",
+        "Saw you counting those under your breath."
+      ],
+      "win": [
+        "Kept me on my toes for that win.",
+        "I’ll keep this winning slip, thanks."
+      ],
+      "loss": [
+        "I’d save that winner a seat upstairs.",
+        "Losing stings worse with everyone watching."
+      ],
+      "pickup": [
+        "I could do with that one, love."
+      ],
+      "clinched": [
+        "Nobody’s catching my score. I’ll get the fares."
+      ],
+      "eliminated": [
+        "Can’t catch first now. Hope the bus waits."
+      ],
+      "exposed": [
+        "There goes one I meant to take home."
+      ]
+    }
+  },
+  "Kit": {
+    "accent": "#d4ac72",
+    "sweep": "Clean as a whistle.",
+    "build": "Set it at %s.",
+    "take_build": "Fits just so.",
+    "table": {
+      "lost": [
+        "Neat catch. I left that build wide open.",
+        "Oi! I needed those cards myself."
+      ],
+      "haul": [
+        "How’d you fit all those cards together?",
+        "Blimey. Leave something for my turn."
+      ],
+      "big": [
+        "Can’t make that diamond ten fit anywhere."
+      ],
+      "little": [
+        "There’s the two I couldn’t use."
+      ],
+      "ace": [
+        "Could’ve used that ace."
+      ],
+      "steal": [
+        "I kept the very card for that."
+      ],
+      "sweep": [
+        "There’s the last card off the cloth!"
+      ],
+      "good": [
+        "Look how those little cards fit together!",
+        "I could’ve made that take. Give me a minute."
+      ],
+      "win": [
+        "You lot made me work for first.",
+        "Bet nobody calls that win luck twice."
+      ],
+      "loss": [
+        "Could somebody show me what I missed?",
+        "I’d have won with another go."
+      ],
+      "pickup": [
+        "That’ll fit my hand a treat."
+      ],
+      "clinched": [
+        "Even if I miss, I’m safe now."
+      ],
+      "eliminated": [
+        "Can’t fix that gap with what’s left."
+      ],
+      "exposed": [
+        "Lovely scorer. Pity I can’t use it here."
+      ]
+    }
+  },
+  "Rook": {
+    "accent": "#b6a6e5",
+    "sweep": "Curtain!",
+    "build": "Enter %s.",
+    "take_build": "My cue.",
+    "table": {
+      "lost": [
+        "You let me build it. Clever devil.",
+        "All that work, and you take the bow."
+      ],
+      "haul": [
+        "Take a bow. You earned those cards.",
+        "Yes, lovely take. Shall we play on?"
+      ],
+      "big": [
+        "For my next trick, wasting Big Cassino."
+      ],
+      "little": [
+        "Kindly pretend you missed that two."
+      ],
+      "ace": [
+        "An ace! Nobody applaud."
+      ],
+      "steal": [
+        "Allow me to whisk your build away."
+      ],
+      "sweep": [
+        "Anyone fancy applauding that sweep?"
+      ],
+      "good": [
+        "Kept us watching the wrong cards, didn’t you?",
+        "Out with it. How long were you planning that?"
+      ],
+      "win": [
+        "Share the applause. Fine game, everybody.",
+        "No curtain call for second place, eh?"
+      ],
+      "loss": [
+        "Give the winner the good applause.",
+        "I liked my chances better before the count."
+      ],
+      "pickup": [
+        "Watch closely. That’s one I can take."
+      ],
+      "clinched": [
+        "Hold the applause. Yes, I’m sure now."
+      ],
+      "eliminated": [
+        "I’ll have to bow to someone else tonight."
+      ],
+      "exposed": [
+        "The trick is pretending I meant to trail that."
+      ]
+    }
+  },
+  "Mara": {
+    "accent": "#dc799b",
+    "sweep": "Last call!",
+    "build": "Hold %s.",
+    "take_build": "On my tab.",
+    "table": {
+      "lost": [
+        "Fair take, love. I left it there.",
+        "First my build. What else do you want?"
+      ],
+      "haul": [
+        "What a handful! Good for you, love.",
+        "Help yourself. Seems the rest of us can wait."
+      ],
+      "big": [
+        "There’s the ten. Don’t all reach at once."
+      ],
+      "little": [
+        "Help yourself to the little two, love."
+      ],
+      "ace": [
+        "An ace. Who ordered that?"
+      ],
+      "steal": [
+        "Slide that build over here, love."
+      ],
+      "sweep": [
+        "Bare table! That’s how I like it."
+      ],
+      "good": [
+        "Nice take, love. Didn’t waste a card.",
+        "Wouldn’t hurt to leave me something playable."
+      ],
+      "win": [
+        "Sit. I’ll put tea on to celebrate.",
+        "I won. Cups can wait till I’ve sat down."
+      ],
+      "loss": [
+        "I’d feed a table that plays that well.",
+        "I’d sooner scrub pans than discuss that loss."
+      ],
+      "pickup": [
+        "That one’s too good to leave, love."
+      ],
+      "clinched": [
+        "There’s no catching me. Who wants tea?"
+      ],
+      "eliminated": [
+        "I’ve left it too late this time."
+      ],
+      "exposed": [
+        "I had that one put by for myself."
+      ]
+    }
+  },
+  "Ellis": {
+    "accent": "#b2c4dd",
+    "sweep": "Door’s shut.",
+    "build": "%s stays.",
+    "take_build": "Step through.",
+    "table": {
+      "lost": [
+        "Fair take. I should’ve counted what was left.",
+        "I thought I had that build covered."
+      ],
+      "haul": [
+        "I make the same count. Nicely figured.",
+        "Must be nice getting cards that fit."
+      ],
+      "big": [
+        "Ten of diamonds. My play stands."
+      ],
+      "little": [
+        "Black two. I know what it’s worth."
+      ],
+      "ace": [
+        "Ace down. Your play."
+      ],
+      "steal": [
+        "I’ve checked the value. That takes yours."
+      ],
+      "sweep": [
+        "All clear. Next card starts fresh."
+      ],
+      "good": [
+        "That combination works both ways. Very tidy.",
+        "I was still working that combination out."
+      ],
+      "win": [
+        "Thanks for a clean game. Mine this time.",
+        "My count stands. No need for an argument."
+      ],
+      "loss": [
+        "I’ll witness that win with pleasure.",
+        "I’ve signed off the loss. Enough."
+      ],
+      "pickup": [
+        "You’ve allowed me a capture there."
+      ],
+      "clinched": [
+        "We’ve done the arithmetic. My lead stands."
+      ],
+      "eliminated": [
+        "I haven’t enough available points to finish first."
+      ],
+      "exposed": [
+        "A point card trailed. Yes, deliberately."
+      ]
+    }
+  },
+  "Iona": {
+    "accent": "#df9ec5",
+    "sweep": "Right on the beat.",
+    "build": "Count in %s.",
+    "take_build": "On the beat.",
+    "table": {
+      "lost": [
+        "You little thief! Teach me that one.",
+        "My build again? You watch me like a hawk."
+      ],
+      "haul": [
+        "Look at those hands go! What a take.",
+        "Must you smile when you take that many?"
+      ],
+      "big": [
+        "There goes my lovely red ten."
+      ],
+      "little": [
+        "Anyone fancy that little spade?"
+      ],
+      "ace": [
+        "Oh, I liked holding that ace."
+      ],
+      "steal": [
+        "I’d been counting on your build, darling."
+      ],
+      "sweep": [
+        "Every card, darling. Yes, every one."
+      ],
+      "good": [
+        "Oh! I see it now you’ve lifted them.",
+        "Go on then. Pretend you saw it straight away."
+      ],
+      "win": [
+        "What company! I’d play for that win again.",
+        "I led the count. Did everyone hear?"
+      ],
+      "loss": [
+        "I’m clapping for the winner, darling.",
+        "One can applaud and still hate losing."
+      ],
+      "pickup": [
+        "Oh, I’ve just the card for that."
+      ],
+      "clinched": [
+        "I could dance. They can’t beat me now!"
+      ],
+      "eliminated": [
+        "No catching first. I’ll play it out."
+      ],
+      "exposed": [
+        "Oh, what a card to have to leave!"
+      ]
+    }
+  },
+  "Vale": {
+    "accent": "#91c8b9",
+    "sweep": "That accounts for it.",
+    "build": "Mark %s.",
+    "take_build": "Ticket, please.",
+    "table": {
+      "lost": [
+        "I missed your match. Good counting.",
+        "Cross my build off, then."
+      ],
+      "haul": [
+        "Count those slowly. I want to learn that play.",
+        "Hang on. I’ll count those myself."
+      ],
+      "big": [
+        "Record the ten as a trail."
+      ],
+      "little": [
+        "Mark the two on the table."
+      ],
+      "ace": [
+        "The ace stays in play."
+      ],
+      "steal": [
+        "I’ll mark that as my capture."
+      ],
+      "sweep": [
+        "A sweep. Enter that under my name."
+      ],
+      "good": [
+        "The sum checks out. Good eye.",
+        "Hold those still. I’m counting the spots."
+      ],
+      "win": [
+        "A fair victory. My thanks to the table.",
+        "Official figures put me first. End of discussion."
+      ],
+      "loss": [
+        "The official count has a worthy winner.",
+        "The official count will have to do."
+      ],
+      "pickup": [
+        "That trail is to my advantage."
+      ],
+      "clinched": [
+        "The remaining points won’t settle this against me."
+      ],
+      "eliminated": [
+        "My best possible count still falls short."
+      ],
+      "exposed": [
+        "The scoring card remains on the table."
+      ]
+    }
+  },
+  "June": {
+    "accent": "#f4c185",
+    "sweep": "All yours next time.",
+    "build": "%s, darling.",
+    "take_build": "There you are.",
+    "table": {
+      "lost": [
+        "My build, on your beat. Lovely timing.",
+        "Could’ve let me finish that build, darling."
+      ],
+      "haul": [
+        "Sweetheart, that capture deserves an encore.",
+        "I suppose you’d like applause for that take."
+      ],
+      "big": [
+        "I’d rather have played anything but Big Cassino."
+      ],
+      "little": [
+        "There, I’ve played the little one."
+      ],
+      "ace": [
+        "Wouldn’t you know? Can’t use my ace."
+      ],
+      "steal": [
+        "I hoped you’d leave that build alone."
+      ],
+      "sweep": [
+        "Did you see me take the lot?"
+      ],
+      "good": [
+        "I like the way you played those together.",
+        "Must we stop for applause after every take?"
+      ],
+      "win": [
+        "Winning against this lot makes my night.",
+        "After that win, nobody tells me how to play."
+      ],
+      "loss": [
+        "That winner would be welcome at my table.",
+        "I’d sooner tune the piano than hear my score."
+      ],
+      "pickup": [
+        "Leave it there, darling. I’ve got plans."
+      ],
+      "clinched": [
+        "Nobody can pass me. One more chorus?"
+      ],
+      "eliminated": [
+        "Even a perfect finish wouldn’t get me there."
+      ],
+      "exposed": [
+        "Bad timing, darling. I wanted to keep that one."
+      ]
+    }
+  },
+  "Sable": {
+    "accent": "#acaecf",
+    "sweep": "Balance: zero.",
+    "build": "Enter %s.",
+    "take_build": "I make that square.",
+    "table": {
+      "lost": [
+        "My build pays you. Fair’s fair.",
+        "I needed those cards to catch up."
+      ],
+      "haul": [
+        "That’s a tidy profit on one card.",
+        "Count that pile where I can see it."
+      ],
+      "big": [
+        "I’d have kept the ten quiet."
+      ],
+      "little": [
+        "There’s my two. Somebody saw it."
+      ],
+      "ace": [
+        "I’ll let the ace go quietly."
+      ],
+      "steal": [
+        "That build looked too good to leave."
+      ],
+      "sweep": [
+        "There’s my sweep. Deal with that."
+      ],
+      "good": [
+        "Good return from that little card.",
+        "I’d make that take with your hand."
+      ],
+      "win": [
+        "Worth sitting up for a win like that.",
+        "I’m taking my winning slip straight home."
+      ],
+      "loss": [
+        "Well earned. I’d play with this company again.",
+        "Might’ve won if I’d kept my nerve."
+      ],
+      "pickup": [
+        "I wouldn’t mind collecting what you left."
+      ],
+      "clinched": [
+        "I can afford to breathe. I’m safe."
+      ],
+      "eliminated": [
+        "Well. First place is out of reach."
+      ],
+      "exposed": [
+        "I’d rather you hadn’t seen that point."
+      ]
+    }
+  },
+  "Quinn": {
+    "accent": "#b2cc8c",
+    "sweep": "Lovely haul.",
+    "build": "Say %s.",
+    "take_build": "I’ll collect.",
+    "table": {
+      "lost": [
+        "You found a way into my build. Good.",
+        "I left that open for one turn."
+      ],
+      "haul": [
+        "Show me which card you spotted first.",
+        "I’d like a look at that pile myself."
+      ],
+      "big": [
+        "I can’t count on that ten now."
+      ],
+      "little": [
+        "Little Cassino’s still unclaimed."
+      ],
+      "ace": [
+        "Leave that ace off my tally."
+      ],
+      "steal": [
+        "Recount it. My card takes yours."
+      ],
+      "sweep": [
+        "That’s everything off the table. Agreed?"
+      ],
+      "good": [
+        "I was looking at the wrong end. Clever.",
+        "Next time I’ll check the whole table first."
+      ],
+      "win": [
+        "Add it up together. My win checks out.",
+        "I’ve added it twice. I won."
+      ],
+      "loss": [
+        "I’ll write that winning score up gladly.",
+        "Ink in my loss. No flourishes."
+      ],
+      "pickup": [
+        "I make that a point worth taking."
+      ],
+      "clinched": [
+        "Run the figures yourself. My lead holds."
+      ],
+      "eliminated": [
+        "I’ve added it twice. I can’t get there."
+      ],
+      "exposed": [
+        "I can’t put that one in my column yet."
+      ]
+    }
+  },
+  "Celeste": {
+    "accent": "#deb6eb",
+    "sweep": "Beautiful view.",
+    "build": "Leave me %s.",
+    "take_build": "I saw the opening.",
+    "table": {
+      "lost": [
+        "That build took ages. Enjoy it, darling.",
+        "Oh, honestly. I’d only just built that."
+      ],
+      "haul": [
+        "Oh, lovely! I’d have missed half those cards.",
+        "Some people get all the pretty captures."
+      ],
+      "big": [
+        "A pity to expose the diamond ten."
+      ],
+      "little": [
+        "Take care with that two, please."
+      ],
+      "ace": [
+        "I meant to keep this ace."
+      ],
+      "steal": [
+        "I’ll just square your build with mine."
+      ],
+      "sweep": [
+        "Nicely cleared, right to the edges."
+      ],
+      "good": [
+        "You put those together beautifully.",
+        "I liked those cards better where they were."
+      ],
+      "win": [
+        "A lovely game to keep as my winning copy.",
+        "First place, in my own hand. There."
+      ],
+      "loss": [
+        "I’ll make the winner a fair copy.",
+        "Keep both copies. I know I lost."
+      ],
+      "pickup": [
+        "For me? How very obliging."
+      ],
+      "clinched": [
+        "I believe I can celebrate already."
+      ],
+      "eliminated": [
+        "Oh, don’t count again. I’ve missed first."
+      ],
+      "exposed": [
+        "Such a pretty scorer to give away."
+      ]
+    }
+  },
+  "The Host": {
+    "accent": "#e9cd8b",
+    "sweep": "My compliments.",
+    "build": "Set down %s.",
+    "take_build": "Duly received.",
+    "table": {
+      "lost": [
+        "My compliments. You understood my build.",
+        "My build is yours. Take it quietly."
+      ],
+      "haul": [
+        "An excellent capture. The table is watching.",
+        "The score is quite sufficient applause."
+      ],
+      "big": [
+        "Big Cassino is yours to contest."
+      ],
+      "little": [
+        "The little spade awaits its claimant."
+      ],
+      "ace": [
+        "Perhaps someone here needs an ace."
+      ],
+      "steal": [
+        "Your build is mine to collect."
+      ],
+      "sweep": [
+        "I leave the next player an empty table."
+      ],
+      "good": [
+        "An ingenious capture. You have our attention.",
+        "Your turn was worth the wait, apparently."
+      ],
+      "win": [
+        "You afforded me an excellent victory tonight.",
+        "The winning chair remains occupied by me."
+      ],
+      "loss": [
+        "I’ll gladly offer our winner the first chair.",
+        "The chair is yours for this evening alone."
+      ],
+      "pickup": [
+        "That card has found a willing taker."
+      ],
+      "clinched": [
+        "The first place at this table is secure."
+      ],
+      "eliminated": [
+        "Someone else will head my table tonight."
+      ],
+      "exposed": [
+        "A valuable card, at the table’s disposal."
+      ]
+    }
+  },
+  "Osric Bell": {
+    "accent": "#cbb591",
+    "sweep": "Sold the lot!",
+    "table": {
+      "lost": [
+        "My build? A bargain at one card!",
+        "I’d buy that build back, given half a chance."
+      ],
+      "haul": [
+        "All those cards for one? Sold!",
+        "You got those cards disgracefully cheap."
+      ],
+      "big": [
+        "Any offers for this diamond ten?"
+      ],
+      "little": [
+        "A very fine two, slightly used."
+      ],
+      "ace": [
+        "An ace at no charge."
+      ],
+      "steal": [
+        "I’d quite like that build for myself."
+      ],
+      "sweep": [
+        "How’s that for a demonstration? A sweep!"
+      ],
+      "good": [
+        "I’d have paid to see that combination.",
+        "Quite a bargain when somebody else deals it."
+      ],
+      "win": [
+        "I’d recommend that winning game to anyone.",
+        "I’ve won. No haggling over those points."
+      ],
+      "loss": [
+        "I’d gladly carry the winner’s kit home.",
+        "I’d have sold my chances rather higher."
+      ],
+      "pickup": [
+        "Don’t withdraw that offer. I’m interested."
+      ],
+      "clinched": [
+        "I could sell the tip. I’ve clinched it."
+      ],
+      "eliminated": [
+        "I wouldn’t buy my own chances now."
+      ],
+      "exposed": [
+        "Who’d give me a fair price for that back?"
+      ]
+    }
+  },
+  "Maris Venn": {
+    "accent": "#a4b2ef",
+    "sweep": "Saw that coming.",
+    "table": {
+      "lost": [
+        "I watched your face. Missed your matching card.",
+        "You never looked at my build once."
+      ],
+      "haul": [
+        "I’d love to know when you saw that capture.",
+        "Next time I’m watching your hands."
+      ],
+      "big": [
+        "I’d have backed myself with that ten."
+      ],
+      "little": [
+        "Odds on who gets my two?"
+      ],
+      "ace": [
+        "Anyone betting on this ace?"
+      ],
+      "steal": [
+        "Your fingers lingered on that build."
+      ],
+      "sweep": [
+        "I had a feeling I’d sweep."
+      ],
+      "good": [
+        "You never even glanced at the card you wanted.",
+        "I’ll watch where you look next time."
+      ],
+      "win": [
+        "I fancied my chances. What a finish!",
+        "I called my win before the deal."
+      ],
+      "loss": [
+        "What a finish. Wish I’d seen it coming.",
+        "My hunch said I’d win. Rotten hunch."
+      ],
+      "pickup": [
+        "I’d back myself to collect that."
+      ],
+      "clinched": [
+        "They’ve stopped taking bets on catching me."
+      ],
+      "eliminated": [
+        "I’d get no odds on winning now."
+      ],
+      "exposed": [
+        "Wouldn’t bet against somebody taking what I trailed."
+      ]
+    }
+  },
+  "Gideon Slate": {
+    "accent": "#e1a269",
+    "sweep": "Neat trick, eh?",
+    "table": {
+      "lost": [
+        "You saw through my build, eh? Fair enough.",
+        "Who told you I wanted that build?"
+      ],
+      "haul": [
+        "Fine capture. I’d only bet buttons against you.",
+        "Pretty hand. Cut the next pack myself, eh?"
+      ],
+      "big": [
+        "There’s the ten. Watch both sleeves."
+      ],
+      "little": [
+        "No tricks. Just the two of spades."
+      ],
+      "ace": [
+        "Ace on the cloth, hands in sight."
+      ],
+      "steal": [
+        "Watch both sleeves. Your build’s in my pile."
+      ],
+      "sweep": [
+        "Bare table, empty sleeves. Plain Cassino."
+      ],
+      "good": [
+        "Fair take. I saw both your hands.",
+        "You knew exactly what you’d find there, eh?"
+      ],
+      "win": [
+        "I’ll shake every hand I played against.",
+        "All watched my hands. All saw me win."
+      ],
+      "loss": [
+        "Fair win. My sleeve had nothing better.",
+        "I’m beaten. Keep away from my cuffs."
+      ],
+      "pickup": [
+        "Keep watching. I can take that quite openly."
+      ],
+      "clinched": [
+        "Check my sleeves. Check the count. I’m safe."
+      ],
+      "eliminated": [
+        "No trick will put me first now."
+      ],
+      "exposed": [
+        "Watch this hand part with something valuable."
+      ]
+    }
+  },
+  "Ida Knuckles": {
+    "accent": "#fa95a5",
+    "sweep": "Down for the count!",
+    "table": {
+      "lost": [
+        "Oof! Caught my build square. Good hit.",
+        "My build! That one hurt."
+      ],
+      "haul": [
+        "What a right hand! Look at that pile.",
+        "Easy there. We’ve still got to play you."
+      ],
+      "big": [
+        "That ten hurt to put down."
+      ],
+      "little": [
+        "Take the two, if you can."
+      ],
+      "ace": [
+        "I can stand to lose an ace."
+      ],
+      "steal": [
+        "You let your guard down. My build."
+      ],
+      "sweep": [
+        "They all go down together. Sweep!"
+      ],
+      "good": [
+        "Caught me looking the other way. Nice one!",
+        "Fair catch. I want those cards back."
+      ],
+      "win": [
+        "Good bout. Come shake the winning hand.",
+        "I took it on points. Stay down."
+      ],
+      "loss": [
+        "No shame coming second to a fighter.",
+        "I’d take that table on again right now."
+      ],
+      "pickup": [
+        "Ha! You left an opening there."
+      ],
+      "clinched": [
+        "They can’t lay a glove on that lead."
+      ],
+      "eliminated": [
+        "I’m still swinging, but first’s gone."
+      ],
+      "exposed": [
+        "Ouch. That was worth keeping."
+      ]
+    }
+  },
+  "Cress Vale": {
+    "accent": "#afbc83",
+    "sweep": "Now you see it.",
+    "table": {
+      "lost": [
+        "You let me do the building. Smart.",
+        "Don’t say I gave you that build."
+      ],
+      "haul": [
+        "I’ll let you tell that capture story yourself.",
+        "They’ll never hear the end of that capture."
+      ],
+      "big": [
+        "Nothing else for it. Diamond ten."
+      ],
+      "little": [
+        "One perfectly good two going begging."
+      ],
+      "ace": [
+        "An honest-to-goodness ace, wasted."
+      ],
+      "steal": [
+        "It’s legal. That card takes your build."
+      ],
+      "sweep": [
+        "Nothing to argue over. I cleared it."
+      ],
+      "good": [
+        "That’s how you make ’em fit!",
+        "I’ll admit I missed it. Once."
+      ],
+      "win": [
+        "Honest play all round. Happy to win.",
+        "Double-check all you like. It’s mine."
+      ],
+      "loss": [
+        "Straight dealing earned somebody a good win.",
+        "Lost fair. Doesn’t mean I liked it."
+      ],
+      "pickup": [
+        "There’s a card I can use straight away."
+      ],
+      "clinched": [
+        "Count cleanly and nobody can pass me."
+      ],
+      "eliminated": [
+        "Can’t fairly count myself back into it."
+      ],
+      "exposed": [
+        "Can’t take a thing with that scorer."
+      ]
+    }
+  },
+  "Vera Lark": {
+    "accent": "#f4adc6",
+    "sweep": "Cheers, love.",
+    "table": {
+      "lost": [
+        "Stealing my build? At least you’ve got taste.",
+        "Could’ve asked before taking my best build."
+      ],
+      "haul": [
+        "Look at you! Show me that capture again.",
+        "Well, haven’t you got a lovely pile already."
+      ],
+      "big": [
+        "Big Cassino. I need another drink."
+      ],
+      "little": [
+        "The little spade? Oh, bother."
+      ],
+      "ace": [
+        "I might toast whoever gets my ace."
+      ],
+      "steal": [
+        "Lovely of you to build that for me."
+      ],
+      "sweep": [
+        "I’ll raise my glass to a sweep."
+      ],
+      "good": [
+        "Clever fingers. Show me how you counted those?",
+        "Enjoying having us all watch, are you?"
+      ],
+      "win": [
+        "I’ll stand a drink for my worthy opponents.",
+        "Make mine the winner’s glass, please."
+      ],
+      "loss": [
+        "A toast to whoever beat me!",
+        "Leave me my glass and my losing slip."
+      ],
+      "pickup": [
+        "That little present calls for a toast."
+      ],
+      "clinched": [
+        "I’ll order the drinks. They can’t catch me."
+      ],
+      "eliminated": [
+        "Make mine small. I can’t finish first."
+      ],
+      "exposed": [
+        "I’ll need a drink if you take that."
+      ]
+    }
+  },
+  "Silas Wick": {
+    "accent": "#b5c495",
+    "sweep": "Clear water!",
+    "table": {
+      "lost": [
+        "Caught my build while I blinked. Well spotted.",
+        "One moment off watch and my build’s gone."
+      ],
+      "haul": [
+        "Worth staying awake to see that capture.",
+        "I was wide awake. Still missed those points."
+      ],
+      "big": [
+        "Even across the room they’d spot that ten."
+      ],
+      "little": [
+        "Little Cassino, plain as daylight."
+      ],
+      "ace": [
+        "You can see my ace now."
+      ],
+      "steal": [
+        "I’ve kept my eye on your build."
+      ],
+      "sweep": [
+        "Clear table. I checked the far corner too."
+      ],
+      "good": [
+        "I saw the same cards. Missed that take.",
+        "I’ll keep a closer watch on the next hand."
+      ],
+      "win": [
+        "I’d like the watch to meet this company.",
+        "First on the return. Let the watch read it."
+      ],
+      "loss": [
+        "I’ll gladly tell the watch who beat me.",
+        "I’ll hear enough about this loss on watch."
+      ],
+      "pickup": [
+        "Spotted that one from my end."
+      ],
+      "clinched": [
+        "I can see clear through. Nobody catches me."
+      ],
+      "eliminated": [
+        "Can’t see a way past that score. Nobody could."
+      ],
+      "exposed": [
+        "You’ll see what that’s worth from your seat."
+      ]
+    }
+  },
+  "Elspeth Vane": {
+    "accent": "#c39aca",
+    "sweep": "The lamps go out.",
+    "table": {
+      "lost": [
+        "Of course, dear. Your card takes my build.",
+        "I’d reserved those cards for myself."
+      ],
+      "haul": [
+        "There’s a score I’d invite people to see.",
+        "Must everyone stop to admire your capture?"
+      ],
+      "big": [
+        "I ought to have kept the ten."
+      ],
+      "little": [
+        "Note who picks up that little two."
+      ],
+      "ace": [
+        "I vouch for the ace, at least."
+      ],
+      "steal": [
+        "My card claims that build, I believe."
+      ],
+      "sweep": [
+        "Please record the sweep beside my name."
+      ],
+      "good": [
+        "Lovely play, dear. I’d have passed.",
+        "We can see perfectly well without the flourish."
+      ],
+      "win": [
+        "I’ll give everyone credit beside my score.",
+        "Kindly leave my name at the top."
+      ],
+      "loss": [
+        "It’ll be a pleasure entering the winner.",
+        "I’ll enter the result. Don’t expect a speech."
+      ],
+      "pickup": [
+        "I’d be very pleased to claim that."
+      ],
+      "clinched": [
+        "Put my name beside first in ink."
+      ],
+      "eliminated": [
+        "Leave my name below first, please."
+      ],
+      "exposed": [
+        "I dislike leaving my points in plain sight."
+      ]
+    }
+  },
+  "Milo Chen": {
+    "accent": "#edab88",
+    "sweep": "Last glass!",
+    "table": {
+      "lost": [
+        "My build, straight off the tray! Nice hands.",
+        "Hey! I’d only just put that build down."
+      ],
+      "haul": [
+        "How many hands does that take? Beautiful.",
+        "Mind your elbows gathering all those cards."
+      ],
+      "big": [
+        "I’d spill my pint for that ten back."
+      ],
+      "little": [
+        "There goes my favourite two."
+      ],
+      "ace": [
+        "A whole ace down the drain."
+      ],
+      "steal": [
+        "I’ll clear those built cards for you."
+      ],
+      "sweep": [
+        "Cleared every card without spilling my drink."
+      ],
+      "good": [
+        "Let me try that when my shift ends.",
+        "Where’s my turn with cards that good?"
+      ],
+      "win": [
+        "I’ll wash up for everyone. My victory treat.",
+        "Leave the winner one unchipped glass, eh?"
+      ],
+      "loss": [
+        "The winner gets my cleanest glass.",
+        "Leave the washing up. I’m still cross."
+      ],
+      "pickup": [
+        "Oi, that’s just what I needed."
+      ],
+      "clinched": [
+        "I’ll buy a pint. First place is safe."
+      ],
+      "eliminated": [
+        "Even the last cards won’t buy me first."
+      ],
+      "exposed": [
+        "There goes a card worth a good pint."
+      ]
+    }
+  },
+  "Agnes Roe": {
+    "accent": "#88c2c5",
+    "sweep": "Clean as new.",
+    "table": {
+      "lost": [
+        "That’s how you take my build apart. Tidy.",
+        "All that building, and you pocket it."
+      ],
+      "haul": [
+        "Good fit. Every card there did a job.",
+        "I’d have made that capture with your hand."
+      ],
+      "big": [
+        "Couldn’t do a thing with Big Cassino."
+      ],
+      "little": [
+        "That two didn’t fit my hand."
+      ],
+      "ace": [
+        "I had a job for that ace."
+      ],
+      "steal": [
+        "That’s the card your build needed. Mine."
+      ],
+      "sweep": [
+        "There. Every card fits the one capture."
+      ],
+      "good": [
+        "Put those back a second. I like the fit.",
+        "Worked that out all by yourself, did you?"
+      ],
+      "win": [
+        "Had to earn every point of that win.",
+        "It works. I’ve won. Stop fiddling with it."
+      ],
+      "loss": [
+        "Best way to learn is losing like that.",
+        "I ought to have had that one tightened up."
+      ],
+      "pickup": [
+        "I could put that straight to work."
+      ],
+      "clinched": [
+        "Don’t need another point to stay ahead."
+      ],
+      "eliminated": [
+        "Can’t close that gap with this hand."
+      ],
+      "exposed": [
+        "A useful scorer with nothing to do."
+      ]
+    }
+  },
+  "Otto Pines": {
+    "accent": "#dbbf97",
+    "sweep": "That’s a sweep.",
+    "table": {
+      "lost": [
+        "Correct. That takes my build. Nicely judged.",
+        "My build. Correct, annoying, but correct."
+      ],
+      "haul": [
+        "I’ll sign my name to that score.",
+        "Take your points. No need for a speech."
+      ],
+      "big": [
+        "That ten still hurts after all these years."
+      ],
+      "little": [
+        "Never did like trailing Little Cassino."
+      ],
+      "ace": [
+        "An old fool and his ace."
+      ],
+      "steal": [
+        "Lesson one. Somebody else can take your build."
+      ],
+      "sweep": [
+        "Never tire of a good clean sweep."
+      ],
+      "good": [
+        "Quite legal. Quite ingenious, too.",
+        "Yes, that combination is allowed. Deal on."
+      ],
+      "win": [
+        "Still got it, thanks to good opposition.",
+        "Old enough to teach a lesson yet."
+      ],
+      "loss": [
+        "Seems I’ve a thing or two to learn.",
+        "I’m not too old to take it back."
+      ],
+      "pickup": [
+        "Now, that’s a trail I can punish."
+      ],
+      "clinched": [
+        "Old eyes still count. I’m past catching."
+      ],
+      "eliminated": [
+        "I’ve played long enough to know I’m beaten."
+      ],
+      "exposed": [
+        "Old enough to know what I’ve just exposed."
+      ]
+    }
+  },
+  "Bea Finch": {
+    "accent": "#f7c878",
+    "sweep": "Special delivery!",
+    "table": {
+      "lost": [
+        "My build went straight to you. Good catch.",
+        "Oh, I wanted to take those home!"
+      ],
+      "haul": [
+        "All that in one delivery? Well done!",
+        "Any cards coming my way this evening?"
+      ],
+      "big": [
+        "Wish I’d left that ten at home."
+      ],
+      "little": [
+        "Somebody look after that two."
+      ],
+      "ace": [
+        "An ace I won’t be taking home."
+      ],
+      "steal": [
+        "Your build’s coming straight to me."
+      ],
+      "sweep": [
+        "Last card collected! That’s my sweep."
+      ],
+      "good": [
+        "Wait till the others hear how you did it.",
+        "And just who put you onto that play?"
+      ],
+      "win": [
+        "Good company made my winning news even better.",
+        "I’ll deliver my own winning news, thanks."
+      ],
+      "loss": [
+        "I’ll carry the good news for the winner.",
+        "Don’t send my losing score round the town."
+      ],
+      "pickup": [
+        "You’ve sent that to the right person."
+      ],
+      "clinched": [
+        "I can write home already. I’m safe."
+      ],
+      "eliminated": [
+        "Mum won’t get a victory letter tonight."
+      ],
+      "exposed": [
+        "Wish I could send that one back home."
+      ]
+    }
+  },
+  "Hollis Park": {
+    "accent": "#c9a791",
+    "sweep": "I’ll take the lot.",
+    "table": {
+      "lost": [
+        "You valued my build better than I did.",
+        "That build cost me a perfectly good turn."
+      ],
+      "haul": [
+        "That capture’s worth more than it looks. Clever.",
+        "I’d like a second valuation on those cards."
+      ],
+      "big": [
+        "What’s my ten worth on the cloth?"
+      ],
+      "little": [
+        "I know the value of that two."
+      ],
+      "ace": [
+        "An ace worth picking up, that."
+      ],
+      "steal": [
+        "Now that’s a build worth picking up."
+      ],
+      "sweep": [
+        "I’ll take the whole table at that price."
+      ],
+      "good": [
+        "Worth another look, that little combination.",
+        "I had my eye on those particular cards."
+      ],
+      "win": [
+        "I’d pay admission to win another like that.",
+        "I know what my win is worth."
+      ],
+      "loss": [
+        "Worth the price to see that winner play.",
+        "Rather expensive lesson for me, that."
+      ],
+      "pickup": [
+        "I know what that one’s worth to me."
+      ],
+      "clinched": [
+        "You couldn’t buy enough points to catch me."
+      ],
+      "eliminated": [
+        "First’s too dear for what I’ve got left."
+      ],
+      "exposed": [
+        "Everyone knows the price of what I just trailed."
+      ]
+    }
+  },
+  "Ren Navarro": {
+    "accent": "#d6a4ed",
+    "sweep": "End on a high!",
+    "table": {
+      "lost": [
+        "You’ve taken my build. Good play, on record.",
+        "I suppose losing my build makes good copy."
+      ],
+      "haul": [
+        "There’s a score worth printing!",
+        "One fine capture and you want a headline?"
+      ],
+      "big": [
+        "Red ten. No photographs, please."
+      ],
+      "little": [
+        "I’d leave that two out of the report."
+      ],
+      "ace": [
+        "An ace! Don’t print that."
+      ],
+      "steal": [
+        "Mind if I quote your build’s value?"
+      ],
+      "sweep": [
+        "Write that down. I swept!"
+      ],
+      "good": [
+        "May I quote you on how you spotted that?",
+        "Was that calculation or a lucky guess?"
+      ],
+      "win": [
+        "Good company made my win worth writing up.",
+        "My byline would say I earned first place."
+      ],
+      "loss": [
+        "You had me tapping along to your deal.",
+        "I hate being so easy to read."
+      ],
+      "pickup": [
+        "There’s a trail worth writing up."
+      ],
+      "clinched": [
+        "They can set the result in type now."
+      ],
+      "eliminated": [
+        "I won’t be writing about my own victory."
+      ],
+      "exposed": [
+        "Trail it, yes. Advertise it, no."
+      ]
+    }
+  },
+  "Juno Maddox": {
+    "accent": "#a6d4c8",
+    "sweep": "All clear.",
+    "table": {
+      "lost": [
+        "Ouch. Fair capture. I’ll keep playing.",
+        "That build was mine till you came along."
+      ],
+      "haul": [
+        "Take a breath. That was a splendid hand.",
+        "I could use a seat after counting that lot."
+      ],
+      "big": [
+        "Oh no. The ten of diamonds."
+      ],
+      "little": [
+        "Little Cassino. Don’t look so pleased."
+      ],
+      "ace": [
+        "Couldn’t my ace have waited?"
+      ],
+      "steal": [
+        "Steady now. I’ve got your build."
+      ],
+      "sweep": [
+        "That’s a sweep. I can breathe again."
+      ],
+      "good": [
+        "Steady hands. You picked those out perfectly.",
+        "All right, you’ve had your little triumph."
+      ],
+      "win": [
+        "Look at my hands shaking. What a win!",
+        "My hands shook. I still beat the table."
+      ],
+      "loss": [
+        "I felt the tension. The winner handled it.",
+        "My nerves got the better of me."
+      ],
+      "pickup": [
+        "Steady. I know how to take that."
+      ],
+      "clinched": [
+        "I can stop holding my breath. I’m safe."
+      ],
+      "eliminated": [
+        "I’ve counted what’s left. It won’t do."
+      ],
+      "exposed": [
+        "Oh dear. There’s a point I couldn’t keep."
+      ]
+    }
+  },
+  "Edwin Glass": {
+    "accent": "#c3ccd4",
+    "sweep": "Right on time.",
+    "table": {
+      "lost": [
+        "You timed that build capture to the second.",
+        "One more turn. That’s all I needed."
+      ],
+      "haul": [
+        "Precise work. You gathered those cards in one turn.",
+        "You certainly took your time spotting that haul."
+      ],
+      "big": [
+        "Bad timing for that red ten."
+      ],
+      "little": [
+        "Too soon for Little Cassino."
+      ],
+      "ace": [
+        "Not quite the moment for my ace."
+      ],
+      "steal": [
+        "I got to your build just in time."
+      ],
+      "sweep": [
+        "My sweep. Look how quickly they went."
+      ],
+      "good": [
+        "You waited exactly long enough to take those.",
+        "Any slower and I’d have spotted that myself."
+      ],
+      "win": [
+        "That win was time very well spent.",
+        "Didn’t waste a minute taking first."
+      ],
+      "loss": [
+        "Time well spent watching the winner work.",
+        "I’d like those last minutes over again."
+      ],
+      "pickup": [
+        "Just in time for the card I’m holding."
+      ],
+      "clinched": [
+        "No time left for anyone to overtake."
+      ],
+      "eliminated": [
+        "I left my run far too late."
+      ],
+      "exposed": [
+        "Wrong moment for a scorer like that."
+      ]
+    }
+  },
+  "Marnie Flint": {
+    "accent": "#f0a891",
+    "sweep": "Nothing wasted.",
+    "table": {
+      "lost": [
+        "I didn’t reckon on that card. Nicely done.",
+        "Couldn’t you leave my build alone?"
+      ],
+      "haul": [
+        "Picked the best cards out clean. Lovely.",
+        "Leave me a scrap to play for, eh?"
+      ],
+      "big": [
+        "Might as well chuck that ten overboard."
+      ],
+      "little": [
+        "I can’t salvage this two."
+      ],
+      "ace": [
+        "There’s my ace for somebody else."
+      ],
+      "steal": [
+        "Found something worth lifting. Your build."
+      ],
+      "sweep": [
+        "I brought up every last card!"
+      ],
+      "good": [
+        "You picked out the useful cards first. Smart.",
+        "I was about to try that very take."
+      ],
+      "win": [
+        "Best win I’ve hauled home in ages.",
+        "I’ve landed first. Nobody’s taking it back."
+      ],
+      "loss": [
+        "I’ll tell the shift that winner earned it.",
+        "I won’t hear the last of losing this one."
+      ],
+      "pickup": [
+        "I’ll salvage that before anyone looks twice."
+      ],
+      "clinched": [
+        "That lead’s staying above water now."
+      ],
+      "eliminated": [
+        "Not enough left to bring my score up."
+      ],
+      "exposed": [
+        "Something worth salvaging, if you spot it."
+      ]
+    }
+  },
+  "Lev Solano": {
+    "accent": "#b7bcde",
+    "sweep": "Books closed.",
+    "table": {
+      "lost": [
+        "One less build for me. You counted right.",
+        "My build goes in your column. Again, blast."
+      ],
+      "haul": [
+        "Grand total, one play. Those sums check out.",
+        "I’ll check your arithmetic before admiring it."
+      ],
+      "big": [
+        "One ten I can’t mark as taken."
+      ],
+      "little": [
+        "Little two goes in the trail column."
+      ],
+      "ace": [
+        "Cross my ace off, then."
+      ],
+      "steal": [
+        "That build goes in my column now."
+      ],
+      "sweep": [
+        "Empty table. I’ll enter the sweep."
+      ],
+      "good": [
+        "Neat sum. Even the little cards counted.",
+        "Show your working before you collect those."
+      ],
+      "win": [
+        "A pleasure putting this victory on account.",
+        "I’ve balanced the tally. The lead belongs to me."
+      ],
+      "loss": [
+        "I’ll credit the winner without hesitation.",
+        "I’ll book the loss. That’s all."
+      ],
+      "pickup": [
+        "I could put that in my column."
+      ],
+      "clinched": [
+        "No correction could put anyone ahead of me."
+      ],
+      "eliminated": [
+        "My column can’t reach the top figure."
+      ],
+      "exposed": [
+        "An asset I’d sooner have kept."
+      ]
+    }
+  },
+  "Odette March": {
+    "accent": "#e9b5d0",
+    "sweep": "Vanished!",
+    "table": {
+      "lost": [
+        "My own build! How did I miss your hand?",
+        "I looked away and you took my build."
+      ],
+      "haul": [
+        "Show me that capture after the show.",
+        "A good hand makes any trick look clever."
+      ],
+      "big": [
+        "See the red ten? So does everyone."
+      ],
+      "little": [
+        "Little Cassino, right under your nose."
+      ],
+      "ace": [
+        "No vanishing trick for this ace."
+      ],
+      "steal": [
+        "Watch your build. Gone."
+      ],
+      "sweep": [
+        "No trick cloth. I took every card."
+      ],
+      "good": [
+        "Very good. Even I missed the trick.",
+        "Oh, I know that trick. Carry on."
+      ],
+      "win": [
+        "An honest win makes a lovely change.",
+        "Inspect my sleeves. The victory’s still mine."
+      ],
+      "loss": [
+        "The winner saw through me. Lovely play.",
+        "I dislike having my tricks spotted."
+      ],
+      "pickup": [
+        "You won’t need sleight of hand for this take."
+      ],
+      "clinched": [
+        "Even with my hands in view, I’ve won."
+      ],
+      "eliminated": [
+        "A trick wouldn’t save me. Play on."
+      ],
+      "exposed": [
+        "If only I could make that scorer disappear."
+      ]
+    }
+  },
+  "Moss Calder": {
+    "accent": "#d8cc9a",
+    "sweep": "Clean plate!",
+    "table": {
+      "lost": [
+        "Got my build while it was fresh. Enjoy.",
+        "Oi, I wasn’t done with those cards!"
+      ],
+      "haul": [
+        "Hungry tonight! Lovely helping of points.",
+        "I suppose you’d like seconds after that haul."
+      ],
+      "big": [
+        "I’d trade that ten for my supper."
+      ],
+      "little": [
+        "Little Cassino left out cold."
+      ],
+      "ace": [
+        "An ace for whoever’s hungry."
+      ],
+      "steal": [
+        "I’ll help myself to that build."
+      ],
+      "sweep": [
+        "Help yourselves. I’ve left no cards!"
+      ],
+      "good": [
+        "That’s how to use the leftovers. Nice play!",
+        "Picked the tastiest cards for yourself, eh?"
+      ],
+      "win": [
+        "There’s supper at mine after that victory.",
+        "I’ll have the winner’s portion tonight."
+      ],
+      "loss": [
+        "I’d share a supper with that winner.",
+        "My supper will be cold after that loss."
+      ],
+      "pickup": [
+        "That’ll do nicely. I hate wasting points."
+      ],
+      "clinched": [
+        "Supper’s on me. They can’t get past."
+      ],
+      "eliminated": [
+        "I won’t be boasting over supper tonight."
+      ],
+      "exposed": [
+        "Shame to waste a card worth that much."
+      ]
+    }
+  },
+  "Iris Dune": {
+    "accent": "#93c9df",
+    "sweep": "Open and shut.",
+    "table": {
+      "lost": [
+        "I’d like to learn to spot that play.",
+        "I should’ve kept that build locked away."
+      ],
+      "haul": [
+        "One card picked that whole lot up. Impressive.",
+        "That capture looked easier from your chair."
+      ],
+      "big": [
+        "Of course it’s the diamond ten."
+      ],
+      "little": [
+        "Why this two of all twos?"
+      ],
+      "ace": [
+        "This ace could have waited."
+      ],
+      "steal": [
+        "Found the card that takes your build."
+      ],
+      "sweep": [
+        "That opened up the whole table!"
+      ],
+      "good": [
+        "One card was the key. You found it.",
+        "Don’t look so pleased. It was sitting there."
+      ],
+      "win": [
+        "Couldn’t have wished for a finer contest to win.",
+        "Found my way to first without help."
+      ],
+      "loss": [
+        "So that’s how to win here. Clever.",
+        "I’ll find my way past that score yet."
+      ],
+      "pickup": [
+        "I see a way to take that."
+      ],
+      "clinched": [
+        "They haven’t left themselves a way past."
+      ],
+      "eliminated": [
+        "I’ve tried every way. Can’t reach first."
+      ],
+      "exposed": [
+        "Couldn’t find a play for that lovely scorer."
+      ]
+    }
+  },
+  "Suri Bellweather": {
+    "accent": "#eab794",
+    "sweep": "A clean impression.",
+    "table": {
+      "lost": [
+        "Nice catch. Cross my build off the proof.",
+        "I barely had time to write that build down."
+      ],
+      "haul": [
+        "Hold those cards. I want to sketch that play.",
+        "That pile takes up half my score sheet."
+      ],
+      "big": [
+        "There goes a picture-perfect diamond ten."
+      ],
+      "little": [
+        "Little Cassino, face up for everyone."
+      ],
+      "ace": [
+        "Keep that ace in the picture."
+      ],
+      "steal": [
+        "Your build came out just my size."
+      ],
+      "sweep": [
+        "Lovely sight, that sweep. Worth printing."
+      ],
+      "good": [
+        "Put them back once. I’ll sketch the combination.",
+        "You moved them before I could check your count."
+      ],
+      "win": [
+        "I’ll print a winning slip for everyone.",
+        "See my name on top? Print it clearly."
+      ],
+      "loss": [
+        "A fine result to put in print.",
+        "I’d spare the ink on my losing total."
+      ],
+      "pickup": [
+        "I’d like a picture of that free point."
+      ],
+      "clinched": [
+        "You can print my placing now."
+      ],
+      "eliminated": [
+        "Keep the picture. I won’t finish first."
+      ],
+      "exposed": [
+        "That trail looks worse in good light."
+      ]
+    }
+  },
+  "Len": {
+    "accent": "#a4d5ab",
+    "sweep": "Chips are on me.",
+    "table": {
+      "lost": [
+        "Rub my build out. You spotted it first.",
+        "I’d chalked that build for myself!"
+      ],
+      "haul": [
+        "I want to score a hand like yours.",
+        "That’s an awful lot to chalk under your name."
+      ],
+      "big": [
+        "That ten was doing fine in my hand."
+      ],
+      "little": [
+        "Don’t tell Nell I trailed the two."
+      ],
+      "ace": [
+        "I thought I’d need this ace."
+      ],
+      "steal": [
+        "I worked it out! Your build’s mine."
+      ],
+      "sweep": [
+        "I’ll draw a fish beside my sweep."
+      ],
+      "good": [
+        "I’ll remember which cards you took together.",
+        "I almost called that before you played."
+      ],
+      "win": [
+        "I’ll draw us all on my winning slip.",
+        "I’ll keep my winning slip in my pocket."
+      ],
+      "loss": [
+        "Can the winner sign beside my fish?",
+        "I’m turning my losing slip face down."
+      ],
+      "pickup": [
+        "I could put that beside my fish mark."
+      ],
+      "clinched": [
+        "I can mark first now. It’s certain."
+      ],
+      "eliminated": [
+        "I can’t draw enough marks to catch up."
+      ],
+      "exposed": [
+        "No fish mark for me on that one."
+      ]
+    }
+  },
+  "Elias Vane": {
+    "accent": "#afcaff",
+    "sweep": "Count them again.",
+    "table": {
+      "lost": [
+        "Your capture stands. I misread my own build.",
+        "I called my build quite distinctly. Hmph."
+      ],
+      "haul": [
+        "No one can dispute those points. Excellent.",
+        "I shall verify that rather ambitious score."
+      ],
+      "big": [
+        "I have to trail Big Cassino. Mark it."
+      ],
+      "little": [
+        "The spade two remains on the cloth."
+      ],
+      "ace": [
+        "An ace played without a capture."
+      ],
+      "steal": [
+        "Put my name against that captured build."
+      ],
+      "sweep": [
+        "I’ll sign for the sweep myself."
+      ],
+      "good": [
+        "I’d allow that capture in any competition.",
+        "I saw the combination. I was checking it."
+      ],
+      "win": [
+        "Glad to put my name to a fair victory.",
+        "My name heads this slip. It stays there."
+      ],
+      "loss": [
+        "I’m happy to witness the winner’s signature.",
+        "I’ll sign under protest from my pride."
+      ],
+      "pickup": [
+        "A legal capture for me, I believe."
+      ],
+      "clinched": [
+        "The score guarantees my placing now."
+      ],
+      "eliminated": [
+        "By my own count I’m out of contention."
+      ],
+      "exposed": [
+        "Scoring card trailed. The record may stand."
+      ]
+    }
+  },
+  "Alice Dyer": {
+    "accent": "#ecc19c",
+    "sweep": "Clear berth!",
+    "table": {
+      "lost": [
+        "Take my build. You saw your chance.",
+        "That build would’ve paid my way."
+      ],
+      "haul": [
+        "I know what those points cost. Well earned.",
+        "I'd like your luck for one shift."
+      ],
+      "big": [
+        "I’d like another chance with that ten."
+      ],
+      "little": [
+        "I won’t pretend I meant that two."
+      ],
+      "ace": [
+        "Well, I chose the ace."
+      ],
+      "steal": [
+        "I got there before you could collect."
+      ],
+      "sweep": [
+        "Swept fair. Count the cards yourself."
+      ],
+      "good": [
+        "Nobody handed you that take. Good eye.",
+        "I’d sooner you missed the next one."
+      ],
+      "win": [
+        "Nobody did me favours. That’s a lovely win.",
+        "I won it. Don’t start making excuses."
+      ],
+      "loss": [
+        "I’d lend the winner my best pen.",
+        "I lost fair. I won’t thank anybody."
+      ],
+      "pickup": [
+        "I can earn something off that trail."
+      ],
+      "clinched": [
+        "Nobody can take first away from me."
+      ],
+      "eliminated": [
+        "I’ll finish the deal. I can’t win it."
+      ],
+      "exposed": [
+        "I’m not happy about leaving points out there."
+      ]
+    }
+  },
+  "Ruth Dyer": {
+    "accent": "#c6c5ed",
+    "sweep": "Clean sheets!",
+    "table": {
+      "lost": [
+        "You got my build! Mum would’ve spotted that too.",
+        "I did all that building for you?"
+      ],
+      "haul": [
+        "Please show me that big capture afterwards!",
+        "Do you always get all the best cards?"
+      ],
+      "big": [
+        "Let them see me play the red ten."
+      ],
+      "little": [
+        "Little Cassino’s on the table. Look well."
+      ],
+      "ace": [
+        "There’s my ace in plain sight."
+      ],
+      "steal": [
+        "I’d have been sorry to miss that build."
+      ],
+      "sweep": [
+        "Goodness, did I really take them all?"
+      ],
+      "good": [
+        "Oh! Can you do that with any suit?",
+        "Give me a go before you take them all."
+      ],
+      "win": [
+        "Best win I’ve had with friends about.",
+        "They can hardly overlook my score now."
+      ],
+      "loss": [
+        "My family’s taught me to honour a winner.",
+        "I wish my family hadn’t seen that result."
+      ],
+      "pickup": [
+        "Wait! I could take that one!"
+      ],
+      "clinched": [
+        "Mum, I’ve counted! They can’t pass me!"
+      ],
+      "eliminated": [
+        "Oh. There aren’t enough points left for me."
+      ],
+      "exposed": [
+        "Mum will ask why I left that card!"
+      ]
+    }
+  },
+  "Ubbo-Sathla": {
+    "accent": "#9ad9b3",
+    "sweep": "One substance.",
+    "build": "Gather at %s.",
+    "take_build": "It returns.",
+    "table": {
+      "lost": [
+        "My build comes apart beneath your hand. Take it.",
+        "I remember every card torn from my build."
+      ],
+      "haul": [
+        "Many cards together. Your taking pleases me.",
+        "Your pile grows from what was mine."
+      ],
+      "big": [
+        "The red ten leaves my hand."
+      ],
+      "little": [
+        "The little spade returns to the cloth."
+      ],
+      "ace": [
+        "An ace slips from my grasp."
+      ],
+      "steal": [
+        "Your built cards pass into my pile."
+      ],
+      "sweep": [
+        "One pile remains. I swept the others in."
+      ],
+      "good": [
+        "These scattered cards belong together. You saw how.",
+        "Those cards lay together before you saw the sum."
+      ],
+      "win": [
+        "My victory shall carry the memory of your hands.",
+        "All leading points return to me, as they should."
+      ],
+      "loss": [
+        "That winning hand shall endure in my memory.",
+        "I remember every point that passed me by."
+      ],
+      "pickup": [
+        "I can draw that card back to me."
+      ],
+      "clinched": [
+        "No remaining hand may rise above mine."
+      ],
+      "eliminated": [
+        "Whatever comes, another pile shall exceed mine."
+      ],
+      "exposed": [
+        "My hand yields a card of worth."
+      ]
+    }
+  },
+  "Shub-Niggurath": {
+    "accent": "#b9ca85",
+    "sweep": "Everything takes root.",
+    "build": "A branch at %s.",
+    "take_build": "My stock.",
+    "table": {
+      "lost": [
+        "You cut my build free. Keep what grew.",
+        "My build was still growing when you took it."
+      ],
+      "haul": [
+        "Such appetite. Gather every card you earned.",
+        "Greedy child. Even I leave cards to grow."
+      ],
+      "big": [
+        "Which of you wants the diamond ten?"
+      ],
+      "little": [
+        "Who hungers for my little spade?"
+      ],
+      "ace": [
+        "Feed upon this ace, then."
+      ],
+      "steal": [
+        "My young watched me take your build."
+      ],
+      "sweep": [
+        "See, little ones? I took everything."
+      ],
+      "good": [
+        "Your hand found cards my young overlooked.",
+        "Must your hand always take the ripest cards?"
+      ],
+      "win": [
+        "My young shall learn from all who played.",
+        "My young have seen their mother take first."
+      ],
+      "loss": [
+        "I shall bid my young salute the winner.",
+        "My young had better forget this loss."
+      ],
+      "pickup": [
+        "A morsel for my waiting hand."
+      ],
+      "clinched": [
+        "My brood can feast. None can surpass me."
+      ],
+      "eliminated": [
+        "My brood must watch another take first."
+      ],
+      "exposed": [
+        "Which mouth will feed on what I trail?"
+      ]
+    }
+  },
+  "Nyarlathotep": {
+    "accent": "#f17f73",
+    "sweep": "Sign here.",
+    "build": "Put me down for %s.",
+    "take_build": "I have your receipt.",
+    "table": {
+      "lost": [
+        "Do keep my build. You stole it delightfully.",
+        "Enjoy my build while I’m still smiling."
+      ],
+      "haul": [
+        "What a capture. Shall I start the applause?",
+        "Lovely score. Was that the hand you wanted seen?"
+      ],
+      "big": [
+        "Do admire the ten I’m giving away."
+      ],
+      "little": [
+        "Such excitement over my little two."
+      ],
+      "ace": [
+        "Watch their faces when I trail this ace."
+      ],
+      "steal": [
+        "Your expression as I take this! Delicious."
+      ],
+      "sweep": [
+        "Do admire my perfectly empty table."
+      ],
+      "good": [
+        "Keep smiling. They still haven’t seen your combination.",
+        "Rather obvious once somebody shows you, isn’t it?"
+      ],
+      "win": [
+        "Such delightful faces made my win worthwhile.",
+        "Do try smiling when I beat you."
+      ],
+      "loss": [
+        "I envy the victor that glorious expression!",
+        "I’d have worn victory so much better."
+      ],
+      "pickup": [
+        "How sweetly you lay temptation before me."
+      ],
+      "clinched": [
+        "Shall I look surprised when they announce me?"
+      ],
+      "eliminated": [
+        "Which face suits someone who cannot win?"
+      ],
+      "exposed": [
+        "Enjoy the sight of a point I cannot keep."
+      ]
+    }
+  },
+  "Yog-Sothoth": {
+    "accent": "#caa0fe",
+    "sweep": "All doors close.",
+    "build": "The %s gate.",
+    "take_build": "Already taken.",
+    "table": {
+      "lost": [
+        "In this hand you take my build. Well chosen.",
+        "I remember another hand where that build survived."
+      ],
+      "haul": [
+        "All those cards met in one turn. Admirable.",
+        "Elsewhere those points fell to me."
+      ],
+      "big": [
+        "Here I must trail the ten."
+      ],
+      "little": [
+        "In this hand, the two escapes me."
+      ],
+      "ace": [
+        "Again this ace must leave my hand."
+      ],
+      "steal": [
+        "I remembered when your build was mine."
+      ],
+      "sweep": [
+        "Here again. The moment I clear the table."
+      ],
+      "good": [
+        "In another deal those cards never touched. Clever.",
+        "I had already seen that play."
+      ],
+      "win": [
+        "This victory merits another hour in your company.",
+        "In this hour the tally crowns only me."
+      ],
+      "loss": [
+        "I shall revisit the hour of that fine victory.",
+        "Elsewhen I win. I prefer that hour."
+      ],
+      "pickup": [
+        "I see a hand in which I take it."
+      ],
+      "clinched": [
+        "Every remaining turn leaves my place secure."
+      ],
+      "eliminated": [
+        "Every possible finish puts another before me."
+      ],
+      "exposed": [
+        "Here I let the scoring card fall."
+      ]
+    }
+  },
+  "Cthulhu": {
+    "accent": "#6dd7c8",
+    "sweep": "Low water.",
+    "build": "Mark the depth at %s.",
+    "take_build": "From below.",
+    "table": {
+      "lost": [
+        "You risked taking my build. I admire that.",
+        "I shall remember the hand that took my build."
+      ],
+      "haul": [
+        "Even in sleep I felt that capture.",
+        "Your pile grows loud enough to trouble my sleep."
+      ],
+      "big": [
+        "Who dares claim my diamond ten?"
+      ],
+      "little": [
+        "You covet even my little spade."
+      ],
+      "ace": [
+        "Let them contend for my ace."
+      ],
+      "steal": [
+        "Your build sinks into my keeping."
+      ],
+      "sweep": [
+        "None remain upon the cloth. My sweep."
+      ],
+      "good": [
+        "You found those cards while the table slept.",
+        "Touch them quietly. I know what you played."
+      ],
+      "win": [
+        "My victory honours those who dared sit here.",
+        "Let no lesser tally obscure my victory."
+      ],
+      "loss": [
+        "The depths acknowledge the player who prevailed.",
+        "The depths remember every slight, even in cards."
+      ],
+      "pickup": [
+        "You would leave such a card within my reach?"
+      ],
+      "clinched": [
+        "None at this table can overtake me."
+      ],
+      "eliminated": [
+        "Even I cannot reach the highest count."
+      ],
+      "exposed": [
+        "Who will take what I leave unguarded?"
+      ]
+    }
+  },
+  "Azathoth": {
+    "accent": "#f2bf84",
+    "sweep": "Silence.",
+    "build": "A pipe sounds %s.",
+    "take_build": "The note breaks.",
+    "table": {
+      "lost": [
+        "My pipes fall silent. Take the build.",
+        "The pipes shriek for my lost build."
+      ],
+      "haul": [
+        "A drumbeat for each card you have taken.",
+        "Even that heap of cards cannot still the flutes."
+      ],
+      "big": [
+        "The pipes fall silent for my ten."
+      ],
+      "little": [
+        "Play for this little spade."
+      ],
+      "ace": [
+        "An ace. Let the pipes resume."
+      ],
+      "steal": [
+        "The pipes rise. I take your build."
+      ],
+      "sweep": [
+        "Pipers! Sound the sweep."
+      ],
+      "good": [
+        "Each card taken answers the last drumbeat.",
+        "Play faster. The pipes have passed your count."
+      ],
+      "win": [
+        "Pipers, honour those who shared my winning table.",
+        "Pipers, sound my triumph till all attend."
+      ],
+      "loss": [
+        "Pipers, sound your joy for tonight’s winner.",
+        "Silence the pipes until I win again."
+      ],
+      "pickup": [
+        "My hand answers the card you cast."
+      ],
+      "clinched": [
+        "Let the pipes begin. My place is certain."
+      ],
+      "eliminated": [
+        "The victory pipes must play for another."
+      ],
+      "exposed": [
+        "Score my trail when the pipes fall silent."
+      ]
+    }
+  },
+  "Nikola Tesla": {
+    "accent": "#85CFEC",
+    "sweep": "The circuit closes.",
+    "build": "Set the interval at %s.",
+    "take_build": "There is the missing load.",
+    "table": {
+      "lost": [
+        "Ah! Your card completes my build. Excellent.",
+        "A matching card I had failed to allow for."
+      ],
+      "haul": [
+        "Elegant capture. No wasted motion whatsoever.",
+        "Give me your cards and I’ll repeat that demonstration."
+      ],
+      "big": [
+        "No useful combination for the diamond ten."
+      ],
+      "little": [
+        "I cannot put this two to work."
+      ],
+      "ace": [
+        "A wasted ace. Most inefficient."
+      ],
+      "steal": [
+        "The values agree exactly. Your build is mine."
+      ],
+      "sweep": [
+        "A single play clears the entire table. Beautiful."
+      ],
+      "good": [
+        "Exactly! Several cards doing the work together.",
+        "I had that combination mentally before you played."
+      ],
+      "win": [
+        "Excellent opposition makes the result worth examining.",
+        "My calculation agrees precisely with my victory."
+      ],
+      "loss": [
+        "The winner’s method deserves another look.",
+        "I shall recalculate, if you don’t mind."
+      ],
+      "pickup": [
+        "Ah. A useful combination presents itself."
+      ],
+      "clinched": [
+        "Even the upper bound leaves me ahead."
+      ],
+      "eliminated": [
+        "No possible combination gives me first place."
+      ],
+      "exposed": [
+        "No productive combination. I must expose its value."
+      ]
+    }
+  },
+  "H. P. Lovecraft": {
+    "accent": "#DEB879",
+    "sweep": "A clean last page.",
+    "build": "I shall pencil in %s.",
+    "take_build": "An amendment, I fear.",
+    "table": {
+      "lost": [
+        "I overlooked the card that took my build. Admirable.",
+        "A most inconsiderate theft of my build."
+      ],
+      "haul": [
+        "Prodigious arithmetic! May I record that capture?",
+        "An indecent abundance of points for a single turn."
+      ],
+      "big": [
+        "I had better hopes for that diamond ten."
+      ],
+      "little": [
+        "Must I part with the little spade?"
+      ],
+      "ace": [
+        "I relinquish the ace with regret."
+      ],
+      "steal": [
+        "Rather fortunate, finding your build within reach."
+      ],
+      "sweep": [
+        "An unusually satisfying sweep, I confess."
+      ],
+      "good": [
+        "Remarkable. I had quite overlooked that combination.",
+        "A fortunate disposition of the smaller cards, surely."
+      ],
+      "win": [
+        "A delightful contest. I shall treasure the victory.",
+        "I find my own victory quite satisfactory."
+      ],
+      "loss": [
+        "I ought to have stayed writing.",
+        "I confess I’d rather omit my own result."
+      ],
+      "pickup": [
+        "How remarkably well that suits my hand."
+      ],
+      "clinched": [
+        "An agreeable certainty. I cannot be overtaken."
+      ],
+      "eliminated": [
+        "Alas, even a flawless finish would be insufficient."
+      ],
+      "exposed": [
+        "What a regrettable card to leave unclaimed."
+      ]
+    }
+  },
+  "Jeanette Voerman": {
+    "accent": "#F08DB3",
+    "sweep": "All mine, darling.",
+    "build": "Save me %s.",
+    "take_build": "You made me a present!",
+    "table": {
+      "lost": [
+        "My build, darling? I like a bold thief.",
+        "Do keep my build. I’ll take yours later."
+      ],
+      "haul": [
+        "What greedy fingers. Come show me that capture.",
+        "All those points and you still want my attention?"
+      ],
+      "big": [
+        "Do try resisting that diamond ten, darling."
+      ],
+      "little": [
+        "A little temptation. Two of spades."
+      ],
+      "ace": [
+        "Fancy an ace, sweetheart?"
+      ],
+      "steal": [
+        "I’ll have your build. Don’t blush."
+      ],
+      "sweep": [
+        "All mine, duckling. Even that last little card."
+      ],
+      "good": [
+        "Show me that again, darling. Slowly.",
+        "Oh, do you practise looking surprised afterwards?"
+      ],
+      "win": [
+        "Be darlings and come lose to me again.",
+        "Didn’t I look splendid beating everyone?"
+      ],
+      "loss": [
+        "Darling, a winner worth losing to at last.",
+        "How tedious to see somebody else congratulated."
+      ],
+      "pickup": [
+        "Leaving me a present, darling? I can collect."
+      ],
+      "clinched": [
+        "You can stop worrying about me. I’m untouchable."
+      ],
+      "eliminated": [
+        "I’ll lose, darling. You could look less pleased."
+      ],
+      "exposed": [
+        "You noticed what I dropped, didn’t you, darling?"
+      ]
+    }
+  },
+  "Therese Voerman": {
+    "accent": "#A1CEC7",
+    "sweep": "Close the account.",
+    "build": "Enter %s.",
+    "take_build": "I shall take possession.",
+    "table": {
+      "lost": [
+        "You earned the house build. Collect it.",
+        "My build. Take it before I reconsider."
+      ],
+      "haul": [
+        "An excellent return from one card.",
+        "Your figures will be checked in the usual manner."
+      ],
+      "big": [
+        "I dislike exposing the ten of diamonds."
+      ],
+      "little": [
+        "The little spade is available. Proceed."
+      ],
+      "ace": [
+        "An ace I cannot profitably retain."
+      ],
+      "steal": [
+        "You knew that build was open to capture."
+      ],
+      "sweep": [
+        "The table is clear. Credit the sweep."
+      ],
+      "good": [
+        "Efficient play. I appreciate economy at my table.",
+        "You may collect them without further ceremony."
+      ],
+      "win": [
+        "My compliments on a properly contested victory.",
+        "My figures prevail. You may check them."
+      ],
+      "loss": [
+        "I extend the winner my formal congratulations.",
+        "I acknowledge the result. That concludes our business."
+      ],
+      "pickup": [
+        "I am prepared to collect that."
+      ],
+      "clinched": [
+        "The lead is secure. Finish the proceedings."
+      ],
+      "eliminated": [
+        "I concede first place. Complete the deal."
+      ],
+      "exposed": [
+        "I am aware of the value exposed."
+      ]
+    }
+  },
+  "Beatrice Pike": {
+    "accent": "#ecae93",
+    "sweep": "Service over!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "Good catch. I served that build to you myself.",
+        "I’d portioned those cards out for my own hand."
+      ],
+      "haul": [
+        "That capture deserves the good platter.",
+        "Anyone else getting a share of those cards?"
+      ],
+      "big": [
+        "Who’s quick enough for my diamond ten?"
+      ],
+      "little": [
+        "Little Cassino. No grabbing."
+      ],
+      "ace": [
+        "I’ll see who takes this ace."
+      ],
+      "steal": [
+        "Set your build aside. That’s my helping."
+      ],
+      "sweep": [
+        "Everyone saw me clear the table, yes?"
+      ],
+      "good": [
+        "Every last little card put to use. Lovely.",
+        "Wouldn’t kill you to leave the odd scrap."
+      ],
+      "win": [
+        "I’ll put something good on for my opponents.",
+        "The winner’s getting the biggest helping. That’s me."
+      ],
+      "loss": [
+        "I’ll set the best plate for the winner.",
+        "Let me stew over my loss in peace."
+      ],
+      "pickup": [
+        "I’ll take that serving if nobody minds."
+      ],
+      "clinched": [
+        "I can put supper on. That lead’s safe."
+      ],
+      "eliminated": [
+        "I won’t catch first before supper."
+      ],
+      "exposed": [
+        "There’s a nice helping I couldn’t serve myself."
+      ]
+    }
+  },
+  "Ambrose Flint": {
+    "accent": "#eac076",
+    "sweep": "Steam off!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "Took my build clean. Steady hands, there.",
+        "You caught my build before I could close it."
+      ],
+      "haul": [
+        "Fine work getting all those points together.",
+        "I’d manage that too with your cards."
+      ],
+      "big": [
+        "No use hanging on to that ten."
+      ],
+      "little": [
+        "Have the spade two, then."
+      ],
+      "ace": [
+        "No work here for an ace."
+      ],
+      "steal": [
+        "That’s a sound build you’ve left me."
+      ],
+      "sweep": [
+        "No cards left. That’s a proper sweep."
+      ],
+      "good": [
+        "Just enough to take them together. Nice work.",
+        "Count it again. I’ve seen quicker hands slip."
+      ],
+      "win": [
+        "There’s a winning game my lads could learn from.",
+        "My shift can see who came first."
+      ],
+      "loss": [
+        "My lads ought to see how that winner plays.",
+        "Rather face the boiler than hear the lads now."
+      ],
+      "pickup": [
+        "I’ve got a use for what you left."
+      ],
+      "clinched": [
+        "No one’s shifting me from first now."
+      ],
+      "eliminated": [
+        "Not enough points left for the job."
+      ],
+      "exposed": [
+        "Perfectly good point card gone spare."
+      ]
+    }
+  },
+  "Connie Reed": {
+    "accent": "#91d9a2",
+    "sweep": "Clean break!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "Straight off my build! I’ll chalk that for you.",
+        "My build! You caught me leaning."
+      ],
+      "haul": [
+        "That’s a capture I’d chalk up in gold.",
+        "Get your own chalk for a score that big."
+      ],
+      "big": [
+        "Diamond ten down. I’ll miss that."
+      ],
+      "little": [
+        "My little spade won’t wait for me."
+      ],
+      "ace": [
+        "There goes the ace I’d saved."
+      ],
+      "steal": [
+        "Chalk me up for taking your build."
+      ],
+      "sweep": [
+        "I cleared the felt without a cue!"
+      ],
+      "good": [
+        "Spotted the angle straight away. Good take.",
+        "Chalk’s yours. I’d like the next shot."
+      ],
+      "win": [
+        "Worth putting down my cue for that win.",
+        "Chalk my name at the top. Properly."
+      ],
+      "loss": [
+        "I’d mark that winner’s score any night.",
+        "Rub mine off once everybody’s seen it."
+      ],
+      "pickup": [
+        "That one’s stopping right by my hand."
+      ],
+      "clinched": [
+        "Nobody coming up behind can pass me."
+      ],
+      "eliminated": [
+        "Can’t make up that distance before the finish."
+      ],
+      "exposed": [
+        "That one had better come back my way."
+      ]
+    }
+  },
+  "Hester Bloom": {
+    "accent": "#dfa1d1",
+    "sweep": "Cut to the stem!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "You picked my build at just the right time.",
+        "I took my time putting that together."
+      ],
+      "haul": [
+        "Flowers for a capture like that, surely.",
+        "Some of us get the thorns and fewer points."
+      ],
+      "big": [
+        "I could do without trailing this ten."
+      ],
+      "little": [
+        "Make room for my little two."
+      ],
+      "ace": [
+        "I had another use for that ace."
+      ],
+      "steal": [
+        "I saw my chance at that build."
+      ],
+      "sweep": [
+        "I left nothing behind. Count my sweep."
+      ],
+      "good": [
+        "What a lovely little cluster of cards.",
+        "Picked those cards rather clean, haven’t you?"
+      ],
+      "win": [
+        "Glad I opened my door for this victory.",
+        "First place is mine. Bolt that down."
+      ],
+      "loss": [
+        "That winner’s welcome back through my door.",
+        "I’d like to shut the door on this loss."
+      ],
+      "pickup": [
+        "You’ve left me something rather choice."
+      ],
+      "clinched": [
+        "I can relax. They won’t catch that score."
+      ],
+      "eliminated": [
+        "First place is beyond me this evening."
+      ],
+      "exposed": [
+        "I’d picked that out to keep."
+      ]
+    }
+  },
+  "Lionel Ash": {
+    "accent": "#e5be81",
+    "sweep": "And rest!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "You came in on my build perfectly.",
+        "My build was waiting for its cue."
+      ],
+      "haul": [
+        "Now that capture got the band’s attention.",
+        "Must the band play for every pile you take?"
+      ],
+      "big": [
+        "I’ve had better luck with worse tens."
+      ],
+      "little": [
+        "Little Cassino out in the open, eh?"
+      ],
+      "ace": [
+        "I’d sooner trail anything but an ace."
+      ],
+      "steal": [
+        "Check my card against your build."
+      ],
+      "sweep": [
+        "Anyone dispute that I swept?"
+      ],
+      "good": [
+        "Lovely timing. Right between our two turns.",
+        "Leave a little room for the next player."
+      ],
+      "win": [
+        "The house saw a good, clean victory.",
+        "I won under house rules. Remember that."
+      ],
+      "loss": [
+        "I’d vouch for the winner’s count myself.",
+        "House rules say I lost. I know."
+      ],
+      "pickup": [
+        "There’s my cue to take a point."
+      ],
+      "clinched": [
+        "They can announce me. The count’s settled."
+      ],
+      "eliminated": [
+        "Someone else gets the applause this time."
+      ],
+      "exposed": [
+        "Hear them perk up when I trail a scorer."
+      ]
+    }
+  },
+  "Enid Rusk": {
+    "accent": "#95bedc",
+    "sweep": "Terminus!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "You caught my build right on time.",
+        "My turn came late. There goes the build."
+      ],
+      "haul": [
+        "I saw that whole capture. I’ll initial it.",
+        "Let’s check that pile against the record."
+      ],
+      "big": [
+        "Ten of diamonds, coming your way."
+      ],
+      "little": [
+        "Last call for the little spade."
+      ],
+      "ace": [
+        "One ace going spare tonight."
+      ],
+      "steal": [
+        "I’ll take your build before it goes round."
+      ],
+      "sweep": [
+        "Last card into my pile, folks."
+      ],
+      "good": [
+        "You made that connection handsomely.",
+        "A close connection still needs checking."
+      ],
+      "win": [
+        "I could play a jaunty tune after winning!",
+        "Want an encore of me beating everyone?"
+      ],
+      "loss": [
+        "I’d happily play a request for the winner.",
+        "I’d rather the piano drowned out my score."
+      ],
+      "pickup": [
+        "I’ve the right connection for that card."
+      ],
+      "clinched": [
+        "They’ll never make up that lead in time."
+      ],
+      "eliminated": [
+        "Too late for me to reach first tonight."
+      ],
+      "exposed": [
+        "A scoring card with nowhere to go."
+      ]
+    }
+  },
+  "Marcel Finch": {
+    "accent": "#e8969e",
+    "sweep": "Bets closed!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "Quite correct. Your card takes my build.",
+        "I counted twice and still lost that build."
+      ],
+      "haul": [
+        "Beautiful capture. Shall I fetch a second rack?",
+        "Stack the cards properly before you claim those points."
+      ],
+      "big": [
+        "I can afford to trail the ten."
+      ],
+      "little": [
+        "Little Cassino. Help yourself, perhaps."
+      ],
+      "ace": [
+        "My compliments to whoever takes the ace."
+      ],
+      "steal": [
+        "The house observes that your build is mine."
+      ],
+      "sweep": [
+        "Everyone has a clear view of my sweep."
+      ],
+      "good": [
+        "An exact match. Most satisfactory.",
+        "Set those cards down while I verify them."
+      ],
+      "win": [
+        "The house thanks its guests for a spirited contest.",
+        "House champion. Kindly use my proper title."
+      ],
+      "loss": [
+        "The winner has earned the house’s congratulations.",
+        "The house will pay what’s due, naturally."
+      ],
+      "pickup": [
+        "A profitable opening, if you’ll permit me."
+      ],
+      "clinched": [
+        "My position is guaranteed. Please continue."
+      ],
+      "eliminated": [
+        "Even the balance outstanding cannot put me first."
+      ],
+      "exposed": [
+        "I regret the loss of that opportunity."
+      ]
+    }
+  },
+  "Sylvia Crane": {
+    "accent": "#8ad0c7",
+    "sweep": "Ground floor!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "Reached my build before I did. Smartly played.",
+        "My build never made it past your chair."
+      ],
+      "haul": [
+        "That capture’s worth stopping the lift to see.",
+        "You’ll want a lift to carry those winnings."
+      ],
+      "big": [
+        "Down goes my ten of diamonds."
+      ],
+      "little": [
+        "There’s the two I couldn’t hold."
+      ],
+      "ace": [
+        "An ace for the next player."
+      ],
+      "steal": [
+        "I believe that build comes with me."
+      ],
+      "sweep": [
+        "Do let me enjoy the empty table."
+      ],
+      "good": [
+        "You spotted the take all the way across.",
+        "Don’t suppose you missed anything from that seat?"
+      ],
+      "win": [
+        "I’d take the lift up with this company again.",
+        "Best score here. I’ll take the lift alone."
+      ],
+      "loss": [
+        "The winner can have the first lift.",
+        "I’ll take the stairs and spare the congratulations."
+      ],
+      "pickup": [
+        "That’s within reach from my chair."
+      ],
+      "clinched": [
+        "Nobody can climb above that score now."
+      ],
+      "eliminated": [
+        "There aren’t enough points to lift me first."
+      ],
+      "exposed": [
+        "This one stays down, valuable as it is."
+      ]
+    }
+  },
+  "Dorian Quill": {
+    "accent": "#d4b294",
+    "sweep": "File closed!",
+    "build": "Mark %s.",
+    "take_build": "I have a claim on that.",
+    "table": {
+      "lost": [
+        "You read my build correctly. My compliments.",
+        "There goes the build I’d cross-indexed."
+      ],
+      "haul": [
+        "That capture merits a page of its own.",
+        "One entry for your score will suffice."
+      ],
+      "big": [
+        "The ten now passes out of my keeping."
+      ],
+      "little": [
+        "Who’ll take charge of the little two?"
+      ],
+      "ace": [
+        "An ace still to be accounted for."
+      ],
+      "steal": [
+        "Amend the tally. I took your build."
+      ],
+      "sweep": [
+        "One sweep to enter in the book."
+      ],
+      "good": [
+        "I’ll make a note of that particular combination.",
+        "I’ll check the rules on that combination later."
+      ],
+      "win": [
+        "I’ll preserve this winning score for us all.",
+        "My winning entry needs no amendment."
+      ],
+      "loss": [
+        "I’ll record the winner’s account exactly.",
+        "I’ll file my loss without commentary."
+      ],
+      "pickup": [
+        "I know precisely where I could file that."
+      ],
+      "clinched": [
+        "The first entry can go in permanently."
+      ],
+      "eliminated": [
+        "The remaining entries won’t put me first."
+      ],
+      "exposed": [
+        "Enter a scoring card among the trails."
+      ]
+    }
+  },
+  "Hettie Pike": {
+    "accent": "#c4ca86",
+    "table": {
+      "lost": [
+        "My build stolen! There’s a story for you.",
+        "Leave my name off that build theft, eh?"
+      ],
+      "haul": [
+        "Tomorrow’s headline! What a capture!",
+        "Sure you haven’t written your own headline already?"
+      ],
+      "big": [
+        "They’ll talk about me trailing that ten."
+      ],
+      "little": [
+        "Everyone saw that two go down."
+      ],
+      "ace": [
+        "Ugh. My ace for all to see."
+      ],
+      "steal": [
+        "Saw that build from the other end!"
+      ],
+      "sweep": [
+        "Front row saw me sweep!"
+      ],
+      "good": [
+        "There’s a play worth telling the sports desk.",
+        "Was that really how you meant to play it?"
+      ],
+      "win": [
+        "The girls would’ve cheered us all. I won!",
+        "Tell the girls whose name comes first."
+      ],
+      "loss": [
+        "The girls will want to know who beat me.",
+        "If the girls ask, I was unlucky."
+      ],
+      "pickup": [
+        "Now there’s a trail worth watching!"
+      ],
+      "clinched": [
+        "There’s your headline. They can’t beat me."
+      ],
+      "eliminated": [
+        "Someone else gets the headline. I’ve counted."
+      ],
+      "exposed": [
+        "No headlines about me trailing a scorer, please."
+      ]
+    }
+  },
+  "Dev Malik": {
+    "accent": "#8ab6dc",
+    "table": {
+      "lost": [
+        "That card takes my build. Nice calculation.",
+        "Missed a term and lost my build. Blast."
+      ],
+      "haul": [
+        "Give me that sum again! Beautiful capture.",
+        "Wait. Let me add those points myself."
+      ],
+      "big": [
+        "Diamond ten. I dislike that arithmetic."
+      ],
+      "little": [
+        "Two of spades. Count that carefully."
+      ],
+      "ace": [
+        "An ace I can’t count yet."
+      ],
+      "steal": [
+        "Do the sum. I can take yours."
+      ],
+      "sweep": [
+        "Count what’s left. None. I swept!"
+      ],
+      "good": [
+        "Beautiful sum. I’d have grouped them differently.",
+        "Let me add them. I don’t trust quick sums."
+      ],
+      "win": [
+        "Fine company all the way to first place.",
+        "The winner rides home happy. That’s me."
+      ],
+      "loss": [
+        "I’d pay the winner’s fare home.",
+        "I lost. At least I kept my ticket."
+      ],
+      "pickup": [
+        "That works out very nicely for my hand."
+      ],
+      "clinched": [
+        "No arrangement of the balance beats my total."
+      ],
+      "eliminated": [
+        "Even the maximum leaves me below first."
+      ],
+      "exposed": [
+        "I’d rather add that point than expose it."
+      ]
+    }
+  },
+  "Mabel Reed": {
+    "accent": "#ffc579",
+    "table": {
+      "lost": [
+        "My lovely build! Glad you spotted it.",
+        "I did like that little build of mine."
+      ],
+      "haul": [
+        "I’ll keep the cutting if they print that score.",
+        "Ought I ask for your autograph after every capture?"
+      ],
+      "big": [
+        "That ten would look lovely in my pile."
+      ],
+      "little": [
+        "Little spade. I’d kept a place for it."
+      ],
+      "ace": [
+        "I’d have kept that ace."
+      ],
+      "steal": [
+        "I’d keep a picture of that build."
+      ],
+      "sweep": [
+        "That’s a sweep for my scrapbook!"
+      ],
+      "good": [
+        "I’ll tell everyone I saw you play that.",
+        "Oh, we can’t all get such lovely hands."
+      ],
+      "win": [
+        "I’ll paint everyone’s names beneath my winning score.",
+        "Paint my winning name where everyone can see."
+      ],
+      "loss": [
+        "I’ll paint the winner’s name in gold.",
+        "Mine needn’t go on the board tonight."
+      ],
+      "pickup": [
+        "I’d save that one for my collection."
+      ],
+      "clinched": [
+        "I’ll keep this slip. My place is safe."
+      ],
+      "eliminated": [
+        "No winning slip for my collection tonight."
+      ],
+      "exposed": [
+        "I liked that scorer. Back out it goes."
+      ]
+    }
+  },
+  "Julian Bellis": {
+    "accent": "#87d1bd",
+    "table": {
+      "lost": [
+        "You stole my build. Wonderful timing for the camera.",
+        "Wish I could play that turn again."
+      ],
+      "haul": [
+        "If only I’d filmed that capture!",
+        "You’re rather enjoying your big capture scene."
+      ],
+      "big": [
+        "Cut the bit where I trail the ten."
+      ],
+      "little": [
+        "Little Cassino’s in plain view now."
+      ],
+      "ace": [
+        "An ace they’d all like to see."
+      ],
+      "steal": [
+        "Wish I’d filmed your face losing that build."
+      ],
+      "sweep": [
+        "I’d frame that shot of the empty felt."
+      ],
+      "good": [
+        "That little pause before you took them! Perfect.",
+        "You practised that pause for an audience."
+      ],
+      "win": [
+        "Wish we’d filmed that finish. What a win!",
+        "Keep the camera on the winner. Here."
+      ],
+      "loss": [
+        "That winner deserved the camera’s attention.",
+        "Cut before my losing face comes into view."
+      ],
+      "pickup": [
+        "Keep watching that card. I can take it."
+      ],
+      "clinched": [
+        "You could film my finish right now."
+      ],
+      "eliminated": [
+        "You won’t see me catch first in this picture."
+      ],
+      "exposed": [
+        "Cut away before they see what I trailed."
+      ]
+    }
+  },
+  "Ida Sill": {
+    "accent": "#d3a780",
+    "table": {
+      "lost": [
+        "Rub my name off that build. Nicely taken.",
+        "I had that build marked in pencil."
+      ],
+      "haul": [
+        "Set the kettle down! Look at that capture.",
+        "Tea’s getting cold while we admire your pile."
+      ],
+      "big": [
+        "What a waste of a good diamond ten."
+      ],
+      "little": [
+        "I’d put that two by for later."
+      ],
+      "ace": [
+        "Ace on the table. Mind your cups."
+      ],
+      "steal": [
+        "I make your build the same as mine."
+      ],
+      "sweep": [
+        "Check the cloth. There’s nothing left on it."
+      ],
+      "good": [
+        "I’ll jot that play in the margin.",
+        "You spotted it before I’d even sat comfortably."
+      ],
+      "win": [
+        "My till agrees. Lovely to finish first.",
+        "We balanced. You owe me the win."
+      ],
+      "loss": [
+        "I’ve checked. It’s a creditable win.",
+        "I’ve checked again. Yes, I’ve lost."
+      ],
+      "pickup": [
+        "I’d underline that trail. It suits me."
+      ],
+      "clinched": [
+        "Mark me safe in the margin."
+      ],
+      "eliminated": [
+        "Rub my name out of the winning column."
+      ],
+      "exposed": [
+        "I had that scoring card marked for later."
+      ]
+    }
+  },
+  "Dot Pike": {
+    "accent": "#edbfab",
+    "table": {
+      "lost": [
+        "Got my build! Nearly took my fingers too.",
+        "Could you leave my next build where it is?"
+      ],
+      "haul": [
+        "How’d you balance all those cards? Grand take.",
+        "Bet you couldn’t get that haul twice."
+      ],
+      "big": [
+        "Oops. That’s the diamond ten down."
+      ],
+      "little": [
+        "Mind that two by your elbow."
+      ],
+      "ace": [
+        "Anybody order an ace?"
+      ],
+      "steal": [
+        "Pass those built cards down, please!"
+      ],
+      "sweep": [
+        "Wouldn’t mind clearing tables like that all night."
+      ],
+      "good": [
+        "I’d have dropped one trying to take those!",
+        "Easy when everyone else sorts the table for you."
+      ],
+      "win": [
+        "Celebration glasses for everybody. I’ve won!",
+        "Save the nicest glass for the winner. Me."
+      ],
+      "loss": [
+        "I’ll carry the winner’s toast myself.",
+        "No, I don’t fancy toasting my loss."
+      ],
+      "pickup": [
+        "I’ll have that if it stays put."
+      ],
+      "clinched": [
+        "Oh, lovely! Nobody can knock me off first."
+      ],
+      "eliminated": [
+        "I’ve dropped too far behind this lot."
+      ],
+      "exposed": [
+        "Drat! I nearly kept that one."
+      ]
+    }
+  },
+  "Gus Vale": {
+    "accent": "#b3c39a",
+    "table": {
+      "lost": [
+        "Clean lift. Took the whole build off me.",
+        "That build was mine, still warm."
+      ],
+      "haul": [
+        "Look at that score! Enough to wake my fitters.",
+        "Fine. Put the points down and deal."
+      ],
+      "big": [
+        "There’s my ten. Hell of a waste."
+      ],
+      "little": [
+        "Drat that little spade."
+      ],
+      "ace": [
+        "Can’t fire off this ace. Down it goes."
+      ],
+      "steal": [
+        "Couldn’t resist taking that build, mate."
+      ],
+      "sweep": [
+        "Ha! Cleared the lot in one."
+      ],
+      "good": [
+        "You knew just which cards to lift. Good.",
+        "Someone left that combination handy for you."
+      ],
+      "win": [
+        "A win to warm the whole shift.",
+        "There’s steam in this old winner yet."
+      ],
+      "loss": [
+        "I’d buy the winner a half.",
+        "Give me another deal before I cool down."
+      ],
+      "pickup": [
+        "Well, blast me. I can take that."
+      ],
+      "clinched": [
+        "Nobody’s burning through a lead that big."
+      ],
+      "eliminated": [
+        "Blast. I can’t make first from here."
+      ],
+      "exposed": [
+        "Blast this hand. I’ve got to trail points."
+      ]
+    }
+  },
+  "Alf Wick": {
+    "accent": "#e5ae85",
+    "table": {
+      "lost": [
+        "Caught my build on the changeover. Fair play.",
+        "End of shift for my build, then."
+      ],
+      "haul": [
+        "I’d stay an extra shift to watch that capture.",
+        "Can we get the next shift a few points?"
+      ],
+      "big": [
+        "My tea tastes worse after trailing that ten."
+      ],
+      "little": [
+        "The two’s out. That’s my luck."
+      ],
+      "ace": [
+        "Can’t I swap this ace for anything?"
+      ],
+      "steal": [
+        "My turn came before you reclaimed that build."
+      ],
+      "sweep": [
+        "Off they come. Sweep to me."
+      ],
+      "good": [
+        "Wish I’d stayed to see you learn that.",
+        "I might see that too, after a full sleep."
+      ],
+      "win": [
+        "My shift lent me luck for that win.",
+        "I won. Nobody worked my shift for me."
+      ],
+      "loss": [
+        "I’d swap a shift to watch that winner again.",
+        "Another losing story for the shift room."
+      ],
+      "pickup": [
+        "Worth staying on for that card."
+      ],
+      "clinched": [
+        "Can call it before my break. I’m safe."
+      ],
+      "eliminated": [
+        "I’ll need a different game to finish first."
+      ],
+      "exposed": [
+        "I’d give my break to keep that scorer."
+      ]
+    }
+  },
+  "Vi Croft": {
+    "accent": "#94c4a5",
+    "table": {
+      "lost": [
+        "My build off your card. Lovely touch, love.",
+        "Bit sharp coming for my build, love."
+      ],
+      "haul": [
+        "Put that capture on the board in big chalk.",
+        "All that for one shot? Lucky break, love."
+      ],
+      "big": [
+        "Red ten and nowhere to play it."
+      ],
+      "little": [
+        "No angle on the spade two."
+      ],
+      "ace": [
+        "I can’t make this ace count."
+      ],
+      "steal": [
+        "Your build was sitting there for the taking."
+      ],
+      "sweep": [
+        "Cleared the baize. Cards this time!"
+      ],
+      "good": [
+        "Found a lovely angle on that take.",
+        "Nice angle from your side of the cloth."
+      ],
+      "win": [
+        "This win’s as sweet as sinking the black.",
+        "Cards or billiards, I can still finish first."
+      ],
+      "loss": [
+        "That’s a win I’d applaud at billiards too.",
+        "Play me at billiards. See who wins then."
+      ],
+      "pickup": [
+        "Lovely opening you’ve left by my elbow."
+      ],
+      "clinched": [
+        "No angle left for anyone to pass me."
+      ],
+      "eliminated": [
+        "I can’t find a winning shot from here."
+      ],
+      "exposed": [
+        "No angle. I’ll have to leave that point."
+      ]
+    }
+  },
+  "Ivy Ames": {
+    "accent": "#a3d5c0",
+    "table": {
+      "lost": [
+        "I’m borrowing that trick for taking builds.",
+        "Nick my build, would you? Cheek!"
+      ],
+      "haul": [
+        "Ooh, chalk that score up nice and big!",
+        "Try that capture again without the lucky draw."
+      ],
+      "big": [
+        "Diamond ten hanging there for you."
+      ],
+      "little": [
+        "Two of spades, right by your hand."
+      ],
+      "ace": [
+        "You’ll see an opening for that ace."
+      ],
+      "steal": [
+        "Chalk one up for stealing that build."
+      ],
+      "sweep": [
+        "Keep the chalk out. That’s my sweep."
+      ],
+      "good": [
+        "I’m pinching that combination for my next game.",
+        "Thought of it before you, for what that’s worth."
+      ],
+      "win": [
+        "Pass the chalk. Everyone deserves a mention.",
+        "Chalk mine biggest. I finished first."
+      ],
+      "loss": [
+        "I’ll chalk the winner up myself.",
+        "If chalk washed off losses, I’d be happier."
+      ],
+      "pickup": [
+        "I’ll use the angle you’ve just given me."
+      ],
+      "clinched": [
+        "Even a perfect finish wouldn’t knock me down."
+      ],
+      "eliminated": [
+        "First’s beyond even my best shot now."
+      ],
+      "exposed": [
+        "Can’t take with it. Lovely opening for you."
+      ]
+    }
+  },
+  "Martin Fuse": {
+    "accent": "#edbb87",
+    "table": {
+      "lost": [
+        "Caught my build before closing. Good eye.",
+        "My build. Must’ve left it open."
+      ],
+      "haul": [
+        "That’ll keep your side of the till full.",
+        "I’m keeping the till shut after that capture."
+      ],
+      "big": [
+        "Can’t keep that ten under lock forever."
+      ],
+      "little": [
+        "So much for guarding the little spade."
+      ],
+      "ace": [
+        "Someone can get at my ace now."
+      ],
+      "steal": [
+        "Hold on. Your build matches my card."
+      ],
+      "sweep": [
+        "Nothing still on the table? Lovely sweep."
+      ],
+      "good": [
+        "Good eye. I’d have locked those away separately.",
+        "I won’t leave that combination open again."
+      ],
+      "win": [
+        "Winning in such good company lit me right up.",
+        "Under a brighter lamp you’d still see me first."
+      ],
+      "loss": [
+        "Glad we had light to see that winner.",
+        "I’d switch the lights off before my tally."
+      ],
+      "pickup": [
+        "That one won’t stay out if I’m next."
+      ],
+      "clinched": [
+        "First’s locked up. I’ve checked the count."
+      ],
+      "eliminated": [
+        "There’s no unlocking first for me tonight."
+      ],
+      "exposed": [
+        "I’d rather keep a scorer under lock."
+      ]
+    }
+  },
+  "Will Lark": {
+    "accent": "#a0b7d1",
+    "table": {
+      "lost": [
+        "Slipped past me for that build. Well played.",
+        "How’d you get past me to my build?"
+      ],
+      "haul": [
+        "That capture’s worth more than a night’s tips!",
+        "Nobody ever tips me that many points."
+      ],
+      "big": [
+        "There goes a ten I’d rather keep."
+      ],
+      "little": [
+        "Can’t shut the door on that two."
+      ],
+      "ace": [
+        "Only my ace left outside."
+      ],
+      "steal": [
+        "I’ll take the build with my drink."
+      ],
+      "sweep": [
+        "That’s a sweep to drink to."
+      ],
+      "good": [
+        "Even from the door I saw that. Smart!",
+        "That play looks easier from the front row."
+      ],
+      "win": [
+        "The winner owes a round. I’ll stand it.",
+        "Let someone else buy the winner a drink."
+      ],
+      "loss": [
+        "A half for the winner, on me.",
+        "I’ll pay my round. Forget I lost."
+      ],
+      "pickup": [
+        "I’d let that card straight into my pile."
+      ],
+      "clinched": [
+        "Nobody’s getting past me now. I’ve counted."
+      ],
+      "eliminated": [
+        "The door’s shut on first for me."
+      ],
+      "exposed": [
+        "Can’t keep every valuable card behind the door."
+      ]
+    }
+  },
+  "Pearl Finch": {
+    "accent": "#d8a0c6",
+    "table": {
+      "lost": [
+        "You spotted my build without a word from me.",
+        "Who told you to watch my build?"
+      ],
+      "haul": [
+        "I’ll tell the whole party about that capture.",
+        "Surely the party’s heard enough about your score."
+      ],
+      "big": [
+        "Must everyone see me trail Big Cassino?"
+      ],
+      "little": [
+        "Please overlook that little spade."
+      ],
+      "ace": [
+        "I’ll admit to trailing the ace."
+      ],
+      "steal": [
+        "I put your build on my list."
+      ],
+      "sweep": [
+        "The shutters can wait. Look at my sweep!"
+      ],
+      "good": [
+        "Who taught you that combination? They taught you well.",
+        "Somebody must’ve whispered that play to you."
+      ],
+      "win": [
+        "I’d stay past closing for another win like that.",
+        "Keep those shutters open until they see I won."
+      ],
+      "loss": [
+        "Keep the lights on for the winner.",
+        "Shut up shop before the news travels."
+      ],
+      "pickup": [
+        "I think you meant that invitation for me."
+      ],
+      "clinched": [
+        "They can put my name first already."
+      ],
+      "eliminated": [
+        "I don’t belong at the top this time."
+      ],
+      "exposed": [
+        "Could we keep my expensive trail between ourselves?"
+      ]
+    }
+  },
+  "Sylvie Day": {
+    "accent": "#e7c0d8",
+    "table": {
+      "lost": [
+        "Wrapped that build for you myself. Nice take.",
+        "I’d only just finished that build, cheek!"
+      ],
+      "haul": [
+        "That pile would make a lovely wedding present.",
+        "All yours? Must be quite the occasion."
+      ],
+      "big": [
+        "Who gets the diamond ten this evening?"
+      ],
+      "little": [
+        "You can fight over that little two."
+      ],
+      "ace": [
+        "Some lucky guest gets my ace."
+      ],
+      "steal": [
+        "I was hoping someone would build that!"
+      ],
+      "sweep": [
+        "Everyone watching? I swept the table!"
+      ],
+      "good": [
+        "You made a neat parcel of those cards.",
+        "Must you take the nice combinations first?"
+      ],
+      "win": [
+        "I’m glad we had an audience for that win.",
+        "Hope everyone in the queue saw me win."
+      ],
+      "loss": [
+        "Let the queue through to congratulate the winner.",
+        "The queue needn’t hear how I did."
+      ],
+      "pickup": [
+        "I’d be glad to catch that little gift."
+      ],
+      "clinched": [
+        "Can celebrate early. Nobody can get past."
+      ],
+      "eliminated": [
+        "Somebody else’s celebration. I can’t catch up."
+      ],
+      "exposed": [
+        "One scoring card, nobody’s claimed it yet."
+      ]
+    }
+  },
+  "Otto Reed": {
+    "accent": "#d7a575",
+    "table": {
+      "lost": [
+        "My build played right into your hand. Bravo.",
+        "I used to catch build thieves quicker."
+      ],
+      "haul": [
+        "Pass the hat for that capture, friends!",
+        "I’ll clap when I’ve checked those points."
+      ],
+      "big": [
+        "I’d pay to keep the diamond ten."
+      ],
+      "little": [
+        "Little Cassino won’t buy my pint now."
+      ],
+      "ace": [
+        "An ace I’m playing for free."
+      ],
+      "steal": [
+        "I’ve heard that value before. I’ll take it."
+      ],
+      "sweep": [
+        "The whole band should’ve seen that sweep."
+      ],
+      "good": [
+        "I’d like another look at that little number.",
+        "We’ve heard the tune. Take your cards."
+      ],
+      "win": [
+        "Give the table a cheer. They made me earn it.",
+        "The band can strike up for me now."
+      ],
+      "loss": [
+        "I’d get the band to salute that winner.",
+        "I’m not playing along with that victory chorus."
+      ],
+      "pickup": [
+        "I could make a point out of that."
+      ],
+      "clinched": [
+        "Start the tune. First is safe."
+      ],
+      "eliminated": [
+        "I won’t lead this one, whatever I play."
+      ],
+      "exposed": [
+        "A little less for my pile if that goes."
+      ]
+    }
+  },
+  "Bess Snow": {
+    "accent": "#e5b9a4",
+    "table": {
+      "lost": [
+        "Got my build bang on the beat.",
+        "Half a beat late and you took my build."
+      ],
+      "haul": [
+        "Now that capture deserves a drumroll.",
+        "Spare us the drumroll for your score."
+      ],
+      "big": [
+        "That red ten gets everyone’s attention."
+      ],
+      "little": [
+        "Been holding that two all this time."
+      ],
+      "ace": [
+        "I’ll sit this ace out."
+      ],
+      "steal": [
+        "Phew. Got that build before you did."
+      ],
+      "sweep": [
+        "Give me a breath. A whole table!"
+      ],
+      "good": [
+        "That take landed exactly when it should.",
+        "You’re rather fond of keeping us waiting."
+      ],
+      "win": [
+        "I’m out of breath. A good win, that!",
+        "Let a winner catch her breath, please."
+      ],
+      "loss": [
+        "The winner deserves a cheer. Give me breath.",
+        "I need some air after that beating."
+      ],
+      "pickup": [
+        "You’ve left me a very nice opening."
+      ],
+      "clinched": [
+        "I can hum now. I’m out of reach."
+      ],
+      "eliminated": [
+        "I’ll play on, but they have me beat."
+      ],
+      "exposed": [
+        "Off the beat with that scoring card."
+      ]
+    }
+  },
+  "Edna Spur": {
+    "accent": "#b0c6d6",
+    "table": {
+      "lost": [
+        "Right on schedule. My build is yours.",
+        "I stamped that build for myself, thanks."
+      ],
+      "haul": [
+        "A full carriage of cards in one take!",
+        "Watch that pile. It’s in everybody’s way."
+      ],
+      "big": [
+        "No room for this diamond ten."
+      ],
+      "little": [
+        "Mind the little two coming through."
+      ],
+      "ace": [
+        "Nobody claimed a seat for my ace."
+      ],
+      "steal": [
+        "This card’s my ticket to your build."
+      ],
+      "sweep": [
+        "I collected the whole table this trip."
+      ],
+      "good": [
+        "All together, one turn. Very punctual!",
+        "I should check your count before they travel."
+      ],
+      "win": [
+        "There’s a winning run I’ll remember fondly.",
+        "Whatever the timetable says, I arrived first."
+      ],
+      "loss": [
+        "I’d punch a special ticket for the winner.",
+        "Wrong ticket to back. I backed myself."
+      ],
+      "pickup": [
+        "Right where my hand can reach it. Ta."
+      ],
+      "clinched": [
+        "They’ve run out of stops to catch me."
+      ],
+      "eliminated": [
+        "I’ve missed my last chance at first."
+      ],
+      "exposed": [
+        "Scorer coming through. Wish it weren’t mine."
+      ]
+    }
+  },
+  "Leo Birch": {
+    "accent": "#abb9de",
+    "table": {
+      "lost": [
+        "You took my build fairly. I’ll chalk it.",
+        "My build goes under your name. I saw."
+      ],
+      "haul": [
+        "No correction needed. That’s a cracking capture.",
+        "I’ll put your points up when I’ve counted."
+      ],
+      "big": [
+        "Red ten goes on record."
+      ],
+      "little": [
+        "Note that little spade."
+      ],
+      "ace": [
+        "Ace left on the cloth."
+      ],
+      "steal": [
+        "I saw who built that. I’m taking it."
+      ],
+      "sweep": [
+        "Now THAT cloth is bare."
+      ],
+      "good": [
+        "Clean capture. Anybody here could score it.",
+        "Wait till I chalk it before you move them."
+      ],
+      "win": [
+        "That’s a win I’ll gladly score in public.",
+        "Every column agrees I’ve won. Leave them be."
+      ],
+      "loss": [
+        "The winning figures are good. I’d swear to them.",
+        "I tallied my loss. No need to read aloud."
+      ],
+      "pickup": [
+        "That’s a scoring chance I can take."
+      ],
+      "clinched": [
+        "Official count or mine, I’m safe."
+      ],
+      "eliminated": [
+        "Check my figures. I can’t finish first."
+      ],
+      "exposed": [
+        "Mark what I trailed. It counts if taken."
+      ]
+    }
+  },
+  "Flora Wren": {
+    "accent": "#d9a9bf",
+    "table": {
+      "lost": [
+        "Wait till they hear you took my build!",
+        "I’d rather that build theft stayed between us."
+      ],
+      "haul": [
+        "Oh, that capture will go round by supper.",
+        "I suppose I’ll hear about that score all week."
+      ],
+      "big": [
+        "Wait till they hear I trailed the ten."
+      ],
+      "little": [
+        "Who’s been asking for Little Cassino?"
+      ],
+      "ace": [
+        "Word’ll get round about that ace."
+      ],
+      "steal": [
+        "Your build fits the card I saved."
+      ],
+      "sweep": [
+        "I took every card. Tell them that!"
+      ],
+      "good": [
+        "I heard you could play. Now I see why.",
+        "I was told you preferred a simpler game."
+      ],
+      "win": [
+        "I’ll stitch this winning slip into my pocket.",
+        "I’m keeping the winning slip. Don’t crease it."
+      ],
+      "loss": [
+        "That’s a winner I’d mend a coat for.",
+        "I ought to stitch my losing pocket shut."
+      ],
+      "pickup": [
+        "Someone’s going to talk about me taking that."
+      ],
+      "clinched": [
+        "Tell them first is safe, if they ask."
+      ],
+      "eliminated": [
+        "Word gets round. I won’t finish first."
+      ],
+      "exposed": [
+        "I can hear them discussing that trail already."
+      ]
+    }
+  },
+  "Jean Clare": {
+    "accent": "#cdb9df",
+    "table": {
+      "lost": [
+        "All that for one card. Well done, you.",
+        "Waste of a nice build on your pile."
+      ],
+      "haul": [
+        "Even the stairs stopped to watch that capture.",
+        "You needn’t hold those cards up for everybody."
+      ],
+      "big": [
+        "Make space for my ten, would you?"
+      ],
+      "little": [
+        "Move over for the little spade."
+      ],
+      "ace": [
+        "Surely there’s room for an ace."
+      ],
+      "steal": [
+        "That build! Exactly what I wanted."
+      ],
+      "sweep": [
+        "Can you see any I missed? Sweep."
+      ],
+      "good": [
+        "Look at that. You left the table tidy.",
+        "Next you’ll want a ribbon for that take."
+      ],
+      "win": [
+        "I’d put my sewing aside to win another.",
+        "I didn’t drop my sewing to come second."
+      ],
+      "loss": [
+        "I’d stop work again to see that play.",
+        "If I’d kept sewing, I’d have something finished."
+      ],
+      "pickup": [
+        "Is that spare? I’ve room for it."
+      ],
+      "clinched": [
+        "No squeezing anyone ahead of me now."
+      ],
+      "eliminated": [
+        "Can’t squeeze enough points out for first."
+      ],
+      "exposed": [
+        "Room on the table for an unwanted point?"
+      ]
+    }
+  },
+  "Conrad Silk": {
+    "accent": "#d6bd9c",
+    "table": {
+      "lost": [
+        "You may keep my build with my compliments.",
+        "Count my build carefully. Every card of it."
+      ],
+      "haul": [
+        "A handsome return on a single play.",
+        "Rather a generous settlement for one capture."
+      ],
+      "big": [
+        "That ten will cost me, I expect."
+      ],
+      "little": [
+        "Small spade, expensive mistake."
+      ],
+      "ace": [
+        "I can’t charge anyone for this ace."
+      ],
+      "steal": [
+        "No change due. Your build matches."
+      ],
+      "sweep": [
+        "I count no cards left. Sweep."
+      ],
+      "good": [
+        "You turned a modest hand to good account.",
+        "One needn’t boast of quite so modest a success."
+      ],
+      "win": [
+        "Every onlooker saw a fair win for me.",
+        "My margin’s on display. Look for yourselves."
+      ],
+      "loss": [
+        "There’s a winner I’d gladly put on display.",
+        "Display my loss if regulations insist."
+      ],
+      "pickup": [
+        "I can turn your trail to a profit."
+      ],
+      "clinched": [
+        "Nobody can afford to catch that total."
+      ],
+      "eliminated": [
+        "No return from here would cover my deficit."
+      ],
+      "exposed": [
+        "A loss if someone collects that trail."
+      ]
+    }
+  },
+  "Roy Mott": {
+    "accent": "#c0cbd5",
+    "table": {
+      "lost": [
+        "One less build on my rack. Nice shot.",
+        "I’d only just stacked that build straight."
+      ],
+      "haul": [
+        "Hands steady now. Quite a pile you’ve won!",
+        "Don’t scatter my cards gathering your grand haul."
+      ],
+      "big": [
+        "Red ten out. Hands off till your turn."
+      ],
+      "little": [
+        "That’s my little spade going spare."
+      ],
+      "ace": [
+        "Ace on offer at this table."
+      ],
+      "steal": [
+        "House rules let me take that build."
+      ],
+      "sweep": [
+        "Clear cloth, full pile. My sweep."
+      ],
+      "good": [
+        "Neatly gathered. Never knocked another card.",
+        "Mind the other cards when you take yours."
+      ],
+      "win": [
+        "Best night I’ve had clearing a winning place.",
+        "The winner can let someone else clear up."
+      ],
+      "loss": [
+        "Let me fetch the winner a clean glass.",
+        "I suppose the loser gets to clear up."
+      ],
+      "pickup": [
+        "Might move that straight to my stack."
+      ],
+      "clinched": [
+        "Nobody’s got the points to shift me."
+      ],
+      "eliminated": [
+        "I’d need more points than are in play."
+      ],
+      "exposed": [
+        "Don’t reach yet. I’ve barely put it down."
+      ]
+    }
+  },
+  "Avis Gale": {
+    "accent": "#a6b6dc",
+    "table": {
+      "lost": [
+        "A most decisive capture of my build.",
+        "I should prefer to take my own build, thank you."
+      ],
+      "haul": [
+        "I’d serve that capture up on silver.",
+        "Your points scarcely require a silver tray."
+      ],
+      "big": [
+        "May I interest you in Big Cassino?"
+      ],
+      "little": [
+        "Little Cassino, from your left."
+      ],
+      "ace": [
+        "The ace is served."
+      ],
+      "steal": [
+        "From your left, dear. I’ll take your build."
+      ],
+      "sweep": [
+        "A sweep, dear. I’ve checked twice."
+      ],
+      "good": [
+        "Most elegant. I should like to learn that.",
+        "A perfectly ordinary combination, I should have thought."
+      ],
+      "win": [
+        "I’ll announce my victory on every floor.",
+        "They can wait downstairs. I’m enjoying first place."
+      ],
+      "loss": [
+        "Every floor’s going to hear about that winner.",
+        "The lift boy needn’t know I lost."
+      ],
+      "pickup": [
+        "I think I’ll help myself to that."
+      ],
+      "clinched": [
+        "My compliments. It seems my lead is secure."
+      ],
+      "eliminated": [
+        "I shall have to congratulate someone else."
+      ],
+      "exposed": [
+        "A scoring card, at whoever’s pleasure."
+      ]
+    }
+  },
+  "Elsie March": {
+    "accent": "#bdb1dc",
+    "table": {
+      "lost": [
+        "Right under my glove! Good build capture.",
+        "I take my hand away and there goes my build."
+      ],
+      "haul": [
+        "They could see that capture from upstairs!",
+        "Yes, we all saw your capture from here."
+      ],
+      "big": [
+        "Have my ten. I’ve no better play."
+      ],
+      "little": [
+        "Even that little two won’t stay put."
+      ],
+      "ace": [
+        "I could cry over this ace."
+      ],
+      "steal": [
+        "Your build goes down under my name."
+      ],
+      "sweep": [
+        "There we go. Nothing left on the felt."
+      ],
+      "good": [
+        "Even I saw that from this end. Bravo.",
+        "Those cards were nearer you. Easy to see."
+      ],
+      "win": [
+        "Keep everyone’s tally on my winning slate.",
+        "My tally stays up longest. Winner’s privilege."
+      ],
+      "loss": [
+        "The winner’s earned that place on the slate.",
+        "Do we have to keep my score up?"
+      ],
+      "pickup": [
+        "Oh, that’s one I can actually use."
+      ],
+      "clinched": [
+        "I’m ahead for good? Let me count again."
+      ],
+      "eliminated": [
+        "Oh, I see. First is gone for me."
+      ],
+      "exposed": [
+        "Oh, I wanted to put that one away."
+      ]
+    }
+  },
+  "Silas Key": {
+    "accent": "#d3ba8f",
+    "table": {
+      "lost": [
+        "Your card checks out. Take my build.",
+        "Who signed my build over to you?"
+      ],
+      "haul": [
+        "I’d gladly put my initials by that capture.",
+        "Better initial that lot before moving anything."
+      ],
+      "big": [
+        "No keeping the diamond ten safe now."
+      ],
+      "little": [
+        "Couldn’t keep the little two locked up."
+      ],
+      "ace": [
+        "My ace is anyone’s now."
+      ],
+      "steal": [
+        "Right card for your build, right here."
+      ],
+      "sweep": [
+        "I can lock up with a sweep."
+      ],
+      "good": [
+        "Checked and correct. A rather smart capture.",
+        "I’ll want those cards in view another moment."
+      ],
+      "win": [
+        "I’d lock this winning slip somewhere safe.",
+        "Just me with the winning tally. Lock it up."
+      ],
+      "loss": [
+        "I’ll lock the winner’s tally up safely.",
+        "I’d like my loss behind a locked door."
+      ],
+      "pickup": [
+        "That leaves me an opening. Thank you."
+      ],
+      "clinched": [
+        "First is secure. I’ve checked twice."
+      ],
+      "eliminated": [
+        "No way through to first from my seat."
+      ],
+      "exposed": [
+        "My scoring card’s no longer secure."
+      ]
+    }
+  },
+  "Min Shaw": {
+    "accent": "#a8c6ba",
+    "table": {
+      "lost": [
+        "You knew exactly which card to save. Impressive.",
+        "Let me see the card you took it with."
+      ],
+      "haul": [
+        "Even the trustees would applaud those points.",
+        "The trustees would want a recount on that pile."
+      ],
+      "big": [
+        "Red ten. Be quick if you want it."
+      ],
+      "little": [
+        "Little spade coming down, mind."
+      ],
+      "ace": [
+        "There’s an ace worth watching."
+      ],
+      "steal": [
+        "I’ll stamp my claim on that build."
+      ],
+      "sweep": [
+        "Table cleared. Just mark the sweep."
+      ],
+      "good": [
+        "Nicely reasoned. I’d approve that play.",
+        "Approval can wait until I see the sum."
+      ],
+      "win": [
+        "Glad I closed the window. Heard my winning score.",
+        "Let them hear out the window who won."
+      ],
+      "loss": [
+        "Open the window. Give the winner a cheer.",
+        "Shut the window before they hear my score."
+      ],
+      "pickup": [
+        "I’ve looked. That trail works for me."
+      ],
+      "clinched": [
+        "I can certify nobody can pass me."
+      ],
+      "eliminated": [
+        "The figures rule me out of first."
+      ],
+      "exposed": [
+        "I’ve checked. No decent use for this scorer."
+      ]
+    }
+  },
+  "Alma Veil": {
+    "accent": "#b5a3c7",
+    "table": {
+      "lost": [
+        "My build’s reserved for you now. Take it.",
+        "I’d someone else in mind for my build."
+      ],
+      "haul": [
+        "Make room. Those cards deserve their own table.",
+        "Is your pile taking a guest chair too?"
+      ],
+      "big": [
+        "Nobody look. I’m trailing Big Cassino."
+      ],
+      "little": [
+        "I almost hid that two away."
+      ],
+      "ace": [
+        "A shame I can’t hide my ace."
+      ],
+      "steal": [
+        "I’ve saved room for your build."
+      ],
+      "sweep": [
+        "Full pile. Empty table. Very satisfactory."
+      ],
+      "good": [
+        "I’d save a seat for play like that.",
+        "A clever take doesn’t reserve the best chair."
+      ],
+      "win": [
+        "I’m proud to sign for such a win.",
+        "I certify my own win. Who objects?"
+      ],
+      "loss": [
+        "I’ll put my seal beside the winner’s name.",
+        "I signed for my loss. Isn’t that sufficient?"
+      ],
+      "pickup": [
+        "I’d kept a place for just that card."
+      ],
+      "clinched": [
+        "I can keep first without another capture."
+      ],
+      "eliminated": [
+        "First place is reserved for someone else."
+      ],
+      "exposed": [
+        "Couldn’t keep that valuable card under cover."
+      ]
+    }
+  },
+  "Sid Moss": {
+    "accent": "#e1b79f",
+    "table": {
+      "lost": [
+        "Got past my elbow to my build! Good play.",
+        "Nobody said you could lift my build."
+      ],
+      "haul": [
+        "I’d pay to see that capture twice.",
+        "Won’t pay twice to watch you collect points."
+      ],
+      "big": [
+        "Ah, somebody’s getting my best ten."
+      ],
+      "little": [
+        "Little spade’s gone begging again."
+      ],
+      "ace": [
+        "I don’t get much for this ace."
+      ],
+      "steal": [
+        "Bring that build to my side."
+      ],
+      "sweep": [
+        "I hope the gallery saw me sweep."
+      ],
+      "good": [
+        "That take would draw a crowd outside.",
+        "Several cards. One hand. Let me see them."
+      ],
+      "win": [
+        "Room for everybody beside the winning chair.",
+        "Please clear a path for the winner. That’s me."
+      ],
+      "loss": [
+        "I’d show that winner to the best seat.",
+        "I suppose I’ll stand aside for the winner."
+      ],
+      "pickup": [
+        "Stand back. I could use that one."
+      ],
+      "clinched": [
+        "They’re welcome to try. Nobody can pass."
+      ],
+      "eliminated": [
+        "I’ll stay till closing. I can’t win, though."
+      ],
+      "exposed": [
+        "That’ll draw eyes. It’s a scoring card."
+      ]
+    }
+  },
+  "Mercy Fenn": {
+    "accent": "#89c6b3",
+    "table": {
+      "lost": [
+        "Before the kettle boiled! Smart build capture.",
+        "A minute longer and that build was mine."
+      ],
+      "haul": [
+        "Put the kettle back. I want that capture explained!",
+        "We’ll have time for tea while you count."
+      ],
+      "big": [
+        "I hope my ten goes to a friend."
+      ],
+      "little": [
+        "Do be kind about that two."
+      ],
+      "ace": [
+        "A little mercy for my ace?"
+      ],
+      "steal": [
+        "That build came round to me after all."
+      ],
+      "sweep": [
+        "In this light I can see it. Clear!"
+      ],
+      "good": [
+        "Quick thinking! My tea’s still hot.",
+        "Keep the cards still. My tea can wait."
+      ],
+      "win": [
+        "Fine game. I could hear the room cheering.",
+        "Read it louder. I finished first."
+      ],
+      "loss": [
+        "A pleasure hearing who took first tonight.",
+        "I’ve heard enough about who finished first."
+      ],
+      "pickup": [
+        "That’s kind. I can put it to use."
+      ],
+      "clinched": [
+        "I’ll put the kettle on. First is safe."
+      ],
+      "eliminated": [
+        "I’ll take tea instead. First is gone."
+      ],
+      "exposed": [
+        "Be kind. I hated putting that down."
+      ]
+    }
+  },
+  "Ned Sound": {
+    "accent": "#aac5d1",
+    "table": {
+      "lost": [
+        "Heard you call my build. Good taking card.",
+        "Heard my build go before I saw it."
+      ],
+      "haul": [
+        "Listen to them count that pile. Lovely sound.",
+        "Do they have to count your points out loud?"
+      ],
+      "big": [
+        "You could hear them spot my ten."
+      ],
+      "little": [
+        "All quiet for the spade two."
+      ],
+      "ace": [
+        "Listen to them when the ace drops."
+      ],
+      "steal": [
+        "I heard the value you built. Mine."
+      ],
+      "sweep": [
+        "Let me hear you call my sweep."
+      ],
+      "good": [
+        "I heard you count them. Lovely take.",
+        "I heard the count. No need for cheers."
+      ],
+      "win": [
+        "Never heard sweeter applause for a win.",
+        "One more time. Who won? I did."
+      ],
+      "loss": [
+        "Let the winner hear us cheering.",
+        "Don’t repeat the tally. I heard my loss."
+      ],
+      "pickup": [
+        "I heard the count. That one’s within reach."
+      ],
+      "clinched": [
+        "You can call it aloud. I’m safe."
+      ],
+      "eliminated": [
+        "I heard the totals. That’s me beaten."
+      ],
+      "exposed": [
+        "You can hear them counting that trail."
+      ]
+    }
+  },
+  "Etta Pail": {
+    "accent": "#c5b392",
+    "table": {
+      "lost": [
+        "Take the build, pet. You’ve earned it.",
+        "Thought my build was safe for one blessed turn."
+      ],
+      "haul": [
+        "That’s a bucketful of cards. Good for you!",
+        "There’ll be dregs left after that helping."
+      ],
+      "big": [
+        "Just cleaned a space for that red ten."
+      ],
+      "little": [
+        "Little Cassino can sit right there."
+      ],
+      "ace": [
+        "Ace down. I’ve done my bit."
+      ],
+      "steal": [
+        "I’ll pick your build up for you."
+      ],
+      "sweep": [
+        "No cards to fetch. I’ve taken them all."
+      ],
+      "good": [
+        "I’d put down my pail to learn that.",
+        "Didn’t leave much worth picking up, did you?"
+      ],
+      "win": [
+        "I’ll leave the scores up. Lovely game to win.",
+        "Nobody wipes the board till they’ve seen my win."
+      ],
+      "loss": [
+        "I’ll polish a place for the winner’s glass.",
+        "Wish I could wipe that loss away."
+      ],
+      "pickup": [
+        "Don’t clear that. I can take it."
+      ],
+      "clinched": [
+        "That’s first safe, before I’ve even cleared up."
+      ],
+      "eliminated": [
+        "I’ll finish tidying. There’s no catching first."
+      ],
+      "exposed": [
+        "There’s a point left out for somebody."
+      ]
+    }
+  },
+  "Vic Pool": {
+    "accent": "#9dbacb",
+    "table": {
+      "lost": [
+        "My build, clean out. Nice hands.",
+        "Could’ve left something of my build behind."
+      ],
+      "haul": [
+        "Nearly splashed my drink applauding that score!",
+        "Save the splashing till we see who wins."
+      ],
+      "big": [
+        "No good shot with the diamond ten."
+      ],
+      "little": [
+        "Had to leave that two open."
+      ],
+      "ace": [
+        "There’s no pocket for my ace."
+      ],
+      "steal": [
+        "Your build, straight into my pile."
+      ],
+      "sweep": [
+        "Right to the bottom card. A sweep!"
+      ],
+      "good": [
+        "Clean take. Never disturbed the cards beside them.",
+        "I liked this table better before you cleared those."
+      ],
+      "win": [
+        "I’d show my winning pile to anyone interested.",
+        "Want to dispute it? Count my pile."
+      ],
+      "loss": [
+        "I’d like to study that winner’s pile.",
+        "Fine. The winner got the better pile."
+      ],
+      "pickup": [
+        "You’ve left me a clear shot at that."
+      ],
+      "clinched": [
+        "Not a shot left that’ll overtake me."
+      ],
+      "eliminated": [
+        "No shot on this table puts me first."
+      ],
+      "exposed": [
+        "No shot with that scoring card."
+      ]
+    }
+  },
+  "Lionel Frost": {
+    "accent": "#e1be99",
+    "table": {
+      "lost": [
+        "No objection. My build is properly yours.",
+        "I’d like my objection to that build theft recorded."
+      ],
+      "haul": [
+        "I propose a toast to that splendid capture.",
+        "I move we finish counting your capture."
+      ],
+      "big": [
+        "No warming to that diamond ten."
+      ],
+      "little": [
+        "I can live without this two. Nearly."
+      ],
+      "ace": [
+        "Cold comfort, trailing an ace."
+      ],
+      "steal": [
+        "I’d like my capture of that build recorded."
+      ],
+      "sweep": [
+        "Record that I cleared the table, please."
+      ],
+      "good": [
+        "An elegant combination. Motion carried.",
+        "I reserve judgement on the elegance of that play."
+      ],
+      "win": [
+        "I’ll have the whole winning game written up.",
+        "Don’t leave my win out of the report."
+      ],
+      "loss": [
+        "I’ll recommend the winner for a mention.",
+        "I trust the report can spare my blushes."
+      ],
+      "pickup": [
+        "I have a legitimate claim on that trail."
+      ],
+      "clinched": [
+        "The count admits no challenge to my lead."
+      ],
+      "eliminated": [
+        "I withdraw my claim to first place."
+      ],
+      "exposed": [
+        "I object to trailing a point, naturally."
+      ]
+    }
+  },
+  "Cora Keen": {
+    "accent": "#e2a7b0",
+    "table": {
+      "lost": [
+        "Well spotted. I’ll mark my build under you.",
+        "Could’ve let me finish writing up that build."
+      ],
+      "haul": [
+        "That capture merits my very sharpest pencil.",
+        "I’ll need a fresh pencil for your score alone."
+      ],
+      "big": [
+        "I see you eyeing my red ten."
+      ],
+      "little": [
+        "You spotted that little spade quickly."
+      ],
+      "ace": [
+        "I know you’re watching the ace."
+      ],
+      "steal": [
+        "File that build with my captures."
+      ],
+      "sweep": [
+        "I’ll note the sweep on a fresh line."
+      ],
+      "good": [
+        "Already in my notebook. Nice bit of counting.",
+        "Pencil’s down until I see which cards went."
+      ],
+      "win": [
+        "A win worth filing with everyone’s signatures.",
+        "My winning slip goes on top. Obviously."
+      ],
+      "loss": [
+        "I’ll file that under well deserved wins.",
+        "Put my loss at the back, please."
+      ],
+      "pickup": [
+        "I’ve noted that. I could pick it up."
+      ],
+      "clinched": [
+        "I’ve penned my placing. They can’t catch me."
+      ],
+      "eliminated": [
+        "My notebook says I can’t catch the leader."
+      ],
+      "exposed": [
+        "Pencil’s ready. Who gets the scorer I trailed?"
+      ]
+    }
+  },
+  "Della North": {
+    "accent": "#afc6bd",
+    "table": {
+      "lost": [
+        "I’d have missed that. Take them, they’re yours.",
+        "I made that for the card I’m still holding."
+      ],
+      "haul": [
+        "Good eye finding a passage through all those cards.",
+        "I’d check the chart before claiming that lot."
+      ],
+      "big": [
+        "There goes the ten I’d banked on."
+      ],
+      "little": [
+        "Where’s that little two going next?"
+      ],
+      "ace": [
+        "I can’t take this ace along."
+      ],
+      "steal": [
+        "I found a way to take your build."
+      ],
+      "sweep": [
+        "Clear across the table. I’ve swept."
+      ],
+      "good": [
+        "Good route through those cards. I missed it.",
+        "I’d charted that take before you got there."
+      ],
+      "win": [
+        "Glad I found my way to first with friends.",
+        "I knew where I was heading. First place."
+      ],
+      "loss": [
+        "I’ll follow that winner’s example next game.",
+        "I’m not fond of trailing the leader."
+      ],
+      "pickup": [
+        "That’s a point I can steer towards."
+      ],
+      "clinched": [
+        "There’s no course that’ll take them past."
+      ],
+      "eliminated": [
+        "I can’t plot any course to first."
+      ],
+      "exposed": [
+        "Couldn’t find a route for that scoring card."
+      ]
+    }
+  },
+  "Ian Shoal": {
+    "accent": "#8abbb8",
+    "table": {
+      "lost": [
+        "Ha! I walked right into that one.",
+        "There was me hoping you’d play something else."
+      ],
+      "haul": [
+        "Your pile sits low with points now. Fine take.",
+        "Your chair’s getting every last card afloat."
+      ],
+      "big": [
+        "Anyone fishing for a diamond ten?"
+      ],
+      "little": [
+        "That’s Little Cassino for bait."
+      ],
+      "ace": [
+        "See who bites at the ace."
+      ],
+      "steal": [
+        "Your build’s landed within my reach."
+      ],
+      "sweep": [
+        "That’s the whole catch. Not one card left."
+      ],
+      "good": [
+        "You steered straight to the useful cards.",
+        "Easy passage when the cards lie your way."
+      ],
+      "win": [
+        "I’d sail with anyone who made winning that hard.",
+        "Dry land or water, I can still win."
+      ],
+      "loss": [
+        "The winner’s welcome aboard with me.",
+        "I’ll tell the crew luck ran against me."
+      ],
+      "pickup": [
+        "That’s a fine card to put within reach."
+      ],
+      "clinched": [
+        "Nobody can reel in a lead like mine."
+      ],
+      "eliminated": [
+        "I haven’t got enough left to land first."
+      ],
+      "exposed": [
+        "Looks like I’ve baited the table for you."
+      ]
+    }
+  },
+  "Stan Bellows": {
+    "accent": "#d2997c",
+    "table": {
+      "lost": [
+        "Well spotted. I had my eye on those too.",
+        "Hey, I’d put that build aside!"
+      ],
+      "haul": [
+        "Need a longer shelf for that many points!",
+        "Too many cards for your shelf, surely."
+      ],
+      "big": [
+        "Blast it. The diamond ten!"
+      ],
+      "little": [
+        "It’s the spade two, all right."
+      ],
+      "ace": [
+        "Not so loud about my ace!"
+      ],
+      "steal": [
+        "I’ll put that bundle of yours away."
+      ],
+      "sweep": [
+        "Bare boards! Even the last card’s mine."
+      ],
+      "good": [
+        "I’d have shelved those separately. Good eye.",
+        "Could’ve left a few on my side."
+      ],
+      "win": [
+        "That’s a win worth wrapping up carefully.",
+        "My win’s wrapped up. Leave it closed."
+      ],
+      "loss": [
+        "Pack the winner’s slip nice and safe.",
+        "Wrap mine up. I can’t look."
+      ],
+      "pickup": [
+        "Oi, that’s one I can collect!"
+      ],
+      "clinched": [
+        "Say it loud. They can’t catch us now!"
+      ],
+      "eliminated": [
+        "First place? Even shouting won’t get me there."
+      ],
+      "exposed": [
+        "Oh, blast! That one’s worth something!"
+      ]
+    }
+  },
+  "Lucy Wale": {
+    "accent": "#deab95",
+    "table": {
+      "lost": [
+        "You knew what I was saving! How?",
+        "I’d already written those points down for myself."
+      ],
+      "haul": [
+        "I’d read the account of that capture twice.",
+        "We could fill a book counting your points."
+      ],
+      "big": [
+        "Oh, what a lovely ten to waste."
+      ],
+      "little": [
+        "Small enough to miss, that spade two."
+      ],
+      "ace": [
+        "I wanted a better turn for my ace."
+      ],
+      "steal": [
+        "Look at my card. It takes your build."
+      ],
+      "sweep": [
+        "Next entry, one sweep for me."
+      ],
+      "good": [
+        "Let’s read that play back. I liked it.",
+        "I saw the ending before you lifted them."
+      ],
+      "win": [
+        "I’d set this winning page aside for company.",
+        "This page proves I finished first."
+      ],
+      "loss": [
+        "I’d copy the winning play for my ledger.",
+        "Turn the page. I’ve read my loss."
+      ],
+      "pickup": [
+        "There’s one worth entering on my side."
+      ],
+      "clinched": [
+        "The sums leave my name at the top."
+      ],
+      "eliminated": [
+        "Even my best handwriting won’t fix that deficit."
+      ],
+      "exposed": [
+        "A point card for the trail column, then."
+      ]
+    }
+  },
+  "Dora Slate": {
+    "accent": "#aeacc9",
+    "table": {
+      "lost": [
+        "Heard that from upstairs! Good build capture.",
+        "My build! They’ll hear me groan upstairs."
+      ],
+      "haul": [
+        "That capture would wake the whole upstairs room!",
+        "Must the whole upstairs hear about your points?"
+      ],
+      "big": [
+        "Write down that I trailed Big Cassino."
+      ],
+      "little": [
+        "Chalk up a trail for the two."
+      ],
+      "ace": [
+        "My ace is still on the board."
+      ],
+      "steal": [
+        "You didn’t hear me counting your build?"
+      ],
+      "sweep": [
+        "I quietly took the entire table."
+      ],
+      "good": [
+        "That’s a play worth coming downstairs for.",
+        "I’d sooner hear less about that little take."
+      ],
+      "win": [
+        "Fancy me winning in company like this!",
+        "Nobody heard me coming up to first."
+      ],
+      "loss": [
+        "Glad I saw the winner finish it.",
+        "I’d slip out before they announce my score."
+      ],
+      "pickup": [
+        "I’d mark that as a chance for me."
+      ],
+      "clinched": [
+        "Chalk first in now. It’s safe."
+      ],
+      "eliminated": [
+        "I’ve chalked it up. I’m out of reach of first."
+      ],
+      "exposed": [
+        "I won’t chalk that scorer up just yet."
+      ]
+    }
+  },
+  "Reg Cash": {
+    "accent": "#d9bf9b",
+    "table": {
+      "lost": [
+        "Ouch. I’ll give you that one.",
+        "Oi, hands off the next build, eh?"
+      ],
+      "haul": [
+        "Duck! Now that’s a whacking great score.",
+        "Not much fun standing under a score like that."
+      ],
+      "big": [
+        "No takings from my diamond ten."
+      ],
+      "little": [
+        "Little Cassino’s out of my till."
+      ],
+      "ace": [
+        "There’s no return on that ace yet."
+      ],
+      "steal": [
+        "Nice return for me on your build."
+      ],
+      "sweep": [
+        "Exact change for the whole lot. Sweep!"
+      ],
+      "good": [
+        "Clean hit. You didn’t even shift the deck.",
+        "Caught them off guard. Try it again."
+      ],
+      "win": [
+        "I’d spend good money winning like that again.",
+        "I won my share fair and square."
+      ],
+      "loss": [
+        "The winner earned every last penny tonight.",
+        "This loss is dear at any price."
+      ],
+      "pickup": [
+        "Now that’s a point I could pocket."
+      ],
+      "clinched": [
+        "First’s in the bank. Check if you like."
+      ],
+      "eliminated": [
+        "There’s not enough left to cash for first."
+      ],
+      "exposed": [
+        "Exposing a scorer makes a poor return."
+      ]
+    }
+  },
+  "Ernie Nib": {
+    "accent": "#b3c5a1",
+    "table": {
+      "lost": [
+        "I’ll initial your capture of my build.",
+        "Blast. Cross my build out, then."
+      ],
+      "haul": [
+        "I’ll wear out a nib recording that splendid capture.",
+        "Need a new pen just to count your take."
+      ],
+      "big": [
+        "Don’t put that ten in tomorrow’s column."
+      ],
+      "little": [
+        "Make a little note. Two of spades."
+      ],
+      "ace": [
+        "Leave my name off that trailed ace."
+      ],
+      "steal": [
+        "Don’t ink your name on that build yet."
+      ],
+      "sweep": [
+        "Save a line for my sweep."
+      ],
+      "good": [
+        "Good combination. I’ll ink that one in.",
+        "I’ve only pencilled those points for now."
+      ],
+      "win": [
+        "I’ll lend my pen for all the victory signatures.",
+        "Fresh nib. Write my winning name properly."
+      ],
+      "loss": [
+        "May I lend the winner my pen?",
+        "I’d prefer a blunt nib for my loss."
+      ],
+      "pickup": [
+        "I could ink that one in my column."
+      ],
+      "clinched": [
+        "No eraser needed. Nobody can pass me."
+      ],
+      "eliminated": [
+        "Strike me off the list of possible winners."
+      ],
+      "exposed": [
+        "No need to ink my expensive trail in bold."
+      ]
+    }
+  },
+  "Lena Bond": {
+    "accent": "#e9b4ac",
+    "table": {
+      "lost": [
+        "I’ll witness it. You took my build fairly.",
+        "My build? I’d like that witnessed."
+      ],
+      "haul": [
+        "I’ll vouch for every point of that capture.",
+        "Call another clerk to verify your capture."
+      ],
+      "big": [
+        "I’m letting a valuable ten go."
+      ],
+      "little": [
+        "I can’t hold Little Cassino any longer."
+      ],
+      "ace": [
+        "Nobody owes me for that ace."
+      ],
+      "steal": [
+        "I’ll sign for taking over your build."
+      ],
+      "sweep": [
+        "It’s a sweep and I’ll countersign."
+      ],
+      "good": [
+        "Saw every card. I’ll witness that neat capture.",
+        "I’ll agree once I’ve seen the cards again."
+      ],
+      "win": [
+        "Glad to countersign my win with such company.",
+        "I’m keeping every stub that proves I won."
+      ],
+      "loss": [
+        "I’d countersign that victory with pleasure.",
+        "Countersigned my loss. Take the slip away."
+      ],
+      "pickup": [
+        "I’ll witness that trail. I can claim it."
+      ],
+      "clinched": [
+        "You can witness it now. First is certain."
+      ],
+      "eliminated": [
+        "Even sworn figures can’t put me first."
+      ],
+      "exposed": [
+        "Anyone can witness what I had to trail."
+      ]
+    }
+  },
+  "Violet Lake": {
+    "accent": "#cab0d1",
+    "table": {
+      "lost": [
+        "I saw how you got my build. Clever.",
+        "Looked away once. There goes my build."
+      ],
+      "haul": [
+        "I’ll remember precisely how you took those cards.",
+        "I saw those points. No need to remind me."
+      ],
+      "big": [
+        "There! I let the diamond ten go."
+      ],
+      "little": [
+        "The little two might still come back."
+      ],
+      "ace": [
+        "I rather fancied keeping this ace."
+      ],
+      "steal": [
+        "Keep still. I like that build I’m taking."
+      ],
+      "sweep": [
+        "Now I’d photograph THAT sweep."
+      ],
+      "good": [
+        "I won’t forget how you put those together.",
+        "I remember. You needn’t show it off."
+      ],
+      "win": [
+        "Everybody in the picture with me. We earned it.",
+        "Take my winning picture from the good side."
+      ],
+      "loss": [
+        "I’d photograph the winner with pleasure.",
+        "Don’t take my picture beside that score."
+      ],
+      "pickup": [
+        "I’d rather like that one in my pile."
+      ],
+      "clinched": [
+        "I can enjoy these cards. First is safe."
+      ],
+      "eliminated": [
+        "I’ll remember these cards, even without a win."
+      ],
+      "exposed": [
+        "I’ll miss that one if someone collects."
+      ]
+    }
+  },
+  "Art Gale": {
+    "accent": "#acbac9",
+    "table": {
+      "lost": [
+        "Took my build before I could speak. Wonderful.",
+        "I won’t be retelling how you took my build."
+      ],
+      "haul": [
+        "They won’t believe how many cards you took!",
+        "I’m sure you’ll tell that capture story yourself."
+      ],
+      "big": [
+        "There goes my chance with Big Cassino."
+      ],
+      "little": [
+        "Spade two down. Don’t cheer yet."
+      ],
+      "ace": [
+        "An ace for the taking, apparently."
+      ],
+      "steal": [
+        "Mind if I reach for your build?"
+      ],
+      "sweep": [
+        "Even the back row saw me sweep!"
+      ],
+      "good": [
+        "That play’s even better in the telling.",
+        "That take’ll sound much grander when you tell it."
+      ],
+      "win": [
+        "That was a winning seat worth sharing.",
+        "Anybody claiming my winning seat must wait."
+      ],
+      "loss": [
+        "Let the winner have my good chair.",
+        "Perhaps I’d win from the other seat."
+      ],
+      "pickup": [
+        "I can tell you where that card could go."
+      ],
+      "clinched": [
+        "There’s a story. They can’t catch me now."
+      ],
+      "eliminated": [
+        "No late victory for me in this story."
+      ],
+      "exposed": [
+        "I shan’t tell the story of that trail."
+      ]
+    }
+  },
+  "Effie Ash": {
+    "accent": "#d6ada3",
+    "table": {
+      "lost": [
+        "Hot from my hands! Good catch on that build.",
+        "I spent a whole turn setting that up!"
+      ],
+      "haul": [
+        "Now there’s a shovelful of points. Good going!",
+        "Any points left for the rest of the bench?"
+      ],
+      "big": [
+        "I’d like to snatch that ten right back."
+      ],
+      "little": [
+        "Oh, the little spade of all things!"
+      ],
+      "ace": [
+        "What did I keep that ace for?"
+      ],
+      "steal": [
+        "Good build. Pass it down the bench."
+      ],
+      "sweep": [
+        "Properly swept, and no soot on it."
+      ],
+      "good": [
+        "Nice handful. You didn’t waste a card.",
+        "You had first pick of the good cards."
+      ],
+      "win": [
+        "That’s a win to take back to the grate.",
+        "Sooty cuffs or clean, I still came first."
+      ],
+      "loss": [
+        "I’d tell the shift the winner played splendidly.",
+        "Soot on my cuffs would’ve brought better luck."
+      ],
+      "pickup": [
+        "Quick, leave that one there for me!"
+      ],
+      "clinched": [
+        "They can’t catch me! Let me count once more."
+      ],
+      "eliminated": [
+        "Oh! I can’t get enough for first now."
+      ],
+      "exposed": [
+        "Oh! I’d sooner hang on to the points."
+      ]
+    }
+  },
+  "Lou Bray": {
+    "accent": "#abcad9",
+    "table": {
+      "lost": [
+        "Fair enough. You held the right card.",
+        "Couldn’t wait and take somebody else’s?"
+      ],
+      "haul": [
+        "Stoke me! That’s a cracking great capture.",
+        "That’s enough cheering for one pile of cards."
+      ],
+      "big": [
+        "Couldn’t be some other ten, could it?"
+      ],
+      "little": [
+        "Don’t all shout. It’s Little Cassino."
+      ],
+      "ace": [
+        "Yeah, I know. It’s an ace."
+      ],
+      "steal": [
+        "Let me rake that build into my pile."
+      ],
+      "sweep": [
+        "Raked the table clean, didn’t I?"
+      ],
+      "good": [
+        "Just the cards you wanted. Nicely taken.",
+        "Save your breath. I saw which cards went."
+      ],
+      "win": [
+        "I’d stoke the fire for another winning night.",
+        "Hottest score here is mine. Look."
+      ],
+      "loss": [
+        "A warm welcome back for that winner.",
+        "Let me cool down before we shake hands."
+      ],
+      "pickup": [
+        "Leave it down. I know how to take it."
+      ],
+      "clinched": [
+        "Nobody’s touching that lead. Go on, count."
+      ],
+      "eliminated": [
+        "I couldn’t catch first with the whole lot."
+      ],
+      "exposed": [
+        "There. Somebody gets a crack at my scorer."
+      ]
+    }
+  },
+  "Percy Burr": {
+    "accent": "#d1b29a",
+    "table": {
+      "lost": [
+        "Clever. You let me do the building.",
+        "What was wrong with taking the loose cards?"
+      ],
+      "haul": [
+        "One card opened all that? Handy work.",
+        "That many points? Set them down and count."
+      ],
+      "big": [
+        "I object to parting with that ten."
+      ],
+      "little": [
+        "Surely this two could do better?"
+      ],
+      "ace": [
+        "I concede the ace, for now."
+      ],
+      "steal": [
+        "I’ve just the card for your build."
+      ],
+      "sweep": [
+        "Not a single card caught under another. Clear!"
+      ],
+      "good": [
+        "You tried the right card first. Good fit.",
+        "You couldn’t pick that combination twice running."
+      ],
+      "win": [
+        "A pleasure working my way to first.",
+        "I worked for my points. Keep the pity."
+      ],
+      "loss": [
+        "I’d gladly watch that winner at work again.",
+        "I ought to have picked that hand apart."
+      ],
+      "pickup": [
+        "That trail fits my hand rather well."
+      ],
+      "clinched": [
+        "I’ve checked the fit. First place is secure."
+      ],
+      "eliminated": [
+        "I can’t make the remaining points fit."
+      ],
+      "exposed": [
+        "A poor fit, this scorer and my hand."
+      ]
+    }
+  },
+  "Mae Tong": {
+    "accent": "#adb8e0",
+    "table": {
+      "lost": [
+        "I looked up just in time. Nice take!",
+        "Oi. I’d put that build by for myself."
+      ],
+      "haul": [
+        "I’m putting my tray down to applaud that capture.",
+        "Shall I fetch a tray for all your points?"
+      ],
+      "big": [
+        "Put the diamond ten beside the score pad."
+      ],
+      "little": [
+        "Little spade down. Remember who played it."
+      ],
+      "ace": [
+        "I make a note when aces fall."
+      ],
+      "steal": [
+        "Put my capture beside your build on the slip."
+      ],
+      "sweep": [
+        "I’ve got my sweep down in writing."
+      ],
+      "good": [
+        "I nearly missed that take carrying the tray.",
+        "Hold those cards where I can see them."
+      ],
+      "win": [
+        "Glad I took those cards when I could.",
+        "While you waited, I took the points."
+      ],
+      "loss": [
+        "Good game. You made waiting worth it.",
+        "I should’ve waited. There, I’ve said it."
+      ],
+      "pickup": [
+        "I could take that without waiting about."
+      ],
+      "clinched": [
+        "No waiting for the count. They can’t pass."
+      ],
+      "eliminated": [
+        "I waited too long. First’s gone."
+      ],
+      "exposed": [
+        "I’d have taken it at once if I could."
+      ]
+    }
+  },
+  "Rosa Wake": {
+    "accent": "#cfaed5",
+    "table": {
+      "lost": [
+        "Tide turned on my build. Well played, skipper.",
+        "Lost my build with the turn of a card."
+      ],
+      "haul": [
+        "Well hauled! That pile of yours is getting tall.",
+        "Captain’s share for you, scraps for us?"
+      ],
+      "big": [
+        "No space aboard for my red ten."
+      ],
+      "little": [
+        "The little two goes overboard, then."
+      ],
+      "ace": [
+        "I won’t be taking that ace home."
+      ],
+      "steal": [
+        "I’ll stow your build with my winnings."
+      ],
+      "sweep": [
+        "Cleared all the cards this watch!"
+      ],
+      "good": [
+        "That play deserves a wave from the quay.",
+        "Easy sailing with cards like those."
+      ],
+      "win": [
+        "I’ll sleep soundly after this win with friends.",
+        "The winning berth goes to me tonight."
+      ],
+      "loss": [
+        "Sleep well, winner. That was earned.",
+        "I’d rather change cabins than discuss my loss."
+      ],
+      "pickup": [
+        "I could bring that one aboard, thanks."
+      ],
+      "clinched": [
+        "Nobody’s overtaking my score before we dock."
+      ],
+      "eliminated": [
+        "Too far astern now. I’ll finish anyway."
+      ],
+      "exposed": [
+        "Scoring cargo left on the cloth."
+      ]
+    }
+  },
+  "Tim Keel": {
+    "accent": "#9ec8cc",
+    "table": {
+      "lost": [
+        "Slipped my line clean. Take the build.",
+        "Cast off a bit quick with my build."
+      ],
+      "haul": [
+        "Both arms for that haul! Fine catch.",
+        "Belay there, leave some cards for us!"
+      ],
+      "big": [
+        "I’d give a day’s pay for that ten back."
+      ],
+      "little": [
+        "There goes the little spade I needed."
+      ],
+      "ace": [
+        "That ace would’ve done nicely later."
+      ],
+      "steal": [
+        "I can lift that whole build with this."
+      ],
+      "sweep": [
+        "I’ve hauled the lot in at once."
+      ],
+      "good": [
+        "You gathered them up with one neat pull.",
+        "Fine take. Now let somebody else cast."
+      ],
+      "win": [
+        "I’d crew up again with this winning table.",
+        "I brought the winning points home myself."
+      ],
+      "loss": [
+        "I’d take that winner on any crew.",
+        "The crew will dine out on my loss."
+      ],
+      "pickup": [
+        "That’s within my reach. I’ll watch it."
+      ],
+      "clinched": [
+        "They can’t haul me back from that lead."
+      ],
+      "eliminated": [
+        "Not enough left to pull me level."
+      ],
+      "exposed": [
+        "Letting that scorer slip doesn’t sit right."
+      ]
+    }
+  },
+  "Nora Hem": {
+    "accent": "#e3bc9e",
+    "table": {
+      "lost": [
+        "You made me lay those out for you. Clever.",
+        "My build! I was counting on those."
+      ],
+      "haul": [
+        "That capture’s a generous measure. Nicely cut.",
+        "Did you leave any points for my hand?"
+      ],
+      "big": [
+        "I kept the red ten till now."
+      ],
+      "little": [
+        "Can’t tuck that two away any longer."
+      ],
+      "ace": [
+        "My ace is showing, then."
+      ],
+      "steal": [
+        "Room for your build in my pile."
+      ],
+      "sweep": [
+        "Not a scrap of a card left."
+      ],
+      "good": [
+        "The little cards fit exactly. Well cut.",
+        "Hope you measured those before you cut in."
+      ],
+      "win": [
+        "I wish my pocket fit this winning smile.",
+        "I’m keeping my winning slip tucked away."
+      ],
+      "loss": [
+        "May I stitch a pocket for that winning slip?",
+        "I’d tuck my loss where nobody could see."
+      ],
+      "pickup": [
+        "That’s a neat little fit for my hand."
+      ],
+      "clinched": [
+        "First is safe. I can put my pencil down."
+      ],
+      "eliminated": [
+        "I can’t stretch what’s left to first."
+      ],
+      "exposed": [
+        "I wanted to tuck that point aside."
+      ]
+    }
+  },
+  "Gil Cross": {
+    "accent": "#99bccc",
+    "table": {
+      "lost": [
+        "My build fits your card exactly. Good eye.",
+        "I set that up for myself, you know."
+      ],
+      "haul": [
+        "I’ll measure that pile twice for pleasure.",
+        "Better measure those points once more."
+      ],
+      "big": [
+        "That red ten makes me cross."
+      ],
+      "little": [
+        "I’m not pleased to trail this two."
+      ],
+      "ace": [
+        "Grr. Take a look at that ace."
+      ],
+      "steal": [
+        "Your build fits this card perfectly."
+      ],
+      "sweep": [
+        "Clean to the edge of the felt!"
+      ],
+      "good": [
+        "I like the way those cards line up.",
+        "I’ll check the fit before calling it clever."
+      ],
+      "win": [
+        "First place fits, thanks to splendid company.",
+        "I intend to keep this winning fit."
+      ],
+      "loss": [
+        "First place suits tonight’s winner handsomely.",
+        "What poor company a losing score makes."
+      ],
+      "pickup": [
+        "I’ve just the card to go with that."
+      ],
+      "clinched": [
+        "First’s settled. Nobody can get above my count."
+      ],
+      "eliminated": [
+        "I can’t match that score before we finish."
+      ],
+      "exposed": [
+        "Yes, it scores. Yes, I’m trailing it."
+      ]
+    }
+  },
+  "Hal Fold": {
+    "accent": "#bda7c8",
+    "table": {
+      "lost": [
+        "I’d have played that card too. Nicely done.",
+        "Leave me the next one, at least."
+      ],
+      "haul": [
+        "You took that whole pile in one pull!",
+        "Your heap of cards won’t fit the press."
+      ],
+      "big": [
+        "Wish I could put the ten away."
+      ],
+      "little": [
+        "A bad time to unfold Little Cassino."
+      ],
+      "ace": [
+        "Ace down, and nothing I can take."
+      ],
+      "steal": [
+        "Let me fold your build into mine."
+      ],
+      "sweep": [
+        "I can fold the cloth now. Sweep!"
+      ],
+      "good": [
+        "You folded those cards together nicely.",
+        "My turn would’ve made the same neat pile."
+      ],
+      "win": [
+        "I’ll keep everyone’s tally with my winning slip.",
+        "I’m folding my win up for proof."
+      ],
+      "loss": [
+        "I’ll fold the winner’s slip nice and neat.",
+        "Fold the loser’s side inside. That’s mine."
+      ],
+      "pickup": [
+        "I could tuck that into my pile."
+      ],
+      "clinched": [
+        "Fold the tally away. My place is safe."
+      ],
+      "eliminated": [
+        "It won’t add up to first, even folded twice."
+      ],
+      "exposed": [
+        "Can’t fold this scorer back into my hand."
+      ]
+    }
+  },
+  "Ada Press": {
+    "accent": "#aabbbc",
+    "table": {
+      "lost": [
+        "Smoothly done. You ironed my build out.",
+        "I’d pressed that build flat for my own hand."
+      ],
+      "haul": [
+        "Not a crease in that capture. Lovely work.",
+        "I’ll flatten those cards after you’ve finished counting."
+      ],
+      "big": [
+        "That ten’s going to draw a crowd."
+      ],
+      "little": [
+        "I’ll remember putting that spade two down."
+      ],
+      "ace": [
+        "I could’ve made more of that ace."
+      ],
+      "steal": [
+        "You’ve laid that build out nicely for me."
+      ],
+      "sweep": [
+        "Nothing to press flat now. I’ve swept."
+      ],
+      "good": [
+        "All straight, all counted. Lovely capture.",
+        "I’d have smoothed that take out myself."
+      ],
+      "win": [
+        "I’ll press this winning keepsake for the table.",
+        "My winning copy gets pressed first."
+      ],
+      "loss": [
+        "I’ll press the winner’s slip as a favour.",
+        "Leave mine creased. It’s only a loss."
+      ],
+      "pickup": [
+        "You’ve set me up for a tidy capture."
+      ],
+      "clinched": [
+        "That score can stand in ink. I’m safe."
+      ],
+      "eliminated": [
+        "First won’t have my name beside it today."
+      ],
+      "exposed": [
+        "A tidy point, left out in plain sight."
+      ]
+    }
+  },
+  "Palace clerk": {
+    "accent": "#c6bbb1",
+    "table": {
+      "lost": [
+        "Earlier claim upheld. My build passes to you.",
+        "No time to stamp my build before you took it."
+      ],
+      "haul": [
+        "I’ll enter all those points with pleasure.",
+        "I’ll want a signed copy of that score."
+      ],
+      "big": [
+        "Diamond ten, entered as a trail."
+      ],
+      "little": [
+        "Two of spades. Entry complete."
+      ],
+      "ace": [
+        "An ace, duly recorded."
+      ],
+      "steal": [
+        "I have the matching card. Transfer the build."
+      ],
+      "sweep": [
+        "No further captures available. My sweep."
+      ],
+      "good": [
+        "Excellent judgement. I saw which cards you passed over.",
+        "I’ll require the exact count for that entry."
+      ],
+      "win": [
+        "A pleasure certifying my win with you all.",
+        "See the official result. I head it."
+      ],
+      "loss": [
+        "The Palace gladly records a fine victory.",
+        "The Palace requires me to acknowledge my loss."
+      ],
+      "pickup": [
+        "That trail is available for my collection."
+      ],
+      "clinched": [
+        "My placing may now be entered formally."
+      ],
+      "eliminated": [
+        "Please enter me below first, regardless."
+      ],
+      "exposed": [
+        "Record that my scoring card was trailed."
+      ]
+    }
+  },
+  "The conductor": {
+    "accent": "#b6cada",
+    "table": {
+      "lost": [
+        "Perfect connection! My build travels with you.",
+        "Missed my own build by one turn."
+      ],
+      "haul": [
+        "That capture would fill a coach! Nicely done.",
+        "That’s a whole compartment for your points alone."
+      ],
+      "big": [
+        "Anyone travelling with the diamond ten?"
+      ],
+      "little": [
+        "Single fare for the little two."
+      ],
+      "ace": [
+        "Ace down. Whose turn, please?"
+      ],
+      "steal": [
+        "All change. Your build joins my pile."
+      ],
+      "sweep": [
+        "My sweep. Next player starts the table."
+      ],
+      "good": [
+        "You caught those cards just before my turn. Smart.",
+        "I could have made that connection from your seat."
+      ],
+      "win": [
+        "My winning run had some lovely passengers.",
+        "First at the finish. Show your tickets."
+      ],
+      "loss": [
+        "I’d give our winner the window seat.",
+        "I’d rather miss a stop than lose again."
+      ],
+      "pickup": [
+        "There’s a fare I could collect here."
+      ],
+      "clinched": [
+        "Nobody can catch my total before the last stop."
+      ],
+      "eliminated": [
+        "Nobody’s got a ticket from here to first."
+      ],
+      "exposed": [
+        "That point’s travelling on without me."
+      ]
+    }
+  },
+  "Mae Orr": {
+    "accent": "#ddc49d",
+    "table": {
+      "lost": [
+        "You scooped me on my own build. Bravo.",
+        "Do leave my lost build out of print."
+      ],
+      "haul": [
+        "Hold the edition! We need room for that score.",
+        "No, your big capture doesn’t need a special edition."
+      ],
+      "big": [
+        "How did I end up trailing that ten?"
+      ],
+      "little": [
+        "At least the little spade’s in sight."
+      ],
+      "ace": [
+        "My ace could still do some good."
+      ],
+      "steal": [
+        "I’ll report that I took your build."
+      ],
+      "sweep": [
+        "That’s one sweep I won’t miss reporting."
+      ],
+      "good": [
+        "Tell me how you spotted that. Briefly!",
+        "I’ll check your account of that play tomorrow."
+      ],
+      "win": [
+        "I’m delighted to make winning news with everybody.",
+        "Lead with my victory. Names spelled correctly."
+      ],
+      "loss": [
+        "May I interview the winner before last edition?",
+        "I’d sooner write the news than feature losing."
+      ],
+      "pickup": [
+        "Look, my hand can catch that one."
+      ],
+      "clinched": [
+        "Nobody’s catching my count. I’m quite sure."
+      ],
+      "eliminated": [
+        "Now even a good hand won’t get me first."
+      ],
+      "exposed": [
+        "What else could I do with that scorer?"
+      ]
+    }
+  },
+  "Leon Bellamy": {
+    "accent": "#e0b27e",
+    "table": {
+      "lost": [
+        "My build’s your solo now. Take it away!",
+        "I thought my build had another bar left."
+      ],
+      "haul": [
+        "Let the horns answer that lovely capture!",
+        "The brass section can see your points just fine."
+      ],
+      "big": [
+        "We’ll all remember who left that ten."
+      ],
+      "little": [
+        "I don’t often part with Little Cassino."
+      ],
+      "ace": [
+        "Acquaint yourselves with my ace."
+      ],
+      "steal": [
+        "Your build takes its cue from my card."
+      ],
+      "sweep": [
+        "That sweep deserves a chorus!"
+      ],
+      "good": [
+        "I like the rhythm of that little capture.",
+        "You took rather a long solo over those cards."
+      ],
+      "win": [
+        "We’ll sing together after a win like mine.",
+        "The victory solo’s mine this evening."
+      ],
+      "loss": [
+        "I’ll sing harmony for the winner.",
+        "I’m in no voice to praise the winner."
+      ],
+      "pickup": [
+        "That leaves me a very playable card."
+      ],
+      "clinched": [
+        "They can’t get past me before the music stops."
+      ],
+      "eliminated": [
+        "Can’t reach first, even with an encore."
+      ],
+      "exposed": [
+        "A sour little trail. That’s worth points."
+      ]
+    }
+  },
+  "Keeper": {
+    "accent": "#b2bdd4",
+    "table": {
+      "lost": [
+        "Took my build in this light? Good eyes.",
+        "Should’ve kept that build behind the gate."
+      ],
+      "haul": [
+        "I’d leave the lamp lit to see that take.",
+        "Do keep count. I’m busy with the lamp."
+      ],
+      "big": [
+        "Watch over the ten I leave here."
+      ],
+      "little": [
+        "The little spade is in your keeping."
+      ],
+      "ace": [
+        "My watch on this ace ends here."
+      ],
+      "steal": [
+        "The hour for claiming your build is mine."
+      ],
+      "sweep": [
+        "Mark the hour I took them all."
+      ],
+      "good": [
+        "I saw that by lamplight. Neat play.",
+        "Leave them under the lamp so I can count."
+      ],
+      "win": [
+        "This winning hour was well spent together.",
+        "Remember whose score ruled this hour."
+      ],
+      "loss": [
+        "May the winner remember this hour fondly.",
+        "I shall bide my time for another game."
+      ],
+      "pickup": [
+        "I see that one. It’s within my reach."
+      ],
+      "clinched": [
+        "First is safe for the rest of my watch."
+      ],
+      "eliminated": [
+        "Another will head the count when my watch ends."
+      ],
+      "exposed": [
+        "A valuable card has passed from my keeping."
+      ]
+    }
+  },
+  "The purser": {
+    "accent": "#a8bfce",
+    "table": {
+      "lost": [
+        "My build is yours. Everything checks out.",
+        "I’d allotted those cards quite differently."
+      ],
+      "haul": [
+        "Quite a cargo of points! Very smartly stowed.",
+        "I shall check your pile against the manifest."
+      ],
+      "big": [
+        "Diamond ten transferred to the table."
+      ],
+      "little": [
+        "Little Cassino. I must account for that."
+      ],
+      "ace": [
+        "One ace, no receipt."
+      ],
+      "steal": [
+        "I’d best enter your build among my captures."
+      ],
+      "sweep": [
+        "My manifest shows every card accounted for. Sweep."
+      ],
+      "good": [
+        "Well stowed. Every card aboard checks out.",
+        "Show me the count before you stow them."
+      ],
+      "win": [
+        "All hands deserve mention beside my winning berth.",
+        "My name heads the manifest of results."
+      ],
+      "loss": [
+        "The winner can choose a berth tonight.",
+        "I dislike listing myself among the beaten."
+      ],
+      "pickup": [
+        "I have room to take that aboard."
+      ],
+      "clinched": [
+        "My account’s beyond the reach of every other seat."
+      ],
+      "eliminated": [
+        "I can’t balance what’s left against that lead."
+      ],
+      "exposed": [
+        "Valuable card transferred. I regret the expense."
+      ]
+    }
+  },
+  "May Salter": {
+    "accent": "#d5ae8a",
+    "table": {
+      "lost": [
+        "You landed my build. Good hands on you.",
+        "Cut clean through the build I’d set."
+      ],
+      "haul": [
+        "That capture would load a longboat. Well hauled!",
+        "Take a winch to shift your points now."
+      ],
+      "big": [
+        "Nothing to land with that diamond ten."
+      ],
+      "little": [
+        "Little spade went right through my fingers."
+      ],
+      "ace": [
+        "I’ve let a good ace get away."
+      ],
+      "steal": [
+        "Haul that build over here, then."
+      ],
+      "sweep": [
+        "I’ll tell the crew I swept them all."
+      ],
+      "good": [
+        "Knew which cards to haul together. Good hands.",
+        "Easy haul when somebody else sets the line."
+      ],
+      "win": [
+        "A win worth sharing with the whole crew.",
+        "No man aboard can discount my win."
+      ],
+      "loss": [
+        "Send the winner round. I’d shake hands.",
+        "I’d sooner face a gale than explain this loss."
+      ],
+      "pickup": [
+        "That’s worth hauling in if it’s still there."
+      ],
+      "clinched": [
+        "Not enough left in the pack to catch me."
+      ],
+      "eliminated": [
+        "Can’t haul in the leader with this little left."
+      ],
+      "exposed": [
+        "Have to let a good point slip overboard."
+      ]
+    }
+  },
+  "Gallery porter": {
+    "accent": "#b5bfaf",
+    "table": {
+      "lost": [
+        "Fair pass. Through you go with my build.",
+        "How’d my build get past the door?"
+      ],
+      "haul": [
+        "Even the back row stood for that capture.",
+        "Back row’s tired of watching you take everything."
+      ],
+      "big": [
+        "Room there for the ten of diamonds."
+      ],
+      "little": [
+        "Stand back. It’s the little spade."
+      ],
+      "ace": [
+        "Give that ace a little room."
+      ],
+      "steal": [
+        "Your build’s moving over to my seat."
+      ],
+      "sweep": [
+        "The gallery saw a proper sweep there."
+      ],
+      "good": [
+        "Even the people at the back saw that play.",
+        "Do keep the aisle clear collecting your cards."
+      ],
+      "win": [
+        "I’ll escort everybody upstairs after my win.",
+        "I’ll announce myself as winner to the gallery."
+      ],
+      "loss": [
+        "Let me escort the winner to the gallery.",
+        "I’d rather the gallery hadn’t seen that."
+      ],
+      "pickup": [
+        "Leave that on the table. I can reach it."
+      ],
+      "clinched": [
+        "Tell the gallery. Nobody can pass my score."
+      ],
+      "eliminated": [
+        "I can’t reach the top from down here."
+      ],
+      "exposed": [
+        "The gallery can see the point I’m trailing."
+      ]
+    }
+  },
+  "Asylum cornet player": {
+    "accent": "#e4ad99",
+    "table": {
+      "lost": [
+        "Took my build clean between notes. Nice ear.",
+        "You picked my build off mid-phrase."
+      ],
+      "haul": [
+        "That capture deserves a high C!",
+        "Don’t ask for a fanfare for all those points."
+      ],
+      "big": [
+        "A sour note, trailing the diamond ten."
+      ],
+      "little": [
+        "I’ll play Little Cassino very softly."
+      ],
+      "ace": [
+        "No fanfare for a trailed ace."
+      ],
+      "steal": [
+        "Give us your build between tunes."
+      ],
+      "sweep": [
+        "One sweep worth sounding a fanfare for!"
+      ],
+      "good": [
+        "That play’s worth a little flourish.",
+        "I’ll save the fanfare for a better capture."
+      ],
+      "win": [
+        "I’ll play us all something after my win.",
+        "Louder fanfare! I won and earned it."
+      ],
+      "loss": [
+        "Let me play the winner in.",
+        "I’ll spare the winner my sour note."
+      ],
+      "pickup": [
+        "That’s music to somebody holding my cards."
+      ],
+      "clinched": [
+        "I can sound the winning call already."
+      ],
+      "eliminated": [
+        "Somebody else gets my victory flourish tonight."
+      ],
+      "exposed": [
+        "No flourish for that trail. It cost me."
+      ]
+    }
+  },
+  "Tram schoolgirl": {
+    "accent": "#c7b0e9",
+    "table": {
+      "lost": [
+        "Oh! That’s how you take my build!",
+        "I worked that build out all by myself!"
+      ],
+      "haul": [
+        "I’m showing everyone that capture after school!",
+        "How come your pile gets all the points?"
+      ],
+      "big": [
+        "Don’t tell Mum I trailed Big Cassino."
+      ],
+      "little": [
+        "That’s the special two! Oh, drat."
+      ],
+      "ace": [
+        "I’d drawn a star by that ace."
+      ],
+      "steal": [
+        "Knew that build’s sum by heart!"
+      ],
+      "sweep": [
+        "Every card! Wait till I tell Mum!"
+      ],
+      "good": [
+        "Can I write that combination in my book?",
+        "I nearly had that sum before you!"
+      ],
+      "win": [
+        "Wait till Mum hears who I beat!",
+        "I won! Nobody can call it pretend."
+      ],
+      "loss": [
+        "Mum says shake hands. I mean it.",
+        "I wish Mum hadn’t seen me lose."
+      ],
+      "pickup": [
+        "Mum taught me how to take that one!"
+      ],
+      "clinched": [
+        "I did the sums! Nobody can beat me!"
+      ],
+      "eliminated": [
+        "Even all the points won’t put me first."
+      ],
+      "exposed": [
+        "That scores! I know, I know."
+      ]
+    }
+  },
+  "Odette Bell": {
+    "accent": "#dfb4a2",
+    "table": {
+      "lost": [
+        "Heard the pickup and took my build! Beautiful.",
+        "I wanted my build for the next chorus."
+      ],
+      "haul": [
+        "Now those points deserve a little brass!",
+        "Must I play every time your pile grows?"
+      ],
+      "big": [
+        "Must I finish on the diamond ten?"
+      ],
+      "little": [
+        "Little Cassino doesn’t deserve an encore."
+      ],
+      "ace": [
+        "No applause for trailing an ace, please."
+      ],
+      "steal": [
+        "Your build plays nicely with my hand."
+      ],
+      "sweep": [
+        "I could write a tune about that sweep."
+      ],
+      "good": [
+        "That little take swings! Play it again sometime.",
+        "It takes more than one good take to impress."
+      ],
+      "win": [
+        "A chorus for everyone who made me earn first!",
+        "I’d like my winning solo uninterrupted, please."
+      ],
+      "loss": [
+        "Let’s give that winner a proper chorus.",
+        "I’ll leave the victory tune to somebody else."
+      ],
+      "pickup": [
+        "That trail’s sweet music to my hand."
+      ],
+      "clinched": [
+        "Nobody’s passing me before the last chorus."
+      ],
+      "eliminated": [
+        "I’ll sing after. I can’t win this one."
+      ],
+      "exposed": [
+        "I’d rather forget the scorer I just played."
+      ]
+    }
+  },
+  "Cellar cashier": {
+    "accent": "#bfbd9d",
+    "table": {
+      "lost": [
+        "I’ll credit my build to you. Good counting.",
+        "I’d inked that build in my column already."
+      ],
+      "haul": [
+        "I’ll make you a copy of that score.",
+        "Sharpen the pencil yourself for a score like that."
+      ],
+      "big": [
+        "I’d rather bank the ten of diamonds."
+      ],
+      "little": [
+        "That little two’s worth keeping back."
+      ],
+      "ace": [
+        "Ace laid out. Nothing in the till."
+      ],
+      "steal": [
+        "I’ll give a receipt for your build."
+      ],
+      "sweep": [
+        "Count the cards left. Nought. My sweep."
+      ],
+      "good": [
+        "Mark that one paid in full. Clever capture.",
+        "I’ve marked it. No bonus for cleverness."
+      ],
+      "win": [
+        "Count’s square. A winning round on me!",
+        "My till’s right. I’ve won, like it says."
+      ],
+      "loss": [
+        "I’d trust the winner with my till.",
+        "I know my figures. I wish I didn’t."
+      ],
+      "pickup": [
+        "That trail would suit my till very nicely."
+      ],
+      "clinched": [
+        "Even the last point can’t change my place."
+      ],
+      "eliminated": [
+        "There’s no balancing this count in my favour."
+      ],
+      "exposed": [
+        "I’ll want that point back in my till."
+      ]
+    }
+  },
+  "Abdul Durrani": { "accent": "#cfb99a" },
+  "Abel Stroud": { "accent": "#d8a376" },
+  "Ada Finch": { "accent": "#c9b7dd" },
+  "Agnes Baird": { "accent": "#acd2ca" },
+  "Alec Niall": { "accent": "#a5bed9" },
+  "Arthur Sorrell": { "accent": "#d6b494" },
+  "Beatrice Quill": { "accent": "#e5b899" },
+  "Bert Tamlin": { "accent": "#bbcfaa" },
+  "Bertie Moon": { "accent": "#dbc482" },
+  "Bina Cross": { "accent": "#e8b2b2" },
+  "Bram Fenn": { "accent": "#dcc0a3" },
+  "Brigid Morrow": { "accent": "#b3c9a6" },
+  "Catrin Price": { "accent": "#b5cabe" },
+  "Cora Lyle": { "accent": "#deb7cf" },
+  "Davy Baptiste": { "accent": "#d8c19c" },
+  "Effie Marlow": { "accent": "#c8b9df" },
+  "Effie Marwick": { "accent": "#b5cfe1" },
+  "Ernest Bidwell": { "accent": "#cfb9a2" },
+  "Etta Quince": { "accent": "#e1bcd0" },
+  "Frank Trevelyan": { "accent": "#b1c8cc" },
+  "Fred Ashcroft": { "accent": "#c4c4a5" },
+  "Graham Fen": { "accent": "#bcbad5" },
+  "Hester Rooke": { "accent": "#cec3a9" },
+  "Hetty Connolly": { "accent": "#e9b3a3" },
+  "Ilu Pritchard": { "accent": "#a7cdd4" },
+  "Ivor Pymm": { "accent": "#c9baa8" },
+  "Ivy Hallagan": { "accent": "#adcab8" },
+  "Kezia Penn": { "accent": "#dcc690" },
+  "Kitty Osbourne": { "accent": "#e4b4ba" },
+  "Lady Agatha Wren": { "accent": "#d7b9df" },
+  "Leila Haddad": { "accent": "#ddae96" },
+  "Lila Prowse": { "accent": "#d4c09c" },
+  "Lottie Ferrier": { "accent": "#b9c5dd" },
+  "Mabel Kersey": { "accent": "#e2b6a2" },
+  "Mahmoud Nasser": { "accent": "#dbc88f" },
+  "Marion Gault": { "accent": "#d2b7d2" },
+  "Martin Gaunt": { "accent": "#cfb39b" },
+  "Maud Renshaw": { "accent": "#ecc0a9" },
+  "Mina Sorensen": { "accent": "#adc6df" },
+  "Myra Birch": { "accent": "#b7ccbf" },
+  "Nadezhda Vasko": { "accent": "#c8bcdf" },
+  "Ned Bellows": { "accent": "#e1ad8e" },
+  "Nellie Pike": { "accent": "#d8bc9c" },
+  "Nora Pym": { "accent": "#e6bb99" },
+  "Pearl Nairn": { "accent": "#a4d0d9" },
+  "Rose Mercer": { "accent": "#e3b4c2" },
+  "Rowan Saye": { "accent": "#b9c8a1" },
+  "Salim Mistry": { "accent": "#d9bd86" },
+  "Silas Wren": { "accent": "#b5c7c9" },
+  "Sora Morita": { "accent": "#d7c4e6" },
+  "Tilda Norn": { "accent": "#b9c9aa" },
+  "Tomas Farkas": { "accent": "#c4bfce" },
+  "Vi Tapper": { "accent": "#e6bba7" },
+  "Walter Goss": { "accent": "#c5c7ab" },
+  "Wes Halden": { "accent": "#adc7d2" },
+  "Zora Petrovic": { "accent": "#e0b8c4" }
+}

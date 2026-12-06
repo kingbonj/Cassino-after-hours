@@ -1,0 +1,134 @@
+{
+  "cellar": {
+    "home": "Nell’s blue sheet has left a backwards fish on my thumb. We pinned it by the kettle with the name of the girl who took the original.",
+    "return_line": "There’s a nick in the cellar stamp this time. Turn the old slip over and you can feel where its clean edge used to be.",
+    "return_home": "A little fish on the sheet tickles my memory. This one has a notch in its tail. The stamp is wearing out faster than the house admits.",
+    "loss": [
+      "A girl puts a vinegar bottle on your score slip before the draught can take it.",
+      "The kitchen girls turn the short chair round. This time the bad leg rests against the wall.",
+      "There’s a little fish beside your place in chalk. Someone wanted you to find your way back."
+    ],
+    "return_local": "Hold it flat for me. The fish stamp has worn a little more since your last visit."
+  },
+  "boiler": {
+    "home": "We rubbed the clock dent onto the back of the fitter’s time sheet. The dent goes through the hour, but the pencil stops clean at the edge. Somebody entered his hours afterwards.",
+    "return_line": "The fireman used to stand here to read the clock. Try it from his height. The burst pipe would have hidden the hands entirely.",
+    "return_home": "At home we pinned a length of thread between the eye on the boiler sketch and the clock. It passes straight through the steam pipe.",
+    "loss": [
+      "The stoker takes your cold cup away and brings it back with both his hands around it.",
+      "A fitter files a burr off the stool that caught your sleeve on the last hand.",
+      "Your chair has acquired a brass footrest. The men say the night shift voted on it."
+    ],
+    "return_local": "Come round my side. You never got to see that clock from down here."
+  },
+  "billiards": {
+    "home": "Under the rubbed-out chalk there are six sets of initials. Back at the flat we tried writing them standing up. They sit at exactly the height of a child’s hand.",
+    "return_line": "Feel under the rail again. The old chalk used to be white. These blue numerals are in a smaller hand.",
+    "return_home": "We laid the two rail rubbings side by side. Different hands, same six suppers. Somebody kept count after the clerk went home.",
+    "loss": [
+      "The marker gives you back the penny you put on the rail for luck. It was rolling towards the pocket.",
+      "The boys cut the talk while you count. On the way out one asks you to do the same for him.",
+      "A spare lamp has appeared over your end of the rail. The marker says he was tired of watching you squint."
+    ],
+    "return_local": "They’ve put the cloth back. I saved a corner for you to lift."
+  },
+  "lock-in": {
+    "home": "Mara’s hatch receipts fit six wage envelopes to the penny. The pencilled sums are in a cook’s hand; the paid stamps all carry the same clerk’s thumbprint.",
+    "return_line": "They kept the hatch open on credit. Look at the inside of the door. That is where the children signed for supper.",
+    "return_home": "We copied six tiny signatures from the back of the hatch. Two children signed for a little brother as well.",
+    "loss": [
+      "Somebody slides a heel of bread under your folded coat for the walk home.",
+      "From the kitchen comes the scrape of a stool. They have left room for you at the staff end.",
+      "A child chalks a seventh stool under the six on the hatch and tells you which one is yours."
+    ],
+    "return_local": "Use the little door. The signatures you’re after are on the inside."
+  },
+  "speakeasy": {
+    "home": "We held the two Thursdays in the door book against the lamp. One page has pinholes. It was once tacked up where the night staff could read it.",
+    "return_line": "The door book has a Thursday in it twice. This time look for the pinholes along the top. The page once hung above a bed.",
+    "return_home": "A lodging-house pin fits the holes in the copied Thursday. A roomful of tenants once used that list to find their shifts.",
+    "loss": [
+      "The doorman lets you take the quiet passage out past the hats.",
+      "Your hat comes back with the brim steamed straight. No ticket attached.",
+      "The porter leaves the little sliding window open until you have made the corner."
+    ],
+    "return_local": "I kept the duplicate Thursday. Somebody has been after it with a pin."
+  },
+  "jazz": {
+    "home": "The pennies on the benefit recording fall in three bursts. The drummer tapped each collection onto our sheet. Three rounds of the room went into a single entry in the accounts.",
+    "return_line": "At the benefit, listen between the pennies. That double knock is the stick on the drummer’s bad knee. He used it to count a second collection.",
+    "return_home": "We put down the rhythm as knocks on the kitchen table. Three collections. The record cover calls it one.",
+    "loss": [
+      "The drummer plays a soft brush roll while you get your coat on.",
+      "The bassist moves his case away from your chair. You can finally hear yourself count.",
+      "The pianist plays the little phrase you tapped on the felt last night. Nobody asks whose tune it is."
+    ],
+    "return_local": "You know the tune. This time sit by the drummer and listen to what he does between bars."
+  },
+  "carriage": {
+    "home": "The square punch goes straight through the word freight. We traced it on onion skin at home. A railway employee rode that night under the price of a trunk.",
+    "return_line": "Turn the staff punch over. There is a burr at one corner; every ticket it ever cut has the same tiny snag.",
+    "return_home": "We matched the snag to an old employee pass. It is easier to change a passenger list than the steel that punched it.",
+    "loss": [
+      "The porter wedges your rocking chair with a folded baggage label.",
+      "A conductor lets you sit in the empty compartment till the noise in the saloon dies down.",
+      "The baggage label under your chair has acquired a destination. In careful block letters it says HOME."
+    ],
+    "return_local": "The conductor lent me the punch. Mind the burr."
+  },
+  "salon": {
+    "home": "June’s dance card has the station hour written in its hem. We copied it without unpicking the stitch. She asked us to leave her one thing that still looked like a dress.",
+    "return_line": "Look at the pin she used for that scarf. Somebody straightened it, badly, after it caught on a carriage door.",
+    "return_home": "On the kitchen blotter the bent scarf pin left the exact angle of the station latch.",
+    "loss": [
+      "A dancer offers you a clean handkerchief and looks away while you use it.",
+      "The cloakroom girl keeps your coat on the warm hook, though there are dearer coats in the queue.",
+      "A note on your hook says the last tram waits for the chorus. Underneath it somebody has drawn the conductor waltzing."
+    ],
+    "return_local": "I can spare the pin for a minute. Give it back before I go on."
+  },
+  "casino": {
+    "home": "Two delivery routes leave the same grille. At the flat we marked each on a street plan. One crosses the river only where the tenants put their own planks down.",
+    "return_line": "Watch the delivery boys’ shoes. Only one has wet soles, though both receipts are stamped on the same dry counter.",
+    "return_home": "We drew the wet route in blue. Three streets the Palace lists as dry lie right across it.",
+    "loss": [
+      "A cashier rolls your last loose counter back to you on its edge.",
+      "The runner shows you the bench the staff use to sit out a bad quarter-hour.",
+      "Somebody has saved you the bench by the service window. The night porter raises two fingers in salute."
+    ],
+    "return_local": "The second boy’s come in. Don’t look at the slips; look at his shoes."
+  },
+  "penthouse": {
+    "home": "The line of sandbags in the window sketch is eighteen inches from the old chalk mark. We put both marks in the ledger; tenants downstairs can check them against their own sills.",
+    "return_line": "Stand where the maid stands to clear the glasses. From there the sandbags cut one front door in half.",
+    "return_home": "The sketch from the service end shows a whole doorway on the wrong side of the dry line. We wrote down its number.",
+    "loss": [
+      "The lift attendant holds the gates while you do up your coat.",
+      "There is a stool in the service lift. The attendant kicks it your way without looking up.",
+      "On the way down the attendant stops at the laundry floor. Somebody there has made enough tea for one more."
+    ],
+    "return_local": "I’ve left the service blind up. You’ll get a different view this time."
+  },
+  "vault": {
+    "home": "Side light on the scraped leaf gave us the first stroke of ‘witness’. The drawing at home records even the parts we could not make out. Nobody is filling those in on trust.",
+    "return_line": "Look at the underside of the scraped leaf. The quill split. Its two grooves run past the last surviving letter.",
+    "return_home": "The split quill left us a second impression. We wrapped the tracing between two clean leaves so the marks cannot rub away.",
+    "loss": [
+      "A clerk puts felt over the part of the bench that squeaks when you shift your weight.",
+      "The night watchman unhooks the reading lamp and sets it on your side of the grille.",
+      "A folded blotter on your seat reads RESERVED. Underneath, in very small letters, FOR WHOEVER COMES BACK."
+    ],
+    "return_local": "Try the reverse. Harder to scrape without tearing the whole leaf."
+  },
+  "host": {
+    "home": "The kettle boiled twice before anybody thought to make tea. The last page lies open beside the cups. The people who signed the backs will want to know what you did.",
+    "return_line": "The witness stool has nine scratches on the underside. The chairs for the purchasers are quite smooth. Somebody counted every time they sat here.",
+    "return_home": "We took a rubbing from the witness stool and filed it behind the settlement. Nine cuts made by a hand that had to keep still upstairs.",
+    "loss": [
+      "A servant puts a glass on your side of the table without waiting for a bell.",
+      "In the passage a clerk opens the window a crack. For a moment you can hear the ordinary street.",
+      "The servant who brought your first glass leaves the jug within reach. The Host watches and lets it stand."
+    ],
+    "return_local": "You’ve seen the surface of the agreement. I wondered when you’d look under the chairs."
+  }
+}

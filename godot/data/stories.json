@@ -1,0 +1,1008 @@
+{
+  "voices": {
+    "Nell": {
+      "capture": [
+        "One less thing to carry upstairs.",
+        "I like a clean counter.",
+        "That's a round I won't spill.",
+        "I'll take the short way home.",
+        "Neat enough to eat off.",
+        "You leave it out, I put it away."
+      ],
+      "setup": [
+        "Mind the edge of the felt.",
+        "I'll leave you something to work with.",
+        "A little patience, love.",
+        "Let that one cool.",
+        "No rush on my account.",
+        "Keep your sleeve clear of the glass."
+      ],
+      "rival": [
+        "Look at you, tidying up.",
+        "You've earned your seat.",
+        "That'll keep the cellar talking.",
+        "Well, that's a clean bit of work.",
+        "Nice and quiet until it mattered.",
+        "Anything left for the rest of us?"
+      ],
+      "arrival": [
+        "First round's always the coldest.",
+        "I know who leaves crumbs.",
+        "Settle in. The stairs are steep.",
+        "The copper's warmer than it looks.",
+        "I've seen harder hands on slower nights.",
+        "You can stay until the lamps go out."
+      ],
+      "shock": [
+        "Careful, you'll spill the whole room!",
+        "Well, knock me down!",
+        "I felt that through the floorboards!",
+        "Someone get another tray!"
+      ]
+    },
+    "Kit": {
+      "capture": [
+        "Count them twice. I do.",
+        "That's a proper armful.",
+        "Room for one more in the pile.",
+        "Bulk rate, naturally.",
+        "One trip beats three.",
+        "I'm taking the lot I can carry."
+      ],
+      "setup": [
+        "I have room for stock.",
+        "A small deposit.",
+        "We'll call it inventory.",
+        "That can sit on the shelf.",
+        "Nothing spent yet.",
+        "I like my options stacked."
+      ],
+      "rival": [
+        "That's an inconvenient quantity.",
+        "You've got a good eye for the shelf.",
+        "I'll want a recount at closing.",
+        "I should have brought a bigger crate.",
+        "Fine haul. Mind the weight.",
+        "Even I wouldn't have carried that."
+      ],
+      "arrival": [
+        "What's the going rate tonight?",
+        "I brought a spare bag.",
+        "I'll keep the tally.",
+        "Tell me if the shelf sags.",
+        "Size matters when you carry it home.",
+        "I've never met a pile I couldn't count."
+      ],
+      "shock": [
+        "I can't count that fast!",
+        "That won't fit in the crate!",
+        "Forget the bulk rate!",
+        "Get me a second ledger!"
+      ]
+    },
+    "Rook": {
+      "capture": [
+        "Your Majesty, this way.",
+        "A seat for the court.",
+        "Formalities are over.",
+        "I collect titles, too.",
+        "The crown travels light.",
+        "That's a queen with somewhere to be."
+      ],
+      "setup": [
+        "Let the court wait.",
+        "An audience has been requested.",
+        "No need to rise yet.",
+        "The page can carry that.",
+        "Keep the door open.",
+        "I reserve the right to be dramatic."
+      ],
+      "rival": [
+        "An excellent audience.",
+        "You've made a royal mess of my plan.",
+        "The court will hear of it.",
+        "A bow is quite enough.",
+        "Well struck, sovereign.",
+        "Even a king would notice."
+      ],
+      "arrival": [
+        "Straighten your cuffs.",
+        "I've dressed for the occasion.",
+        "One of us should have manners.",
+        "We can skip the formal portraits.",
+        "Present your hand.",
+        "I prefer a table with protocol."
+      ],
+      "shock": [
+        "Good heavens, a coronation!",
+        "The crown is yours tonight!",
+        "I demand a larger throne!",
+        "An outrage. A magnificent outrage!"
+      ]
+    },
+    "Mara": {
+      "capture": [
+        "Closing time for that pile.",
+        "Off my floor.",
+        "I've swept worse.",
+        "That's the latch turning.",
+        "Last light, last card.",
+        "We'll leave the place clean."
+      ],
+      "setup": [
+        "One more before the door shuts.",
+        "I'll keep the lights up.",
+        "The door stays on the latch.",
+        "No one leaves until I've counted.",
+        "It's still my floor.",
+        "There's always a minute left."
+      ],
+      "rival": [
+        "Someone knows how to close.",
+        "You nearly beat the bell.",
+        "That'll wake the neighbors.",
+        "I could hire you for closing.",
+        "Take it before I change my mind.",
+        "Good. I dislike a drawn-out goodbye."
+      ],
+      "arrival": [
+        "I decide when the lights go out.",
+        "Last call is a habit, not a warning.",
+        "The night's almost spent.",
+        "Lock the door behind you.",
+        "Mind the time. I always do.",
+        "Earn the extra minute."
+      ],
+      "shock": [
+        "Who rang that bell?!",
+        "I said last call, not last rites!",
+        "Leave the lights on for that one!",
+        "That's going to take all night to sweep!"
+      ]
+    },
+    "Ellis": {
+      "capture": [
+        "Exactly as drafted.",
+        "The joints held.",
+        "That bearing looks sound.",
+        "No spare pieces this time.",
+        "That's how the frame comes together.",
+        "I measured first."
+      ],
+      "setup": [
+        "Start with the footings.",
+        "Leave the joint exposed.",
+        "I'll come back for that beam.",
+        "A foundation needs time.",
+        "That'll take the weight.",
+        "A sketch, for now."
+      ],
+      "rival": [
+        "Who signed off on that?",
+        "Remarkably sound construction.",
+        "You've reused my best piece.",
+        "That shouldn't stand. And yet.",
+        "I'll keep a copy of those plans.",
+        "Nice joinery. I mean that."
+      ],
+      "arrival": [
+        "Let's see what the table can bear.",
+        "I brought a pencil and no shortcuts.",
+        "Everything starts with two pieces.",
+        "You can tell a lot from a bad joint.",
+        "A plan is only useful if it survives.",
+        "Try to leave me a good cornerstone."
+      ],
+      "shock": [
+        "That was load-bearing!",
+        "I need a bigger drafting table!",
+        "How is that still standing?!",
+        "Quick, measure it before it falls!"
+      ]
+    },
+    "Iona": {
+      "capture": [
+        "Finders keepers, in miniature.",
+        "You can keep the receipt.",
+        "It was just sitting there.",
+        "No name on the underside.",
+        "I recognized the opportunity.",
+        "Gone before the ink dried."
+      ],
+      "setup": [
+        "I'm just looking.",
+        "Nothing in my pockets.",
+        "I can wait for an opening.",
+        "You were keeping an eye on that, yes?",
+        "I'd never touch an unfinished thing. Usually.",
+        "Leave it where I can see it."
+      ],
+      "rival": [
+        "That was meant to be mine.",
+        "Professional courtesy, please.",
+        "I respect a clean lift.",
+        "And here I thought I was quick.",
+        "You got there half a breath early.",
+        "Fine. I'll take notes instead."
+      ],
+      "arrival": [
+        "Hold on to what you value.",
+        "I only take what's available.",
+        "We all have our little skills.",
+        "You can watch my hands if you like.",
+        "The best things are rarely unattended.",
+        "I came in through the front this time."
+      ],
+      "shock": [
+        "You stole the whole evening!",
+        "I looked away once!",
+        "Now that's a clean getaway!",
+        "Don't leave witnesses next time!"
+      ]
+    },
+    "Vale": {
+      "capture": [
+        "Black ink again.",
+        "A spade belongs in the ground. Or here.",
+        "I'll take the dark suit.",
+        "That's one more mark in the ledger.",
+        "A small and useful find.",
+        "The black cards keep turning up."
+      ],
+      "setup": [
+        "Let it lie.",
+        "One line left open.",
+        "I have time to dig.",
+        "Quiet work, this.",
+        "Not the seam I wanted.",
+        "Nothing to put in the ledger yet."
+      ],
+      "rival": [
+        "You unearthed quite a haul.",
+        "I can see the pattern now.",
+        "That changes the ledger.",
+        "A good cut through the soil.",
+        "Leave me one spade, at least.",
+        "I won't pretend I missed it."
+      ],
+      "arrival": [
+        "Keep the ledger dry.",
+        "The suits leave tracks.",
+        "I prefer the quieter colors.",
+        "The first mark tells you little.",
+        "I count the black cards carefully.",
+        "There's something under every layer."
+      ],
+      "shock": [
+        "That opened the whole seam!",
+        "I haven't got a column for that!",
+        "The ledger's had enough!",
+        "Even the spades are stunned!"
+      ]
+    },
+    "June": {
+      "capture": [
+        "New suit. Same result.",
+        "I wasn't waiting for an invitation.",
+        "That build just changed hands.",
+        "Turned on a dime.",
+        "No need to announce the switch.",
+        "It looked better over here."
+      ],
+      "setup": [
+        "Change your footing.",
+        "Don't get attached to a color.",
+        "A little misdirection.",
+        "See which hand comes next.",
+        "I haven't chosen a rhythm yet.",
+        "We're between steps."
+      ],
+      "rival": [
+        "That was a quick change.",
+        "I should've seen the new suit coming.",
+        "You move well when pressed.",
+        "Difficult to follow. High praise.",
+        "I nearly had my hand on that.",
+        "Oh, clever footwork."
+      ],
+      "arrival": [
+        "Follow the suit if you can.",
+        "This room hates repetition.",
+        "Keep a spare step ready.",
+        "Let's see you change direction.",
+        "I've never liked a predictable entrance.",
+        "Whatever you're holding, vary it."
+      ],
+      "shock": [
+        "What a turn!",
+        "You skipped a whole step!",
+        "Who's leading now?!",
+        "I can't follow that footwork!"
+      ]
+    },
+    "Sable": {
+      "capture": [
+        "There's the good silver.",
+        "I came for precisely that.",
+        "Set the spade aside.",
+        "Worth the wait.",
+        "Don't weigh it on the house scale.",
+        "Some finds pay for the digging."
+      ],
+      "setup": [
+        "I haven't found what I came for.",
+        "The vault can wait.",
+        "I'll pass on small change.",
+        "One step nearer the good drawer.",
+        "That isn't the right shine.",
+        "Keep looking. I am."
+      ],
+      "rival": [
+        "You found the worthwhile one.",
+        "That's a costly oversight on my part.",
+        "I hope you know what it's worth.",
+        "My eye was on the wrong lock.",
+        "Good hands for treasure.",
+        "I'll remember where you looked."
+      ],
+      "arrival": [
+        "The ordinary cards can keep their secrets.",
+        "All I need is one good find.",
+        "The house misplaces very little.",
+        "I'm looking for two cards in particular.",
+        "Money has a different sound down here.",
+        "Don't mistake glitter for value."
+      ],
+      "shock": [
+        "You found the mother lode!",
+        "There's more in there?!",
+        "That's the whole vault!",
+        "Don't drop a single piece!"
+      ]
+    },
+    "Quinn": {
+      "capture": [
+        "Nothing easy left.",
+        "A tidy exit.",
+        "That closes your best angle.",
+        "The door is yours. The key isn't.",
+        "I prefer fewer possibilities.",
+        "Cross that route off."
+      ],
+      "setup": [
+        "Consider your next step.",
+        "That exit is still open.",
+        "A little room, deliberately.",
+        "I don't mind giving you one option.",
+        "Space is useful when you ration it.",
+        "Think about what I'll leave behind."
+      ],
+      "rival": [
+        "That opens a route I missed.",
+        "You've made the room larger.",
+        "I should have locked that down.",
+        "Good use of a narrow opening.",
+        "A fine way out.",
+        "I won't leave that much room twice."
+      ],
+      "arrival": [
+        "I make a habit of checking the exits.",
+        "Let's keep this orderly.",
+        "Count the routes, then pick one.",
+        "The floor plan favors the patient.",
+        "Nothing stays wide open here.",
+        "Think one move further than feels necessary."
+      ],
+      "shock": [
+        "You went through the wall!",
+        "That's not on the floor plan!",
+        "All right, leave every exit open!",
+        "There goes my careful little room!"
+      ]
+    },
+    "Celeste": {
+      "capture": [
+        "That's the shape I wanted.",
+        "It holds without a brace.",
+        "A little symmetry at last.",
+        "I'll keep that arrangement.",
+        "The pattern resolves.",
+        "Pieces make better sense together."
+      ],
+      "setup": [
+        "Leave it asymmetrical for now.",
+        "Just setting the first piece.",
+        "You can see the shape if you squint.",
+        "One corner at a time.",
+        "Nothing finished yet.",
+        "The rest will find its place."
+      ],
+      "rival": [
+        "Lovely shape, dreadful for me.",
+        "You found the hidden symmetry.",
+        "I wouldn't have drawn it that way.",
+        "That belongs in a frame.",
+        "I see it now. Too late.",
+        "You've made space for something interesting."
+      ],
+      "arrival": [
+        "The first piece is never the whole picture.",
+        "I like the moment before it fits.",
+        "Give the colors a little space.",
+        "The shapes in this room are deliberate.",
+        "I brought no ruler tonight.",
+        "We can make something from this."
+      ],
+      "shock": [
+        "The whole pattern just lit up!",
+        "I never saw that shape coming!",
+        "Frame it before it disappears!",
+        "That belongs on the entire wall!"
+      ]
+    },
+    "The Host": {
+      "capture": [
+        "The table provides.",
+        "We'll put that on my account.",
+        "An orderly little conclusion.",
+        "You may continue.",
+        "A modest acquisition.",
+        "It's good to keep the room moving."
+      ],
+      "setup": [
+        "There is no need to hurry.",
+        "We'll see what follows.",
+        "A small courtesy from the house.",
+        "You may consider that an opening.",
+        "Allow me to leave this here.",
+        "The room is still yours to read."
+      ],
+      "rival": [
+        "Splendid. Truly.",
+        "That will change a few conversations.",
+        "The house has noticed.",
+        "Do sit a little longer.",
+        "I rarely have to reconsider.",
+        "One more like that, and we'll call it a streak."
+      ],
+      "arrival": [
+        "I trust the room meets your expectations.",
+        "Welcome to my table.",
+        "Endurance makes a better impression than noise.",
+        "Show me what you do twice in a row.",
+        "I asked for a long evening.",
+        "The house is listening."
+      ],
+      "shock": [
+        "Now that is why I keep this room!",
+        "Remarkable. We may have to lift the ceiling!",
+        "A moment, please. Even I need one!",
+        "Splendid! Let them hear it downstairs!"
+      ]
+    },
+    "Beatrice Pike": {
+      "capture": [
+        "That makes six covers.",
+        "I’ll take the chipped one."
+      ],
+      "setup": [
+        "I’ll keep one warm.",
+        "Leave me room for the ladle."
+      ],
+      "rival": [
+        "Your plate, love.",
+        "Couldn’t serve it better myself."
+      ],
+      "arrival": [
+        "Six dinners I put out every night. Five regulars and whoever has the least in their purse.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Ambrose Flint": {
+      "capture": [
+        "That needle’s settled.",
+        "Exactly two pounds on it."
+      ],
+      "setup": [
+        "Listen for the knock.",
+        "Let it build a head of steam."
+      ],
+      "rival": [
+        "You heard it first.",
+        "Steady hands there."
+      ],
+      "arrival": [
+        "Fifteen years on nights. When those pipes sing flat I can tell which valve is sticking.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Connie Reed": {
+      "capture": [
+        "Clean off the cushion.",
+        "Mark that on my side."
+      ],
+      "setup": [
+        "I’ll leave the chalk here.",
+        "Measure it if you like."
+      ],
+      "rival": [
+        "Your break.",
+        "No argument from the marker."
+      ],
+      "arrival": [
+        "My father let me mark the board before the club would let me play. Now they let me settle disputes.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Hester Bloom": {
+      "capture": [
+        "Those two make a pair.",
+        "That one goes in the window."
+      ],
+      "setup": [
+        "Give the stem a little room.",
+        "I’ll leave that one to open."
+      ],
+      "rival": [
+        "You picked the right one.",
+        "I’d have taken those myself."
+      ],
+      "arrival": [
+        "I deliver flowers round the back. You learn which doors take a wreath and which take a buttonhole.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Lionel Ash": {
+      "capture": [
+        "Right on the beat.",
+        "That’ll bring the brass in."
+      ],
+      "setup": [
+        "Hold that bar.",
+        "Listen for the count-in."
+      ],
+      "rival": [
+        "Your solo.",
+        "Leon would have liked that."
+      ],
+      "arrival": [
+        "Leon knows the solo. My job is knowing when to bring everybody else back in.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Enid Rusk": {
+      "capture": [
+        "That fare is accounted for.",
+        "Both halves of the ticket."
+      ],
+      "setup": [
+        "Hold the connection.",
+        "Mind the change at the junction."
+      ],
+      "rival": [
+        "Good connection.",
+        "I’ll punch that for you."
+      ],
+      "arrival": [
+        "My father collected fares. I inspect the books. He could place a person by their stop; I can place a carriage by the punch.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Marcel Finch": {
+      "capture": [
+        "Count them into my palm.",
+        "House tally agrees."
+      ],
+      "setup": [
+        "The window stays open.",
+        "Your bet may stand."
+      ],
+      "rival": [
+        "Pay the player.",
+        "No recount necessary."
+      ],
+      "arrival": [
+        "When a gentleman claims he has been shorted, I count the chips back into his palm. Slowly.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Sylvia Crane": {
+      "capture": [
+        "Level with the landing.",
+        "Doors clear."
+      ],
+      "setup": [
+        "I’ll hold the car here.",
+        "One floor still to go."
+      ],
+      "rival": [
+        "Going up, are you?",
+        "Mind the little step."
+      ],
+      "arrival": [
+        "I run the lift by hand. I know a passenger by where the car settles after they step aboard.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    },
+    "Dorian Quill": {
+      "capture": [
+        "The index agrees.",
+        "Enter both on my folio."
+      ],
+      "setup": [
+        "Leave that slip in place.",
+        "The book stays open."
+      ],
+      "rival": [
+        "I’ll countersign that.",
+        "A clean entry in your favour."
+      ],
+      "arrival": [
+        "We keep the index in a separate room. Fire is rarely kind enough to stop at one shelf.",
+        "You know the house rule. Let us see what the shuffle makes of it."
+      ]
+    }
+  },
+  "venues": {
+    "cellar": [
+      {
+        "id": "bar-tab",
+        "title": "The Unpaid Tab",
+        "speaker": "Nell",
+        "text": "The owner has been charging a laid-off porter for water. Nell quietly asks if you'll cover it.",
+        "type": "help"
+      },
+      {
+        "id": "counter-lot",
+        "title": "Crate Under the Counter",
+        "speaker": "Kit",
+        "text": "Kit found an unclaimed card behind the bottles. You can buy it or trade a card from your collection.",
+        "type": "market"
+      },
+      {
+        "id": "spring-clean",
+        "title": "Closing Chores",
+        "speaker": "Nell",
+        "text": "Before the shutters come down, Nell wants to see the table cleared the old-fashioned way.",
+        "type": "sweep"
+      },
+      {
+        "id": "corner-tip",
+        "title": "A Nod from Nell",
+        "speaker": "Nell",
+        "text": "Nell offers to point out a legal move from your hand and the visible table.",
+        "type": "tip"
+      }
+    ],
+    "boiler": [
+      {
+        "id": "pressure",
+        "title": "Pressure Gauge",
+        "speaker": "Rook",
+        "text": "A dial falls to red. Rook asks you to pay for a replacement before the attendant finds out.",
+        "type": "help"
+      },
+      {
+        "id": "brass-drawer",
+        "title": "The Brass Drawer",
+        "speaker": "Kit",
+        "text": "Kit has a card wrapped in an old boiler inspection tag and wants a buyer.",
+        "type": "market"
+      },
+      {
+        "id": "rivet",
+        "title": "Rivetwork",
+        "speaker": "Rook",
+        "text": "He challenges you to put something together from the parts already on the felt.",
+        "type": "build"
+      },
+      {
+        "id": "wrench-tip",
+        "title": "The Old Hand",
+        "speaker": "Rook",
+        "text": "Rook lets you ask for one read of the open table. Nothing under the cards.",
+        "type": "tip"
+      }
+    ],
+    "billiards": [
+      {
+        "id": "chalk",
+        "title": "The Marked Chalk",
+        "speaker": "Kit",
+        "text": "A chalk seller offers you a questionable card at a discount. The room will remember how you answer.",
+        "type": "shady"
+      },
+      {
+        "id": "side-pocket",
+        "title": "Side Pocket Exchange",
+        "speaker": "Rook",
+        "text": "A cue case contains a playable card. Rook would accept a card in trade.",
+        "type": "market"
+      },
+      {
+        "id": "bank-shot",
+        "title": "Bank Shot",
+        "speaker": "Kit",
+        "text": "Kit bets you can't take three cards off the table on one play.",
+        "type": "haul"
+      },
+      {
+        "id": "rack-loan",
+        "title": "Credit on the Rail",
+        "speaker": "Kit",
+        "text": "Kit can front you 16 credits. Up to 6 is collected at each first table clear until the 20-credit loan is repaid.",
+        "type": "loan"
+      }
+    ],
+    "lock-in": [
+      {
+        "id": "door",
+        "title": "The Blind Door",
+        "speaker": "Mara",
+        "text": "A stranded customer knocks after closing. Mara wants someone to pay for their ride.",
+        "type": "help"
+      },
+      {
+        "id": "keyhole",
+        "title": "The Keyhole Deal",
+        "speaker": "Mara",
+        "text": "Someone slid a suspiciously marked card under the door. Mara offers it at a steep discount.",
+        "type": "shady"
+      },
+      {
+        "id": "bell",
+        "title": "Before the Bell",
+        "speaker": "Mara",
+        "text": "Leave enough time to clear the table at least once before Mara calls it.",
+        "type": "sweep"
+      },
+      {
+        "id": "keep-it-clean",
+        "title": "One Last Look",
+        "speaker": "Mara",
+        "text": "Mara offers a single suggestion before the felt closes for the night.",
+        "type": "tip"
+      }
+    ],
+    "speakeasy": [
+      {
+        "id": "band",
+        "title": "The Band's Share",
+        "speaker": "Ellis",
+        "text": "The bandleader has been shorted. Ellis asks you to contribute part of the missing pay.",
+        "type": "help"
+      },
+      {
+        "id": "lantern",
+        "title": "The Lantern Catalogue",
+        "speaker": "Iona",
+        "text": "Iona opens a paper sleeve with a rare card inside. It's for sale, if you can pay.",
+        "type": "market"
+      },
+      {
+        "id": "joint",
+        "title": "Fit the Joint",
+        "speaker": "Ellis",
+        "text": "Ellis wants to see you make a build and keep it from walking away.",
+        "type": "build"
+      },
+      {
+        "id": "linen-tip",
+        "title": "The Folded Napkin",
+        "speaker": "Ellis",
+        "text": "Ellis folds the napkin into a little diagram and shows how a dealer counts the loose cards.",
+        "type": "tip"
+      }
+    ],
+    "jazz": [
+      {
+        "id": "set",
+        "title": "The Second Set",
+        "speaker": "Vale",
+        "text": "A musician asks to borrow enough for the tram. Someone left before paying them.",
+        "type": "help"
+      },
+      {
+        "id": "tip-jar",
+        "title": "The Tip Jar",
+        "speaker": "Iona",
+        "text": "Iona offers a card from a missing tip jar. The price tells you everything.",
+        "type": "shady"
+      },
+      {
+        "id": "chorus",
+        "title": "Three in the Chorus",
+        "speaker": "Vale",
+        "text": "Make three captures without trailing to finish the chorus.",
+        "type": "streak"
+      },
+      {
+        "id": "encore-loan",
+        "title": "Advance for the Encore",
+        "speaker": "Vale",
+        "text": "The club offers a 16-credit advance. Up to 6 is taken at each first table clear until you repay 20.",
+        "type": "loan"
+      }
+    ],
+    "carriage": [
+      {
+        "id": "fare",
+        "title": "The Missing Fare",
+        "speaker": "Ellis",
+        "text": "A passenger lost their wallet. Ellis offers to cover half of their fare if you cover the rest.",
+        "type": "help"
+      },
+      {
+        "id": "parcel",
+        "title": "The Night Parcel",
+        "speaker": "Iona",
+        "text": "The next station will be your last chance to buy or trade for this card.",
+        "type": "market"
+      },
+      {
+        "id": "in-motion",
+        "title": "Keep It Moving",
+        "speaker": "Vale",
+        "text": "Hit a three-capture streak before the train reaches its terminus.",
+        "type": "streak"
+      },
+      {
+        "id": "porter-tip",
+        "title": "The Porter's Signal",
+        "speaker": "Vale",
+        "text": "Vale explains why the last capture matters before the next stop.",
+        "type": "tip"
+      }
+    ],
+    "salon": [
+      {
+        "id": "coat",
+        "title": "The Wrong Coat",
+        "speaker": "June",
+        "text": "A rich patron's coat has a card tucked into its lining. June offers it for a suspiciously low price.",
+        "type": "shady"
+      },
+      {
+        "id": "curtain",
+        "title": "Behind the Curtain",
+        "speaker": "Iona",
+        "text": "A collector in the next booth will trade a card for one you already own.",
+        "type": "market"
+      },
+      {
+        "id": "rhythm",
+        "title": "Change the Rhythm",
+        "speaker": "June",
+        "text": "Win with a face card, then capture with a numeral, or reverse the order.",
+        "type": "switch"
+      },
+      {
+        "id": "side-bet-loan",
+        "title": "The Salon's Credit",
+        "speaker": "June",
+        "text": "June can front 16 credits at a cost of 20, collected up to 6 at a time after first table clears.",
+        "type": "loan"
+      }
+    ],
+    "casino": [
+      {
+        "id": "floor",
+        "title": "The Relief Dealer",
+        "speaker": "Quinn",
+        "text": "A dealer is covering two shifts. Pay for their ride home, or keep your credits for cards.",
+        "type": "help"
+      },
+      {
+        "id": "cage",
+        "title": "The Cashier's Cabinet",
+        "speaker": "Sable",
+        "text": "The house will sell a display card or exchange one from your collection.",
+        "type": "market"
+      },
+      {
+        "id": "rare",
+        "title": "The Good Silver",
+        "speaker": "Sable",
+        "text": "Capture either Cassino before Sable does.",
+        "type": "treasure"
+      },
+      {
+        "id": "floor-tip",
+        "title": "The Dealer's Courtesy",
+        "speaker": "Quinn",
+        "text": "Quinn offers one suggested move from information everyone could see, plus the cards you show them.",
+        "type": "tip"
+      }
+    ],
+    "penthouse": [
+      {
+        "id": "window",
+        "title": "Below the Windows",
+        "speaker": "Celeste",
+        "text": "A cleaner's pay envelope went missing. The guests are looking the other way.",
+        "type": "help"
+      },
+      {
+        "id": "lift",
+        "title": "The Service Lift",
+        "speaker": "Quinn",
+        "text": "A stranger offers a cut-price card if you don't ask which suite it came from.",
+        "type": "shady"
+      },
+      {
+        "id": "colors",
+        "title": "Colors in the Glass",
+        "speaker": "Celeste",
+        "text": "Make a capture containing at least three suits, including your played card.",
+        "type": "variety"
+      },
+      {
+        "id": "telescope",
+        "title": "A Better View",
+        "speaker": "Celeste",
+        "text": "Celeste offers a one-time read of your hand from the other side of the felt.",
+        "type": "tip"
+      }
+    ],
+    "vault": [
+      {
+        "id": "ledger",
+        "title": "The Missing Entry",
+        "speaker": "Sable",
+        "text": "An unrecorded card is cheap. Sable asks you to buy it and leave the ledger untouched.",
+        "type": "shady"
+      },
+      {
+        "id": "safe",
+        "title": "The Safe Deposit",
+        "speaker": "Quinn",
+        "text": "The vault keeper offers a legitimate swap, but you must give up a retired card.",
+        "type": "market"
+      },
+      {
+        "id": "two-keys",
+        "title": "Two Keys",
+        "speaker": "Celeste",
+        "text": "Take a build you own before someone else claims it.",
+        "type": "own_build"
+      },
+      {
+        "id": "cash-advance",
+        "title": "Against the Ledger",
+        "speaker": "Sable",
+        "text": "Sable offers a 16-credit advance. You owe 20, repaid up to 6 credits per first table clear.",
+        "type": "loan"
+      }
+    ],
+    "host": [
+      {
+        "id": "extra",
+        "title": "The Extra Chair",
+        "speaker": "The Host",
+        "text": "A previous guest can't cover their travel home. The Host would like to see what you do.",
+        "type": "help"
+      },
+      {
+        "id": "favor",
+        "title": "A Favor from the House",
+        "speaker": "The Host",
+        "text": "The Host offers a suspiciously cheap card. Taking it leaves a mark on your standing.",
+        "type": "shady"
+      },
+      {
+        "id": "again",
+        "title": "Once More, Please",
+        "speaker": "The Host",
+        "text": "Reach a three-capture streak at the private table. The Host wants to see you repeat yourself.",
+        "type": "streak"
+      },
+      {
+        "id": "seat-tip",
+        "title": "The Host's Courtesy",
+        "speaker": "The Host",
+        "text": "The Host offers one suggestion. Your decisions are still yours.",
+        "type": "tip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "tesla": {
+    "name": "Nikola Tesla",
+    "venue": "boiler",
+    "trait": "builder",
+    "personality": "Builds early and holds the matching rank.",
+    "opening": "The man beside the boiler has let his tea go cold. He holds a teaspoon against the rail, listens, then shifts it half an inch. “There. The little knock has gone. Will you tell the fitter where I had my hand? He knows this machine better than I.”",
+    "topics": [
+      [
+        "Why the spoon?",
+        "You hear one machine. There are two. The pump beats time against the generator. In Colorado I spent a great deal of money to hear what that young fellow hears through the sole of his boot."
+      ],
+      [
+        "What did you build in Colorado?",
+        "A transmitter. Visitors wanted the long discharges for their photographs. My notebook is chiefly full of occasions when nothing happened. One cannot hire a photographer for those; one has to stay awake oneself."
+      ],
+      [
+        "Did Wardenclyffe ever speak?",
+        "Go out to the island and ask to see the tower. Somebody will point to a patch of sky. Now ask where the workmen ate their dinner. There is still a step there. I find the second answer rather harder to bear."
+      ],
+      [
+        "Why play a builder's game?",
+        "Before a motor is made I can turn it in my head. It wears a bearing there quite as nicely as on the bench. In Cassino the second card has to be in my hand. A most salutary indignity."
+      ],
+      [
+        "Who should own the current?",
+        "There is a switch on the landing at my hotel. When a chambermaid throws it she has as much command of the light as any director. I should like to start the calculation there, with her finger."
+      ],
+      [
+        "Do you always dine alone?",
+        "This evening I took a table for two. The other chair is occupied by a parcel of grain. I shall leave it in the park before breakfast. I should be glad if the waiter would stop trying to bring it a menu."
+      ],
+      [
+        "What if the meter is wrong?",
+        "Exchange it with the one which records the owner's consumption. If he agrees to the exchange, we can spend the afternoon testing it. If he objects, you have learned something already."
+      ],
+      [
+        "Why come down to the boiler?",
+        "Upstairs they asked me to light a tube in my hand. Down here a man asked why his lamp dims when the lift starts. I have given the same demonstration a hundred times. I would much rather help the man with the lamp."
+      ]
+    ],
+    "dialogue": [
+      "A pleasing interval.",
+      "Will you cut? I should like to see whether that seven comes round again.",
+      "You have left the circuit open.",
+      "I can account for three of those.",
+      "Ah. There was the load.",
+      "I had made provision for one sweep. Two is rather expensive."
+    ],
+    "win": "You allowed for the return stroke. I had already spent the seven in my head. Here is the purse; the error was mine.",
+    "loss": "You watched the cards I collected. Next time watch the one I kept back.",
+    "aid": "Let me run one arrangement through before you touch the cards.",
+    "favour": "Check a line of play"
+  },
+  "lovecraft": {
+    "name": "H. P. Lovecraft",
+    "venue": "penthouse",
+    "trait": "keeper",
+    "personality": "Keeps his courts and counts what returns on the last circuit.",
+    "opening": "At the Penthouse bar a long-faced man props a sky chart against the window. An unsealed letter holds it flat. “Would you mind drawing the curtain? I put a star there last night. I begin to suspect I was looking at the lift indicator reflected in the glass.”",
+    "topics": [
+      [
+        "Who is the letter for?",
+        "An amateur printer who sent me six sheets of his own paper at considerable expense to himself. I owe him something better than a postcard. Unfortunately for his postage account, I have just remembered a seventh point."
+      ],
+      [
+        "Why draw the roofline?",
+        "Providence taught me the convenience of a steeple. It gives the walker his bearings after dark. The agreeable thing about your harbour is that one can lose the steeple altogether simply by descending a flight of steps."
+      ],
+      [
+        "Is that a star chart?",
+        "I once tried the patience of newspaper readers with astronomical notes. This smudge is my attempt to establish whether the porter could really have seen a particular star from that window. A quite ordinary chimney ruins his account."
+      ],
+      [
+        "Where did the story go wrong?",
+        "I gave a house two upper windows in the first paragraph and three in the last. My correspondent thought it admirably sinister. I had to write back and disappoint him."
+      ],
+      [
+        "Why ride this late?",
+        "The day train shows one the fronts of towns. At this hour somebody opens a pantry door and one sees the life behind the photograph. I have expended a surprising quantity of cheap ink on pantry doors."
+      ],
+      [
+        "Do you believe the harbour story?",
+        "I believe the lamplighter went out at a quarter past ten. His wife set aside his supper then. Before considering the remarkable fate the house assigns him, I should like to know who ate that supper."
+      ],
+      [
+        "Would you put my name in print?",
+        "With permission, and after you had corrected the account. A printer once turned a rather serviceable comet into a cornet of exceptional velocity. One dislikes to think what he might do to a witness."
+      ],
+      [
+        "You mentioned a walk home.",
+        "Yes. I generally contrive to walk so far to see one particular doorway that I must economise upon the return fare. In Providence it leads to a late supper. Here it appears to have led me into a game."
+      ]
+    ],
+    "dialogue": [
+      "Another marginal correction.",
+      "Do keep the tally. My handwriting is of service to remarkably few persons.",
+      "That court was conspicuous by its absence.",
+      "A most inconvenient little spade.",
+      "I must amend my account of the table.",
+      "An excellent ending. A pity about the author."
+    ],
+    "win": "My account of the last hand would have been quite convincing and entirely wrong. I shall send my correspondent your version, with the figures.",
+    "loss": "The plain explanation was a queen held through three deals. I confess I rather preferred your theory.",
+    "aid": "I have been keeping a small record of the conspicuous cards.",
+    "favour": "Check the scoring cards"
+  },
+  "jeanette": {
+    "name": "Jeanette Voerman",
+    "venue": "jazz",
+    "trait": "poacher",
+    "personality": "Lets someone else build, then takes the pot.",
+    "opening": "The blonde at the bandstand has tied her white blouse above a red tartan waistband. A key hangs from one finger. “The band owes me a chorus. You can sit in my sister’s chair till they pay up. Oh, do. It’ll annoy her even if she never hears.”",
+    "topics": [
+      [
+        "What does the key open?",
+        "The Asylum. Front door, office door, cash drawer. Well, the last one takes a little encouragement. Therese keeps ordering new locks and I keep waking up knowing where the keys are."
+      ],
+      [
+        "Why give me her chair?",
+        "Because everyone waits for permission to sit in it. Try standing up again. See? Same legs. Same you. Imagine spending your whole evening guarding a trick that cheap."
+      ],
+      [
+        "Does your sister dance?",
+        "She calls it inspecting the floor. Counts the boards between the staircase and the door. I know the number too. I used to need it in a house where it paid to hear someone coming."
+      ],
+      [
+        "Who picked this song?",
+        "Me. I asked the pianist to leave a whole bar empty. Watch the people who keep dancing. Those are the ones worth taking home, even if all you do is give them breakfast."
+      ],
+      [
+        "What are we playing for?",
+        "House money, sweetheart. If you beat me you get to walk out through the front door with it. If I beat you, tell my sister I balanced the books. She’ll know perfectly well who did the work."
+      ],
+      [
+        "Why is the mirror turned round?",
+        "A girl ought to get one evening off from being looked at. Besides, with the glass turned to the wall the bartender can see who scratches their initials in the silver. Mine were there when we bought it. Both sets."
+      ],
+      [
+        "The hotel by the ocean?",
+        "Therese wanted something out of that hotel. She sent somebody else through the door to get it. She was very cross with what I did afterwards. Funny how the person left holding the thing is always the one who gets called reckless."
+      ],
+      [
+        "Who gets the last dance?",
+        "The girl who does the accounts. She'll tell you there's still money to count. Turn down the lamp anyway. When we were little I used to leave it on for her, so she could find the way back."
+      ]
+    ],
+    "dialogue": [
+      "Leave it there. I like it.",
+      "Cut wherever you like. Therese always makes me square the edges.",
+      "Oh, you built that for me?",
+      "Look at you keeping secrets.",
+      "That little spade has been round the room.",
+      "Same hand, darling. Watch the hand."
+    ],
+    "win": "You got me. Here, turn the chit over. See the name on the other side?",
+    "loss": "You gave me something pretty to steal. That deserves a signature, at least.",
+    "aid": "I can see a corner in the compact. Let them think I’m fixing my lipstick.",
+    "favour": "See one rival card",
+    "recognition": "“There’s a little dent in your score slip where Therese pressed too hard on the J. See? I was there when she did it. Now put that away, duckling. Tonight you can buy me a song.”",
+    "return_slip": "Jeanette folds the new slip into a paper fan. “A souvenir.” She straightens it again with Therese’s careful fingers. “A receipt,” she amends, and lets you keep it.",
+    "rail_memory": "“Still carrying our receipts? Turn one over. I’ll pencil what I saw on the back.”"
+  },
+  "therese": {
+    "name": "Therese Voerman",
+    "venue": "vault",
+    "trait": "controller",
+    "personality": "Restricts the cards left on the cloth.",
+    "opening": "The woman in the tailored suit studies a folded account over the rim of her spectacles. “If you came about an unpaid musician, I have his envelope. If you came about my sister, sit down. That conversation is usually less expensive when conducted privately.”",
+    "topics": [
+      [
+        "Is the Asylum yours?",
+        "Our name is on the door. The beer is ordered in my hand. The customers remember Jeanette. Try explaining that division of labour to a man who insists on speaking to the proprietor."
+      ],
+      [
+        "Why hire the same musicians?",
+        "Because Jeanette promises them a second engagement after I have paid for one. Because they remember the promise. And because, on a good evening, she is quite right about the girl who plays the cornet."
+      ],
+      [
+        "Why count the doors?",
+        "In our father's house one learned which boards complained. I bought a building of my own and had the stairs repaired. People should be able to go downstairs for a glass of water."
+      ],
+      [
+        "Whose handwriting is that?",
+        "Mine. Yes, including the curl at the foot of the J. You wanted an explanation of the discrepancy. I have given you a receipt. Decide which of those things you actually need."
+      ],
+      [
+        "What would you like on the record?",
+        "One seat, one purse, one set of rules. If she has promised you more than that, I shall honour what I can. I should prefer you to hear that before the cards are out."
+      ],
+      [
+        "Why keep the office upstairs?",
+        "From the floor, a full house looks prosperous. From the landing you can see the empty tables the glare hides, and the musician waiting to be paid. There is a considerable difference between the two views."
+      ],
+      [
+        "Did the Ocean House ever reopen?",
+        "I made enquiries concerning the property. Most people were obliged to finish them on my behalf. There are debts from that affair which cannot be cleared by selling a parcel of land."
+      ],
+      [
+        "What if I promise Jeanette a favour?",
+        "Then write down exactly what you promised and give her a copy. She has had quite enough of being told in the morning that she imagined what happened the night before."
+      ]
+    ],
+    "dialogue": [
+      "Enter that under expenses.",
+      "Please cut once. The dealer will square them.",
+      "That build carries an obligation.",
+      "I remember authorising one ace.",
+      "You may have the last word after the count.",
+      "Leave both signatures on the slip."
+    ],
+    "win": "The house acknowledges your win. I am going to sign this twice. You may watch.",
+    "loss": "The figures agree. Before you go, there is one entry I should like you to understand.",
+    "aid": "I have had the two piles counted. Here is the statement.",
+    "favour": "Audit the captured piles",
+    "recognition": "“You can put the Blue Note slip away. I remember the game perfectly well. What I should like to know is whether Jeanette ever paid the cornet player. She borrowed the money out of my cab fare.”",
+    "return_slip": "Therese writes both names. Halfway through Jeanette’s signature she dots the J with a little heart. She studies it for a moment, then hands it over exactly as it is.",
+    "rail_memory": "“I see you kept the receipts. Good. The back is quite large enough for a running count.”"
+  }
+}

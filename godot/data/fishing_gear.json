@@ -1,0 +1,8 @@
+[
+  {"rod_id":"fishing/ash_rod","rod_name":"Ash winding rod","achievement_title":"Pier Hand","attire_cost":12,"rod_cost":10,"wait_reduction":2,"length_bonus":1,"rarity_weight":1},
+  {"rod_id":"fishing/beech_rod","rod_name":"Beech centrepin rod","achievement_title":"Sunday Angler","attire_cost":30,"rod_cost":25,"wait_reduction":4,"length_bonus":2,"rarity_weight":3},
+  {"rod_id":"fishing/green_cane_rod","rod_name":"Estuary cane rod","achievement_title":"Tide Watcher","attire_cost":75,"rod_cost":60,"wait_reduction":15,"length_bonus":4,"rarity_weight":10},
+  {"rod_id":"fishing/channel_rod","rod_name":"Channel split cane","achievement_title":"Channel Regular","attire_cost":150,"rod_cost":120,"wait_reduction":20,"length_bonus":5,"rarity_weight":15},
+  {"rod_id":"fishing/storm_cane_rod","rod_name":"Storm cane rod","achievement_title":"Storm Fisher","attire_cost":315,"rod_cost":255,"wait_reduction":25,"length_bonus":6,"rarity_weight":21},
+  {"rod_id":"fishing/flamed_bamboo_rod","rod_name":"Flamed bamboo rod","achievement_title":"Master of the Pier","attire_cost":760,"rod_cost":640,"wait_reduction":30,"length_bonus":8,"rarity_weight":28}
+]

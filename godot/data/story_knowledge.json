@@ -1,0 +1,3078 @@
+{
+  "league/public_titles": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "League result sheets",
+    "origin": "current fixture",
+    "initial_holders": [
+      "League officials",
+      "Gazette sports desk"
+    ],
+    "access": "public",
+    "locations": [
+      "Public circuit"
+    ],
+    "information": "The signed result establishes who won the recorded fixture.",
+    "discovery": "League scoreboard; confirmed sports reporting",
+    "consequence": "Public reputation and invitations follow the result, with private circumstances withheld.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "harbour/decline": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Employment and landing records",
+    "origin": "before first tournament",
+    "initial_holders": [
+      "May Salter",
+      "harbour office"
+    ],
+    "access": "public",
+    "locations": [
+      "Old Whaling Station"
+    ],
+    "information": "Whaling declined before the Palace reforms. Local livelihoods increasingly depend on Cassino and other work.",
+    "discovery": "Quay, station and newspaper reports",
+    "consequence": "Workers can disagree about how to reuse the sheds.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": true
+  },
+  "harbour/flood": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Survivors and public records",
+    "origin": "six years before campaign",
+    "initial_holders": [
+      "Nell",
+      "May Salter",
+      "flood survivors"
+    ],
+    "access": "public",
+    "locations": [
+      "Lower harbour"
+    ],
+    "information": "The lower harbour flooded on the night of the Palace tournament. The Palace stood untouched.",
+    "discovery": "Harbour records; survivors; Dorian’s histories",
+    "consequence": "Knowledge of the flood alone cannot establish that the Palace caused it.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": true
+  },
+  "palace/plates": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Meridian expedition journal and recovered objects",
+    "origin": "before first tournament",
+    "initial_holders": [
+      "Silas Key",
+      "original patrons"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Counting Room",
+      "Sealed Chart Room"
+    ],
+    "information": "The Meridian brought back engraved plates from a structure exposed offshore.",
+    "discovery": "Compare expedition journal; Meridian Fellowship; Dorian",
+    "consequence": "Identifies the equipment and gives the investigator a route to the original experiment.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/experiment": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Original participants and surviving score records",
+    "origin": "six years before campaign",
+    "initial_holders": [
+      "Edmund Vane",
+      "Sylvia Crane",
+      "Dorian Quill",
+      "Marcel Finch",
+      "Harrow",
+      "Agatha Wren",
+      "Gideon Ash",
+      "Silas Key",
+      "The Host",
+      "Len"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace",
+      "Counting Room"
+    ],
+    "information": "The patrons tested the plates during a Cassino tournament, hoping to make a possible event happen.",
+    "discovery": "Dorian; surviving participants; Inner Circle",
+    "consequence": "Can support public exposure of the people involved.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/scores": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Len’s original count",
+    "origin": "first experiment",
+    "initial_holders": [
+      "Len",
+      "The Host"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace"
+    ],
+    "information": "Nine entrants produced ten recorded results. Len kept score. The Host arranged the event and did not play.",
+    "discovery": "Compare the result slip with Len’s account; Inner Circle archive",
+    "consequence": "Changes what the player can challenge about the original seating.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/missing_patron": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Original records and surviving patrons",
+    "origin": "after first experiment",
+    "initial_holders": [
+      "Original surviving patrons",
+      "The Host"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace",
+      "Counting Room"
+    ],
+    "information": "One participant vanished from public history. The surviving records do not establish a name.",
+    "discovery": "Count surviving participants and compare the score records",
+    "consequence": "Names proposed by patrons remain conflicting testimony.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/patron_identity": {
+    "classification": "suspicion",
+    "validity": "unresolved",
+    "source": "Differing recollections of the patrons",
+    "origin": "after first experiment",
+    "initial_holders": [
+      "Original surviving patrons"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Witness Room"
+    ],
+    "information": "A patron may remember a particular name for the ninth participant. The protagonist cannot establish that the remembered person occupied the chair.",
+    "discovery": "Ask patrons separately; compare documents",
+    "consequence": "Never certify a name, the protagonist, Len or the Host.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/mara_passage": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Mara",
+    "origin": "first experiment",
+    "initial_holders": [
+      "Mara"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blind Door",
+      "Palace kitchens"
+    ],
+    "information": "Mara followed Len through the service passage and found stairs that could not lead to her kitchen.",
+    "discovery": "Mara’s account under confidence or Connie’s referral",
+    "consequence": "A private account places Mara beyond the service door as well as Len.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "palace/len_at_service_door": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Mara",
+    "origin": "first experiment",
+    "initial_holders": ["Mara"],
+    "access": "confidential",
+    "locations": ["Blind Door", "Palace kitchens"],
+    "information": "Mara saw Len enter the service passage while nine guests played at the Palace. She did not tell the player where the passage led.",
+    "discovery": "Mara provides the limited account and June’s address after the player threatens to name her staff.",
+    "consequence": "June remains reachable. The player has no account of Mara following Len through the door.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution.",
+    "before_campaign": false
+  },
+  "palace/recurrence": {
+    "classification": "interpretation",
+    "validity": "corroborated",
+    "source": "Sylvia Crane’s paired photographs and the plates",
+    "origin": "Act III",
+    "initial_holders": [
+      "Sylvia Crane"
+    ],
+    "access": "confidential",
+    "locations": [
+      "The Observatory",
+      "Counting Room"
+    ],
+    "information": "The plate configuration corresponds to the forthcoming sky. Edmund intends to use the championship date.",
+    "discovery": "Compare plates with Sylvia; Dorian’s schedule and records",
+    "consequence": "Allows informed discussion of repeating or observing the configuration.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "palace/histories": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Dorian Quill’s archive",
+    "origin": "collected after flood",
+    "initial_holders": [
+      "Dorian Quill"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Counting Room",
+      "Archive Vault"
+    ],
+    "information": "Dorian has three works that give the same date to incompatible histories of Cloverleaf.",
+    "discovery": "Compare Dorian’s volumes; related atlas at Archive Vault",
+    "consequence": "Can support research disclosure without proving which history came first.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": true
+  },
+  "palace/sky_pair": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Sylvia Crane’s photographs",
+    "origin": "Act III",
+    "initial_holders": [
+      "Sylvia Crane"
+    ],
+    "access": "confidential",
+    "locations": [
+      "The Observatory"
+    ],
+    "information": "Two photographs dated and taken together show different stars.",
+    "discovery": "Read the paired plates at the Observatory; ask to copy them",
+    "consequence": "May be privately compared with Dorian’s records.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Sylvia can authorise a copy for Dorian. Give the research to Ren separately if the player chooses to publish.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "palace/vessel": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Marcel Finch and the yard’s inventory",
+    "origin": "after flood",
+    "initial_holders": [
+      "Marcel Finch",
+      "yard clerk holds inventory only"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace"
+    ],
+    "information": "Marcel recalls a vessel launching. The yard inventory says it was never built.",
+    "discovery": "View the photograph and check the inventory during Marcel’s exhibition",
+    "consequence": "Marcel knows his own memory and the inventory, with no authority to settle the contradiction.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": true
+  },
+  "palace/elias_reserve": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Edmund’s private arrangement",
+    "origin": "before final match",
+    "initial_holders": [
+      "Edmund Vane",
+      "Elias Vane",
+      "The Host"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace",
+      "Host’s Room"
+    ],
+    "information": "Edmund keeps Elias as a reserve for the Ninth Seat unless the player persuades Elias to refuse or he is unavailable.",
+    "discovery": "Elias; trusted Inner Circle discussion; final table",
+    "consequence": "If Elias refuses, the Palace has another reserve.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "palace/elias_childhood": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Elias Vane",
+    "origin": "before final match",
+    "initial_holders": [
+      "Elias Vane"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace"
+    ],
+    "information": "Elias remembers both growing up with family money and having to work after his father died.",
+    "discovery": "Elias’s private account following the sponsorship decision",
+    "consequence": "Publishing his family’s story requires specific consent or a breach of confidence.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "palace/harrow_wife": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Harrow’s ward file and staff observation",
+    "origin": "first experiment through Act III",
+    "initial_holders": [
+      "Alistair Harrow",
+      "Juno Maddox has present observation only"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Ward Seven"
+    ],
+    "information": "Harrow’s file records his wife’s death. Staff have seen a living woman they recognise as his wife.",
+    "discovery": "Visit Ward Seven and compare the accounts",
+    "consequence": "Severance can erase her on the authored ward branch. Earlier notes remain attributed.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": true
+  },
+  "palace/wren_child": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "Agatha Wren",
+    "origin": "after flood",
+    "initial_holders": [
+      "Agatha Wren"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Witness Room"
+    ],
+    "information": "Agatha remembers losing a child in the flood and wants to reverse its consequences.",
+    "discovery": "Let her discuss the flood privately",
+    "consequence": "Her hope of recovering the child does not establish the result of reversal.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": true
+  },
+  "cosmic/identity": {
+    "classification": "unknowable",
+    "validity": "unknowable",
+    "source": "No conclusive source",
+    "origin": "throughout",
+    "initial_holders": [
+      "Nobody"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "The Ninth Seat",
+      "Tide Observatory"
+    ],
+    "information": "The Counterparty’s identity, origin, intentions and ultimate nature cannot be established.",
+    "discovery": "Learn competing interpretations only",
+    "consequence": "Never award verified knowledge or make this a quest prerequisite.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": false
+  },
+  "cosmic/sylvia": {
+    "classification": "interpretation",
+    "validity": "unverified",
+    "source": "Sylvia Crane",
+    "origin": "after comparing photographs",
+    "initial_holders": [
+      "Sylvia Crane"
+    ],
+    "access": "confidential",
+    "locations": [
+      "The Observatory"
+    ],
+    "information": "Sylvia proposes that incompatible realities overlap.",
+    "discovery": "Hear her interpretation and compare her photographic method",
+    "consequence": "Supports further inquiry without resolving the Counterparty.",
+    "contradicts": [
+      "cosmic/vale"
+    ],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "cosmic/vale": {
+    "classification": "interpretation",
+    "validity": "unverified",
+    "source": "Vale",
+    "origin": "after comparing the original archive",
+    "initial_holders": [
+      "Vale"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Counting Room",
+      "Underfloor Room"
+    ],
+    "information": "Vale considers that what people perceive or remember may have changed.",
+    "discovery": "Compare Dorian’s records, then discuss them with Vale",
+    "consequence": "Does not invalidate documents or memories by itself.",
+    "contradicts": [
+      "cosmic/sylvia"
+    ],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "cosmic/host": {
+    "classification": "belief",
+    "validity": "unverified",
+    "source": "The Host",
+    "origin": "original experiment and its aftermath",
+    "initial_holders": [
+      "The Host"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "Host’s Room"
+    ],
+    "information": "The Host speaks as if taking the chair offers a life the player wants. His confidence supplies no guarantee.",
+    "discovery": "Hear the private offer after the final legitimate match",
+    "consequence": "Can motivate Ascension without explaining or identifying the phenomenon.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": true
+  },
+  "len/repair_docket": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Kit’s job ticket and the slip Len left with him",
+    "origin": "Kit’s Palace repair job on Len’s last known shift",
+    "initial_holders": ["Kit"],
+    "access": "private",
+    "locations": ["Cloverleaf"],
+    "information": "Len signed for Kit’s repair to the Palace scorer’s drawer and left him a score slip marked with a fish. Kit saw Mara on the kitchen shift. Len never came back for the slip.",
+    "discovery": "Kit’s account and the documents on arrival",
+    "consequence": "Gives the player a reason to follow the public circuit and ask after Len.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Share only through an authored conversation.",
+    "before_campaign": true
+  },
+  "len/fish_sheet": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Len’s score sheet, compared with the matching fish mark",
+    "origin": "Act I",
+    "initial_holders": [
+      "Nell"
+    ],
+    "access": "private",
+    "locations": [
+      "Copper Cellar"
+    ],
+    "information": "Len’s score sheet marks Ambrose Flint’s name with a fish.",
+    "discovery": "Nell identifies Len’s mark, or Kit compares it with his slip. If the contact is absent, the scorer’s records preserve the lead.",
+    "consequence": "Leads to Flint without requiring a particular play.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "len/pipe": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Ambrose Flint and the disconnected pipe",
+    "origin": "Act I",
+    "initial_holders": [
+      "Ambrose Flint"
+    ],
+    "access": "private",
+    "locations": [
+      "Boiler Room"
+    ],
+    "information": "Flint feels warmth and hears a voice call for Nell through a disconnected pipe.",
+    "discovery": "See the pipe and hear Flint; fitter experience can place the observation in context",
+    "consequence": "Suggests movement through an unexpected route. The voice is not verified as Len.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "len/train": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "Connie Reed",
+    "origin": "first flood; Act I recurrence",
+    "initial_holders": [
+      "Connie Reed"
+    ],
+    "access": "private",
+    "locations": [
+      "Green Rail"
+    ],
+    "information": "Connie identifies Len on a train beyond the closed line. She supplies his letter.",
+    "discovery": "Hear Connie or read the documented account",
+    "consequence": "Connie can refer the protagonist to Mara without learning what Len experienced alone.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": true
+  },
+  "len/letter": {
+    "classification": "testimony",
+    "validity": "established",
+    "source": "Len’s dated letter collected by Connie",
+    "origin": "Act I",
+    "initial_holders": [
+      "Len",
+      "Connie Reed"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Green Rail",
+      "Blind Door"
+    ],
+    "information": "Len writes to Nell that he has been away for days and asks about Mara. The writing establishes his account, not elapsed time.",
+    "discovery": "Read the surviving letter; share it with its addressee or have Connie refer it privately",
+    "consequence": "Nell and Mara must receive it before citing its content.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Give the original letter to Nell or have Connie copy it privately to June. Neither receives it by default.",
+    "before_campaign": false
+  },
+  "len/rescue": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Enid’s witnessed extraction",
+    "origin": "Act II",
+    "initial_holders": [
+      "Enid Rusk",
+      "present passengers"
+    ],
+    "access": "private",
+    "locations": [
+      "Night Mail"
+    ],
+    "information": "The player saw whom they brought from the train. Death and continued disappearance are separate possible outcomes.",
+    "discovery": "Be present in the carriage and see the outcome",
+    "consequence": "Controls who can write new letters, speak or help.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "len/return": {
+    "classification": "testimony",
+    "validity": "competing",
+    "source": "Len’s note from Nell’s",
+    "origin": "after a rescue",
+    "initial_holders": [
+      "Len",
+      "Nell"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Apartment"
+    ],
+    "information": "Len remembers a year with Nell and a year without her. He asks that both accounts be kept.",
+    "discovery": "Read the post-rescue note",
+    "consequence": "Do not supply it when Len remains missing.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "dyer/exhibition_alice": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Alice Dyer",
+    "origin": "Act I",
+    "initial_holders": [
+      "Alice Dyer",
+      "Nell separately saw Alice take a chair"
+    ],
+    "access": "private",
+    "locations": [
+      "Copper Cellar"
+    ],
+    "information": "Alice remembers working at the docks during the exhibition. Her shift slip supports that account.",
+    "discovery": "Hear her version and ask to see the shift slip",
+    "consequence": "Keep the dock slip distinct from Nell’s observation.",
+    "contradicts": [
+      "dyer/exhibition_elias"
+    ],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "dyer/exhibition_elias": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Elias Vane and the scorekeeper",
+    "origin": "Act I",
+    "initial_holders": [
+      "Elias Vane",
+      "the scorer has the public slip"
+    ],
+    "access": "private",
+    "locations": [
+      "Copper Cellar"
+    ],
+    "information": "Elias remembers a different opponent. One surviving card has his signature and a different name again.",
+    "discovery": "Ask Elias and compare the score card",
+    "consequence": "The publication must attribute conflicting accounts.",
+    "contradicts": [
+      "dyer/exhibition_alice"
+    ],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "dyer/train_photograph": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The photograph a passenger showed Alice on the Night Mail",
+    "origin": "Act II · Night Mail",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "Night Mail",
+      "Glass Palace"
+    ],
+    "information": "The print shows Alice with a child she does not remember. The boy is not identified by the photograph.",
+    "discovery": "Hear Enid describe the photograph or hear Alice’s own account.",
+    "consequence": "The player can discuss the photograph with the Dyers at the exhibition.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Alice may describe the print herself. A player who heard the account can pass it on when backing the Dyers.",
+    "before_campaign": false
+  },
+  "dyer/thomas": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Ruth Dyer’s belongings and Alice’s memory",
+    "origin": "after flood",
+    "initial_holders": [
+      "Ruth Dyer",
+      "Alice Dyer"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace",
+      "Night Mail"
+    ],
+    "information": "Ruth remembers Thomas. Alice cannot remember him. A photograph and clothes support parts of separate accounts.",
+    "discovery": "See Ruth’s clothes, hear her version or encounter the Night Mail photograph",
+    "consequence": "Cannot certify that Thomas never existed or that Alice lied.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "dyer/wash_ticket": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Conrad Silk’s dated exhibition order and Ruth Dyer’s intake ticket for bag 41",
+    "origin": "the Palace exhibition laundry delivery",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": ["Glass Palace"],
+    "information": "The Palace ordered six indigo napkins before bag 41 reached Ruth’s laundry.",
+    "discovery": "Compare the dated order with Ruth’s ticket in the Blue Wash Ticket investigation.",
+    "disclosure": "The player can publish a signed correction with Ruth or keep the order in her case file.",
+    "consequence": "The record supports an objection to the licensing decision. It establishes no claim about Thomas or the experiments.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "lantern/raid": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Hester Bloom and Pearl Finch",
+    "origin": "Act II raid",
+    "initial_holders": [
+      "Hester Bloom",
+      "Pearl Finch",
+      "people present"
+    ],
+    "access": "public",
+    "locations": [
+      "Paper Lantern"
+    ],
+    "information": "Intruders interrupted play. The next fixture resumes the sealed hand.",
+    "discovery": "Witness the raid; public notice or Pearl",
+    "consequence": "The paper can report the interruption independently of motive.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "lantern/till": {
+    "classification": "rumour",
+    "validity": "refuted",
+    "source": "Early guesses outside the Paper Lantern",
+    "origin": "after interruption",
+    "initial_holders": [
+      "Two patrons who left before the search"
+    ],
+    "access": "public",
+    "locations": [
+      "Paper Lantern",
+      "Blue Note"
+    ],
+    "information": "The raiders came for the till.",
+    "discovery": "Ask Pearl or Sylvie; compare Hester’s account",
+    "consequence": "Counter it with what the staff actually saw.",
+    "contradicts": [
+      "lantern/tags"
+    ],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "lantern/tags": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Hester Bloom’s recovered launch tag",
+    "origin": "after interruption",
+    "initial_holders": [
+      "Hester Bloom"
+    ],
+    "access": "private",
+    "locations": [
+      "Paper Lantern"
+    ],
+    "information": "The raiders searched for expedition material and left a bag with a launch tag registered to Silas Key.",
+    "discovery": "Hester’s account after the replay or follow the launch",
+    "consequence": "Naming Silas identifies a lead. The tag alone does not prove he ordered every act.",
+    "contradicts": [
+      "lantern/till",
+      "rumour/player_launch"
+    ],
+    "mutable": false,
+    "disclosure": "Hester can show it privately. The protagonist can tell Otto, who may relay the account to Lionel. The Gazette can report the interruption without the launch tag.",
+    "before_campaign": false
+  },
+  "lantern/silas": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Silas’s decision and operational knowledge",
+    "origin": "before raid",
+    "initial_holders": [
+      "Silas Key",
+      "participating crew"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Underfloor Room",
+      "The Counting Room"
+    ],
+    "information": "Silas organised the raid to obstruct the repeat experiment.",
+    "discovery": "Silas or his collaborators; launch corroborates Hester’s account",
+    "consequence": "Informs Severance. Public accusation can expose collaborators.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "june/disputed_score": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The band’s score at the Blue Note",
+    "origin": "Act II",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "Blue Note",
+      "Night Mail"
+    ],
+    "information": "Three composers’ names are pencilled on the same piece of music.",
+    "discovery": "Copy the score on the music stand.",
+    "consequence": "The player can show Enid the music. Enid does not recognise it.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "The player can show someone their copy.",
+    "before_campaign": false
+  },
+  "june/song": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "June and the player’s experience of the tune",
+    "origin": "Act II",
+    "initial_holders": [
+      "June",
+      "player present"
+    ],
+    "access": "private",
+    "locations": [
+      "Blue Note"
+    ],
+    "information": "The song appears to continue after the band stops. Three players recall composing it.",
+    "discovery": "Listen and speak to June",
+    "consequence": "Occult familiarity permits discussion, with no definitive identification of a source.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "june/child": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "June’s account of the recovery and the photographs",
+    "origin": "after a later trial",
+    "initial_holders": [
+      "June",
+      "both mothers separately"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blue Note",
+      "Society of the Bereaved"
+    ],
+    "information": "A child recovered. Two women could describe raising him, and one showed photographs.",
+    "discovery": "June; the Bereaved discuss a comparable case without naming the child",
+    "consequence": "Makes the human cost of Restoration legible.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "june/scarf": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "June and Nell",
+    "origin": "Act II",
+    "initial_holders": [
+      "June",
+      "Nell"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Velvet Salon"
+    ],
+    "information": "June remembers Len giving her the scarf on holiday. Nell remembers a different history of the scarf.",
+    "discovery": "Compare both accounts, or saved notes after a rescue",
+    "consequence": "Shapes personal choices without choosing an objectively original history.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "multiple_accounts": true,
+    "before_campaign": false
+  },
+  "salon/water": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "People at the Salon windows",
+    "origin": "Act II",
+    "initial_holders": [
+      "June",
+      "people present"
+    ],
+    "access": "private",
+    "locations": [
+      "Velvet Salon"
+    ],
+    "information": "The street appeared submerged and returned dry. Neighbours could not locate several residents afterward.",
+    "discovery": "Witness the window scene or hear a survivor’s account",
+    "consequence": "Confirms a local event. Later witnesses cannot independently verify what happened to each missing person.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "player/dream_names": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s apartment notebook",
+    "origin": "after Salon at low stability",
+    "initial_holders": [
+      "Player"
+    ],
+    "access": "private",
+    "locations": [
+      "Apartment"
+    ],
+    "information": "The player dreamed of names on a window and could not read them upon waking.",
+    "discovery": "Read the saved dream note",
+    "consequence": "A dream unlocks discussion only as a dream.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "rail/future_paper": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Printed sheet aboard the Night Mail",
+    "origin": "Act II",
+    "initial_holders": [
+      "Enid Rusk",
+      "player present"
+    ],
+    "access": "private",
+    "locations": [
+      "Night Mail"
+    ],
+    "information": "A paper in the carriage dates the flood to tomorrow.",
+    "discovery": "View it on the train",
+    "consequence": "Its dateline is evidence of a discrepancy rather than a timetable.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "rail/return_signal": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Enid and the Meridian Fellowship",
+    "origin": "after a society briefing or preparation",
+    "initial_holders": [
+      "Enid Rusk",
+      "trusted porters"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Sealed Chart Room",
+      "Night Mail"
+    ],
+    "information": "A crew member who understands the route can hold the access door while the player returns.",
+    "discovery": "Ask June for help; compare routes with Enid; earn cooperation",
+    "consequence": "Supports the rescue as practical preparation.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "vigil/interrupt": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Silas, Vale and workshop participants",
+    "origin": "after raid",
+    "initial_holders": [
+      "Silas Key",
+      "Vale"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Underfloor Room",
+      "Counting Room"
+    ],
+    "information": "The team can reach the equipment from the service corridor and intends to clear the exit before interruption.",
+    "discovery": "Earn support from the raid or meet the Lantern Vigil",
+    "consequence": "A prepared confidential route supports Severance. Disclosing the preparation to Marcel withdraws the Vigil’s help without cancelling the public fixture.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "ash/recruitment": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Gideon’s organisers and their letters",
+    "origin": "campaign contact",
+    "initial_holders": [
+      "Gideon Ash",
+      "Ash organisers"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Cloverleaf"
+    ],
+    "information": "Letters and favours test candidate discretion and obedience before admission to closed exercises.",
+    "discovery": "Receive the coded invitations and follow up",
+    "consequence": "Watching an applicant does not give them access to inner discussions.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "ash/gaps": {
+    "classification": "belief",
+    "validity": "unverified",
+    "source": "Ash initiates and closed meeting notes",
+    "origin": "after recruitment",
+    "initial_holders": [
+      "Gideon Ash",
+      "initiated followers"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "Closed Ash gathering"
+    ],
+    "information": "Ash teaches that disappearance during the exercises represents successful transformation.",
+    "discovery": "Initiate or infiltrate; compare a copy privately",
+    "consequence": "Ren can investigate actual requests without printing ritual instructions.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": false
+  },
+  "ash/applicant_cover": {
+    "classification": "deception",
+    "validity": "conditional",
+    "source": "Player’s performance as an applicant",
+    "origin": "infiltration branch",
+    "initial_holders": [
+      "Player"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Ash movement"
+    ],
+    "information": "An infiltrator pretends to be considering membership while copying the diagram.",
+    "discovery": "Choose infiltration and keep the cover",
+    "consequence": "Infiltration obtains notes. Exposure can end access and put a source at risk.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "asylum/ownership": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Club licence and booth introductions",
+    "origin": "before campaign",
+    "initial_holders": [
+      "Public",
+      "club staff",
+      "both Voermans"
+    ],
+    "access": "public",
+    "locations": [
+      "The Asylum"
+    ],
+    "information": "Jeanette works Monday and Thursday. Therese works Wednesday and Sunday. Both run the Asylum.",
+    "discovery": "Bar rumours, notice and ordinary visits",
+    "consequence": "Introduces the club without revealing its secrets.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": true
+  },
+  "asylum/gallery": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Sponsoring proprietor",
+    "origin": "private invitation",
+    "initial_holders": [
+      "Jeanette Voerman",
+      "Therese Voerman",
+      "gallery staff"
+    ],
+    "access": "private",
+    "locations": [
+      "The Asylum Private Gallery"
+    ],
+    "information": "A trusted guest can play in the gallery under a proprietor’s sponsorship.",
+    "discovery": "Earn trust and receive an invitation",
+    "consequence": "A gallery guest learns membership customs, with no entitlement to the turning ritual.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "asylum/shared_body": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "The Voermans’ experience",
+    "origin": "decades before first experiment",
+    "initial_holders": [
+      "Jeanette Voerman",
+      "Therese Voerman"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "The Asylum"
+    ],
+    "information": "Two identities share one body after an initiation failed. Their condition predates the Palace experiments.",
+    "discovery": "Sustained personal trust and their account; firsthand participation if invited",
+    "consequence": "Partner or former partner retains the knowledge. Familiarity with each proprietor does not prove it.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": true
+  },
+  "asylum/turned": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Turning and permanent character state",
+    "origin": "Act III personal route",
+    "initial_holders": [
+      "Player and both Voermans after turning"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "The Asylum upstairs"
+    ],
+    "information": "The player became a vampire by accepting the partnership and turning. It cannot be reversed.",
+    "discovery": "Accept the proposal and undergo the turning",
+    "consequence": "The former household can see behaviour changes. A stranger does not know the cause.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": false
+  },
+  "asylum/blood": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Feeding agreement communicated at Ward Seven",
+    "origin": "after turning",
+    "initial_holders": [
+      "Voermans",
+      "authorised Ward staff",
+      "vampire patient"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "Ward Seven"
+    ],
+    "information": "The authorised blood supply keeps a turned character fit to play.",
+    "discovery": "Learn the arrangement after turning and use Ward Seven",
+    "consequence": "Ordinary patients visit Ward Seven for medical and community stories.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": false
+  },
+  "asylum/departure": {
+    "classification": "testimony",
+    "validity": "conditional",
+    "source": "Housemate’s private farewell",
+    "origin": "after an authored departure",
+    "initial_holders": [
+      "Departing partner",
+      "their note’s recipient"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Apartment"
+    ],
+    "information": "A partner can leave after growing afraid. Their note reports what they felt and observed.",
+    "discovery": "Read the note after it is left",
+    "consequence": "Suspicion does not retroactively make the writer a witness to the turning.",
+    "contradicts": [],
+    "mutable": true,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "town/whaling_shed": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "May Salter and negotiations",
+    "origin": "local return visit",
+    "initial_holders": [
+      "May Salter",
+      "both crews"
+    ],
+    "access": "private",
+    "locations": [
+      "Old Whaling Station"
+    ],
+    "information": "May wants the old crew’s memorial kept while the younger crew needs the cutting shed for nets.",
+    "discovery": "Talk to May and hear the younger crew’s terms",
+    "consequence": "A shared shed or separate premises affects the crews and records independently of occult knowledge.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "town/offshore_bearing": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Silas Wick’s watch log",
+    "origin": "after missing crew report",
+    "initial_holders": [
+      "Silas Wick"
+    ],
+    "access": "private",
+    "locations": [
+      "Widow’s Light"
+    ],
+    "information": "The keeper has a bearing for an unexplained offshore light. The abandoned boat confirms no identity for the light.",
+    "discovery": "Help search or consult the keeper’s watch log",
+    "consequence": "Can begin Tide Observatory investigation without substituting for the egg.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "town/ward_patient": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "Ward Seven patient",
+    "origin": "on admission",
+    "initial_holders": [
+      "Patient",
+      "Juno Maddox"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Ward Seven"
+    ],
+    "information": "A patient remembers an operation none of the nurses recognises.",
+    "discovery": "Visit the ward and gain access to their account",
+    "consequence": "Helping the patient move protects them from Harrow. A board review exposes the account only to the board.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "town/future_signal": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Tesla’s receiver and dated roll",
+    "origin": "during controlled trials",
+    "initial_holders": [
+      "Nikola Tesla",
+      "laboratory workers present"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Tesla’s Generating Room"
+    ],
+    "information": "A disconnected receiver printed part of a match bulletin before the broadcast.",
+    "discovery": "Observe the equipment and compare the dated roll",
+    "consequence": "Sylvia can receive a copy. The result does not show what produces the signal.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "town/film": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Julian Bellis’s reel",
+    "origin": "after a second projection",
+    "initial_holders": [
+      "Julian Bellis",
+      "screening audience"
+    ],
+    "access": "private",
+    "locations": [
+      "Bellis’s Picture House"
+    ],
+    "information": "The same reel showed an intact window and an extra person on its second projection.",
+    "discovery": "See the change and check reel custody",
+    "consequence": "Send records to the Reading Room or leave them with Julian.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "town/ship_returns": {
+    "classification": "rumour",
+    "validity": "unverified",
+    "source": "Maritime logs with different sources",
+    "origin": "before campaign",
+    "initial_holders": [
+      "Edwin Glass",
+      "retired mariners"
+    ],
+    "access": "public",
+    "locations": [
+      "Mariners’ Reading Room"
+    ],
+    "information": "Several accounts describe crews returning after their boats were declared lost. Some repeat newspaper reports.",
+    "discovery": "Compare crew signatures against copied reports",
+    "consequence": "Provides context for the expedition without certifying every voyage.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": true
+  },
+  "town/press_drafts": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Ren and three independently held manuscripts",
+    "origin": "after receipt of drafts",
+    "initial_holders": [
+      "Ren Navarro",
+      "each author knows own draft"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Lovecraft’s Press Lodgings"
+    ],
+    "information": "Three drafts describe the same opening under an unfamiliar sky. Agreement does not prove any author saw it.",
+    "discovery": "Compare them privately or invite the writers to meet",
+    "consequence": "Dorian may see anonymous copies. Authorship stays private without consent.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Dorian can receive a working copy. Names stay with the keeper of the originals and do not become public.",
+    "before_campaign": false
+  },
+  "town/packet_guest": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Vera Lark’s guest register and keys",
+    "origin": "local visit series",
+    "initial_holders": [
+      "Vera Lark",
+      "individual guest knows present visit"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Packet House"
+    ],
+    "information": "The same-looking traveller returns with different keys and signs as if arriving for the first time.",
+    "discovery": "See signed register with Vera",
+    "consequence": "A quiet new address stays off the public register.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "town/pier": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Pier keeper and harbour patrons",
+    "origin": "before campaign",
+    "initial_holders": [
+      "Local fishing regulars"
+    ],
+    "access": "public",
+    "locations": [
+      "Sunset Pier"
+    ],
+    "information": "The pier offers fishing and company away from the circuit.",
+    "discovery": "Visit and read posted hours; an invitation may suggest a date",
+    "consequence": "Fishing achievements do not prove local supernatural stories.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": true
+  },
+  "town/poker": {
+    "classification": "belief",
+    "validity": "unverified",
+    "source": "Owner’s account",
+    "origin": "one-off visit",
+    "initial_holders": [
+      "Former poker room owner"
+    ],
+    "access": "private",
+    "locations": [
+      "Poker room"
+    ],
+    "information": "The proprietor believes demand for poker will never return. Attendance confirms the condition of his room on this visit alone.",
+    "discovery": "Take the one-off invitation and hear him out",
+    "consequence": "The event explains local taste and does not reopen a permanent venue.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "tide/approach": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Watch books and assembled Fabergé egg",
+    "origin": "after full assembly",
+    "initial_holders": [
+      "Player after assembly",
+      "older sources record fragments only"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "Keeper’s Stair",
+      "Tide Observatory"
+    ],
+    "information": "The hinge, shell, nine inlays and sapphire show a route based on the tides, sky and landmarks.",
+    "discovery": "Compare the assembled egg with the coastal bearing",
+    "consequence": "Opens an approach. It does not summon a building.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Explicit restricted disclosure. Acquisition alone never releases this information.",
+    "before_campaign": false
+  },
+  "tide/robed_seats": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "The route’s appointment and active attire check",
+    "origin": "before fifth seat",
+    "initial_holders": [
+      "Invite issuer",
+      "eligible protagonist"
+    ],
+    "access": "private",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The final two seats require the cult robes and cannot be reached on attire alone.",
+    "discovery": "Recover the outfit through the route and arrive for the arranged game",
+    "consequence": "The dress requirement proves no allegiance to the Palace.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "tide/daybreak": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Tide Observatory result",
+    "origin": "after sixth seat",
+    "initial_holders": [
+      "Player",
+      "attending allies see assigned events only"
+    ],
+    "access": "private",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "Completing the six matches allows Daybreak and unlocks the Secret deck. Drowned remains a possible setback.",
+    "discovery": "Play the optional final match",
+    "consequence": "The result gives no factual answer about the Counterparty.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "social/household": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Couple’s agreement",
+    "origin": "after mutual commitment",
+    "initial_holders": [
+      "Player and partner"
+    ],
+    "access": "private",
+    "locations": [
+      "Apartment"
+    ],
+    "information": "Two people can agree to share a home. Presence and consent are required.",
+    "discovery": "Accept a compatible relationship and make the agreement",
+    "consequence": "Other locals know only what they observe or are told. NG+ retains commitments without sharing discoveries.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "social/rival_hand": {
+    "classification": "observation",
+    "validity": "conditional",
+    "source": "Played result and public score record",
+    "origin": "during a match",
+    "initial_holders": [
+      "Seated participants",
+      "actual spectators"
+    ],
+    "access": "private",
+    "locations": [
+      "Public or private table"
+    ],
+    "information": "A rival can recall an exact public hand they played or saw.",
+    "discovery": "Play the hand or read the published account where available",
+    "consequence": "Supports a specific rematch comment. Other rivals do not inherit it by default.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "social/fan_post": {
+    "classification": "testimony",
+    "validity": "conditional",
+    "source": "Named supporter",
+    "origin": "after the observed result",
+    "initial_holders": [
+      "Letter writer",
+      "recipient after reading"
+    ],
+    "access": "private",
+    "locations": [
+      "Apartment post"
+    ],
+    "information": "A supporter writes about a match or public reputation and may propose a gift or meeting.",
+    "discovery": "Open the letter and reply if appropriate",
+    "consequence": "Declining, ignoring and encouraging interest can change the supporter’s opportunities.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "rumour/palace_spades": {
+    "classification": "rumour",
+    "validity": "refuted",
+    "source": "Unverified complaint passed between losing qualifiers",
+    "origin": "after fifth public title",
+    "initial_holders": [
+      "League spectators"
+    ],
+    "access": "public",
+    "locations": [
+      "Public circuit"
+    ],
+    "information": "Palace referees count every qualifying spade as a point.",
+    "discovery": "Ask an experienced official about ordinary scoring and Spade Cassino",
+    "consequence": "The game result remains legitimate. A player can correct or repeat the gossip.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false,
+    "belief_example": "The ticket seller insists a house charge is a scoring rule. A Classical or Royal qualifier uses most spades. The published Spade variant genuinely awards points per spade."
+  },
+  "publication/human": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Ren’s authorised human investigation",
+    "origin": "ending decision",
+    "initial_holders": [
+      "Player",
+      "Ren Navarro after disclosure"
+    ],
+    "access": "public",
+    "locations": [
+      "Harbour Gazette"
+    ],
+    "information": "Ren publishes the patrons’ actions and resulting harm when the player authorises the human story.",
+    "discovery": "Disclose the named case after establishing the source and ask Ren to print it",
+    "consequence": "Makes the human account public without the configuration.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "publication/research": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Ren’s authorised documents",
+    "origin": "ending decision",
+    "initial_holders": [
+      "Player",
+      "Ren Navarro after disclosure"
+    ],
+    "access": "public",
+    "locations": [
+      "Harbour Gazette"
+    ],
+    "information": "Ren can also print the diagrams when the player has acquired the material and releases it.",
+    "discovery": "Grant specific permission to print the research",
+    "consequence": "Allows others to try to repeat it. Acquiring papers alone does not publish them.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "rail/rescue_plan": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "June’s route and the actual rescue preparations",
+    "origin": "Act II",
+    "initial_holders": [
+      "June",
+      "Enid knows her own arrangements"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blue Note",
+      "Night Mail"
+    ],
+    "information": "Another person on the platform can help keep the door accessible while the player rescues both passengers.",
+    "discovery": "Arrange help with June or Enid; consult the Meridian Fellowship",
+    "consequence": "A later meeting cannot retroactively assist an earlier extraction.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "june/bellwether": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Mara or the invitation filed with the Blind Door kitchen rota",
+    "origin": "Act I",
+    "initial_holders": [
+      "Mara",
+      "Connie Reed",
+      "June"
+    ],
+    "access": "private",
+    "locations": [
+      "Blind Door",
+      "Green Rail"
+    ],
+    "information": "June can be reached at the Blue Note on the Bellwether circuit. The invitation gives her address. Only a separate account says where she searched.",
+    "discovery": "Mara gives the address in conversation, or the player reads the kitchen invitation.",
+    "consequence": "Provides the next playable lead without involving the Palace staff.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "ash/coaster": {
+    "classification": "interpretation",
+    "validity": "unverified",
+    "source": "Otto Pines and Ash correspondence",
+    "origin": "after contact",
+    "initial_holders": [
+      "Otto Pines",
+      "participating followers"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blue Note",
+      "private tables"
+    ],
+    "information": "An upturned glass can mark a place to leave unset. Context determines who is meant.",
+    "discovery": "Hear Otto and compare the coaster with the invitation",
+    "consequence": "The gesture does not prove every waiter or customer is associated with Ash.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Private disclosure with attribution and an explicit permission or separately authored breach.",
+    "before_campaign": false
+  },
+  "rail/len_and_alice": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "Enid and accessible carriage",
+    "origin": "Act II",
+    "initial_holders": [
+      "Len",
+      "Alice Dyer",
+      "Enid sees what reaches her carriage"
+    ],
+    "access": "private",
+    "locations": [
+      "Night Mail"
+    ],
+    "information": "Alice and Len are both aboard the inaccessible portion of the Night Mail when the player reaches the platform.",
+    "discovery": "Attend the final sequence at the Night Mail",
+    "consequence": "Sets the immediate rescue objective without requiring prior meetings in a reordered career.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "rumour/player_launch": {
+    "classification": "deception",
+    "validity": "conditional",
+    "source": "Player briefing another patron after the raid",
+    "origin": "after the raid",
+    "initial_holders": [
+      "Player knows they invented the story"
+    ],
+    "access": "private",
+    "locations": [
+      "Paper Lantern"
+    ],
+    "information": "The player claims the raiders took a goods train to throw a listener off the launch.",
+    "discovery": "Choose the deliberate false account when discussing the raid",
+    "consequence": "The recipient knows the player said it. Belief and trust can change if they later learn about the tag.",
+    "contradicts": [
+      "lantern/tags"
+    ],
+    "mutable": false,
+    "disclosure": "Named participant may share their account with a relevant recipient.",
+    "before_campaign": false
+  },
+  "rumour/palace_funding": {
+    "classification": "rumour",
+    "validity": "corroborated",
+    "source": "League sponsors and early sports desk reporting",
+    "origin": "after fifth title",
+    "initial_holders": [
+      "Ren Navarro",
+      "sports desk"
+    ],
+    "access": "public",
+    "locations": [
+      "Harbour Gazette",
+      "Circuit Wire Studio"
+    ],
+    "information": "The Palace funds championship places and is looking for a standout competitor.",
+    "discovery": "Read Ren’s note and speak to Marcel",
+    "consequence": "A legitimate sponsorship is neither membership nor consent to the experiment.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation or a published first-hand account.",
+    "before_campaign": false
+  },
+  "tide/ubbo_sathla": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences dissolution of individuality. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "tide/shub_niggurath": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences growth without restraint. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "tide/nyarlathotep": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences a tempting interlocutor with no independent corroboration. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "tide/yog_sothoth": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences events without a stable order. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "tide/cthulhu": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences apparent intrusion of an alien mind. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "tide/azathoth": {
+    "classification": "perception",
+    "validity": "subjective",
+    "source": "Player’s experience at the named seat",
+    "origin": "at the relevant match",
+    "initial_holders": [],
+    "access": "forbidden",
+    "locations": [
+      "Tide Observatory"
+    ],
+    "information": "The player experiences inability to distinguish table, surroundings and self. The name describes the appearance, without identifying the entity.",
+    "discovery": "Attend the named match.",
+    "disclosure": "The player may report what they experienced with clear attribution.",
+    "consequence": "Records an experience specific to that encounter.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "local_file/milo": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "cellar"
+    ],
+    "information": "The brewery charged Milo for a whole crate after the loading plank gave way. He wants to know how many bottles actually broke. The associated exhibit is Paired pay slips.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Milo keeps the cellar keys. The brewery pays for the broken bottles. Exposed: Milo loses the unloading shift. His sister takes in washing to cover the rent. Sealed: The breakage stays against the cellar account.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/elspeth": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "cellar"
+    ],
+    "information": "The soup club is asking hungry families to give their names before it will serve them. The associated exhibit is Copy of the supper roll.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Wednesday supper serves anyone who knocks. Elspeth puts the attendance book on the stove. Exposed: The steward takes the book upstairs. Three families stop coming to supper. Sealed: The Wednesday cooks carry on taking subscriptions.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/agnes": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "boiler"
+    ],
+    "information": "Agnes was blamed for running the relief pump dry. She found river mud inside the motor. The associated exhibit is Impeller tracing.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Agnes gets an independent pump trial. The inlet is cleared before winter. Exposed: The pump is condemned with its inlet still blocked. The lower yard closes. Sealed: The spare pump stays under a tarpaulin.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/otto": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "lock-in"
+    ],
+    "information": "Otto dealt Sundays for four years that are missing from his pension record. The associated exhibit is Sunday rota rubbing.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Otto's Sunday years count towards his pension. A second envelope goes to his widow's fund. Exposed: The committee strikes the Sunday dealers from its roll. Otto sells his dinner suit. Sealed: Otto keeps the old service counter in his pocket.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/ida": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "billiards"
+    ],
+    "information": "Ida heard the bell before her boy went down. She wants to check what the scorer wrote. The associated exhibit is Doctor’s attendance chit.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Ida's novice gets a licensed corner and his purse back. Exposed: The novice loses his licence. The promoter takes another boy to the same ring. Sealed: The disputed bout stays off the record.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/bea": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "speakeasy"
+    ],
+    "information": "Bea saw two postbags leave and only one come back. She wants to account for the missing bag. The associated exhibit is Double wax impression.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Bea keeps the night route; undelivered letters are returned with their seals intact. Exposed: The route is tendered to the Palace. Bea gives up her bicycle key. Sealed: The postmaster leaves the second bag in stores.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/ren": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "jazz"
+    ],
+    "information": "Ren recognised her pianist’s tune in the benefit book. The credit went to someone else. The associated exhibit is First printer’s proof.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Ren sings the disputed verse at the benefit. The pianist receives her share. Exposed: The publisher buys the verse outright. Ren's pianist takes a boat job. Sealed: The benefit programme goes to press without an author's credit.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/edwin": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "carriage"
+    ],
+    "information": "Edwin noticed that the platform clock loses fifteen minutes at pay time and gains them back by tea. The associated exhibit is Joined ticket stubs.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Edwin installs an independent clock. Night workers can appeal a docked quarter-hour. Exposed: The station locks the regulator. Edwin takes his tools home in a cigar box. Sealed: Both clocks keep running; the disputed quarter remains pencilled in.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/silas": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "carriage"
+    ],
+    "information": "A skipper heard Silas’s buoy in clear weather. It fell silent when fog made the bell essential. The associated exhibit is Signed tank readings.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Silas gets a second keeper on the bar. Boats come in on the next safe tide. Exposed: The bar light is moved to the pleasure pier. Silas strikes the old bearing off his chart. Sealed: The harbourmaster leaves the buoy on the winter schedule.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/hollis": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "lock-in"
+    ],
+    "information": "Thirty people pledged blankets on the same snowy morning. Hollis wants to know why. The associated exhibit is Three pawn tickets.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Hollis returns the blankets before the frost. The relief office redeems the tickets. Exposed: The blankets go to auction. Hollis boards up his back window. Sealed: The tickets stay pinned under the shop clock.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/juno": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "salon"
+    ],
+    "information": "Alf thinks he has to sell his watch to pay for the oxygen tent at bed seven. The associated exhibit is Cylinder serial.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Bed seven reopens under Juno's care. Alf goes home breathing without the tent. Exposed: Alf dies waiting for the transfer the board ordered. Juno sends his boots to his sister. Sealed: Alf is sent inland. The ward receives no further bulletin.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/suri": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "jazz"
+    ],
+    "information": "Suri spotted a difference between what the printed notice seems to say from the street and what it says up close. The associated exhibit is Dated slug impression.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Suri reprints the correction. Tenants can use the dated notice at the rent tribunal. Exposed: The press is padlocked. Suri finds her apprentice setting type for the Palace. Sealed: One proof of the notice survives in the reading room.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/moss": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "carriage"
+    ],
+    "information": "Moss cooked twelve breakfasts for a shift that should have gone home two hours earlier. The associated exhibit is Paired breakfast stubs.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Moss keeps the early kitchen open. The relief tickets buy breakfast for living hands. Exposed: The kitchen closes at dawn. Moss washes the big pan and hangs it up. Sealed: The railway keeps its old breakfast allowance.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/vera": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "salon"
+    ],
+    "information": "Rose asked about the price of a private room. Vera wants a straight answer from the porter. The associated exhibit is Carbon of Rose’s signature.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Vera gets Rose a room with a key of her own. The visitors' register is sealed. Exposed: The hotel hands over the register. Rose takes the milk train alone and leaves no address. Sealed: Rose changes rooms; Vera leaves the forwarding line blank.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/cress": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "casino"
+    ],
+    "information": "A widow brought Cress an envelope to bless. He recognised a trick he used to work. The associated exhibit is Mitred printer’s offcut.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Cress gives the trick away in open court. The widows recover their deposits. Exposed: The man who bought the trick moves on to another district. Cress has to face the widows alone. Sealed: The envelopes stay sealed in the magistrate's drawer.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/lev": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "vault"
+    ],
+    "information": "Lev is checking who gets paid for laundering the relief sheets and how that charge was worked out. The associated exhibit is Original apportionment slip.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Lev's schedule returns the laundry interest to the workers. He signs it with his full name. Exposed: The partners close the laundry account. Lev's old initials carry the blame. Sealed: The linen interest is carried forward another year.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/iris": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "vault"
+    ],
+    "information": "Two tenants from opposite banks brought Iris the same key. She wants to try it in both locks. The associated exhibit is Paired lock rubbings.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Iris gives both tenants separate locks. The land registry accepts two households. Exposed: The second door is bricked up. Iris hangs its key over her bench. Sealed: The two keys stay on separate hooks at the locksmith's.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/odette": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "host"
+    ],
+    "information": "Odette knows how the mirror cabinet works. Someone is interested in the passage behind it. The associated exhibit is Tracing of the buyer’s drawing.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Odette opens the cabinet in daylight. Her assistant takes the witness chair under her own name. Exposed: The cabinet is impounded with its false back intact. Odette's assistant leaves the bill. Sealed: The cabinet goes into storage under both women's seals.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/marnie": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "casino"
+    ],
+    "information": "Marnie saw the lighter sit lower in the water after unloading. She wants to check its weight. The associated exhibit is Weighbridge ticket.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Marnie's lighter goes back to the families who unloaded her. The salvage court pays the crew. Exposed: The lighter is broken up for fees. Marnie watches her name come off the bow. Sealed: The lighter rides out the winter at the mud berth.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/gideon": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "billiards"
+    ],
+    "information": "The steward accused a novice of cheating with a marked cuff. Gideon says the cuff was his. The associated exhibit is Sealed complaint and fixture list.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Gideon teaches the club to spot the cuff switch. A wrongly barred player comes back. Exposed: The club posts the apprentice's name as a cheat. Gideon leaves his table empty. Sealed: The disputed game is struck from the club minutes.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/maris": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "jazz"
+    ],
+    "information": "Maris recognises the living model in a photograph sold to a woman as a picture of her dead daughter. The associated exhibit is Double-exposure sleeve and print.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Maris returns the negatives to the sitters. A mother gets an honest photograph of her daughter. Exposed: The print shop sells the plates. Maris sees the child's face in a shop window. Sealed: The photographer seals the plates until the family calls.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/nell": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "cellar"
+    ],
+    "information": "Nell is tracing relief fares collected on the last bus. The driver never returned the fare bag. The associated exhibit is Night conductor’s punch.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Nell keeps the late bus running for the kitchen shift. Exposed: The driver loses his badge; Nell takes the long walk home. Sealed: The bag stays in lost property.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/kit": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "boiler"
+    ],
+    "information": "Kit fitted a single hinge where three families were billed for separate locks. The associated exhibit is Countersunk hinge.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The families get their repair money and keep their cupboards. Exposed: The landlord pads the locks and sends Kit the bill. Sealed: The duplicate repairs remain on the account.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/rook": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "billiards"
+    ],
+    "information": "Rook found two check-ins for the same coat and a summons meant for the cloakroom boy. The associated exhibit is Reversible cloak ticket.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The owner signs for the coat and the boy keeps his wages. Exposed: Rook loses the cloakroom key. The boy is searched at closing. Sealed: The coat waits on the unclaimed rail.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/mara": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "lock-in"
+    ],
+    "information": "Mara sent out six bowls of supper. The fund paid for five and her cook is being questioned. The associated exhibit is Chipped enamel ladle.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Mara can keep the hatch open after midnight. Exposed: The diners see their names in print. The hatch shuts at ten. Sealed: The cook covers the sixth portion herself.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/ellis": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "speakeasy"
+    ],
+    "information": "Ellis signed the relief shift in. Somebody else wrote that the whole shift had left before midnight. The associated exhibit is Split door-book carbon.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The missing hour goes back on the shift. Exposed: The manager dismisses the doorman for leaving ink on his desk. Sealed: The clean book goes to inspection.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/iona": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "jazz"
+    ],
+    "information": "Iona recognised the house whose foundations the club bought. It had already fallen into the river. The associated exhibit is Brickmaker’s tally.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The washhouse keeps its ground and Iona gets a corrected plan. Exposed: The lender forecloses on the washhouse before anyone can move the copper. Sealed: The bad boundary stays in pencil.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/vale": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "carriage"
+    ],
+    "information": "The signal register says green. Vale remembers taking red glass from the lamp. The associated exhibit is Red signal lens.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The keeper returns to his box with the apprentice. Exposed: The railway blames the apprentice and promotes the keeper in silence. Sealed: The signal is logged as defective.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/june": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "salon"
+    ],
+    "information": "June’s partner deliberately missed a step during the dance. June saw someone using the delay to cross the floor. The associated exhibit is Dancer’s heel plate.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The partner keeps her licence. June gives her the downbeat. Exposed: The porter is questioned and the partner strikes her name off the bill. Sealed: The pause stays in the judges’ minutes.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/sable": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "casino"
+    ],
+    "information": "Sable recognised a bad coin from her old till in the Palace’s payments to three shops. The associated exhibit is Filed half-sovereign.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: All three tills balance. Sable keeps the false coin in a drawer. Exposed: The cashier names one shop as the source of the forgery. Sealed: The short weight goes on next month’s bill.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/quinn": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "vault"
+    ],
+    "information": "Quinn drew two staircases. The plan on display shows only one. The associated exhibit is Folded evacuation plan.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Quinn restores the second exit to the public plan. Exposed: The tenants are billed for a door they never closed. Sealed: The spare plan goes back in the tube.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/celeste": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "penthouse"
+    ],
+    "information": "Celeste remembers the wedding bowl breaking before the flood. The assessor listed it as flood damage. The associated exhibit is Porcelain staple.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The bride gets her bowl back and the street keeps its claims. Exposed: The street’s payments stop while the assessor reopens the file. Sealed: The mended bowl stays in the evidence cupboard.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/the_host": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "host"
+    ],
+    "information": "The Host heard a service bell after its wire had been cut. He can identify the room from its ring. The associated exhibit is Bell with a cut wire.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The servants can hear which room actually called. Exposed: The Host makes the clerk answer every ring personally. Sealed: The second button remains live.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/osric": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "cellar"
+    ],
+    "information": "Osric built a hidden compartment around a pay packet. Nobody ever came to collect it. The associated exhibit is False-bottom rivet.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The pay reaches the quay and Bell can use the case for shirts. Exposed: The cashier freezes the packet and impounds the case. Sealed: The lining goes back down over the wages.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/vane": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "salon"
+    ],
+    "information": "Elias’s father had him sign a guarantee in pencil. Elias wants to establish what he signed. The associated exhibit is Pencil with two initials.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Elias signs his own entry in ink. Exposed: His father takes back the seat and the pencil. Sealed: Both names remain on the guarantee.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/alice_dyer": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "carriage"
+    ],
+    "information": "Alice counted a spare seat on the relief boat. On the passenger list a coil of rope took that seat. The associated exhibit is Spliced ferry line.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: Ruth receives the corrected manifest. Exposed: The company publishes an unconfirmed name. Sealed: The extra seat remains entered as cargo.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/ruth_dyer": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "penthouse"
+    ],
+    "information": "Ruth disputes the Palace’s claim about when the laundry turned blue. The associated exhibit is Indigo tally ribbon.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The laundry earns its licence back. Exposed: The carrier disowns the parcel and Ruth loses the contract. Sealed: The blue ribbon stays on the line.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/len": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "lock-in"
+    ],
+    "information": "Len drew a fish for each payment. The sheet lists six sweeps and only five fish. The associated exhibit is Scorer’s fish stamp.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The missing shift appears in the wages book. Exposed: The house calls the fish a childish forgery. Sealed: The tally stays one fish short.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "local_file/palace_clerk": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "The witness named in the original thread",
+    "origin": "when the witness opens the file",
+    "initial_holders": [],
+    "access": "confidential",
+    "locations": [
+      "vault"
+    ],
+    "information": "Two depositions carry the same cuff number. The clerk can check who was issued that cuff. The associated exhibit is Clerk’s linen cuff.",
+    "discovery": "Hear the original request and obtain the exhibit through that file’s own scenes.",
+    "disclosure": "Use the named filing or custody options. The exhibit does not become public merely by entering the journal.",
+    "consequence": "Backed: The clerk can sign out at the end of a shift. Exposed: The committee strikes a clerk from the payroll. Sealed: The duplicate number stays on the roll.",
+    "contradicts": [],
+    "mutable": false,
+    "scope": "existing local or archived material; check live case and story revision",
+    "before_campaign": false
+  },
+  "belief/ticket_seller": {
+    "classification": "false_belief",
+    "validity": "refuted",
+    "source": "Unverified complaint passed between losing qualifiers",
+    "origin": "after fifth public title",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "Public circuit"
+    ],
+    "information": "A ticket seller believes every spade is worth a point in an ordinary Palace qualifier. That is a rule in Spade Cassino, which the ordinary qualifier does not use.",
+    "discovery": "Ask an experienced official about ordinary scoring and Spade Cassino",
+    "consequence": "The game result remains legitimate. A player can correct or repeat the gossip.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Identify the variant before correcting the seller.",
+    "before_campaign": false,
+    "belief_example": "The ticket seller insists a house charge is a scoring rule. A Classical or Royal qualifier uses most spades. The published Spade variant genuinely awards points per spade."
+  },
+  "harbour/official_tide": {
+    "classification": "belief",
+    "validity": "unverified",
+    "source": "Contemporary harbour offices’ public explanation",
+    "origin": "after first experiment",
+    "initial_holders": [
+      "Harbour office",
+      "readers of the notices"
+    ],
+    "access": "public",
+    "locations": [
+      "Lower harbour"
+    ],
+    "information": "The official explanation was an exceptional local tide. No neighbouring settlement recorded a comparable disturbance and the Palace remained dry.",
+    "discovery": "Check harbour reports against neighbouring notices and surviving accounts",
+    "consequence": "The official explanation can be challenged with the surviving accounts. The connection with the experiment does not determine how the water arrived.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Report the attributed public account."
+  },
+  "palace/prosperity": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Ordinary business records and surviving households",
+    "origin": "months after the flood",
+    "initial_holders": [
+      "Syndicate survivors",
+      "workers can see changes in their own businesses"
+    ],
+    "access": "public",
+    "locations": [
+      "Glass Palace",
+      "Cloverleaf"
+    ],
+    "information": "The surviving patrons’ fortunes improved while the lower harbour remained damaged. The improvements included business recoveries and changes to families.",
+    "discovery": "Compare accounts, business reports and individual histories",
+    "consequence": "Explains the incentive to preserve the outcome. Different people know different examples.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Report the attributed public account."
+  },
+  "palace/continuation_belief": {
+    "classification": "belief",
+    "validity": "unverified",
+    "source": "Surviving patrons who benefited",
+    "origin": "before the new tournament",
+    "initial_holders": [
+      "Edmund Vane",
+      "some patrons"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Glass Palace"
+    ],
+    "information": "Some patrons believe their lives or prosperity depend on continuing the experiment.",
+    "discovery": "Hear the patrons at the Witness Room or in private",
+    "consequence": "Can motivate complicity. This belief is not a promise that conducting or interrupting the experiment will preserve them.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Only the responsible source may share the account in confidence, or a specific authored breach can expose it."
+  },
+  "palace/failed_trials": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Syndicate notes and direct participants",
+    "origin": "between original flood and current championship",
+    "initial_holders": [
+      "Dorian Quill",
+      "Sylvia Crane",
+      "participating patrons"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Counting Room",
+      "Ward Seven"
+    ],
+    "information": "Repeat trials failed to reproduce the original circumstances. Some coincided with disappearances, deaths or severe psychological harm.",
+    "discovery": "Dorian’s retained records; a participant can describe a particular attempt",
+    "consequence": "Supports the case for intervention without identifying the cause of every medical case.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Only the responsible source may share the account in confidence, or a specific authored breach can expose it."
+  },
+  "palace/meridian_captain": {
+    "classification": "testimony",
+    "validity": "unverified",
+    "source": "Meridian captain’s expedition account",
+    "origin": "before first experiment",
+    "initial_holders": [
+      "Surviving crew",
+      "later maritime archives"
+    ],
+    "access": "private",
+    "locations": [
+      "Mariners’ Reading Room",
+      "Sealed Chart Room"
+    ],
+    "information": "The captain said the sea withdrew and revealed the structure from which the plates were taken.",
+    "discovery": "Read his account or hear the family version with attribution",
+    "consequence": "Ordinary investigators can argue over the captain’s description while accepting which objects were recovered.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Share the specific offer or observation with a legitimate participant."
+  },
+  "cosmic/builders": {
+    "classification": "unknowable",
+    "validity": "unknowable",
+    "source": "No conclusive source",
+    "origin": "before recorded settlement",
+    "initial_holders": [
+      "Nobody"
+    ],
+    "access": "forbidden",
+    "locations": [
+      "Cloverleaf foundations",
+      "offshore site"
+    ],
+    "information": "The exact identity of the builders and the original purpose of the plates cannot be authenticated.",
+    "discovery": "Compare draft images and maritime accounts for interpretations",
+    "consequence": "No society or alternate ending awards a complete explanation of the structure or its purpose.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Share competing interpretations only. The underlying answer stays unavailable."
+  },
+  "mara/palace_payment": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Mara’s employment and assistance",
+    "origin": "after the flood",
+    "initial_holders": [
+      "Mara",
+      "Palace staff who authorised payment"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blind Door"
+    ],
+    "information": "Palace money helped Mara retain her staff and eventually start a business. Mara fears that exposing what she saw will endanger them.",
+    "discovery": "Speak privately with Mara or consult an authorised payment record",
+    "consequence": "The payment alone does not establish why every patron approved it.",
+    "contradicts": [],
+    "before_campaign": true,
+    "mutable": false,
+    "disclosure": "Only the responsible source may share the account in confidence, or a specific authored breach can expose it."
+  },
+  "dyer/alice_privileged": {
+    "classification": "contradictory_memory",
+    "validity": "competing",
+    "source": "Alice Dyer",
+    "origin": "during the public circuit",
+    "initial_holders": [
+      "Alice Dyer"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Night Mail",
+      "Cloverleaf docks"
+    ],
+    "information": "Alice recalls a privileged life resembling Elias’s, alongside her actual working life.",
+    "discovery": "Hear Alice describe both accounts or view the carriage evidence",
+    "consequence": "The memories can guide a personal decision without transferring Elias’s knowledge to Alice.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Only the responsible source may share the account in confidence, or a specific authored breach can expose it."
+  },
+  "town/coat_claim": {
+    "classification": "testimony",
+    "validity": "conditional",
+    "source": "Bess Snow’s signed return docket",
+    "origin": "Asylum Act II",
+    "initial_holders": [
+      "Bess Snow",
+      "player with the ticket"
+    ],
+    "access": "confidential",
+    "locations": [
+      "Blue Note",
+      "The Asylum"
+    ],
+    "information": "Bess claims the coat for her sister and asks the collector to keep their address private.",
+    "discovery": "Show the half-ticket and take the signed reply back to a proprietor",
+    "consequence": "Makes custody and confidentiality a decision. Gallery admission does not reveal the address.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Only the responsible source may share the account in confidence, or a specific authored breach can expose it."
+  },
+  "social/poker_lease": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Last visit and closing notice",
+    "origin": "one-off local event",
+    "initial_holders": [
+      "Poker room proprietor",
+      "attendees"
+    ],
+    "access": "public",
+    "locations": [
+      "Salter’s Draw Rooms"
+    ],
+    "information": "The owner stops running poker fixtures. The one-off visit does not open a permanent opponent or table.",
+    "discovery": "Accept the appointment and hear the owner’s plans; read the local notice afterward",
+    "consequence": "Locals can discuss declining poker patronage without making the same claim about every other town.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Report the attributed public account."
+  },
+  "social/disputed_sweep": {
+    "classification": "observation",
+    "validity": "conditional",
+    "source": "Disputed Night Mail hand reconstructed on the cloth",
+    "origin": "optional Night Mail inquiry",
+    "initial_holders": [
+      "Leo Birch",
+      "players and scorer present"
+    ],
+    "access": "private",
+    "locations": [
+      "Night Mail",
+      "Purser’s Cabin"
+    ],
+    "information": "A captured set can leave another card on the table. In that case the capture scores as appropriate but is not a sweep.",
+    "discovery": "Compare Mae’s cutting and Leo’s account or reconstruct the play",
+    "consequence": "Allows the player to seek a correction with an explanation of the rule and without certifying a different result.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Share the specific offer or observation with a legitimate participant."
+  },
+  "social/missing_trumpet": {
+    "classification": "testimony",
+    "validity": "conditional",
+    "source": "Leon Bellamy and the Blue Note conversation",
+    "origin": "local offer",
+    "initial_holders": [
+      "Leon Bellamy",
+      "people who handled the case"
+    ],
+    "access": "private",
+    "locations": [
+      "Blue Note"
+    ],
+    "information": "Leon is missing his trumpet and needs it for paid work. The fact it is missing does not identify who has it.",
+    "discovery": "Speak to Leon and follow the practical offer",
+    "consequence": "The player can assist a working musician without learning a Palace secret.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Share the specific offer or observation with a legitimate participant."
+  },
+  "social/first_stake": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Copper Cellar entry conversation and receipt",
+    "origin": "campaign opening",
+    "initial_holders": [
+      "Protagonist",
+      "named sponsor"
+    ],
+    "access": "private",
+    "locations": [
+      "Copper Cellar"
+    ],
+    "information": "An offered first stake has specific repayment terms. No one is obligated to investigate the sponsorship merely by accepting.",
+    "discovery": "Choose an available sponsor, negotiate or pay independently",
+    "consequence": "A receipt records this obligation only. It does not give the sponsor knowledge of later private decisions.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Share the specific offer or observation with a legitimate participant."
+  },
+  "town/encores": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Request stubs and bursar’s account",
+    "origin": "Asylum Act I",
+    "initial_holders": [
+      "Band members and relevant cashier"
+    ],
+    "access": "private",
+    "locations": [
+      "The Asylum bandstand"
+    ],
+    "information": "The band played three encores and was paid for two. The cornet player has kept the missing request stub.",
+    "discovery": "Speak to the band and compare the stubs with each other",
+    "consequence": "Can settle a wages dispute without accusing the cloakroom boy or revealing the owners’ condition.",
+    "contradicts": [],
+    "before_campaign": false,
+    "mutable": false,
+    "disclosure": "Share the specific offer or observation with a legitimate participant."
+  },
+  "annex/boiler": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The local prize and its accompanying record",
+    "origin": "after a private title win",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "The Stoker’s Bench"
+    ],
+    "information": "The stoker found the furnace token on the damper. It bears a number from the shift rota that has yet to be posted.",
+    "discovery": "Win the private title and examine the prize.",
+    "disclosure": "Leave the token on the shift board. Or seal the original with the clerk.",
+    "consequence": "The stoker pins the token beside the rota. His own entry shows when he found it.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "annex/lock-in": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The local prize and its accompanying record",
+    "origin": "after a private title win",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "The Key Cupboard"
+    ],
+    "information": "The invoice records two copies of the cabinet key. The locksmith kept one blank with the job number on it.",
+    "discovery": "Win the private title and examine the prize.",
+    "disclosure": "Ask the locksmith to check the key. Or seal the original with the clerk.",
+    "consequence": "The locksmith confirms which duplicate he cut. He keeps the job number with the key, without naming the workers in the cabinet’s books.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "annex/carriage": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The local prize and its accompanying record",
+    "origin": "after a private title win",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "The Purser’s Cabin"
+    ],
+    "information": "Two punches on the cancelled ticket correspond to the same name in the crew’s copy.",
+    "discovery": "Win the private title and examine the prize.",
+    "disclosure": "Send the ticket to the railway office. Or seal the original with the clerk.",
+    "consequence": "The clerk marks the two entries for comparison. The ticket gives no assurance that the original passenger returned.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "annex/salon": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The local prize and its accompanying record",
+    "origin": "after a private title win",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "The Fitting Room"
+    ],
+    "information": "A shop address is stitched inside the cuff. The tailor’s order gives an earlier date than the receipt June kept.",
+    "discovery": "Win the private title and examine the prize.",
+    "disclosure": "Ask the tailor to check the order. Or seal the original with the clerk.",
+    "consequence": "The tailor puts the two dates in writing. June keeps a copy without changing either original.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "annex/penthouse": {
+    "classification": "observation",
+    "validity": "established",
+    "source": "The local prize and its accompanying record",
+    "origin": "after a private title win",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "The Linen Office"
+    ],
+    "information": "The laundry ticket records who collected Palace linen on the morning the lower harbour flooded.",
+    "discovery": "Win the private title and examine the prize.",
+    "disclosure": "Deliver the blue ticket to Ruth. Or seal the original with the clerk.",
+    "consequence": "Ruth recognises the van number. She keeps the ticket with her laundry records.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "len/second_rescue": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "The second Night Mail stop",
+    "origin": "later than the Velvet Salon meeting",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "Night Mail platform"
+    ],
+    "information": "The player brought Len back on a later arrival of the Night Mail. It did not change Alice’s fate at the first stop.",
+    "discovery": "Complete The Last Carriage at the Night Mail platform.",
+    "disclosure": "Report the outcome to people involved or retain the actual account.",
+    "consequence": "Len can write and appear again when available.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "palace/player_sponsorship": {
+    "classification": "fact",
+    "validity": "conditional",
+    "source": "Registered introduction or sponsorship from Marcel Finch",
+    "origin": "when the player accepts Palace support",
+    "initial_holders": [],
+    "access": "private",
+    "locations": [
+      "Glass Palace",
+      "Executive Lounge",
+      "Underfloor Room"
+    ],
+    "information": "The player accepted a Palace sponsorship or a directors’ introduction. It does not bind the player to the ninth chair.",
+    "discovery": "Accept one of Marcel’s arrangements.",
+    "disclosure": "Tell Silas in confidence at the Vigil if you want him to share the evacuation route.",
+    "consequence": "Silas accepts the declaration before briefing a sponsored visitor.",
+    "contradicts": [],
+    "mutable": false,
+    "before_campaign": false
+  },
+  "private/key_cupboard_password": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Martin Fuse",
+    "origin": "The Blind Door",
+    "initial_holders": [
+      "Martin Fuse"
+    ],
+    "access": "private",
+    "locations": [
+      "The Blind Door"
+    ],
+    "information": "A blank for the night shift.",
+    "discovery": "Speak to the person who knows the room rule.",
+    "consequence": "Knowing the rule does not confer admission.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Privately at the Blind Door.",
+    "before_campaign": true
+  },
+  "private/key_cupboard_signing": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Percy Burr",
+    "origin": "The Blind Door",
+    "initial_holders": [
+      "Percy Burr"
+    ],
+    "access": "private",
+    "locations": [
+      "The Blind Door"
+    ],
+    "information": "The scorer accepts public qualifier slips. A signed exhibit delivery is an alternative to the five-score median.",
+    "discovery": "Speak to the person who knows the room rule.",
+    "consequence": "Knowing the rule does not confer admission.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Privately at the Blind Door.",
+    "before_campaign": true
+  },
+  "private/key_cupboard_address": {
+    "classification": "fact",
+    "validity": "established",
+    "source": "Martin Fuse",
+    "origin": "The Blind Door",
+    "initial_holders": [
+      "Martin Fuse",
+      "Percy Burr"
+    ],
+    "access": "private",
+    "locations": [
+      "The Blind Door"
+    ],
+    "information": "The locksmiths play at the Key Cupboard behind the Blind Door’s bar.",
+    "discovery": "Ask Martin where the locksmiths play.",
+    "consequence": "The player can approach the door. Admission still has separate requirements.",
+    "contradicts": [],
+    "mutable": false,
+    "disclosure": "Ordinary conversation at the Blind Door.",
+    "before_campaign": true
+  }
+}

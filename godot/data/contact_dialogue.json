@@ -1,0 +1,76 @@
+{
+  "Nell": {
+    "return": ["I left my bus fare on the mantel again. If you see me heading for the door without it, shout.", "I put a cushion on your old chair. Someone pinched it before I’d turned round."],
+    "welcome": ["There you are. I saved the window seat. Sit down a minute before anybody asks us to count anything."],
+    "wary": ["I remember you. If you want a hand, ask for a hand. Say what you mean this time."]
+  },
+  "Kit": {
+    "return": ["I took the wedge out of that chair and put a proper joint in. Tilt it back if you want to know whether I got it right.", "Sit a minute, will you? I’ve been trying to tell by ear which board creaks when somebody comes through the door."],
+    "welcome": ["I was keeping the seat with the good back for you. Before you sit down, I’ve something to show you I made on the bench."],
+    "wary": ["That stool’s free. The one by me has my tools on it."]
+  },
+  "Mara": {
+    "return": ["You found the latch again. Lift it when you leave or it'll wake the whole stair.", "I've put the small bowls on top. That'll teach somebody to ask for half a portion."],
+    "welcome": ["I’ve left your bowl by the stove. Bring it back yourself if you want to know how my day went."],
+    "wary": ["We’ve spoken before. If it’s about my kitchen, wait till the last bowl’s gone."]
+  },
+  "June": {
+    "return": ["You came in during the same tune last time. I swear the band knows when I’m trying to finish a count."],
+    "welcome": ["I saved you the chair beside the piano. Nobody can ask for a dance there without going through me."],
+    "wary": ["I remember how you like to put things. Tell me what you came to ask."]
+  },
+  "Osric Bell": {"return": ["Put your coat down anywhere except that stool. I’ve glued a case on it since you were here."], "welcome": ["There you are. Would you mind trying this clasp? Everybody else tells me it’s fine without opening it."]},
+  "Ida Sill": {"return": ["Back again? That hook held your coat last time. Turns out the plaster’s better than I gave it credit for."], "welcome": ["You can reach behind the counter for your own cup. Put mine within reach while you’re at it."], "wary": ["I remember your face. Tell me what you’re paying for before I get the glass down."]},
+  "Dot Pike": {"return": ["You again. Still no whistling. The dog’s got two tables to himself as it is."], "welcome": ["I saw you at the door and left my good cup out. Keep it by your elbow or someone will put a cigar in it."]},
+  "Gus Vale": {"return": ["You can hear me this time. I’ve had them shut the valve while I count the bottles."], "wary": ["Aye, I remember. Go steady. The men under the pump have had a long shift."]},
+  "Alf Wick": {"return": ["Look at that. Same two cuffs tonight. Let's see whether I get home with both."]},
+  "Vi Croft": {"return": ["I rubbed the chalk off that stool for you again. By closing nobody will know what colour it was."]},
+  "Martin Fuse": {"return": ["You remember the latch. Good. Somebody tried to oil it with gin. I suppose it went down smoothly."]},
+  "Pearl Finch": {"return": ["If you find a carnation under your stool, bring it here. Hester says the smaller vases tip over after ten."], "welcome": ["Here. You can have half my sandwich if you tell me something that hasn’t been all round the room first."]},
+  "Sylvie Day": {
+    "return": ["I’ve moved the coat rack. It was a good hiding place for my shoes and a terrible place for the coats."],
+    "raid": "I nearly brought the extra glasses out by habit. Then I saw the chipped one they left under the table. Are you all right coming back in here?"
+  },
+  "Otto Reed": {"return": ["You can sit at the end again. The bass player’s moved his case. It only took him a week."]},
+  "Bess Snow": {"return": ["I remember you. Mind where you put your elbows tonight. The band has two more people than we have glasses."]},
+  "Edna Spur": {"return": ["I put felt under the saucers since last time. If they start rattling now, we really have hit something."]},
+  "Leo Birch": {"return": ["The bends haven’t moved since you were here. I intend to get this tray round both of them without losing a spoon."]},
+  "Flora Wren": {"return": ["You again. If you see a white glove on a chair, leave it there. I’m seeing how long the committee will reserve a seat for nobody."]},
+  "Roy Mott": {
+    "return": ["I remember your peg. It's yours again if you can keep the ticket dry."],
+    "dress": "They’ll wave you right through in that evening suit. Keep your cloakroom ticket. The jacket never impressed the man who fetches the coats."
+  },
+  "Silas Key": {"return": ["You’re back. Shut the door gently. We had all the new carbon in order till somebody did that with a flourish."]},
+  "Min Shaw": {"return": ["Your old place is free. I put a spare weight on the napkins after they all went up the stair."]},
+  "Alma Veil": {"return": ["Back at the rail? Put the glass on the coaster this time. The varnish still remembers the last round."]},
+  "The Host": {"return": ["You found your way back. Leave the score on the table for a minute. I can hear what you have to say without it."]},
+  "Beatrice Pike": {"return": ["The tradesman’s door is still for tradesmen. You know which chair I use after supper."], "welcome": ["I put fresh bread out. You’ve done enough counting in this room to get the first slice."]},
+  "Ambrose Flint": {"return": ["You needn’t wave this time. I’ve been above ground all afternoon and can hear everything but the landlord."]},
+  "Connie Reed": {"return": ["I put your cue back where it belongs. The one with the burnt tip belongs to a man who ought to know better."]},
+  "Hester Bloom": {"return": ["Look at your sleeve. The fern remembered you before I could get a word in."]},
+  "Lionel Ash": {"return": ["You again, and right on the rest. That’s better timing than we get out of the cornet."]},
+  "Enid Rusk": {"return": ["Still prefer the engine side? The chairman sits the other way because he likes to see who’s leaving."]},
+  "Marcel Finch": {"return": ["You'll know the pace of the room by now. If somebody rushes you here, ask to see the numbers twice."]},
+  "Sylvia Crane": {"return": ["You learned to get out of the lift quickly. The man with the ice is still learning to get in."]},
+  "Dorian Quill": {"return": ["I can spell your name this time. The pages still curl up on me. Could you hold that corner?"]},
+  "Elias Vane": {"return": ["I remember your name. I've taken to asking people to spell it before I let anybody else write it down."]},
+  "Alice Dyer": {"return": ["You again. If you’ve a boat to catch, tell me now. Last time I was talking with my eye on the wrong clock."]},
+  "Ruth Dyer": {"return": ["You remembered the stairs. Wait there till I put this ironing down. I've only got two cuffs to go."]},
+  "Len": {"return": ["Still room on this bench. I've had the coat mended, so you needn't pretend the sleeve doesn't catch."]},
+  "Mae Orr": {"return": ["If you’ve come to correct my figures again, at least wait till I’ve eaten the sandwich the editor paid for."]},
+  "Leon Bellamy": {"return": ["You’re early for the second set. Sit where you can see Pearl signal. The drummer never does."]},
+  "May Salter": {"return": ["Mind that hook again. I painted the handle. Everybody still grabs the other end."]},
+  "Nikola Tesla": {"return": ["Stand on the dry board again, please. The pump is perfectly happy on the wet one. You would be less so."]},
+  "H. P. Lovecraft": {"return": ["You found the landing again. Leave your umbrella up here if it fits. Downstairs the pressmen use them to prop the door."]},
+  "Juno Maddox": {"return": ["You again. Can you push that chair in with your foot? A fellow in slippers insists on taking this corner too fast."]},
+  "Vera Lark": {"return": ["I kept a chair free this time. You’ll have to pay for a room if you want one that doesn’t wobble."]},
+  "Edwin Glass": {"return": ["Pull the card catalogue all the way out this time. The drawer wants to close before you've found what you came for."]},
+  "Julian Bellis": {"return": ["You remember the step up to the booth. I wish the film remembered where it was meant to join."]},
+  "Cellar cashier": {"return": ["You’re back. Give me half a minute. These pennies keep turning out to be buttons."]},
+  "The purser": {"return": ["I remember you. Stand windward of that pile. I’ve already had to chase one berth list down the corridor."]},
+  "The conductor": {"return": ["Your ticket can stay in your pocket this time. I know where you got on."]},
+  "Palace clerk": {"return": ["You found my window again. Ask while it’s quiet. When the bell goes I’ll have three people arguing about the same cuff."]},
+  "Gallery porter": {"return": ["I know your face. Mind the rope. It winds itself round people who stop to talk."]},
+  "Asylum cornet player": {"return": ["Give me a beat to wrap this mouthpiece. It rolls halfway to the floor if I put it on the piano."]},
+  "Keeper": {"return": ["Back down the stair. Put your feet where the stone’s worn and you’ll miss the water."]}
+}

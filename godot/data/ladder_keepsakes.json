@@ -1,0 +1,2368 @@
+[
+  {
+    "id": "witness_statements/milo/exhibit",
+    "name": "Brass pay packet clip",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "any",
+    "value": 7,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "witness_statements/elspeth/exhibit",
+    "name": "Club supper menu",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "any",
+    "value": 7,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "witness_statements/agnes/exhibit",
+    "name": "Knurled impeller washer",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 17,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "witness_statements/otto/exhibit",
+    "name": "Sunday timekeeper’s dial",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "witness_statements/ida/exhibit",
+    "name": "Pocket pulse counter",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "any",
+    "value": 7,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "witness_statements/bea/exhibit",
+    "name": "Twin brass seals",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 12,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "witness_statements/ren/exhibit",
+    "name": "Printer’s proof weight",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "any",
+    "value": 7,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "witness_statements/edwin/exhibit",
+    "name": "Double-admit ticket",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 13,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "witness_statements/silas/exhibit",
+    "name": "Glass boiler sight tube",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 14,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "witness_statements/hollis/exhibit",
+    "name": "Pawnbroker’s brass numbers",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♦3",
+    "value": 22
+  },
+  {
+    "id": "witness_statements/juno/exhibit",
+    "name": "Steam cylinder plate",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "witness_statements/suri/exhibit",
+    "name": "Numbering stamp",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 13,
+    "art": "loot_ace"
+  },
+  {
+    "id": "witness_statements/moss/exhibit",
+    "name": "Breakfast club brass",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 12,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "witness_statements/vera/exhibit",
+    "name": "Rosewood fountain pen",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "face",
+    "value": 11,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "witness_statements/cress/exhibit",
+    "name": "Mitred printer’s offcut",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 17,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "witness_statements/lev/exhibit",
+    "name": "Struck silver tally",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 14,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "witness_statements/iris/exhibit",
+    "name": "Pair of warded keys",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "witness_statements/odette/exhibit",
+    "name": "Fold-out ruler",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 17,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "witness_statements/marnie/exhibit",
+    "name": "Weighbridge ticket",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "face",
+    "value": 11,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "witness_statements/gideon/exhibit",
+    "name": "Club fixture card",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "witness_statements/maris/exhibit",
+    "name": "Double-exposure lantern slide",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 12,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "witness_statements/nell/exhibit",
+    "name": "Night conductor’s punch",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 13,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "witness_statements/kit/exhibit",
+    "name": "Countersunk hinge",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "witness_statements/rook/exhibit",
+    "name": "Reversible coat check",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 12,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "witness_statements/mara/exhibit",
+    "name": "Chipped enamel ladle",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 14,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "witness_statements/ellis/exhibit",
+    "name": "Brass door-book clip",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 18,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "witness_statements/iona/exhibit",
+    "name": "Brickmaker’s tally",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♣6",
+    "value": 22
+  },
+  {
+    "id": "witness_statements/vale/exhibit",
+    "name": "Red signal lens",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 14,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "witness_statements/june/exhibit",
+    "name": "Dancer’s heel plate",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "red",
+    "value": 10,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "witness_statements/sable/exhibit",
+    "name": "Filed half-sovereign",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 13,
+    "art": "loot_ace"
+  },
+  {
+    "id": "witness_statements/quinn/exhibit",
+    "name": "Pocket fire bell",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "witness_statements/celeste/exhibit",
+    "name": "Porcelain staple",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 13,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "witness_statements/the_host/exhibit",
+    "name": "Salvaged telegraph bell",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "witness_statements/osric/exhibit",
+    "name": "False-bottom rivet",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 18,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "witness_statements/vane/exhibit",
+    "name": "Boxwood marking pencil",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "witness_statements/alice_dyer/exhibit",
+    "name": "Spliced ferry line",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "first",
+    "value": 17,
+    "art": "item_first_round_pass"
+  },
+  {
+    "id": "witness_statements/ruth_dyer/exhibit",
+    "name": "Indigo tally ribbon",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 14,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "witness_statements/len/exhibit",
+    "name": "Scorer’s fish stamp",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "any",
+    "value": 7,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "witness_statements/palace_clerk/exhibit",
+    "name": "Clerk’s linen cuff",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "face",
+    "value": 11,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "harbour_visits/whaling/item",
+    "name": "Brass watch token",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "harbour_visits/wire/item",
+    "name": "Wire microphone pass",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "harbour_visits/light/item",
+    "name": "Keeper’s relief whistle",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "harbour_visits/tesla/item",
+    "name": "Numbered relay key",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "harbour_visits/press/item",
+    "name": "Corrected galley proof",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "harbour_visits/ward/item",
+    "name": "Enamel ward pin",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♥4",
+    "value": 28
+  },
+  {
+    "id": "harbour_visits/reading/item",
+    "name": "Readers’ brass ticket",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "harbour_visits/hotel/item",
+    "name": "Packet House bell check",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "harbour_visits/cinema/item",
+    "name": "Hand-tinted lantern slide",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Ida Sill",
+    "name": "Copying-pencil extender",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Dot Pike",
+    "name": "Copper tea strainer",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Gus Vale",
+    "name": "Furnace whistle",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Alf Wick",
+    "name": "Brass stoker’s tally",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Vi Croft",
+    "name": "Green billiard chalk",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Ivy Ames",
+    "name": "Ivory chalk holder",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Martin Fuse",
+    "name": "Switchboard test plug",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Will Lark",
+    "name": "Red braid cable tie",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Pearl Finch",
+    "name": "Lantern-wick scissors",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Sylvie Day",
+    "name": "Blue glass swizzle stick",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Otto Reed",
+    "name": "Bandstand mute",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Bess Snow",
+    "name": "Cork tray mat",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Edna Spur",
+    "name": "Porter’s tea caddy",
+    "tier": 3,
+    "kind": "tactic",
+    "condition": "capture",
+    "value": -2.7,
+    "art": "item_blue_room_hush"
+  },
+  {
+    "id": "private_prizes/Leo Birch",
+    "name": "Railway sugar tongs",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♣2",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Flora Wren",
+    "name": "Pressed violet card",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "private_prizes/Jean Clare",
+    "name": "Violet ribbon spool",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Conrad Silk",
+    "name": "Mother-of-pearl collar stud",
+    "tier": 3,
+    "kind": "tactic",
+    "condition": "build",
+    "value": -2.8,
+    "art": "item_billiard_brake"
+  },
+  {
+    "id": "private_prizes/Roy Mott",
+    "name": "Numbered cloak peg",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Avis Gale",
+    "name": "Penthouse lift chime",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Elsie March",
+    "name": "Monogrammed napkin ring",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♥13",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Silas Key",
+    "name": "Vault key blank",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Min Shaw",
+    "name": "Counterweight for a penny scale",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♦1",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Alma Veil",
+    "name": "Black silk coaster",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Sid Moss",
+    "name": "Silver service bell",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Mercy Fenn",
+    "name": "Tide-marked spirit measure",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Ned Sound",
+    "name": "Sounding-line bobbin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Etta Pail",
+    "name": "Pewter cellar tap",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "private_prizes/Vic Pool",
+    "name": "Oak barrel tally",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Lionel Frost",
+    "name": "Lounge cigar cutter",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Cora Keen",
+    "name": "Engraved lemon fork",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♥7",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Della North",
+    "name": "Rolled linen chart",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Ian Shoal",
+    "name": "Chartmaker’s brass divider",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Stan Bellows",
+    "name": "Archive blotter weight",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Lucy Wale",
+    "name": "Green dispatch ribbon",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Dora Slate",
+    "name": "Copper hatch latch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Reg Cash",
+    "name": "Slotted floorboard penny",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "private_prizes/Ernie Nib",
+    "name": "Counterfoil wheel",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Lena Bond",
+    "name": "Carmine docket stamp",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Violet Lake",
+    "name": "Blue sealing wafer",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Art Gale",
+    "name": "Glass inkwell stopper",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Effie Ash",
+    "name": "Bench tally nail",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "private_prizes/Lou Bray",
+    "name": "Coal-scoop charm",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Percy Burr",
+    "name": "Warded tin key",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "private_prizes/Mae Tong",
+    "name": "Ivory cupboard tag",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Rosa Wake",
+    "name": "Cabin biscuit mould",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Tim Keel",
+    "name": "Purser’s braid button",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Nora Hem",
+    "name": "Seam gauge",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♣5",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Gil Cross",
+    "name": "Silk sleeve garter",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Hal Fold",
+    "name": "Linen tally stamp",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "private_prizes/Ada Press",
+    "name": "Pressed damask rose",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Nell",
+    "name": "Last-bus fare clip",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Kit",
+    "name": "Forged hinge pin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Rook",
+    "name": "Understudy’s chalk box",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Mara",
+    "name": "Enamel kitchen measure",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Ellis",
+    "name": "Door-book clasp",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Iona",
+    "name": "Blue shellac test pressing",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "private_prizes/Vale",
+    "name": "Ferry inspector’s button",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/June",
+    "name": "Waltz programme tassel",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♥3",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Sable",
+    "name": "Croupier’s counting rake",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Quinn",
+    "name": "Twin-column ledger rule",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Celeste",
+    "name": "Silk place-card bow",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/The Host",
+    "name": "Brass chair ferrule",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "private_prizes/Osric Bell",
+    "name": "Travelling sample swatch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Maris Venn",
+    "name": "Photographer’s red filter",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "private_prizes/Gideon Slate",
+    "name": "Slate dealer’s square",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Ida Knuckles",
+    "name": "Boxer’s lacing needle",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Cress Vale",
+    "name": "Striped peppermint tin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Vera Lark",
+    "name": "Fizz siphon rosette",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Silas Wick",
+    "name": "Storm-glass ampoule",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Elspeth Vane",
+    "name": "Votive wick spool",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Milo Chen",
+    "name": "Coffee grinder tally",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Agnes Roe",
+    "name": "Watchmaker’s hinge gauge",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Otto Pines",
+    "name": "Dealer’s silver pencil cap",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♦11",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Bea Finch",
+    "name": "Sorting-office letter clip",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Hollis Park",
+    "name": "Velvet loupe pouch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Ren Navarro",
+    "name": "Blue compositor’s quoin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "private_prizes/Juno Maddox",
+    "name": "Tonic bottle opener",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Edwin Glass",
+    "name": "Pocket escapement",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Marnie Flint",
+    "name": "Number Four hatch tag",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Lev Solano",
+    "name": "Banker’s sand shaker",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "private_prizes/Odette March",
+    "name": "Silvered mirror chip",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Moss Calder",
+    "name": "Station tea infuser",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "private_prizes/Iris Dune",
+    "name": "Ward key gauge",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Suri Bellweather",
+    "name": "Printer’s proof roller",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Elias Vane",
+    "name": "Anchor cufflink",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♠11",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Len",
+    "name": "Dockside fish die",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Beatrice Pike",
+    "name": "Dock porter’s brass buttonhook",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "private_prizes/Ambrose Flint",
+    "name": "Firebox rosette",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Connie Reed",
+    "name": "Green enamel rail marker",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Hester Bloom",
+    "name": "Bay-leaf fob",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Lionel Ash",
+    "name": "Ebony door check",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Enid Rusk",
+    "name": "Bandleader’s lapel pin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "private_prizes/Marcel Finch",
+    "name": "Porter’s luggage buckle",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "private_prizes/Sylvia Crane",
+    "name": "Lift-call medallion",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "private_prizes/Dorian Quill",
+    "name": "Brass accountant’s nib",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "black",
+    "value": 14,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "private_prizes/Nikola Tesla",
+    "name": "Pocket induction coil",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/H. P. Lovecraft",
+    "name": "Marbled commonplace book",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "private_prizes/Jeanette Voerman",
+    "name": "Red enamel compact",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Therese Voerman",
+    "name": "Pearl spectacle chain",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "private_prizes/Hettie Pike",
+    "name": "Laundry pin in blue enamel",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "private_prizes/Dev Malik",
+    "name": "Upper-deck fare rosette",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "private_prizes/Mabel Reed",
+    "name": "Gilder’s lettering brush",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♦7",
+    "value": 28
+  },
+  {
+    "id": "private_prizes/Julian Bellis",
+    "name": "Lantern slide in a tin mount",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "private_prizes/Alice Dyer",
+    "name": "Crossing ribbon clasp",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "private_prizes/Ruth Dyer",
+    "name": "Station platform brooch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "first",
+    "value": 22,
+    "art": "item_first_round_pass"
+  },
+  {
+    "id": "private_prizes/Palace clerk",
+    "name": "Palace counter token",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 18,
+    "art": "loot_ace"
+  },
+  {
+    "id": "personas/nell/keepsake",
+    "name": "Midnight route punch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/nell/reward",
+    "name": "Last Bus Token",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 23,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "personas/kit/keepsake",
+    "name": "Brass auction tag",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♣10",
+    "value": 28
+  },
+  {
+    "id": "personas/kit/reward",
+    "name": "Workshop Stool Charm",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 30,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "personas/rook/keepsake",
+    "name": "Theatre seat ticket",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/rook/reward",
+    "name": "Matinee Wig Pin",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "red",
+    "value": 19,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "personas/mara/keepsake",
+    "name": "Closing-time coaster",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/mara/reward",
+    "name": "Monday Soup Ladle",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 28,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/ellis/keepsake",
+    "name": "Bridge inspection stamp",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/ellis/reward",
+    "name": "Wheel Spoke Key",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/iona/keepsake",
+    "name": "Dance hall lot tag",
+    "tier": 3,
+    "kind": "tactic",
+    "condition": "build",
+    "value": -3.2,
+    "art": "item_billiard_brake"
+  },
+  {
+    "id": "personas/iona/reward",
+    "name": "Dance Floor Sliver",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "black",
+    "value": 19,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "personas/vale/keepsake",
+    "name": "Black dispatch ribbon",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 20,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "personas/vale/reward",
+    "name": "Tinted seaside postcard",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "personas/june/keepsake",
+    "name": "Old dance card",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/june/reward",
+    "name": "Red-Sole Dance Shoe",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "red",
+    "value": 19,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "personas/sable/keepsake",
+    "name": "Market coin envelope",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/sable/reward",
+    "name": "Market Testing Stone",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 23,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "personas/quinn/keepsake",
+    "name": "Printed exit arrow",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/quinn/reward",
+    "name": "Brass Exit Arrow",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/celeste/keepsake",
+    "name": "Glaze sample tile",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "personas/celeste/reward",
+    "name": "Blue-glazed bowl shard",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♥5",
+    "value": 34
+  },
+  {
+    "id": "personas/the_host/keepsake",
+    "name": "Blank ledger leaf",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "personas/the_host/reward",
+    "name": "Cheque-book clip",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♠4",
+    "value": 34
+  },
+  {
+    "id": "personas/osric/reward",
+    "name": "Printer's Train Ticket",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "last",
+    "value": 26,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/maris/reward",
+    "name": "Four-corner scorer’s pouch",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "haul",
+    "value": 22,
+    "art": "item_table_docket"
+  },
+  {
+    "id": "personas/gideon/reward",
+    "name": "Waxed score envelope",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "black",
+    "value": 19,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "personas/ida/reward",
+    "name": "Old Corner Bell",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "personas/cress/reward",
+    "name": "Park Bench Token",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 24,
+    "art": "loot_ace"
+  },
+  {
+    "id": "personas/vera/reward",
+    "name": "Pocket Seam Ripper",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 28,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/silas/reward",
+    "name": "Storm Radio Dial",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/elspeth/reward",
+    "name": "Etched dessert spoon",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♦4",
+    "value": 34
+  },
+  {
+    "id": "personas/milo/reward",
+    "name": "Silver salt spoon",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "last",
+    "value": 26,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/agnes/reward",
+    "name": "Odd Screw Tin",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♣7",
+    "value": 34
+  },
+  {
+    "id": "personas/otto/reward",
+    "name": "Tuesday Dealer Button",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "first",
+    "value": 28,
+    "art": "item_first_round_pass"
+  },
+  {
+    "id": "personas/bea/reward",
+    "name": "Night Courier Stamp",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 31,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/hollis/reward",
+    "name": "Orchestra balcony token",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 23,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "personas/ren/reward",
+    "name": "Cornet part in B-flat",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "red",
+    "value": 19,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "personas/juno/reward",
+    "name": "Night Shift Tea Strainer",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 28,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/edwin/reward",
+    "name": "Cold-Night Balance Wheel",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "haul",
+    "value": 22,
+    "art": "item_table_docket"
+  },
+  {
+    "id": "personas/marnie/reward",
+    "name": "Stall Kettle Tag",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♥6",
+    "value": 34
+  },
+  {
+    "id": "personas/lev/reward",
+    "name": "Blue ledger guard",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "personas/odette/reward",
+    "name": "Enamel prompt marker",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/moss/reward",
+    "name": "Sunday Timetable",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 23,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "personas/iris/reward",
+    "name": "Spare Workshop Key",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "black",
+    "value": 19,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "personas/suri/reward",
+    "name": "Woodcut of a tea urn",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 31,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/beatrice_pike/keepsake",
+    "name": "Polished table counter",
+    "tier": 3,
+    "kind": "card",
+    "slot": "♦6",
+    "value": 28
+  },
+  {
+    "id": "personas/beatrice_pike/reward",
+    "name": "Copper Ladle Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "personas/ambrose_flint/keepsake",
+    "name": "Pocket pressure gauge",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "last",
+    "value": 19,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "personas/ambrose_flint/reward",
+    "name": "Pressure Dial Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 30,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "personas/connie_reed/keepsake",
+    "name": "Chalk-line spool",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 23,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "personas/connie_reed/reward",
+    "name": "Ivory Marker Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 28,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/hester_bloom/keepsake",
+    "name": "Violet-patterned ledger",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "red",
+    "value": 14,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "personas/hester_bloom/reward",
+    "name": "Pressed Violet Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "special",
+    "value": 28,
+    "art": "item_treasure_list"
+  },
+  {
+    "id": "personas/lionel_ash/keepsake",
+    "name": "Second-chorus marker",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/lionel_ash/reward",
+    "name": "Brass Downbeat Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 30,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "personas/enid_rusk/keepsake",
+    "name": "Punched return stub",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 17,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "personas/enid_rusk/reward",
+    "name": "Return Punch Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "special",
+    "value": 28,
+    "art": "item_treasure_list"
+  },
+  {
+    "id": "personas/marcel_finch/keepsake",
+    "name": "Velvet house counter",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/marcel_finch/reward",
+    "name": "Velvet Counter Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "personas/sylvia_crane/keepsake",
+    "name": "Desk landing bell",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "personas/sylvia_crane/reward",
+    "name": "Lift Key Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "personas/dorian_quill/keepsake",
+    "name": "Deposit-box tally",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 24,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "personas/dorian_quill/reward",
+    "name": "Folio Seal Badge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 31,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "visitor/osric",
+    "name": "Brass sample case",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♠5",
+    "value": 22
+  },
+  {
+    "id": "visitor/maris",
+    "name": "Lantern reading lens",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 14,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "visitor/gideon",
+    "name": "Slate-cut print",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♣3",
+    "value": 22
+  },
+  {
+    "id": "visitor/ida",
+    "name": "Corner towel",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 14,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "visitor/cress",
+    "name": "Ivory envelope knife",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♠13",
+    "value": 22
+  },
+  {
+    "id": "visitor/silas",
+    "name": "Storm-glass charm",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 14,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "visitor/elspeth",
+    "name": "Wax votive seal",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "face",
+    "value": 11,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "visitor/agnes",
+    "name": "Pocket hinge",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "visitor/otto",
+    "name": "Dealer's pencil",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "visitor/bea",
+    "name": "Printer’s off-register proof",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♠8",
+    "value": 22
+  },
+  {
+    "id": "visitor/hollis",
+    "name": "Velvet pattern card",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "rival_build",
+    "value": 18,
+    "art": "item_dealer_s_reversal"
+  },
+  {
+    "id": "visitor/ren",
+    "name": "Blue chorus sheet",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 13,
+    "art": "loot_ace"
+  },
+  {
+    "id": "visitor/edwin",
+    "name": "Balance-wheel token",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 17,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "visitor/marnie",
+    "name": "Harbour lithograph",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♥12",
+    "value": 22
+  },
+  {
+    "id": "visitor/lev",
+    "name": "Pocket ledger",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "red",
+    "value": 10,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "visitor/odette",
+    "name": "Silvered photographic mount",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 12,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "visitor/iris",
+    "name": "Keymaker’s trade card",
+    "tier": 2,
+    "kind": "card",
+    "slot": "♣12",
+    "value": 22
+  },
+  {
+    "id": "visitor/suri",
+    "name": "Ornamental proof sheet",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 13,
+    "art": "loot_ace"
+  },
+  {
+    "id": "palace/pin",
+    "name": "Silver lapel pin",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "face",
+    "value": 16,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "palace/key",
+    "name": "The ivory master key",
+    "tier": 5,
+    "kind": "capture",
+    "condition": "face",
+    "value": 30,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "tide/egg",
+    "name": "Cloisonné flower brooch",
+    "tier": 5,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 30,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "circuit_supporters/FANS/Dev Malik",
+    "name": "Conductor’s score punch",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 18,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "circuit_supporters/FANS/Hettie Pike",
+    "name": "Embroidered scorecloth",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 21,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "collectibles/JUNK/bent_bottle_cap",
+    "name": "Flattened brass bottle cap",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "any",
+    "value": 3,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "collectibles/JUNK/bent_paperclip",
+    "name": "Twisted wire counter",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 5,
+    "art": "loot_ace"
+  },
+  {
+    "id": "collectibles/JUNK/broken_button",
+    "name": "Horn button",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "any",
+    "value": 3,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "collectibles/JUNK/cork_crumbs",
+    "name": "Cork counting disc",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "sweep",
+    "value": 6,
+    "art": "item_clean_sweep_cloth"
+  },
+  {
+    "id": "collectibles/JUNK/soggy_matchbook",
+    "name": "Spent matchbook",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "black",
+    "value": 4,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "collectibles/JUNK/torn_coat_check",
+    "name": "Split coat check",
+    "tier": 0,
+    "kind": "capture",
+    "condition": "any",
+    "value": 3,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "inlay/billiards",
+    "name": "Ivory chalk rest",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♣1",
+    "value": 34
+  },
+  {
+    "id": "inlay/boiler",
+    "name": "Brass flywheel",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 30,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "inlay/carriage",
+    "name": "Silver ticket punch",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "relay",
+    "value": 24,
+    "art": "item_rooftop_rhythm"
+  },
+  {
+    "id": "inlay/casino",
+    "name": "Garnet counter",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "red",
+    "value": 19,
+    "art": "item_jade_brooch"
+  },
+  {
+    "id": "inlay/cellar",
+    "name": "Copper spoon",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "inlay/jazz",
+    "name": "Gilt treble clef",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "face",
+    "value": 22,
+    "art": "item_white_glove_trick"
+  },
+  {
+    "id": "inlay/penthouse",
+    "name": "Jade lift bell",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "ace",
+    "value": 24,
+    "art": "loot_ace"
+  },
+  {
+    "id": "inlay/speakeasy",
+    "name": "Enamel violet",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♥10",
+    "value": 34
+  },
+  {
+    "id": "inlay/vault",
+    "name": "Onyx seal",
+    "tier": 4,
+    "kind": "card",
+    "slot": "♠12",
+    "value": 34
+  },
+  {
+    "id": "registered/Drinks voucher",
+    "name": "Brass bar check",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "registered/Moby",
+    "name": "White cod scrimshaw",
+    "tier": 5,
+    "kind": "capture",
+    "condition": "haul",
+    "value": 29,
+    "art": "item_table_docket"
+  },
+  {
+    "id": "sail_loft/GIFT/",
+    "name": "Number Twelve brass plate",
+    "tier": 3,
+    "kind": "capture",
+    "condition": "any",
+    "value": 10,
+    "art": "item_low_table_ledger"
+  },
+  {
+    "id": "tide_clock/TRAILS/0",
+    "name": "Copper hinge",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "own_build",
+    "value": 30,
+    "art": "item_house_chalk"
+  },
+  {
+    "id": "tide_clock/TRAILS/1",
+    "name": "Enamel shell",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "spades",
+    "value": 27,
+    "art": "item_soot_sealed_seven"
+  },
+  {
+    "id": "tide_clock/TRAILS/2",
+    "name": "Star sapphire",
+    "tier": 4,
+    "kind": "capture",
+    "condition": "mixed",
+    "value": 23,
+    "art": "item_count_and_carry"
+  },
+  {
+    "id": "visitor_item/juno",
+    "name": "Amber bitters bottle",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "visitor_item/milo",
+    "name": "Chicory tin lid",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "black",
+    "value": 10,
+    "art": "item_moonlit_trilby_pin"
+  },
+  {
+    "id": "visitor_item/moss",
+    "name": "Railway tea tin",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "last",
+    "value": 14,
+    "art": "item_station_clock_charm"
+  },
+  {
+    "id": "visitor_item/vera",
+    "name": "Ginger beer stopper",
+    "tier": 2,
+    "kind": "capture",
+    "condition": "red",
+    "value": 10,
+    "art": "item_jade_brooch"
+  }
+]

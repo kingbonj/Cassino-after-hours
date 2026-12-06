@@ -1,0 +1,281 @@
+{
+  "nell": {
+    "trait": "Clean Seat",
+    "condition": "sweep",
+    "bonus": 12,
+    "reward": "Last Bus Token",
+    "keepsake": "Midnight route punch"
+  },
+  "kit": {
+    "trait": "Salvage the Lot",
+    "condition": "haul",
+    "bonus": 11,
+    "reward": "Workshop Stool Charm",
+    "keepsake": "Brass auction tag"
+  },
+  "rook": {
+    "trait": "Dresser's Eye",
+    "condition": "face",
+    "bonus": 9,
+    "reward": "Matinee Wig Pin",
+    "keepsake": "Theatre seat ticket"
+  },
+  "mara": {
+    "trait": "Closing Time",
+    "condition": "near",
+    "bonus": 7,
+    "reward": "Monday Soup Ladle",
+    "keepsake": "Closing-time coaster"
+  },
+  "ellis": {
+    "trait": "Load Test",
+    "condition": "own_build",
+    "bonus": 14,
+    "reward": "Wheel Spoke Key",
+    "keepsake": "Bridge inspection stamp"
+  },
+  "iona": {
+    "trait": "Auction Lot",
+    "condition": "rival_build",
+    "bonus": 18,
+    "reward": "Dance Floor Sliver",
+    "keepsake": "Dance hall lot tag"
+  },
+  "vale": {
+    "trait": "Midnight Post",
+    "condition": "many_spades",
+    "bonus": 12,
+    "reward": "Unsigned Postcard",
+    "keepsake": "Black dispatch ribbon"
+  },
+  "june": {
+    "trait": "Change Direction",
+    "condition": "suit_switch",
+    "bonus": 8,
+    "reward": "Red-Sole Dance Shoe",
+    "keepsake": "Old dance card"
+  },
+  "sable": {
+    "trait": "Sound Coin",
+    "condition": "special",
+    "bonus": 16,
+    "reward": "Market Testing Stone",
+    "keepsake": "Market coin envelope"
+  },
+  "quinn": {
+    "trait": "Second Exit",
+    "condition": "exact_one",
+    "bonus": 9,
+    "reward": "Brass Exit Arrow",
+    "keepsake": "Paper evacuation arrow"
+  },
+  "celeste": {
+    "trait": "Mended Seam",
+    "condition": "build",
+    "bonus": 10,
+    "reward": "Signed Bowl Shard",
+    "keepsake": "Glaze sample tile"
+  },
+  "the_host": {
+    "trait": "House Rhythm",
+    "condition": "long_streak",
+    "bonus": 10,
+    "reward": "Returned Cheque",
+    "keepsake": "Blank ledger leaf"
+  },
+  "osric": {
+    "trait": "First Sale",
+    "condition": "first",
+    "bonus": 19,
+    "reward": "Printer's Train Ticket"
+  },
+  "maris": {
+    "trait": "Read the Room",
+    "condition": "three_suits",
+    "bonus": 9,
+    "reward": "Four-Corner Reading Pouch"
+  },
+  "gideon": {
+    "trait": "Open Count",
+    "condition": "rank_switch",
+    "bonus": 9,
+    "reward": "Sealed Practice Envelope"
+  },
+  "ida": {
+    "trait": "Count to Three",
+    "condition": "streak",
+    "bonus": 8,
+    "reward": "Old Corner Bell"
+  },
+  "cress": {
+    "trait": "Cheap Decoy",
+    "condition": "after_trail",
+    "bonus": 13,
+    "reward": "Park Bench Token"
+  },
+  "vera": {
+    "trait": "Her Own Round",
+    "condition": "live_drink",
+    "bonus": 9,
+    "reward": "Pocket Seam Ripper"
+  },
+  "silas": {
+    "trait": "Last Light",
+    "condition": "final_hand",
+    "bonus": 13,
+    "reward": "Storm Radio Dial"
+  },
+  "elspeth": {
+    "trait": "Wednesday Table",
+    "condition": "four_suits",
+    "bonus": 17,
+    "reward": "Fourth Dinner Spoon"
+  },
+  "milo": {
+    "trait": "Clean Counter",
+    "condition": "exact_sweep",
+    "bonus": 18,
+    "reward": "Last Spoon"
+  },
+  "agnes": {
+    "trait": "Good Fit",
+    "condition": "large_build",
+    "bonus": 16,
+    "reward": "Odd Screw Tin"
+  },
+  "otto": {
+    "trait": "Patience Pays",
+    "condition": "match",
+    "bonus": 8,
+    "reward": "Tuesday Dealer Button"
+  },
+  "bea": {
+    "trait": "Undeliverable",
+    "condition": "after_rival_trail",
+    "bonus": 11,
+    "reward": "Night Courier Stamp"
+  },
+  "hollis": {
+    "trait": "Fair Valuation",
+    "condition": "small_special",
+    "bonus": 14,
+    "reward": "Concert Appraisal Slip"
+  },
+  "ren": {
+    "trait": "Change the Line",
+    "condition": "relay",
+    "bonus": 15,
+    "reward": "Third Verse Sheet"
+  },
+  "juno": {
+    "trait": "Water First",
+    "condition": "low",
+    "bonus": 8,
+    "reward": "Night Shift Tea Strainer"
+  },
+  "edwin": {
+    "trait": "Three Together",
+    "condition": "three_table",
+    "bonus": 14,
+    "reward": "Cold-Night Balance Wheel"
+  },
+  "marnie": {
+    "trait": "Find the Good Part",
+    "condition": "small_haul",
+    "bonus": 10,
+    "reward": "Stall Kettle Tag"
+  },
+  "lev": {
+    "trait": "Check the Figures",
+    "condition": "wallet",
+    "bonus": 9,
+    "reward": "Carbon Ledger Copy"
+  },
+  "odette": {
+    "trait": "Reverse the Act",
+    "condition": "after_build",
+    "bonus": 16,
+    "reward": "Unsigned Cue Card"
+  },
+  "moss": {
+    "trait": "Between Trains",
+    "condition": "opening",
+    "bonus": 8,
+    "reward": "Sunday Timetable"
+  },
+  "iris": {
+    "trait": "Test the Lock",
+    "condition": "last_card",
+    "bonus": 22,
+    "reward": "Spare Workshop Key"
+  },
+  "suri": {
+    "trait": "Keep the Proof",
+    "condition": "printed",
+    "bonus": 8,
+    "reward": "Kitchen Proof Print"
+  },
+  "beatrice_pike": {
+    "trait": "Short Order",
+    "condition": "near",
+    "bonus": 7,
+    "reward": "Copper Ladle Badge",
+    "keepsake": "Clean counter"
+  },
+  "ambrose_flint": {
+    "trait": "Steam Gauge",
+    "condition": "small_haul",
+    "bonus": 7,
+    "reward": "Pressure Dial Badge",
+    "keepsake": "Pressure gauge"
+  },
+  "connie_reed": {
+    "trait": "Clean Break",
+    "condition": "sweep",
+    "bonus": 7,
+    "reward": "Ivory Marker Badge",
+    "keepsake": "Chalk line"
+  },
+  "hester_bloom": {
+    "trait": "Cross Pollination",
+    "condition": "suit_switch",
+    "bonus": 8,
+    "reward": "Pressed Violet Badge",
+    "keepsake": "Flower ledger"
+  },
+  "lionel_ash": {
+    "trait": "Second Chorus",
+    "condition": "streak",
+    "bonus": 8,
+    "reward": "Brass Downbeat Badge",
+    "keepsake": "Second chorus"
+  },
+  "enid_rusk": {
+    "trait": "Return Ticket",
+    "condition": "rival_build",
+    "bonus": 8,
+    "reward": "Return Punch Badge",
+    "keepsake": "Return stub"
+  },
+  "marcel_finch": {
+    "trait": "Court Courtesy",
+    "condition": "face",
+    "bonus": 9,
+    "reward": "Velvet Counter Badge",
+    "keepsake": "House counter"
+  },
+  "sylvia_crane": {
+    "trait": "Private Lift",
+    "condition": "own_build",
+    "bonus": 9,
+    "reward": "Lift Key Badge",
+    "keepsake": "Landing bell"
+  },
+  "dorian_quill": {
+    "trait": "Double Entry",
+    "condition": "special",
+    "bonus": 9,
+    "reward": "Folio Seal Badge",
+    "keepsake": "Deposit slip"
+  }
+}

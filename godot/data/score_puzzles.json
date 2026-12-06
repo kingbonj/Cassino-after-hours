@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "copper_change",
+    "title": "Copper change",
+    "venue": "cellar",
+    "speaker": "Nell",
+    "invitation": "I set the new scorers this one before I give them the chalk. Pick one of these two cards and make a capture. Can you get four on the practice count in one play? I’ll keep score on the back of this mat.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♣10",
+      "♥9"
+    ],
+    "table": [
+      "♦10",
+      "♣9",
+      "♠6"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "target": 4
+  },
+  {
+    "id": "the_last_saucer",
+    "title": "The last saucer",
+    "venue": "cellar",
+    "speaker": "Nell",
+    "invitation": "Len used to turn the last saucer over when I cleared the table. Your turn to earn it.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♣5",
+      "♥8"
+    ],
+    "table": [
+      "♠2",
+      "♥3"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "sweep",
+    "replies": []
+  },
+  {
+    "id": "two_tram_fares",
+    "title": "Two tram fares",
+    "venue": "cellar",
+    "speaker": "Nell",
+    "invitation": "Len and I used to play for the tram fare. Here, take my hand. I'll show you the five before you decide.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♥2",
+      "♦8"
+    ],
+    "table": [
+      "♠2",
+      "♦3",
+      "♥8"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♣5"
+    ]
+  },
+  {
+    "id": "porters_tip",
+    "title": "Porter's tip",
+    "venue": "cellar",
+    "speaker": "Nell",
+    "invitation": "See that ace? That's the porter's tip. Old Mr Bell always wanted it in his own pile.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♦4",
+      "♥11"
+    ],
+    "table": [
+      "♥1",
+      "♣3",
+      "♦11"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♠4"
+    ],
+    "prize_card": "♥1"
+  },
+  {
+    "id": "bell_at_closing",
+    "title": "Bell at closing",
+    "venue": "cellar",
+    "speaker": "Nell",
+    "invitation": "Last bell. I’ve one card to play before we go. Can you leave the table bare on your second turn?",
+    "stars": 1,
+    "limit": 2,
+    "hand": [
+      "♥6",
+      "♣9"
+    ],
+    "table": [
+      "♠6",
+      "♥4",
+      "♣3"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "sweep",
+    "replies": [
+      "♦2"
+    ]
+  },
+  {
+    "id": "half_a_crown",
+    "title": "Half a crown",
+    "venue": "boiler",
+    "speaker": "Kit",
+    "invitation": "This five is yours already. Fetch it before somebody else goes home with half your work.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♣5",
+      "♥8"
+    ],
+    "table": [
+      {
+        "rank": 5,
+        "cards": [
+          "♦2",
+          "♠3"
+        ],
+        "owner": 0
+      },
+      "♠8"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "build_capture",
+    "replies": []
+  },
+  {
+    "id": "the_short_cue",
+    "title": "The short cue",
+    "venue": "boiler",
+    "speaker": "Kit",
+    "invitation": "Someone at the bar counted only the pair. I reckon he left money on the cloth. Will you count it?",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♦7",
+      "♣3"
+    ],
+    "table": [
+      "♣7",
+      "♥3",
+      "♠4"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "target": 5
+  },
+  {
+    "id": "lamp_wick",
+    "title": "Lamp wick",
+    "venue": "boiler",
+    "speaker": "Kit",
+    "invitation": "I've a ten under my thumb. You've nothing to pick up. What can you afford to put down?",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♦10",
+      "♠7"
+    ],
+    "table": [
+      "♥12"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♣10"
+    ]
+  },
+  {
+    "id": "pair_of_boots",
+    "title": "Pair of boots",
+    "venue": "boiler",
+    "speaker": "Kit",
+    "invitation": "Push those boots under my chair, will you? I’ll take the loose five. Have a build ready for when I’m done.",
+    "stars": 1,
+    "limit": 2,
+    "hand": [
+      "♣3",
+      "♥7"
+    ],
+    "table": [
+      "♦4",
+      "♠5"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♦5"
+    ]
+  },
+  {
+    "id": "the_coat_hook",
+    "title": "The coat hook",
+    "venue": "billiards",
+    "speaker": "Rook",
+    "invitation": "I'll hang my coat by whoever takes the little two. Mind, you only get one shot.",
+    "stars": 1,
+    "limit": 1,
+    "hand": [
+      "♣4",
+      "♥6"
+    ],
+    "table": [
+      "♠2",
+      "♣2",
+      "♠6"
+    ],
+    "reward": {
+      "item": "ghost_orchid"
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♦2"
+    ],
+    "prize_card": "♠2"
+  },
+  {
+    "id": "change_at_the_bar",
+    "title": "Change at the bar",
+    "venue": "billiards",
+    "speaker": "Rook",
+    "invitation": "I’ll play the ace face up. Make me regret announcing it.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♣12",
+      "♥8",
+      "♠6"
+    ],
+    "table": [
+      "♦12",
+      "♠4",
+      "♥3"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "sweep",
+    "replies": [
+      "♦1"
+    ]
+  },
+  {
+    "id": "three_at_the_rail",
+    "title": "Three at the rail",
+    "venue": "billiards",
+    "speaker": "Rook",
+    "invitation": "Three lads at the rail backed my five. I'll show you my next card too. See if they'd have collected.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♣5",
+      "♥6",
+      "♠8"
+    ],
+    "table": [
+      "♠2",
+      "♦3",
+      "♣6"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♦5",
+      "♥8"
+    ]
+  },
+  {
+    "id": "the_other_pocket",
+    "title": "The other pocket",
+    "venue": "billiards",
+    "speaker": "Rook",
+    "invitation": "I used to call out the pairs for the men at the rail. This time I'll keep quiet. What would you take?",
+    "stars": 2,
+    "limit": 1,
+    "hand": [
+      "♣6",
+      "♠7",
+      "♥12"
+    ],
+    "table": [
+      "♠2",
+      "♦4",
+      "♣1",
+      "♥5",
+      "♣7"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "target": 7
+  },
+  {
+    "id": "counterweight",
+    "title": "Counterweight",
+    "venue": "lock-in",
+    "speaker": "Mara",
+    "invitation": "My ten comes out next. I reckon it'll pay me. See if you can make it pay you instead.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♣10",
+      "♥7"
+    ],
+    "table": [
+      "♠4",
+      "♣6",
+      "♥3"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♦10",
+      "♠7"
+    ],
+    "prize_card": "♦10"
+  },
+  {
+    "id": "four_coppers",
+    "title": "Four coppers",
+    "venue": "lock-in",
+    "speaker": "Mara",
+    "invitation": "Give me your first play now. I want to see whether you can still clear up after mine.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♦4",
+      "♠8",
+      "♥6"
+    ],
+    "table": [
+      "♣1",
+      "♥3",
+      "♣4",
+      "♦6"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "sweep",
+    "replies": [
+      "♥2"
+    ]
+  },
+  {
+    "id": "second_helping",
+    "title": "Second helping",
+    "venue": "lock-in",
+    "speaker": "Mara",
+    "invitation": "I wrote down seven. The fellow across from me counted twice and got four both times. Take my chair for two turns.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♠3",
+      "♣9",
+      "♥12"
+    ],
+    "table": [
+      "♣6",
+      "♠9",
+      "♥2"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "target": 7
+  },
+  {
+    "id": "a_clean_cuff",
+    "title": "A clean cuff",
+    "venue": "lock-in",
+    "speaker": "Mara",
+    "invitation": "Wipe that cuff before you sit. I’m going to play a six, and I take any build I can reach.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♣2",
+      "♥8",
+      "♦6"
+    ],
+    "table": [
+      "♠4",
+      "♣6",
+      "♥4"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♠6"
+    ]
+  },
+  {
+    "id": "ferry_token",
+    "title": "Ferry token",
+    "venue": "speakeasy",
+    "speaker": "Ellis",
+    "invitation": "I'd a penny left for the ferry, and two turns to hang on to it. Sit in my chair; I'll play the far side.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♥1",
+      "♦6",
+      "♠8"
+    ],
+    "table": [
+      "♣7",
+      "♥5",
+      "♠2"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♦7",
+      "♥8"
+    ]
+  },
+  {
+    "id": "the_foremans_clock",
+    "title": "The foreman's clock",
+    "venue": "speakeasy",
+    "speaker": "Ellis",
+    "invitation": "That seven on the table is my build. Here’s the seven I kept for it. Your move first.",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♦2",
+      "♣7",
+      "♥9"
+    ],
+    "table": [
+      "♥5",
+      {
+        "rank": 7,
+        "cards": [
+          "♦4",
+          "♣3"
+        ],
+        "owner": 1
+      },
+      "♣10"
+    ],
+    "reward": {
+      "credits": 7
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♠7"
+    ]
+  },
+  {
+    "id": "an_extra_place",
+    "title": "An extra place",
+    "venue": "speakeasy",
+    "speaker": "Ellis",
+    "invitation": "We had a spare chair at supper and an argument about those three cards. Sit down a minute and settle it for us?",
+    "stars": 2,
+    "limit": 2,
+    "hand": [
+      "♣11",
+      "♥8",
+      "♦6"
+    ],
+    "table": [
+      "♦11",
+      "♣8",
+      "♥6",
+      "♦1"
+    ],
+    "reward": {
+      "item": "amaranth_signet"
+    },
+    "target": 4
+  },
+  {
+    "id": "blue_envelope",
+    "title": "Blue envelope",
+    "venue": "speakeasy",
+    "speaker": "Ellis",
+    "invitation": "The tip in the blue envelope went to whoever took Little Cassino. I'll play the two myself.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥2",
+      "♦7",
+      "♠9"
+    ],
+    "table": [
+      "♣5",
+      "♦2",
+      "♥9"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♠2",
+      "♣7"
+    ],
+    "prize_card": "♠2"
+  },
+  {
+    "id": "freight_in_bond",
+    "title": "Freight in bond",
+    "venue": "jazz",
+    "speaker": "Iona",
+    "invitation": "I saw a player lose the diamond ten because she stopped to count her build. Show my class how to collect both together.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♣2",
+      "♠10",
+      "♥7"
+    ],
+    "table": [
+      "♠3",
+      "♣5",
+      "♦10",
+      "♥6"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♣7"
+    ],
+    "prize_card": "♦10"
+  },
+  {
+    "id": "six_oclock_boat",
+    "title": "Six o'clock boat",
+    "venue": "jazz",
+    "speaker": "Iona",
+    "invitation": "One of my pupils kept trying to take everything at once. I said I’d put my king down where she could see it.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥5",
+      "♣6",
+      "♦9"
+    ],
+    "table": [
+      "♠13",
+      "♣2",
+      "♦4",
+      "♥7"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "sweep",
+    "replies": [
+      "♦13"
+    ]
+  },
+  {
+    "id": "the_ivory_stop",
+    "title": "The ivory stop",
+    "venue": "jazz",
+    "speaker": "Iona",
+    "invitation": "We used this hand in the interval. The pianist took four cards and the drummer still scored. Can you shut him out?",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥5",
+      "♦9",
+      "♥7"
+    ],
+    "table": [
+      "♣5",
+      "♠2",
+      "♦3",
+      "♣9"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♥9",
+      "♠5"
+    ]
+  },
+  {
+    "id": "the_long_whistle",
+    "title": "The long whistle",
+    "venue": "jazz",
+    "speaker": "Iona",
+    "invitation": "I had time for two plays before the band came back in. Count them for me. I think the scorer missed one.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥12",
+      "♣10",
+      "♣8"
+    ],
+    "table": [
+      "♣12",
+      "♦10",
+      "♥6",
+      "♠2",
+      "♣4"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "target": 12
+  },
+  {
+    "id": "twin_fares",
+    "title": "Twin fares",
+    "venue": "carriage",
+    "speaker": "Vale",
+    "invitation": "I copied the eight as I found it, already built. My pupil kept counting it as one card in the pile. What do you get?",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♠4",
+      "♦8",
+      "♣10"
+    ],
+    "table": [
+      {
+        "rank": 8,
+        "cards": [
+          "♦3",
+          "♣5",
+          "♥8"
+        ]
+      },
+      "♦10",
+      "♠2",
+      "♥2"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "target": 11
+  },
+  {
+    "id": "a_folded_bill",
+    "title": "A folded bill",
+    "venue": "carriage",
+    "speaker": "Vale",
+    "invitation": "The folded bill bought me this lesson. I had an ace in hand, and precious little to take with it.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♠1",
+      "♦5",
+      "♥8"
+    ],
+    "table": [
+      "♣4",
+      "♣8",
+      "♦9"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♠8",
+      "♦6"
+    ],
+    "prize_card": "♠1"
+  },
+  {
+    "id": "double_booking",
+    "title": "Double booking",
+    "venue": "carriage",
+    "speaker": "Vale",
+    "invitation": "Two piles for one seven. Keep them separate, please. I want to see both go over together.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥1",
+      "♣7",
+      "♦3"
+    ],
+    "table": [
+      {
+        "rank": 7,
+        "cards": [
+          "♦4",
+          "♠3"
+        ],
+        "owner": 0
+      },
+      "♣6",
+      "♥5",
+      "♣2",
+      "♥4"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♦6"
+    ],
+    "min_builds": 2
+  },
+  {
+    "id": "the_ash_drawer",
+    "title": "The ash drawer",
+    "venue": "carriage",
+    "speaker": "Vale",
+    "invitation": "I found the score sheet under the ash drawer. I had Big Cassino in hand and still gave it away. How would you play it?",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♠3",
+      "♦10",
+      "♦8"
+    ],
+    "table": [
+      "♣7",
+      "♥8",
+      "♠4"
+    ],
+    "reward": {
+      "credits": 10
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♥7",
+      "♣10"
+    ],
+    "prize_card": "♦10"
+  },
+  {
+    "id": "last_car_home",
+    "title": "Last car home",
+    "venue": "carriage",
+    "speaker": "Vale",
+    "invitation": "The last car waits three minutes for the mail. That gives you time to try the seven two different ways.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥7",
+      "♠8",
+      "♦9"
+    ],
+    "table": [
+      "♣2",
+      "♠5",
+      "♦3",
+      "♣7",
+      "♠4"
+    ],
+    "reward": {
+      "item": "dealer_s_reversal"
+    },
+    "goal": "sweep",
+    "replies": [
+      "♦6"
+    ]
+  },
+  {
+    "id": "no_small_print",
+    "title": "No small print",
+    "venue": "salon",
+    "speaker": "June",
+    "invitation": "I’ll count us in. My two cards are face up, so you can plan the finish before I move.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥2",
+      "♦9",
+      "♠8"
+    ],
+    "table": [
+      "♠7",
+      "♣4",
+      "♥5",
+      "♦8"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "sweep",
+    "replies": [
+      "♣6",
+      "♠2"
+    ]
+  },
+  {
+    "id": "the_second_ledger",
+    "title": "The second ledger",
+    "venue": "salon",
+    "speaker": "June",
+    "invitation": "Our accompanist used a second ledger for hands she wanted back. This one kept her busy for three evenings.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♣4",
+      "♥3",
+      "♣5"
+    ],
+    "table": [
+      "♦1",
+      "♥7",
+      "♠1",
+      "♥8"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♦8",
+      "♥11",
+      "♦9"
+    ]
+  },
+  {
+    "id": "coins_on_velvet",
+    "title": "Coins on velvet",
+    "venue": "salon",
+    "speaker": "June",
+    "invitation": "My mother paid a penny for every point I could take off this cloth. You've three plays. I'd like to see what she owed me.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥3",
+      "♠6",
+      "♣9"
+    ],
+    "table": [
+      "♠3",
+      "♥6",
+      "♦9",
+      "♣1"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "target": 12
+  },
+  {
+    "id": "the_blue_pencil",
+    "title": "The blue pencil",
+    "venue": "salon",
+    "speaker": "June",
+    "invitation": "I put a blue pencil mark beside the little two. Bring it in with your build, on your last play.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥2",
+      "♣3",
+      "♠8",
+      "♦6"
+    ],
+    "table": [
+      "♠2",
+      "♣1",
+      "♥5",
+      "♦7",
+      "♠4"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♦5",
+      "♥11"
+    ],
+    "prize_card": "♠2"
+  },
+  {
+    "id": "a_seat_by_the_grille",
+    "title": "A seat by the grille",
+    "venue": "casino",
+    "speaker": "Sable",
+    "invitation": "My old cashier bought a round for anyone who could keep her off the scorecard. Here's the hand she used.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♣1",
+      "♠7",
+      "♠11"
+    ],
+    "table": [
+      "♠2",
+      "♥11",
+      "♣4",
+      "♣3"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♦7",
+      "♥3",
+      "♦8"
+    ]
+  },
+  {
+    "id": "the_stair_landing",
+    "title": "The stair landing",
+    "venue": "casino",
+    "speaker": "Sable",
+    "invitation": "I used to count the change back twice. Humour me. Two builds on the counter, and one card takes both.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥2",
+      "♣4",
+      "♦9",
+      "♠8"
+    ],
+    "table": [
+      "♣7",
+      "♥5",
+      "♦10",
+      "♠2"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♣8",
+      "♦6"
+    ],
+    "min_builds": 2
+  },
+  {
+    "id": "split_shift",
+    "title": "Split shift",
+    "venue": "casino",
+    "speaker": "Sable",
+    "invitation": "Twelve was the winning entry in the staff book. You've got the same three cards our cashier had.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥1",
+      "♣7",
+      "♠10"
+    ],
+    "table": [
+      "♥6",
+      "♠7",
+      "♦4",
+      "♦10"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "target": 12
+  },
+  {
+    "id": "the_last_carbon",
+    "title": "The last carbon",
+    "venue": "casino",
+    "speaker": "Sable",
+    "invitation": "The total on my carbon's smudged. The cards are all legible. Would you play the three turns and give me a figure?",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♦3",
+      "♣11",
+      "♥9"
+    ],
+    "table": [
+      {
+        "rank": 9,
+        "cards": [
+          "♣4",
+          "♥5",
+          "♠9"
+        ]
+      },
+      "♠11",
+      "♦9",
+      "♠2",
+      "♥1"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "target": 13
+  },
+  {
+    "id": "tide_book",
+    "title": "Tide book",
+    "venue": "penthouse",
+    "speaker": "Celeste",
+    "invitation": "The ace of clubs cost me a day's pay. I've written his replies in my tide book, just as he played them. Take my place.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♥8",
+      "♣4",
+      "♦6"
+    ],
+    "table": [
+      "♦1",
+      "♦3",
+      "♠2",
+      "♥5"
+    ],
+    "reward": {
+      "credits": 13
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♣8",
+      "♣1",
+      "♥9"
+    ],
+    "prize_card": "♣1"
+  },
+  {
+    "id": "a_dry_signature",
+    "title": "A dry signature",
+    "venue": "penthouse",
+    "speaker": "Celeste",
+    "invitation": "Give me a moment to dry my hands. You can see both my cards. Work out what I’ll leave you.",
+    "stars": 4,
+    "limit": 3,
+    "hand": [
+      "♦3",
+      "♣7",
+      "♥10",
+      "♠6"
+    ],
+    "table": [
+      "♣4",
+      "♥7",
+      "♦10",
+      "♠3",
+      "♦6"
+    ],
+    "reward": {
+      "item": "velvet_marionette"
+    },
+    "goal": "sweep",
+    "replies": [
+      "♣10",
+      "♥2"
+    ]
+  },
+  {
+    "id": "a_claim_in_brass",
+    "title": "A claim in brass",
+    "venue": "penthouse",
+    "speaker": "Celeste",
+    "invitation": "I’ve put my brass counter on the diamond ten. Collect it with two builds of your own and I’ll call the game yours.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦4",
+      "♥2",
+      "♣10",
+      "♠8"
+    ],
+    "table": [
+      {
+        "rank": 6,
+        "cards": [
+          "♣1",
+          "♦5"
+        ],
+        "owner": 1
+      },
+      "♥8",
+      "♦10",
+      "♣5",
+      "♠3"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "build_capture",
+    "replies": [
+      "♥6",
+      "♥1"
+    ],
+    "min_builds": 2,
+    "prize_card": "♦10"
+  },
+  {
+    "id": "the_silent_partner",
+    "title": "The silent partner",
+    "venue": "penthouse",
+    "speaker": "Celeste",
+    "invitation": "My partner let me do all the talking, then played these three cards for every point I'd offered him.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦1",
+      "♣10",
+      "♣7",
+      "♦4"
+    ],
+    "table": [
+      "♠11",
+      "♠10",
+      "♥9",
+      "♣2",
+      "♠9"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♦10",
+      "♠8",
+      "♠1"
+    ]
+  },
+  {
+    "id": "winter_weighing",
+    "title": "Winter weighing",
+    "venue": "vault",
+    "speaker": "Quinn",
+    "invitation": "One entry on my sheet stands for a whole build. Count what's in the pile when you're done.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♠1",
+      "♦12",
+      "♥6",
+      "♣10"
+    ],
+    "table": [
+      "♠12",
+      "♦10",
+      {
+        "rank": 6,
+        "cards": [
+          "♦2",
+          "♣4",
+          "♠6"
+        ]
+      },
+      "♠2",
+      "♣1",
+      "♥4"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "target": 16
+  },
+  {
+    "id": "under_the_blotter",
+    "title": "Under the blotter",
+    "venue": "vault",
+    "speaker": "Quinn",
+    "invitation": "I sketched the eight under my blotter so we'd remember whose build it was. It's yours. Now have a look at my three cards.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦8",
+      "♦5",
+      "♦2",
+      "♣10"
+    ],
+    "table": [
+      {
+        "rank": 8,
+        "cards": [
+          "♠6",
+          "♠2"
+        ],
+        "owner": 0
+      },
+      "♦4",
+      "♦1",
+      "♦11",
+      "♦7"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♦3",
+      "♦10",
+      "♥8"
+    ],
+    "prize_card": "♦10"
+  },
+  {
+    "id": "the_sealed_grille",
+    "title": "The sealed grille",
+    "venue": "vault",
+    "speaker": "Quinn",
+    "invitation": "You’ve built sevens and I’m holding one. Shall I leave it face up while you work out the last sweep?",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦7",
+      "♥3",
+      "♣10",
+      "♠5"
+    ],
+    "table": [
+      {
+        "rank": 7,
+        "cards": [
+          "♠2",
+          "♦5",
+          "♣7"
+        ],
+        "owner": 0
+      },
+      "♦1",
+      "♥4",
+      "♣9",
+      "♦6"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "sweep",
+    "replies": [
+      "♥2",
+      "♥7"
+    ]
+  },
+  {
+    "id": "two_addresses",
+    "title": "Two addresses",
+    "venue": "vault",
+    "speaker": "Quinn",
+    "invitation": "I paid a prize to a player at one address. A second return came in with the same three plays and a different address. Before I send out another cheque, try the hand on my practice board. The claim is seventeen practice points in three plays. Take either slip and see if the cards support it.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♣1",
+      "♠5",
+      "♥7",
+      "♦9"
+    ],
+    "table": [
+      "♣4",
+      "♠2",
+      "♠7",
+      "♣6",
+      "♦3"
+    ],
+    "reward": {
+      "knowledge": "carbon"
+    },
+    "target": 17
+  },
+  {
+    "id": "the_wrong_column",
+    "title": "The wrong column",
+    "venue": "host",
+    "speaker": "The Host",
+    "invitation": "The scorer charged the drinks to my guest. I paid, of course. Play the last three turns and see whether I owed a penny.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♥10",
+      "♠1",
+      "♣1",
+      "♥1"
+    ],
+    "table": [
+      {
+        "rank": 10,
+        "cards": [
+          "♠6",
+          "♦4"
+        ],
+        "owner": 0
+      },
+      "♦10",
+      "♣9",
+      "♣5",
+      "♦6",
+      "♥4"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "deny_points",
+    "replies": [
+      "♣10",
+      "♦3",
+      "♠5"
+    ]
+  },
+  {
+    "id": "a_witness_in_ink",
+    "title": "A witness in ink",
+    "venue": "host",
+    "speaker": "The Host",
+    "invitation": "The steward has set my two cards by the inkstand. Please leave him a clean cloth, and bring in the diamond ten with your sweep.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦1",
+      "♠3",
+      "♥8",
+      "♣10"
+    ],
+    "table": [
+      {
+        "rank": 8,
+        "cards": [
+          "♦3",
+          "♣5",
+          "♦8"
+        ],
+        "owner": 0
+      },
+      "♠2",
+      "♣4",
+      "♦10",
+      "♥1"
+    ],
+    "reward": {
+      "credits": 16
+    },
+    "goal": "sweep",
+    "replies": [
+      "♥9",
+      "♥7"
+    ],
+    "prize_card": "♦10"
+  },
+  {
+    "id": "countersignature",
+    "title": "Countersignature",
+    "venue": "host",
+    "speaker": "The Host",
+    "invitation": "A guest wants me to sign for Little Cassino. I saw the two of spades on the cloth, but I never saw it taken. Here are the cards he held and the replies I remember. Can you take the two before the other player does? You have three turns.",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♦7",
+      "♣4",
+      "♣8",
+      "♥11"
+    ],
+    "table": [
+      "♠2",
+      "♣7",
+      "♦4",
+      "♣11",
+      "♦9"
+    ],
+    "reward": {
+      "item": "ace_up_the_sleeve"
+    },
+    "goal": "secure_card",
+    "replies": [
+      "♣9",
+      "♥6",
+      "♠11"
+    ],
+    "prize_card": "♠2"
+  },
+  {
+    "id": "antwerp_under_seal",
+    "title": "The Antwerp packet",
+    "venue": "cellar",
+    "speaker": "Lena Verbeeck",
+    "invitation": "The harbour sheet takes the diamond ten straight away. I kept my ten for the second play. Set out the same cloth and see why. No opponent plays between these two marks on the postal sheet.",
+    "stars": 3,
+    "limit": 2,
+    "hand": [
+      "♥2",
+      "♣10"
+    ],
+    "table": [
+      "♦10",
+      "♠8"
+    ],
+    "reward": {
+      "credits": 4
+    },
+    "target": 10
+  },
+  {
+    "id": "the_ninth_chair",
+    "title": "The ninth chair",
+    "venue": "host",
+    "speaker": "The Host",
+    "invitation": "I helped the scorer put this hand back on the table after the room emptied. She reckons she could make nineteen on the practice count with three plays. I offered her supper if she could show me. Want her seat while I keep score?",
+    "stars": 5,
+    "limit": 3,
+    "hand": [
+      "♠1",
+      "♥2",
+      "♦5",
+      "♠10"
+    ],
+    "table": [
+      "♦3",
+      "♣5",
+      "♦10",
+      "♥8",
+      "♠2",
+      "♣1"
+    ],
+    "reward": {
+      "knowledge": "chair"
+    },
+    "target": 19
+  }
+]

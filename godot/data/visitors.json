@@ -1,0 +1,646 @@
+[
+  {
+    "id": "osric",
+    "name": "Osric Bell",
+    "job": "Travelling salesman",
+    "personality": "Meticulous, affable, and always keeping one good card in reserve.",
+    "venues": [
+      "cellar",
+      "carriage",
+      "casino"
+    ],
+    "offer": "market",
+    "action": "Inspect the travelling case",
+    "item": "Brass sample case",
+    "trait": "trade",
+    "dialogue": [
+      "Mind the hinges. The case was old when I bought it.",
+      "Feel that ridge in the lining? The man who made the case hid his fare home in there.",
+      "A receipt is a promise with better handwriting.",
+      "The stock changes when the whistle blows.",
+      "Try the sleeve before you blame the card.",
+      "Come find me when the case looks lighter.",
+      "The old labels were varnished over. I sorted the routes by scratches.",
+      "Railway tea costs more if you look thirsty.",
+      "My daughter marks the good sleeves with a needle.",
+      "Nothing bulky survives a month on the road."
+    ],
+    "accept_line": "Sold, with the sleeve thrown in.",
+    "decline_line": "I'll keep room for it in the case."
+  },
+  {
+    "id": "maris",
+    "name": "Maris Venn",
+    "job": "Fortune teller",
+    "personality": "A showwoman who admits when she's reading the room.",
+    "venues": [
+      "speakeasy",
+      "jazz",
+      "salon"
+    ],
+    "offer": "tip",
+    "action": "Ask for a reading",
+    "item": "Lantern reading",
+    "trait": "sweep",
+    "dialogue": [
+      "Pick a hand. Yours will do. You held the rail on the way up; the varnish is still tacky.",
+      "Prediction is mostly listening with better lighting.",
+      "I can give you one honest reading of what's in front of you.",
+      "Some people see doom. I see poor seating.",
+      "Don't take the moon literally.",
+      "If the next move surprises you, enjoy it.",
+      "My aunt taught me to spot a mistake, not to predict the future.",
+      "I charge for the show. The honest bit is usually free.",
+      "Last night everyone drew a lighthouse. It was raining.",
+      "Some of the best readings end in an ordinary morning."
+    ],
+    "accept_line": "Your move will still be yours.",
+    "decline_line": "No reading is owed to the cards."
+  },
+  {
+    "id": "gideon",
+    "name": "Gideon Slate",
+    "job": "Cardsharp",
+    "personality": "Soft-spoken, fiercely competitive, and scrupulous about wagers.",
+    "venues": [
+      "billiards",
+      "salon",
+      "casino"
+    ],
+    "offer": "duel",
+    "action": "Take Gideon's seat",
+    "item": "Slate-cut print",
+    "trait": "poacher",
+    "dialogue": [
+      "Look at my cuffs if you like. That’s what the tailor put the pearl buttons there for.",
+      "One deal. Both piles counted in the open.",
+      "I don't mind losing when the other hand earns it.",
+      "I'll pay you before you have to ask.",
+      "Take your time. Hurry is my favorite opponent.",
+      "A clean deal makes a better story.",
+      "The first hand I won paid for a coat I still wear.",
+      "I mark my tallies in a notebook anyone can borrow.",
+      "A decent rival is worth a bad night at the felt.",
+      "Once a man called my bluff at a game without any bluffing."
+    ],
+    "accept_line": "All right. Count the two piles with me.",
+    "decline_line": "Fair enough. I'll keep my seat warm.",
+    "stake": 8,
+    "payout": 18
+  },
+  {
+    "id": "ida",
+    "name": "Ida Knuckles",
+    "job": "Bare-knuckle boxer",
+    "personality": "Direct, good-humored, and protective of smaller players.",
+    "venues": [
+      "boiler",
+      "lock-in",
+      "casino"
+    ],
+    "offer": "quest",
+    "action": "Take the three-hit challenge",
+    "item": "Corner towel",
+    "trait": "streak",
+    "dialogue": [
+      "My old corner man said to count all the way to three.",
+      "That felt won't hit back, but don't get complacent.",
+      "Keep your shoulders down. You're counting cards, not teeth.",
+      "When you've got a rhythm, protect it.",
+      "Take a round off if you need one.",
+      "I never learned to fight pretty. I did learn to finish.",
+      "I carried water before anyone let me in the ring.",
+      "My first trainer couldn't hear the bell. He watched people's knees.",
+      "Once the winner carried me down the stairs.",
+      "Bring your own towel. Mine's got too much history in it."
+    ],
+    "accept_line": "Good. Come back with the count you earned.",
+    "decline_line": "No shame in sitting this round out."
+  },
+  {
+    "id": "cress",
+    "name": "Cress Vale",
+    "job": "Con artist",
+    "personality": "Charming pitch, terrible excuses, and a famously quick hand.",
+    "venues": [
+      "cellar",
+      "lock-in",
+      "casino"
+    ],
+    "offer": "steal",
+    "action": "Risk a coin on the sealed envelope",
+    "item": "Sealed envelope",
+    "trait": "haggle",
+    "dialogue": [
+      "The envelope knows nothing. Look at me, not the envelope.",
+      "Anyone can offer a sure thing. I offer a better anecdote.",
+      "You can tell it's fair by how little I explain it.",
+      "If I don't come back, ask for a handsome fellow in a brown coat.",
+      "A generous person deserves a generous warning.",
+      "No spectators? Good. Fewer competing narrators.",
+      "My best investment was learning how to look disappointed.",
+      "I've never sold a bridge twice to the same person.",
+      "If the pitch feels rushed, somebody's doing me a favor.",
+      "An angry widow showed me my first honest receipt."
+    ],
+    "accept_line": "Let me explain the second envelope.",
+    "decline_line": "You might be better at this than you let on."
+  },
+  {
+    "id": "vera",
+    "name": "Vera Lark",
+    "job": "Flirtatious bar regular",
+    "personality": "A bold, playful regular who sets her own terms.",
+    "venues": [
+      "cellar",
+      "speakeasy",
+      "penthouse"
+    ],
+    "offer": "drink",
+    "action": "Accept Vera's ginger fizz",
+    "item": "Ginger fizz",
+    "trait": "steady",
+    "dialogue": [
+      "I'll buy you a drink. The drink is the whole offer.",
+      "You have an interesting way of looking at the table.",
+      "I like a flirt, but I love a clear answer.",
+      "You don't owe me a story unless it's a good one.",
+      "Ginger, lime, and enough ice to keep your head.",
+      "Come back when you feel like it. I'll be here if I feel like it too.",
+      "I quit the coat check when I learned to leave my own coat on.",
+      "The jukebox stopped taking coins, so we took it home.",
+      "I remember people by the songs they skip.",
+      "You can have a good night without proving anything."
+    ],
+    "accept_line": "Cheers. Keep the lime if you like.",
+    "decline_line": "Suit yourself, darling."
+  },
+  {
+    "id": "silas",
+    "name": "Silas Wick",
+    "job": "Lighthouse keeper",
+    "personality": "Unhurried, blunt, and fond of tiny rituals.",
+    "venues": [
+      "carriage",
+      "penthouse",
+      "jazz"
+    ],
+    "offer": "quest",
+    "action": "Keep the lantern through the next table",
+    "item": "Storm-glass charm",
+    "trait": "sweep",
+    "dialogue": [
+      "I've kept a light on for thirty-one winters.",
+      "The relief boat brings the lamp oil. Last winter it also brought a docket for oil we’d never had.",
+      "Clear the felt once at your next table. Let that be our flash.",
+      "There's no point shouting at fog.",
+      "The good boats answer by turning up.",
+      "I can wait another watch.",
+      "The far buoy went quiet last winter. We all slept badly.",
+      "People picture the lantern and forget the stairs.",
+      "The spare bulb is on the bottom shelf.",
+      "I knew one captain by the way he took his tea."
+    ],
+    "accept_line": "I'll be watching for the light.",
+    "decline_line": "Another boat will use the signal."
+  },
+  {
+    "id": "elspeth",
+    "name": "Elspeth Vane",
+    "job": "Fourth Lamp subscription secretary",
+    "personality": "Earnest, curious, and disarmingly literal.",
+    "venues": [
+      "boiler",
+      "vault",
+      "host"
+    ],
+    "offer": "quest",
+    "action": "Take the Wednesday table challenge",
+    "item": "Wax votive seal",
+    "trait": "variety",
+    "dialogue": [
+      "Here, take the chair with the cushion. I have to get up for the kettle anyway.",
+      "Four lamps on the landing. The first subscription paid for the oil.",
+      "Bring three suits together at your next table. That was how we chose who laid supper.",
+      "I keep the stubs. You’d be surprised who wants proof they paid sixpence.",
+      "The wax gets under your nails. On Wednesdays my bread tastes of it.",
+      "We used to send a plate out to anyone who missed supper. Then the steward asked for their addresses.",
+      "That book on the shelf is the old soup account. Mind the loose page.",
+      "I wrote those names. The thick strokes are where the nib caught.",
+      "My brother asked when I last saw the book. He never asked after the people in it.",
+      "If you come on Wednesday, bring a spoon. We’re always one short."
+    ],
+    "accept_line": "Three suits. I’ll put your place out on Wednesday.",
+    "decline_line": "Come to supper anyway. There’s room."
+  },
+  {
+    "id": "milo",
+    "name": "Milo Chen",
+    "job": "Barback",
+    "personality": "Quick, observant, and quietly proud of a polished counter.",
+    "venues": [
+      "cellar",
+      "speakeasy",
+      "jazz"
+    ],
+    "offer": "drink",
+    "action": "Take a coffee on the house",
+    "item": "Chicory coffee",
+    "trait": "tempo",
+    "dialogue": [
+      "I can make coffee without stopping the conversation.",
+      "The harbour bell used to mean dinner to me. Then they moved the fog signal.",
+      "Don't tell Nell I let the pot go cold earlier.",
+      "This one will keep you steady through another table.",
+      "I get off when the last glass dries.",
+      "You can tip me by leaving the counters clean.",
+      "My brother taught me to carry three plates. Nobody taught me to put them down.",
+      "I bring two shirts on a double shift.",
+      "The blue glasses are for the band.",
+      "The owner lets me keep the bottle caps."
+    ],
+    "accept_line": "Hot and black. The sugar's beside it.",
+    "decline_line": "I'll keep the pot warm."
+  },
+  {
+    "id": "agnes",
+    "name": "Agnes Roe",
+    "job": "Mechanic",
+    "personality": "Practical engineer with an army of improvised tools.",
+    "venues": [
+      "boiler",
+      "billiards",
+      "vault"
+    ],
+    "offer": "quest",
+    "action": "Test a joint at your next table",
+    "item": "Pocket hinge",
+    "trait": "own_build",
+    "dialogue": [
+      "The round part goes in the round hole. Usually.",
+      "There's a difference between a loose screw and a stripped one.",
+      "Put a build together and take it back in the next room.",
+      "Don't catch a falling wrench.",
+      "Someone made this room. It can be repaired.",
+      "If it rattles after you tighten it, we'll talk.",
+      "The hospital got the good tools. I got the ones they bent.",
+      "I repaired the first boiler here with a fork and bad language.",
+      "Someone had to measure that expensive part.",
+      "Bring the old piece when you ask for a spare."
+    ],
+    "accept_line": "Give it a real test under load.",
+    "decline_line": "I'll put the hinge back in my bag."
+  },
+  {
+    "id": "otto",
+    "name": "Otto Pines",
+    "job": "Retired dealer",
+    "personality": "Patient teacher who notices mistakes before mentioning them.",
+    "venues": [
+      "billiards",
+      "casino",
+      "host"
+    ],
+    "offer": "tip",
+    "action": "Ask Otto about table strategy",
+    "item": "Dealer's pencil",
+    "trait": "capture",
+    "dialogue": [
+      "First look for what the card actually says.",
+      "The rest is arithmetic and the courage to stop counting.",
+      "I count the loose spades before I count the chips.",
+      "I dealt through three changes of carpet.",
+      "Nobody improves while someone else is holding the hand.",
+      "Never apologize for asking to count.",
+      "I taught my apprentice to sit quietly.",
+      "People tip you for remembering their drinks.",
+      "My pencils got shorter as the nights got longer.",
+      "I miss the room, but not the morning bus."
+    ],
+    "accept_line": "Show me the ordinary cards when you're ready.",
+    "decline_line": "The hand will teach you something either way."
+  },
+  {
+    "id": "bea",
+    "name": "Bea Finch",
+    "job": "Night courier",
+    "personality": "Breathless, funny, and chronically ahead of schedule.",
+    "venues": [
+      "lock-in",
+      "carriage",
+      "vault"
+    ],
+    "offer": "gift",
+    "action": "Take the undeliverable parcel",
+    "item": "Undeliverable print",
+    "trait": "capture",
+    "dialogue": [
+      "Your name isn't on this, but nobody's is.",
+      "I took the long way round so I could see the lights.",
+      "Don't make me carry it through another checkpoint.",
+      "There, that's one less thing on my form.",
+      "The bicycle's faster going downhill. The brakes disagree.",
+      "If it doesn't fit your deck, it will fit someone's.",
+      "The late train waits for nobody except the person with its keys.",
+      "My route has been folded until the corners are gone.",
+      "Once I delivered an empty tin and got tipped for the news.",
+      "There's a dog on my route who knows my knock."
+    ],
+    "accept_line": "Your hands are free. Mine aren't. Take it.",
+    "decline_line": "Fine. I'll see what's inside two stops from here."
+  },
+  {
+    "id": "hollis",
+    "name": "Hollis Park",
+    "job": "Pawn broker",
+    "personality": "Dry-witted appraiser who prefers useful objects to promises.",
+    "venues": [
+      "billiards",
+      "salon",
+      "vault"
+    ],
+    "offer": "trade",
+    "action": "Offer a retired card",
+    "item": "Velvet appraisal slip",
+    "trait": "trade",
+    "dialogue": [
+      "I can price an object. People are a nuisance.",
+      "Have you brought anything that's not nailed down?",
+      "One retired card for the one in the tray.",
+      "I don't buy want. I buy condition.",
+      "There's a good reason I count twice before I nod.",
+      "If the object embarrasses you, I've probably bought worse.",
+      "My grandfather's best customer bought back the same boot twelve times.",
+      "I weigh the clasp separately from the chain.",
+      "An apology is valuable until somebody sells one.",
+      "The papers in the safe are worth more than the safe."
+    ],
+    "accept_line": "Straight swap. You can inspect both pieces.",
+    "decline_line": "Then the tray stays where it is."
+  },
+  {
+    "id": "ren",
+    "name": "Ren Navarro",
+    "job": "Back-room singer",
+    "personality": "Wry, generous, and exact about tempo.",
+    "venues": [
+      "speakeasy",
+      "jazz",
+      "penthouse"
+    ],
+    "offer": "quest",
+    "action": "Carry the chorus into the next room",
+    "item": "Blue chorus sheet",
+    "trait": "switch",
+    "dialogue": [
+      "The band can follow anything except an apology.",
+      "A face, then a number. Change the line before it grows stale.",
+      "I only need you to remember the turn.",
+      "If you miss a note, leave room for the next one.",
+      "I stopped singing requests when people stopped asking kindly.",
+      "Come back after the break.",
+      "The microphone's older than the tune most nights.",
+      "I learned the second verse on a stairwell between rooms.",
+      "A band knows when someone listens with their shoulders.",
+      "We give the first song to the empty tables."
+    ],
+    "accept_line": "Keep the turn. I'll listen for it.",
+    "decline_line": "We can leave that chorus to the band."
+  },
+  {
+    "id": "juno",
+    "name": "Juno Maddox",
+    "job": "Night-shift medic",
+    "personality": "Steady, understated, and impatient with bravado.",
+    "venues": [
+      "boiler",
+      "lock-in",
+      "carriage"
+    ],
+    "offer": "drink",
+    "action": "Accept a glass of tonic",
+    "item": "Bitter tonic",
+    "trait": "sweep",
+    "dialogue": [
+      "Water first. Decisions second.",
+      "The tonic is bitter enough to get your attention.",
+      "I don't need to hear the story of the scar.",
+      "Sit somewhere your hands can settle.",
+      "A break counts as doing something useful.",
+      "Try to finish the next table breathing normally.",
+      "The spare gloves are in the coat with the broken zip.",
+      "People always ask if the blood is theirs.",
+      "I carry two pencils and one sandwich on a night shift.",
+      "I like work best when nothing interesting happens."
+    ],
+    "accept_line": "Drink it slowly. It isn't a contest.",
+    "decline_line": "I'll leave it here in case you change your mind."
+  },
+  {
+    "id": "edwin",
+    "name": "Edwin Glass",
+    "job": "Watchmaker",
+    "personality": "Fastidious timekeeper who is forever two minutes early.",
+    "venues": [
+      "carriage",
+      "vault",
+      "host"
+    ],
+    "offer": "quest",
+    "action": "Take three cards in one move next table",
+    "item": "Balance-wheel token",
+    "trait": "haul",
+    "dialogue": [
+      "It loses half a second on a cold night.",
+      "Three together is a better test than three in a row.",
+      "I polish only the sides you won't look at.",
+      "Hold it up. You can see the wheel finish its swing.",
+      "I don't mind waiting exactly as long as agreed.",
+      "The best things work when nobody is looking.",
+      "It took me a year to learn which springs to keep.",
+      "My workshop never gets direct light.",
+      "A stopped watch is easiest to sell to a hurried person.",
+      "I can hear a bad balance through the case."
+    ],
+    "accept_line": "I'll start the watch when you leave.",
+    "decline_line": "Another time, then. I have plenty."
+  },
+  {
+    "id": "marnie",
+    "name": "Marnie Flint",
+    "job": "Salvager",
+    "personality": "Enterprising collector who spots value in things others pass over.",
+    "venues": [
+      "boiler",
+      "penthouse",
+      "vault"
+    ],
+    "offer": "market",
+    "action": "Shop the salvage tray",
+    "item": "Salvaged print",
+    "trait": "trade",
+    "dialogue": [
+      "Most people throw out the part I came for.",
+      "I found this while pulling a cabinet out of the canal.",
+      "You can buy it, or you can tell me why I should keep it.",
+      "The value's under the rust, as usual.",
+      "It was heavier when it was wet.",
+      "Will you look after it better than the last owner?",
+      "I brought home a piano once. It took two winters to dry.",
+      "The canal gives you brass if you sort through the nails.",
+      "I keep the provenance when the object can bear it.",
+      "An auctioneer once bought his own bell back from me."
+    ],
+    "accept_line": "You get the sleeve and the story.",
+    "decline_line": "I'll keep it out of the damp."
+  },
+  {
+    "id": "lev",
+    "name": "Lev Solano",
+    "job": "Disgraced accountant",
+    "personality": "Precise about numbers and vague about his former employers.",
+    "venues": [
+      "cellar",
+      "casino",
+      "vault"
+    ],
+    "offer": "loan",
+    "action": "Take Lev's short advance",
+    "item": "Pocket ledger",
+    "trait": "trade",
+    "dialogue": [
+      "I don't loan money I can't afford to count in public.",
+      "The figures are simple if you read all of them.",
+      "It's a small advance and a small fee. Both are written down.",
+      "I'm quite fond of receipts bearing other people's names.",
+      "Don't confuse a debt with an invitation to dinner.",
+      "Sign where the paper is clean.",
+      "The ledger survived the raid. The paper didn't.",
+      "I don't have to alter numbers to make them look worse.",
+      "My umbrella belongs to a previous employer. Technically.",
+      "The payback plan fits on a matchbook."
+    ],
+    "accept_line": "Keep the money and the figures somewhere dry.",
+    "decline_line": "Then we can talk like ordinary people."
+  },
+  {
+    "id": "odette",
+    "name": "Odette March",
+    "job": "Stage magician",
+    "personality": "Mischievous performer with strict rules about the audience.",
+    "venues": [
+      "jazz",
+      "salon",
+      "host"
+    ],
+    "offer": "duel",
+    "action": "Accept a one-deal exhibition",
+    "item": "Mirror-backed print",
+    "trait": "sweeper",
+    "dialogue": [
+      "I only look careless when someone is watching.",
+      "One deal, in the open. Six credits each.",
+      "The real trick is leaving the audience with its money.",
+      "If you win, the card travels with you.",
+      "If you lose, I'll still tell them you were a good sport.",
+      "You can check my sleeves. It's cold in here.",
+      "My assistant quit the act and kept the rabbit.",
+      "I practiced on a train that never stopped shaking.",
+      "Misdirection starts where people already want to look.",
+      "The failed trick is under glass beside the good one."
+    ],
+    "accept_line": "Let them see the cards before they see the trick.",
+    "decline_line": "An audience is allowed to go home.",
+    "stake": 5,
+    "payout": 12
+  },
+  {
+    "id": "moss",
+    "name": "Moss Calder",
+    "job": "Station cook",
+    "personality": "Practical cook who treats an empty stomach as a fixable problem.",
+    "venues": [
+      "carriage",
+      "cellar",
+      "casino"
+    ],
+    "offer": "drink",
+    "action": "Take the meal and a cup of tea",
+    "item": "Strong station tea",
+    "trait": "steady",
+    "dialogue": [
+      "There's nothing noble about counting on an empty stomach.",
+      "The bread's honest. The jam is trying its best.",
+      "Take it before I wrap it for the night porter.",
+      "Eat slow enough to know what you've got.",
+      "Whatever you owe the house, you don't owe me for tea.",
+      "There's another pot if you stay.",
+      "I learned to keep a pot going from a stationmaster's widow.",
+      "When the train is late, the toast goes twice.",
+      "The apprentice can spot a hungry man from three platforms away.",
+      "I carry a small tin of salt in every coat I own."
+    ],
+    "accept_line": "Good. That cup will keep your hands warm.",
+    "decline_line": "I'll set it aside in case you come back hungry."
+  },
+  {
+    "id": "iris",
+    "name": "Iris Dune",
+    "job": "Locksmith",
+    "personality": "Independent artisan who respects a fair challenge.",
+    "venues": [
+      "lock-in",
+      "vault",
+      "host"
+    ],
+    "offer": "duel",
+    "action": "Play Iris for the spare key print",
+    "item": "Spare-key print",
+    "trait": "controller",
+    "dialogue": [
+      "I make keys. I don't ask who's behind the door.",
+      "A single deal will do. I have an early call.",
+      "Try to leave yourself an exit.",
+      "I'll pay out in the open. No second lock.",
+      "The little things that turn are the things worth watching.",
+      "If it won't open, stop forcing it.",
+      "The hotel paid me in hinges once.",
+      "Old locks show you where people lost patience.",
+      "I carry two picks and a photo in the same pocket.",
+      "There's a master key on my wall for a building they pulled down."
+    ],
+    "accept_line": "One deal. Put the money where we both can see it.",
+    "decline_line": "Then I'll lock the case before I go.",
+    "stake": 7,
+    "payout": 15
+  },
+  {
+    "id": "suri",
+    "name": "Suri Bellweather",
+    "job": "Printmaker",
+    "personality": "Curious craftsperson who insists useful cards should be played.",
+    "venues": [
+      "speakeasy",
+      "penthouse",
+      "host"
+    ],
+    "offer": "gift",
+    "action": "Accept the misprint Suri saved",
+    "item": "Proof-sheet print",
+    "trait": "capture",
+    "dialogue": [
+      "The press jammed before the last pass.",
+      "That dot isn't damage. It's how I know it's mine.",
+      "I'm giving it away to see what it does in a real deck.",
+      "The final print always lies about the work that made it.",
+      "Put it in a sleeve that doesn't hide the corners.",
+      "Come back if it does anything interesting.",
+      "I can hear a bad impression before the paper comes off.",
+      "My first press took thicker paper than the new one.",
+      "My nicest misprint became a bookmark.",
+      "Keep the crease if it reminds you where you found it."
+    ],
+    "accept_line": "Keep it face up when you get the chance.",
+    "decline_line": "I'll save it for someone who likes the mark."
+  }
+]

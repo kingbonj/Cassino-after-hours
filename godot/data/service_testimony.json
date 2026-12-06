@@ -1,0 +1,127 @@
+{
+  "cellar": {
+    "witness": "mara",
+    "bar": "I cooked the relief breakfasts before I bought this counter. Six bowls make six portions, whatever the cashier says. Dot kept the chipped ones out of my returns. Ask her which bowl came back twice.",
+    "server": "I used to mark the chipped rims so nobody cut their lip. Here are my six marks. Mara can set six places against those envelopes now."
+  },
+  "boiler": {
+    "witness": "agnes",
+    "bar": "I fired this boiler before I drew beer beside it. The whistle shook the empties in their rack. Alf was taking the deposits that night; his breakage slip has the hour.",
+    "server": "I charge for a broken bottle, never for a loose one. Three broke when that pump kicked. Take the timed slip to Agnes. She'll know which stroke did it."
+  },
+  "billiards": {
+    "witness": "kit",
+    "bar": "I laid cloth here before I got the bar. Everybody remembers the green; nobody remembers the hands that fasten it. Ivy keeps the little brass screws. Ask to see the old repair tin.",
+    "server": "I label the tins by room. Three door repairs went through one tin; there was one hinge in it. Tell Kit I've kept the screws apart."
+  },
+  "lock-in": {
+    "witness": "iris",
+    "bar": "I used to cut the spare keys. I sold the old one. I'll admit that, but I'm not telling you who bought it on a guess. Will recorded every handover.",
+    "server": "I sign things over with the customer looking. Two tenants signed on the same line. Take the duplicate stub to Iris; she can test what the key actually fits."
+  },
+  "speakeasy": {
+    "witness": "ellis",
+    "bar": "I kept a florist's cashbook before the bar. You can lift a page without losing a penny. Sylvie oils the drawer; she knows which side catches the paper.",
+    "server": "I mend the runner myself. Fresh carbon catches on the screw head. Here's the mark on the door-book backing. Ellis can tell which entry came second."
+  },
+  "jazz": {
+    "witness": "ren",
+    "bar": "I booked the band before I ran this hatch. A singer came off my accounts while her tune stayed in the set. Bess keeps the encore orders by chorus.",
+    "server": "I call the trays by the pickup, not the downbeat. I've marked the arranger's pickup on the benefit programme for Ren. Give the pianist a hearing."
+  },
+  "carriage": {
+    "witness": "edwin",
+    "bar": "I checked parcels before I served passengers. I trust a punch more than a timetable. Leo served the guard's tea on both sides of the pay stop.",
+    "server": "I put a tea ticket under the pot on every run. Same guard, two times, one platform clock. Edwin can check the pair against a watch."
+  },
+  "salon": {
+    "witness": "june",
+    "bar": "I kept the subscription book when this was a dance school. The patrons remembered what they paid and forgot who counted them in. Jean kept the callers' cards.",
+    "server": "I called the figures before my knees packed up. Two names on that card, one on the bill. Take June the pencilled count, and let her partner speak first."
+  },
+  "casino": {
+    "witness": "sable",
+    "bar": "I balanced the rake before they trusted me with a till. One short weight spoiled three tills. Roy changed the coins at each chair; ask what came back.",
+    "server": "I sort change by ring because the cups drown out a dropped coin. Three shop marks on one soft edge. Sable's the one to weigh it."
+  },
+  "penthouse": {
+    "witness": "ruth_dyer",
+    "bar": "I ran the service lift before I poured drinks up here. I signed for a dry carpet; it came out dripping. Elsie washed the first load and kept the ticket.",
+    "server": "I learnt laundry blue before silver service. Dry blue powders off; this went all the way through. Take my cutting to Ruth. Keep the shift girls out of it."
+  },
+  "vault": {
+    "witness": "lev",
+    "bar": "I balanced the strongroom trays. A box can be full and its owner penniless. Min used to tally the linen charges by hand; she'll tell you whose column paid.",
+    "server": "I never put a worker's name on the top copy. I've covered them here. Lev can still add both columns and show who got the interest."
+  },
+  "host": {
+    "witness": "the_host",
+    "bar": "I used to answer the patrons' bell. One of us always got charged for leaving it ringing. Sid logged every call while he laid the places.",
+    "server": "I numbered the tables by touch in the dark. I can show which desk answered the cut wire. Let the Host enter what it cost on his side of the book."
+  },
+  "observatory": {
+    "witness": "silas",
+    "bar": "I entered harbour soundings before the clock kept its own hours. Don't swear to a height you haven't marked. Ned carried the sounding line.",
+    "server": "I've inked the wet length against the stair by hand. Take a dry copy to Silas. He'll tell you what a gauge can and can't prove."
+  },
+  "The Cellar": {
+    "witness": "sable",
+    "bar": "I issued the relief counters by weight. Vic collected them by number. Ask him why the two totals never met.",
+    "server": "I rolled the bent one across a plate. It rang like the market coin in Sable's case. She can test it without taking the bank's word."
+  },
+  "Executive Lounge": {
+    "witness": "gideon",
+    "bar": "I checked guests' cuffs at the door. A cuff could buy a man a hearing or get a novice thrown out. Cora stitched the replacements.",
+    "server": "I marked loan cuffs inside the seam. The steward never looked there. Gideon can show the mark on the cuff the novice supposedly wore."
+  },
+  "Sealed Chart Room": {
+    "witness": "alice_dyer",
+    "bar": "I used to enter crew allowances. A body and a coil take different rations. Ian tallied the rope at the gangway.",
+    "server": "One coil served out, one returned. I spliced the frayed end myself. Take that length to Alice's ferry account; it never ate a passenger's ration."
+  },
+  "Archive Vault": {
+    "witness": "lev",
+    "bar": "I pasted pay sheets in the archive. Somebody paid for paste to hide a column. Lucy trimmed the sheets; she kept the margin with the total.",
+    "server": "I can match cut edges without exposing the names. Here's the margin for Lev's linen account."
+  },
+  "Underfloor Room": {
+    "witness": "quinn",
+    "bar": "I used to paint scenery. I've painted windows myself; you don't put them on a fire plan. Reg counted the bolts on the lower stair.",
+    "server": "I carry trays through every service door. That pencilled window wouldn't take a teaspoon. Give Quinn the door measurements."
+  },
+  "Vault of Claims": {
+    "witness": "vane",
+    "bar": "I issued refusal forms. A father's guarantee went through on paper thin enough for two copies. Lena changed the blotting pads.",
+    "server": "I saved the blotter because somebody tried to charge me for the pencil. Two sets of initials. Elias ought to see it before anyone signs for him."
+  },
+  "Witness Room": {
+    "witness": "palace_clerk",
+    "bar": "I washed the glasses after the hearing. Glasses can't tell you who signed. Art laid the numbered cuffs beside the napkins.",
+    "server": "I reset the places between shifts. The spare cuff stayed on its hook while two people used the desk. Give the clerk my setting plan."
+  },
+  "The Stoker’s Bench": {
+    "witness": "agnes",
+    "bar": "I used to chalk the coal measure. A tally cut before the clock punch means the machine was already running. Lou carried the packing upstairs.",
+    "server": "I kept the fitter's rag. Feel the grit. Agnes can compare it with the pump packing on the day of the disputed shift."
+  },
+  "The Key Cupboard": {
+    "witness": "iris",
+    "bar": "I once cut spare blanks for this cupboard. Same teeth, different wear. Mae handed the keys back to their holders.",
+    "server": "I filed the return slips by door, not by husband. Both tenants came in. Iris can have their joint request for a test."
+  },
+  "The Purser’s Cabin": {
+    "witness": "bea",
+    "bar": "I used to cancel fares. A double cancellation got a refund for somebody who never sailed. Tim carried the two bags from the counter.",
+    "server": "I tied those bags myself: reef for paid, bow for return. The return bag went through the wrong hatch. Bea can walk the route with my knot card."
+  },
+  "The Fitting Room": {
+    "witness": "rook",
+    "bar": "I used to fit touring companies. Take a monogram off and a coat will play any part you like. Gil turned the lining out.",
+    "server": "I picked out the old basting in the pocket. Two cloak tickets, one costume. Rook knows which side faced the audience."
+  },
+  "The Linen Office": {
+    "witness": "ruth_dyer",
+    "bar": "I kept incoming weights. Mud costs more to carry than clean linen, though the Palace billed both as dry. Ada pressed the first delivery.",
+    "server": "I laid a strip aside before the steam got to it. Ruth can compare the original blue without publishing a single laundry address."
+  }
+}

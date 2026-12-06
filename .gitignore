@@ -1,0 +1,5 @@
+godot/.godot/
+/build/
+*.save
+*.save.turn
+export_credentials.cfg

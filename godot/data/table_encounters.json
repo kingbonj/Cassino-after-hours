@@ -1,0 +1,410 @@
+[
+  {
+    "id": "bench_before_close",
+    "kind": "chat",
+    "actor": "milo",
+    "venues": [
+      "cellar",
+      "boiler",
+      "lock-in"
+    ],
+    "title": "The spare chair",
+    "body": "Milo sets a folded cloth on the rail and asks if the empty chair is spoken for. He only wants somewhere to rest his feet."
+  },
+  {
+    "id": "after_concert",
+    "kind": "chat",
+    "actor": "ren",
+    "venues": [
+      "jazz",
+      "speakeasy",
+      "salon"
+    ],
+    "title": "Between sets",
+    "body": "Ren slips into the empty chair while the band tunes up and asks which part of the last song you noticed."
+  },
+  {
+    "id": "late_delivery",
+    "kind": "chat",
+    "actor": "bea",
+    "venues": [
+      "carriage",
+      "cellar",
+      "boiler"
+    ],
+    "title": "The long route",
+    "body": "Bea stops beside your chair with a parcel that she has already delivered to the wrong tailor twice."
+  },
+  {
+    "id": "the_spare_pencil",
+    "kind": "chat",
+    "actor": "otto",
+    "venues": [
+      "billiards",
+      "vault",
+      "speakeasy"
+    ],
+    "title": "A dealer off duty",
+    "body": "Otto parks himself beside the felt and rolls a pencil between his fingers. He's here to watch, not call the game."
+  },
+  {
+    "id": "sample_case",
+    "kind": "market",
+    "actor": "osric",
+    "venues": [
+      "cellar",
+      "carriage",
+      "vault"
+    ],
+    "title": "The sample case",
+    "body": "Osric offers a genuine card from a cancelled order. He pushes it under the lamp so you can see the paper."
+  },
+  {
+    "id": "canal_find",
+    "kind": "market",
+    "actor": "marnie",
+    "venues": [
+      "boiler",
+      "vault",
+      "casino"
+    ],
+    "title": "From the canal",
+    "body": "Marnie has dried a card under a stack of plates. The warped corner is real. So is the printer's stamp."
+  },
+  {
+    "id": "pressed_proof",
+    "kind": "market",
+    "actor": "suri",
+    "venues": [
+      "penthouse",
+      "jazz",
+      "salon"
+    ],
+    "title": "A clean proof",
+    "body": "Suri offers an extra proof, with the printer's marks left in the margin."
+  },
+  {
+    "id": "understudy",
+    "kind": "market",
+    "actor": "odette",
+    "venues": [
+      "salon",
+      "carriage",
+      "jazz"
+    ],
+    "title": "The understudy's pocket",
+    "body": "Odette has a card left behind by a touring assistant. She'll show it to you before naming a price."
+  },
+  {
+    "id": "auction_shelf",
+    "kind": "buyer",
+    "actor": "hollis",
+    "venues": [
+      "vault",
+      "casino",
+      "speakeasy"
+    ],
+    "title": "An empty shelf",
+    "body": "Hollis asks whether you'd sell a retired card. He'll leave the cards in your deck exactly where it is."
+  },
+  {
+    "id": "order_book",
+    "kind": "buyer",
+    "actor": "osric",
+    "venues": [
+      "cellar",
+      "carriage",
+      "vault"
+    ],
+    "title": "An order to fill",
+    "body": "Osric needs a loose card to fill an order before the last train. He offers credits and makes no fuss if you say no."
+  },
+  {
+    "id": "dealer_trade",
+    "kind": "buyer",
+    "actor": "otto",
+    "venues": [
+      "billiards",
+      "lock-in",
+      "cellar"
+    ],
+    "title": "A trainee's deck",
+    "body": "Otto is putting together a teaching deck. He offers to pay for a retired card to give his newest pupil."
+  },
+  {
+    "id": "sealed_miracle",
+    "kind": "con",
+    "actor": "cress",
+    "venues": [
+      "cellar",
+      "boiler",
+      "lock-in"
+    ],
+    "title": "The miracle seal",
+    "body": "Cress claims there is a multiplier sealed inside a brass clip. He will let you hold the clip, but not work it."
+  },
+  {
+    "id": "river_pass",
+    "kind": "con",
+    "actor": "marnie",
+    "venues": [
+      "boiler",
+      "vault",
+      "casino"
+    ],
+    "title": "A pass for nowhere",
+    "body": "Marnie found a numbered pass in a salvage lot. Her buyer swears it opens the private floor. The stamp looks fresh."
+  },
+  {
+    "id": "invisible_ink",
+    "kind": "con",
+    "actor": "odette",
+    "venues": [
+      "salon",
+      "carriage",
+      "jazz"
+    ],
+    "title": "Invisible ink",
+    "body": "Someone sold Odette a glass that supposedly reads marked cards. She admits she has never seen it work."
+  },
+  {
+    "id": "missing_change",
+    "kind": "theft",
+    "actor": "cress",
+    "venues": [
+      "cellar",
+      "boiler",
+      "lock-in"
+    ],
+    "title": "Missing change",
+    "body": "The coins by your elbow are gone. Cress has moved his chair closer to the door and stopped looking at you."
+  },
+  {
+    "id": "wrong_coat",
+    "kind": "theft",
+    "actor": "bea",
+    "venues": [
+      "carriage",
+      "cellar",
+      "boiler"
+    ],
+    "title": "The wrong coat",
+    "body": "A hurried stranger slips into your coat on the way out. Bea spots the bulge where you keep your change."
+  },
+  {
+    "id": "velvet_lining",
+    "kind": "theft",
+    "actor": "hollis",
+    "venues": [
+      "vault",
+      "casino",
+      "speakeasy"
+    ],
+    "title": "An open pocket",
+    "body": "Hollis sees someone lift a few credits while you count the capture. He taps the rail twice and nods toward the stairs."
+  },
+  {
+    "id": "after_the_last_train",
+    "kind": "meeting",
+    "actor": "silas",
+    "venues": [
+      "carriage",
+      "boiler",
+      "vault"
+    ],
+    "title": "After the last train",
+    "body": "Silas won't say what he heard out on the water. He offers to meet at a quieter venue after this deal."
+  },
+  {
+    "id": "the_fourth_chair",
+    "kind": "meeting",
+    "actor": "elspeth",
+    "venues": [
+      "boiler",
+      "salon",
+      "jazz"
+    ],
+    "title": "The fourth chair",
+    "body": "Elspeth says someone has been leaving a place set at Wednesday supper. She'll tell you for whom, away from the felt."
+  },
+  {
+    "id": "a_folded_ledger",
+    "kind": "meeting",
+    "actor": "lev",
+    "venues": [
+      "vault",
+      "penthouse",
+      "casino"
+    ],
+    "title": "The folded ledger",
+    "body": "Lev has a name that never made the club's official records. He offers to show it to you somewhere else."
+  },
+  {
+    "id": "last_spoon",
+    "kind": "meeting",
+    "actor": "moss",
+    "venues": [
+      "carriage",
+      "cellar",
+      "host"
+    ],
+    "title": "The last spoon",
+    "body": "Moss wants to show you a note he found in the station kitchen. It has been waiting under a plate for years."
+  },
+  {
+    "id": "check_the_hinge",
+    "kind": "message",
+    "actor": "agnes",
+    "venues": [
+      "boiler",
+      "billiards",
+      "carriage"
+    ],
+    "title": "Check the hinge",
+    "body": "Agnes asks you to carry a warning about the back stair to Juno. She'd rather the workers hear it before the landlord."
+  },
+  {
+    "id": "to_the_dealer",
+    "kind": "message",
+    "actor": "otto",
+    "venues": [
+      "billiards",
+      "lock-in",
+      "speakeasy"
+    ],
+    "title": "For the dealer",
+    "body": "Otto wants you to tell Gideon that the practice room is open again. The invitation sounds overdue."
+  },
+  {
+    "id": "quiet_address",
+    "kind": "message",
+    "actor": "bea",
+    "venues": [
+      "carriage",
+      "cellar",
+      "boiler"
+    ],
+    "title": "No return address",
+    "body": "Bea asks you to pass a message to Iris about a key left under a station clock."
+  },
+  {
+    "id": "cutting_room",
+    "kind": "promise",
+    "actor": "suri",
+    "venues": [
+      "penthouse",
+      "jazz",
+      "salon"
+    ],
+    "title": "A proof held back",
+    "body": "Suri entrusts you with a flawed proof. She expects Hollis to bid for it and asks you to turn down his offer."
+  },
+  {
+    "id": "sealed_letter",
+    "kind": "promise",
+    "actor": "iris",
+    "venues": [
+      "vault",
+      "casino",
+      "penthouse"
+    ],
+    "title": "The sealed letter",
+    "body": "Iris asks you to keep a letter from Osric, even if he offers to buy it. She says he means well and is still the wrong reader."
+  },
+  {
+    "id": "borrowed_tune",
+    "kind": "promise",
+    "actor": "ren",
+    "venues": [
+      "jazz",
+      "speakeasy",
+      "salon"
+    ],
+    "title": "A tune on loan",
+    "body": "Ren gives you a copy of an unpublished tune. If Odette offers to buy it for her act, Ren wants you to say no."
+  },
+  {
+    "id": "counter_tea",
+    "kind": "flirt",
+    "actor": "vera",
+    "venues": [
+      "cellar",
+      "speakeasy",
+      "jazz"
+    ],
+    "title": "A better seat",
+    "body": "Vera offers to keep you company after the deal. She'd like an answer, and she's fine with either one."
+  },
+  {
+    "id": "on_the_marquee",
+    "kind": "flirt",
+    "actor": "odette",
+    "venues": [
+      "salon",
+      "carriage",
+      "jazz"
+    ],
+    "title": "Off the marquee",
+    "body": "Odette takes a seat nearby and asks what you talk about when you aren't sizing up a room. It sounds like an invitation."
+  },
+  {
+    "id": "almost_a_date",
+    "kind": "flirt",
+    "actor": "ren",
+    "venues": [
+      "jazz",
+      "speakeasy",
+      "salon"
+    ],
+    "title": "Almost a date",
+    "body": "Ren offers a walk after the set, provided neither of you has to call it anything before leaving."
+  },
+  {
+    "id": "police_call",
+    "kind": "threat",
+    "actor": "quinn",
+    "venues": [
+      "casino",
+      "vault",
+      "penthouse"
+    ],
+    "title": "A badge at the door",
+    "body": "An off-duty officer wants to see the room's receipts. Quinn warns that the officer is asking players for cash instead."
+  },
+  {
+    "id": "runner_due",
+    "kind": "threat",
+    "actor": "lev",
+    "venues": [
+      "casino",
+      "penthouse",
+      "vault"
+    ],
+    "title": "Someone's runner",
+    "body": "A collector claiming to speak for the syndicate asks you to cover a debt you never signed for. Lev recognises the pitch."
+  },
+  {
+    "id": "table_tilt",
+    "kind": "brawl",
+    "actor": "ida",
+    "venues": [
+      "boiler",
+      "lock-in",
+      "cellar"
+    ],
+    "title": "A tilted table",
+    "body": "An angry patron grabs the rail and wants somebody to blame. Ida pulls a chair out of the way before anybody gets hurt."
+  },
+  {
+    "id": "shoved_stool",
+    "kind": "brawl",
+    "actor": "juno",
+    "venues": [
+      "jazz",
+      "salon",
+      "carriage"
+    ],
+    "title": "A stool goes over",
+    "body": "A stranger shoves your stool. Juno asks if you want help while the floor staff clear a path out."
+  }
+]

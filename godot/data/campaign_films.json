@@ -1,0 +1,710 @@
+{
+  "arrival1": {
+    "title": "The late edition",
+    "room": "tram_street",
+    "insert": "arrival1",
+    "beats": [
+      [
+        "Street",
+        "The sports edition comes off the tram before the passengers. Three hands reach through the rail for the same copy."
+      ],
+      [
+        "Osric Bell",
+        "Leave me the results page, will you? My cook has sixpence on the Cellar and a pot on the boil."
+      ],
+      [
+        "You",
+        "Someone’s written a score in the margin. The match hasn’t started."
+      ],
+      [
+        "Insert",
+        "Bell rubs the pencilled figure with his thumb. It comes away. The little fish beneath it stays."
+      ],
+      [
+        "Osric Bell",
+        "Printer used an old score sheet to set the page. I know the hand. Haven’t seen it round here in years."
+      ],
+      [
+        "You",
+        "Who kept the original?"
+      ],
+      [
+        "Osric Bell",
+        "Ask at the till. And mind the last stair. Half the street’s down there listening to the deal."
+      ]
+    ]
+  },
+  "arrival2": {
+    "title": "Room for one more name",
+    "room": "cellar",
+    "beats": [
+      [
+        "Street",
+        "After closing, Ruth Dyer counts the chalks into a tobacco tin. One has worn down to the width of a shirt button."
+      ],
+      [
+        "Ruth Dyer",
+        "My Alice brings these home in her apron. All her scores fit in the paper. Funny how her name never fits."
+      ],
+      [
+        "You",
+        "Do the scores go anywhere after the paper prints them?"
+      ],
+      [
+        "$stake",
+        ""
+      ],
+      [
+        "Ruth Dyer",
+        "The Palace buys the sheets by the pound. I mend the sacks they go in. Same van takes the wage books."
+      ]
+    ]
+  },
+  "arrival3": {
+    "title": "The price of a line",
+    "room": "boiler",
+    "beats": [
+      [
+        "Street",
+        "Bell opens his till. Wedged beneath the drawer is a page of last winter’s results, folded to stop it rocking."
+      ],
+      [
+        "Osric Bell",
+        "They paid a printer to set every sweep in that game. Half a column. The list of flood claims got the space left underneath."
+      ],
+      [
+        "$elias",
+        ""
+      ],
+      [
+        "You",
+        "I’d like to see what the printer left out."
+      ],
+      [
+        "Osric Bell",
+        "In my old line I sold subscriptions. A hundred people getting the paper looks just like a hundred people paying for it, till you check the kitchen copy."
+      ],
+      [
+        "Osric Bell",
+        "Mara kept the kitchen copy. Catch her after the district final, when she’s counted out the wages."
+      ]
+    ]
+  },
+  "close4": {
+    "title": "The last collection",
+    "room": "lock-in",
+    "insert": "close4",
+    "beats": [
+      [
+        "Street",
+        "Mara lays the kitchen accounts along the hatch. Outside, somebody starts stacking the chairs for morning."
+      ],
+      [
+        "Mara",
+        "Six people on shift the night the water came up. I still know how much each one sent home."
+      ],
+      [
+        "You",
+        "What did the Palace ask for in return?"
+      ],
+      [
+        "Insert",
+        "She runs a finger along the gum of a wage envelope. Under the flap the printer has left a square for a scorer’s number."
+      ],
+      [
+        "Mara",
+        "A result and a signature. I thought a man who chalked a score could go home when the game was over."
+      ],
+      [
+        "$letter",
+        ""
+      ],
+      [
+        "You",
+        "I’ll look for the other half of the account at Bellwether."
+      ]
+    ]
+  },
+  "arrival5": {
+    "title": "The reserved seat",
+    "room": "journeys/speakeasy",
+    "insert": "arrival5",
+    "beats": [
+      [
+        "Street",
+        "On the way to Bellwether, the porter clips two holes in a passenger’s ticket and one in a player’s. He leaves the staff tickets whole."
+      ],
+      [
+        "You",
+        "How does the staff get off?"
+      ],
+      [
+        "June",
+        "You turn your ticket in at the end of your shift. There used to be a woman at the gate to collect them."
+      ],
+      [
+        "Insert",
+        "June holds an old ticket against the carriage lamp. Six successive season stamps fill the back."
+      ],
+      [
+        "$letter5",
+        ""
+      ],
+      [
+        "You",
+        "Where do they keep the shift times?"
+      ],
+      [
+        "June",
+        "At the exhibition table. Ellis signs the result and the rail office takes a copy. Look at the hour beside his name."
+      ]
+    ]
+  },
+  "arrival7": {
+    "title": "The dispensary copy",
+    "room": "jazz",
+    "beats": [
+      [
+        "Street",
+        "In the passage behind the bandstand Ellis steadies a page on his knee. You hold his pencil while he tears along the holes."
+      ],
+      [
+        "$medicine",
+        ""
+      ],
+      [
+        "You",
+        "Two offices used one result. Could a shift be signed away like that?"
+      ],
+      [
+        "Ellis",
+        "Ask the purser for his crew book. Carry your own pencil. His clerk will offer to take the name down for you."
+      ]
+    ]
+  },
+  "close8": {
+    "title": "Last train off the quay",
+    "room": "journeys/carriage",
+    "insert": "close8",
+    "beats": [
+      [
+        "Street",
+        "The lamp at the end of the platform goes red. June pulls the bell rope once. No train answers."
+      ],
+      [
+        "$train",
+        ""
+      ],
+      [
+        "You",
+        "What happens to the six years on his account?"
+      ],
+      [
+        "June",
+        "I used to take my partner’s half before I handed her the receipts. Look where the scorer’s figure sits. Somebody took Len’s pay before his slip ever reached him."
+      ],
+      [
+        "June",
+        "If we leave them on the relief bill, someone can sell them again. There’s a column at the Palace for an unpaid balance."
+      ],
+      [
+        "Insert",
+        "June folds the slip through that column. For a moment the debit on the front lies exactly over the scorer’s signature on the back."
+      ],
+      [
+        "$train8",
+        ""
+      ]
+    ]
+  },
+  "arrival9": {
+    "title": "A dry address",
+    "room": "journeys/casino",
+    "insert": "arrival9",
+    "beats": [
+      [
+        "Street",
+        "Outside the Winter Palace two queues meet under one awning. One has tickets to the final. The other has receipts in waxed-paper bags."
+      ],
+      [
+        "Ruth Dyer",
+        "Here. Hold my place if I drop anything. That envelope has taken longer to get through this door than any player in town."
+      ],
+      [
+        "$alice",
+        ""
+      ],
+      [
+        "You",
+        "What do you want from the clerk?"
+      ],
+      [
+        "Ruth Dyer",
+        "My address read aloud beside theirs. It rained the same night on both sides of the road."
+      ],
+      [
+        "Insert",
+        "The clerk opens the hatch. A strip of wet paper trails from one of the dry bags across the marble."
+      ],
+      [
+        "$train9",
+        ""
+      ]
+    ]
+  },
+  "arrival11": {
+    "title": "A chair by the stove",
+    "room": "apartment",
+    "beats": [
+      [
+        "Street",
+        "Ruth warms her hands round the cup you set down. She lets the tea go cold before she opens the envelope."
+      ],
+      [
+        "$custody",
+        ""
+      ],
+      [
+        "You",
+        "What do we take with us to the Exchange?"
+      ],
+      [
+        "Ruth Dyer",
+        "Both bills. Let them try explaining why the Palace paid for dry linen on the night my laundry went under."
+      ]
+    ]
+  },
+  "arrival12": {
+    "title": "Before the doors open",
+    "room": "journeys/host",
+    "insert": "arrival12",
+    "beats": [
+      [
+        "Street",
+        "Behind the public rail the dealer lays nine pencils across nine blotters. A stub of chalk rolls off the scorer’s stool."
+      ],
+      [
+        "You",
+        "Whose place is that?"
+      ],
+      [
+        "Vale",
+        "The scorer’s. Watch the nibs when the Host asks for your name. Every purchaser has a pen. The boy who marked the score had chalk."
+      ],
+      [
+        "$ruth",
+        ""
+      ],
+      [
+        "Insert",
+        "You stand the chalk on its flat end. It leaves a white ring that comes off on your sleeve."
+      ],
+      [
+        "Vale",
+        "The people outside can hear a result called from this room. They’ve never heard the terms. Give them your full voice."
+      ]
+    ]
+  },
+  "publish": {
+    "title": "The first impression",
+    "room": "composing_room",
+    "insert": "publish",
+    "beats": [
+      [
+        "Street",
+        "You hold the composing stick while Ren sets the flood contract. The little letters read backwards beneath your thumb."
+      ],
+      [
+        "Ren Navarro",
+        "Check the names against the book. A mistake on this page will be in a thousand windows by breakfast."
+      ],
+      [
+        "You",
+        "Put the price beside the guarantee. Leave room below for the street’s vote."
+      ],
+      [
+        "Insert",
+        "The roller goes over the type. Ren peels the first wet sheet free and hands it to you by the corners."
+      ],
+      [
+        "$terms",
+        ""
+      ],
+      [
+        "Ren Navarro",
+        "There goes the kitchen cart with the sandbags. Paper gets there first. Hands have to follow."
+      ]
+    ]
+  },
+  "sign": {
+    "title": "The weather desk",
+    "room": "penthouse",
+    "insert": "sign",
+    "beats": [
+      [
+        "Street",
+        "The Ninth Seat has a little brass button under its arm. The clerk shows you how to ring down to the street office."
+      ],
+      [
+        "You",
+        "Can the people in the street ring back?"
+      ],
+      [
+        "The Host",
+        "They can make an appointment. Your first is waiting."
+      ],
+      [
+        "Insert",
+        "A damp thumbprint spreads across the appointment book. Inside the glass the velvet on your chair is perfectly dry."
+      ],
+      [
+        "$terms",
+        ""
+      ],
+      [
+        "The Host",
+        "Saturday, the caller says. Just one fine Saturday. You drew up a chair for him before you thought to ask his address."
+      ]
+    ]
+  },
+  "leave": {
+    "title": "The spare chalk",
+    "room": "cellar",
+    "insert": "leave",
+    "beats": [
+      [
+        "Street",
+        "The youngest scorer at the Cellar has drawn a fish with two tails. You close the ledger and give the drawing its second eye."
+      ],
+      [
+        "Nell",
+        "He thinks the tail tells you how many sweeps. You’d better teach him before it gets into the sporting edition."
+      ],
+      [
+        "You",
+        "Let him keep the chalk. I’ve brought enough books home."
+      ],
+      [
+        "Insert",
+        "The child fits the chalk into the worn space under the till. Above you a chair leg rasps on bare boards."
+      ],
+      [
+        "$terms",
+        ""
+      ],
+      [
+        "Nell",
+        "Let them wait upstairs. The youngster’s calling his first result and I mean to hear it."
+      ]
+    ]
+  },
+  "witness": {
+    "title": "The second table",
+    "room": "cellar",
+    "insert": "witness",
+    "beats": [
+      [
+        "Street",
+        "You help Nell carry a second table through the Cellar door. It catches on the jamb until she turns it on its side."
+      ],
+      [
+        "Vale",
+        "Seven exhibits. One torn edge. I’ve stamped the entry void, and this time the families take the receipt away."
+      ],
+      [
+        "You",
+        "What happens to the years already paid?"
+      ],
+      [
+        "Nell",
+        "Nobody can put those back. We can write down who lost them. Sit by me and spell the names as they come."
+      ],
+      [
+        "Insert",
+        "Nell draws a line down a fresh sheet. The first woman through the door brings her own pencil."
+      ],
+      [
+        "$witness",
+        ""
+      ]
+    ]
+  },
+  "Drowned": {
+    "title": "Yesterday’s post",
+    "room": "tide_clock",
+    "insert": "Drowned",
+    "beats": [
+      [
+        "Street",
+        "At the thirteenth stroke the harbour climbs the Observatory stair. You hear the tram bell from somewhere beneath your feet."
+      ],
+      [
+        "You",
+        "Bell! Is the street door still open?"
+      ],
+      [
+        "Osric Bell",
+        "I can hear you through the speaking tube. Stay with me. Something’s coming under the door."
+      ],
+      [
+        "Insert",
+        "An envelope slips across the landing. The stair is awash, but the envelope leaves a trail of dry boards."
+      ],
+      [
+        "$promise",
+        ""
+      ],
+      [
+        "Osric Bell",
+        "Yesterday’s date. Read me the hour on the invitation. We may yet catch that last deal."
+      ],
+      [
+        "$quay",
+        ""
+      ]
+    ]
+  },
+  "Daybreak": {
+    "title": "The morning roll",
+    "room": "tide_clock",
+    "insert": "Daybreak",
+    "beats": [
+      [
+        "Street",
+        "The keeper opens the shutters. For the first time you can hear the gulls between one tide-clock stroke and the next."
+      ],
+      [
+        "Osric Bell",
+        "I’ve put the kettle back on. Listen. All those windows going up and nobody waiting for a signal."
+      ],
+      [
+        "You",
+        "What time does the first tram run?"
+      ],
+      [
+        "Osric Bell",
+        "Driver says when he’s had his breakfast. A man can say that sort of thing this morning."
+      ],
+      [
+        "Insert",
+        "Bell wipes the night’s results off the board. A little crescent of chalk dust gathers on the sill above the water line."
+      ],
+      [
+        "$promise",
+        ""
+      ],
+      [
+        "$quay",
+        ""
+      ]
+    ]
+  },
+  "hearing": {
+    "title": "The room goes on record",
+    "room": "host",
+    "insert": "hearing",
+    "beats": [
+      [
+        "Street",
+        "The last capture is counted. The scorer calls the result through the rail. The Host turns the blotter over and lays the settlement book beside the score sheet."
+      ],
+      [
+        "$finalist",
+        ""
+      ],
+      [
+        "The Host",
+        "You’ve heard them call a winner in every room in town. Has anybody ever called the name of the person who paid?"
+      ],
+      [
+        "$printed_seat",
+        ""
+      ],
+      [
+        "You",
+        "Give me the sheet the scorer signed. The original, with the heading still on it."
+      ],
+      [
+        "Insert",
+        "The Host weighs the corners down with two chips. The paper bears nine deep pen strokes and one pale mark that runs sideways through the ruling."
+      ],
+      [
+        "Vale",
+        "A scorer turns the page to write from the end of the table. See which way the little fish is swimming?"
+      ],
+      [
+        "The Host",
+        "My father wrote the house debts in pencil. The people who could have collected them kept moving away. It was my hand that rubbed the figures out. Give me the ink."
+      ],
+      [
+        "You",
+        "Leave it there. When the clerk takes down my answer I want him looking at the same page."
+      ]
+    ]
+  },
+  "raid": {
+    "title": "The blue leaf",
+    "room": "speakeasy",
+    "insert": "raid",
+    "beats": [
+      [
+        "Street",
+        "Three market coats come in through the florist’s door. A teacup rolls off the table. The nearest stranger stops it with her shoe."
+      ],
+      [
+        "You",
+        "The till’s there by the hatch. She walked straight past it."
+      ],
+      [
+        "Sylvie Day",
+        "She knows where the drawer sticks. Look at her knee against the wood."
+      ],
+      [
+        "Insert",
+        "The guest book opens at a blue leaf. A hand covers the child’s fare mark at the corner. A tram bell rings once outside."
+      ],
+      [
+        "Pearl Finch",
+        "Stay in your seats. Sylvie, fetch the paper we wrap flowers in. Each hand gets its own fold. Nobody touches the pack."
+      ],
+      [
+        "You",
+        "Give me a pencil. I want my name across the seal."
+      ]
+    ]
+  },
+  "ninth_opening": {
+    "title": "Cloverleaf",
+    "room": "tram_street",
+    "beats": [
+      [
+        "Street",
+        "A wireless in an open window calls the last sweep. Two passengers are still arguing about the score when the tram stops outside the Copper Cellar."
+      ],
+      [
+        "Nell",
+        "I’m Nell. Beatrice Pike runs the Cellar. Win your qualifier and she’ll play you for the house title. Keep winning and the circuit takes you to the Blind Door. Mara cooked at the Palace the night my brother Len disappeared. When you get there, I’d like you to ask her about him."
+      ]
+    ],
+    "kit_beats": [
+      [
+        "Kit",
+        "Mind that end of the bench. I’ve had to catch two people off it tonight. Kit, by the way. Is that a qualifier ticket you’ve got?"
+      ],
+      [
+        "Kit",
+        "I fitted the Palace scorer’s drawer six years ago. Len signed my job docket. He gave me a score slip to hold until closing, then never came back for it. I found it again last week, folded inside my job book. See the little fish he put in the margin?"
+      ],
+      [
+        "Kit",
+        "His sister Nell’s still looking for him. I saw Mara working the Palace kitchen that night. Win your qualifier and Beatrice Pike will play you for the house title. Keep going and you can ask Mara yourself at the Blind Door."
+      ]
+    ],
+    "kit_with_nell": [
+      [
+        "Kit",
+        "Nell. I was going to catch you after the last bus. Oh, you got your qualifier ticket? Good. I’ve something to show you before you take your seat."
+      ],
+      [
+        "Kit",
+        "Len signed the job docket when I fitted the Palace scorer’s drawer. He left me a score slip to keep till closing. I thought I’d lost it. It turned up between two pages of my old job book last week. There’s his fish, in the margin."
+      ],
+      [
+        "Kit",
+        "I saw Mara working the Palace kitchen that night. Win your qualifier and Beatrice Pike will play you for the house title. Keep going and you can ask Mara yourself at the Blind Door."
+      ]
+    ]
+  },
+  "ninth_cellar_exhibition": {
+    "title": "The Copper Cellar exhibition",
+    "room": "cellar",
+    "beats": [
+      ["Street", "While you wait for your seat, Alice Dyer pulls out a chair for the exhibition and asks the scorer to read her name back.", "", "cellar"]
+    ]
+  },
+  "ninth_bellwether": {
+    "title": "Bellwether",
+    "room": "journeys/speakeasy",
+    "beats": [
+      [
+        "Street",
+        "The doorman checks your invitation against the draw. The back of the card shows a single empty chair."
+      ],
+      [
+        "Street",
+        "The Blue Note is on the list of Bellwether fixtures. The band’s programme names June on piano."
+      ]
+    ]
+  },
+  "ninth_palace": {
+    "title": "The Glass Palace",
+    "room": "journeys/casino",
+    "beats": [
+      [
+        "Street",
+        "The Palace keeps its shipyard photographs beside the championship draw. The stewards are still putting names up for the next fixture."
+      ],
+      [
+        "Elias Vane",
+        "Father wants me in another room after the public final. He won’t put that invitation on the board."
+      ],
+      [
+        "Lady Agatha Wren",
+        "I promised the kitchen I’d check the service stair before the final. The outer door still sticks. I lost my youngest when that passage filled. I won’t have the staff working down there without a clear way out."
+      ],
+      [
+        "Vale",
+        "I spent a year looking for stolen relief money. Then I found a signed lease for a street I watched the harbour swallow. The man who kept my spare copies disappeared in April. If somebody here tells you I’m chasing figures, ask them to show you where he went."
+      ]
+    ]
+  },
+  "ninth_host": {
+    "title": "The empty chair",
+    "room": "journeys/host",
+    "beats": [
+      [
+        "Street",
+        "The stewards open the public doors for the championship. Beyond the scorer’s desk, a second table is already set."
+      ],
+      [
+        "The Host",
+        "We keep the match separate. We will count the cards first. Afterwards I would like you to consider an offer."
+      ]
+    ]
+  },
+  "ninth_ascension": {
+    "title": "Ascension",
+    "room": "penthouse",
+    "beats": []
+  },
+  "ninth_complicity": {
+    "title": "Complicity",
+    "room": "host",
+    "beats": []
+  },
+  "ninth_severance": {
+    "title": "Severance",
+    "room": "cellar",
+    "beats": []
+  },
+  "ninth_restoration": {
+    "title": "Restoration",
+    "room": "tram_street",
+    "beats": []
+  },
+  "ninth_escape": {
+    "title": "Escape",
+    "room": "journeys/carriage",
+    "beats": []
+  },
+  "ninth_revelation": {
+    "title": "Revelation",
+    "room": "apartment",
+    "beats": []
+  },
+  "ninth_final_table": {
+    "title": "The last table",
+    "room": "host",
+    "beats": []
+  }
+}

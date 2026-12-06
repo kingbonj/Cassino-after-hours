@@ -1,0 +1,4261 @@
+{
+  "scenes": {
+    "cellar/arrival": [
+      [
+        "Nell",
+        "Afternoon. Are you looking to play?"
+      ],
+      [
+        "Player",
+        "That's what I'm here for."
+      ],
+      [
+        "Nell",
+        "Good. We're a little short this year. Have you played competitively before?"
+      ],
+      [
+        "Player",
+        "Nothing quite like this."
+      ],
+      [
+        "Nell",
+        "You'll soon get used to it. Everyone in Cloverleaf thinks they're the best Cassino player in town. Most of them are perfectly happy to prove otherwise."
+      ],
+      [
+        "Kit",
+        "Speak for yourself, Nell."
+      ],
+      [
+        "Nell",
+        "Kit here has been going to win the championship for twenty-three years."
+      ],
+      [
+        "Kit",
+        "Twenty-two. I didn't enter in '14."
+      ],
+      [
+        "Nell",
+        "There you are, then."
+      ],
+      [
+        "Nell",
+        "I'll put your name down under the Cellar. You can pay me back when you're in a position to."
+      ],
+      [
+        "Player",
+        "Why me?"
+      ],
+      [
+        "Nell",
+        "Because you've come through the door looking to play. Half the people in here are still talking about what they'd have done differently last year."
+      ]
+    ],
+    "cellar/before_1": [
+      [
+        "Kit",
+        "You're Nell's entry, are you?"
+      ],
+      [
+        "Player",
+        "Apparently so."
+      ],
+      [
+        "Kit",
+        "She usually puts somebody through. Used to enter herself, years ago. Rather you than me, having her watch every card you put down."
+      ]
+    ],
+    "cellar/won_1": [
+      [
+        "Kit",
+        "Well played. I thought I had you for a moment."
+      ],
+      [
+        "Nell",
+        "So did I."
+      ],
+      [
+        "Kit",
+        "Don't tell me that."
+      ],
+      [
+        "Nell",
+        "Buy yourself a drink. You've still got the evening."
+      ]
+    ],
+    "cellar/between": [
+      [
+        "Kit",
+        "How much did you win by?"
+      ],
+      [
+        "Player",
+        "{scoreline}"
+      ],
+      [
+        "Kit",
+        "Not bad. Beatrice won't give you half as much room, mind."
+      ],
+      [
+        "Player",
+        "Is she that good?"
+      ],
+      [
+        "Kit",
+        "Best player we've got. Don't tell her I said that."
+      ]
+    ],
+    "cellar/before_2": [
+      [
+        "Rook",
+        "I watched your first game. You're doing well for somebody I've never seen before."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "Rook",
+        "Don't thank me yet. I'd rather like the place you've got your eye on."
+      ]
+    ],
+    "cellar/won_2": [
+      [
+        "Rook",
+        "Damn it."
+      ],
+      [
+        "Rook",
+        "No, that's fair. You earned it. Good luck against Beatrice."
+      ]
+    ],
+    "cellar/before_title": [
+      [
+        "Beatrice Pike",
+        "I gather Nell's paying your way."
+      ],
+      [
+        "Player",
+        "She's offered to."
+      ],
+      [
+        "Beatrice Pike",
+        "She's generous with money she hasn't got. I hope you appreciate it."
+      ],
+      [
+        "Player",
+        "I do."
+      ],
+      [
+        "Beatrice Pike",
+        "Good. Shall we?"
+      ]
+    ],
+    "cellar/won_title": [
+      [
+        "Beatrice Pike",
+        "Well. That's me out for another year."
+      ],
+      [
+        "Nell",
+        "You played beautifully, Bea."
+      ],
+      [
+        "Beatrice Pike",
+        "Not beautifully enough."
+      ],
+      [
+        "Beatrice Pike",
+        "Here. Take my deck with you. I've another at home."
+      ],
+      [
+        "Player",
+        "Are you sure?"
+      ],
+      [
+        "Beatrice Pike",
+        "Yes. Give me somebody worth backing."
+      ]
+    ],
+    "cellar/departure": [
+      [
+        "Nell",
+        "There is something I'd like to ask you before you go."
+      ],
+      [
+        "Player",
+        "Of course."
+      ],
+      [
+        "Nell",
+        "My brother won this competition six years ago. Len. He played here, same as you."
+      ],
+      [
+        "Player",
+        "What happened to him?"
+      ],
+      [
+        "Nell",
+        "He went to a dinner after the final. Some of the people who run the bigger houses had invited him. He never came home."
+      ],
+      [
+        "Player",
+        "Was he reported missing?"
+      ],
+      [
+        "Nell",
+        "The police said he'd taken his wages and left on the Night Mail. They seemed quite satisfied with that."
+      ],
+      [
+        "Player",
+        "You weren't?"
+      ],
+      [
+        "Nell",
+        "We lived together. He'd left everything. His clothes, his savings. He hadn't even taken our father's watch."
+      ],
+      [
+        "Nell",
+        "I left Father's watch exactly where he'd put it."
+      ],
+      [
+        "Nell",
+        "I don't expect you to go looking for trouble. But you'll be meeting people I can't get near any more. If anyone remembers him, I'd appreciate knowing what they have to say."
+      ],
+      [
+        "Player",
+        "I'll keep an ear open."
+      ],
+      [
+        "Nell",
+        "Thank you."
+      ]
+    ],
+    "boiler/arrival": [
+      [
+        "Ambrose Flint",
+        "Copper Cellar, is it? You're a little early. Some of the men are still finishing their shift."
+      ],
+      [
+        "Player",
+        "I wasn't sure how long it would take to get here."
+      ],
+      [
+        "Ambrose Flint",
+        "Nothing wrong with being early. We had a fellow miss his qualifier last year because he'd stopped to finish a game somewhere else. Lost both."
+      ]
+    ],
+    "boiler/before_1": [
+      [
+        "Della North",
+        "First time playing down here?"
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Della North",
+        "Good crowd when they're off duty. Miserable lot when they've another shift in the morning."
+      ]
+    ],
+    "boiler/won_1": [
+      [
+        "Della North",
+        "That's going to cost me."
+      ],
+      [
+        "Player",
+        "You had a wager on yourself?"
+      ],
+      [
+        "Della North",
+        "No. My foreman did. I'll hear about it tomorrow."
+      ]
+    ],
+    "boiler/between": [
+      [
+        "Iris Dune",
+        "They still haven't opened the east slip."
+      ],
+      [
+        "Ambrose Flint",
+        "They won't. Not this year."
+      ],
+      [
+        "Iris Dune",
+        "Six years, Ambrose."
+      ],
+      [
+        "Ambrose Flint",
+        "I know how long it's been."
+      ],
+      [
+        "Player",
+        "What happened to the slip?"
+      ],
+      [
+        "Ambrose Flint",
+        "Went under in the flood. Took a good part of the yard with it. We used to employ twice as many men down there."
+      ],
+      [
+        "Ambrose Flint",
+        "Anyway. You'll want to get yourself ready. Your next opponent's here."
+      ]
+    ],
+    "boiler/before_2": [
+      [
+        "Kit",
+        "Heard you beat Beatrice."
+      ],
+      [
+        "Player",
+        "News travels quickly."
+      ],
+      [
+        "Kit",
+        "In this town? Somebody sneezes during a title match and it's in the Gazette by Thursday."
+      ]
+    ],
+    "boiler/won_2": [
+      [
+        "Kit",
+        "I had a perfectly good hand and made an absolute mess of it."
+      ],
+      [
+        "Ambrose Flint",
+        "You weren't the only one playing."
+      ],
+      [
+        "Kit",
+        "Let me be miserable for five minutes, would you?"
+      ]
+    ],
+    "boiler/before_title": [
+      [
+        "Ambrose Flint",
+        "I've been looking forward to this."
+      ],
+      [
+        "Player",
+        "So have I."
+      ],
+      [
+        "Ambrose Flint",
+        "My daughter put a shilling on me. My wife put two on you."
+      ],
+      [
+        "Player",
+        "A sensible arrangement."
+      ],
+      [
+        "Ambrose Flint",
+        "That's what she said."
+      ]
+    ],
+    "boiler/won_title": [
+      [
+        "Ambrose Flint",
+        "That's that, then. Well done."
+      ],
+      [
+        "Iris Dune",
+        "What are you going to tell your daughter?"
+      ],
+      [
+        "Ambrose Flint",
+        "That her father's lost a shilling. She'll get over it."
+      ]
+    ],
+    "billiards/arrival": [
+      [
+        "Connie Reed",
+        "Nell sent word you were coming. She's been telling everybody who'll listen about that Boiler Room result."
+      ],
+      [
+        "Player",
+        "Already?"
+      ],
+      [
+        "Connie Reed",
+        "She telephoned yesterday. I haven't heard her this excited in a long while."
+      ]
+    ],
+    "billiards/before_1": [
+      [
+        "Ren Navarro",
+        "You're becoming expensive."
+      ],
+      [
+        "Player",
+        "How's that?"
+      ],
+      [
+        "Ren Navarro",
+        "The odds on you have shortened since the Cellar. I should've put something on you when nobody knew your name."
+      ]
+    ],
+    "billiards/won_1": [
+      [
+        "Ren Navarro",
+        "Well, at least I've saved myself the bother of losing to Connie later."
+      ],
+      [
+        "Connie Reed",
+        "You could always try practising."
+      ],
+      [
+        "Ren Navarro",
+        "And spoil my evenings?"
+      ]
+    ],
+    "billiards/between": [
+      [
+        "Connie Reed",
+        "Len used to get a crowd in here, too."
+      ],
+      [
+        "Player",
+        "Nell's brother?"
+      ],
+      [
+        "Connie Reed",
+        "That's right. I played him the year he won. Everybody down the Cellar came up to watch."
+      ],
+      [
+        "Player",
+        "Did you know him well?"
+      ],
+      [
+        "Connie Reed",
+        "Well enough. Nice lad. Couldn't afford half the places he ended up playing in."
+      ],
+      [
+        "Player",
+        "Do you remember anything about him leaving?"
+      ],
+      [
+        "Connie Reed",
+        "I remember Nell coming here looking for him. She must've asked a hundred people."
+      ],
+      [
+        "Connie Reed",
+        "I wish I'd had something useful to tell her."
+      ]
+    ],
+    "billiards/before_2": [
+      [
+        "Della North",
+        "Don't suppose you'd consider having an exceptionally bad afternoon?"
+      ],
+      [
+        "Player",
+        "I hadn't planned on it."
+      ],
+      [
+        "Della North",
+        "Worth asking."
+      ]
+    ],
+    "billiards/won_2": [
+      [
+        "Della North",
+        "Right. I'll be back next season."
+      ],
+      [
+        "Player",
+        "Good match."
+      ],
+      [
+        "Della North",
+        "Thank you. Do us a favour and beat Connie, will you?"
+      ]
+    ],
+    "billiards/before_title": [
+      [
+        "Connie Reed",
+        "I've been defending this room for three seasons. I'd quite like a fourth."
+      ],
+      [
+        "Player",
+        "I'll do my best to disappoint you."
+      ],
+      [
+        "Connie Reed",
+        "That's more like it."
+      ]
+    ],
+    "billiards/won_title": [
+      [
+        "Connie Reed",
+        "Three seasons. Oh, that's going to take some getting used to."
+      ],
+      [
+        "Connie Reed",
+        "Nell will be unbearable when she hears."
+      ],
+      [
+        "Connie Reed",
+        "Ask Mara about Len when you get to the Blind Door. He used to spend a good deal of time there. She might remember something I don't."
+      ]
+    ],
+    "lock-in/arrival": [
+      [
+        "Mara",
+        "Nell's player. Connie warned me about you."
+      ],
+      [
+        "Player",
+        "Warned you?"
+      ],
+      [
+        "Mara",
+        "Apparently I'm going to lose my title. I'd rather wait until we've played before announcing it."
+      ]
+    ],
+    "lock-in/before_1": [
+      [
+        "Nell",
+        "You hear much music where you usually play?"
+      ],
+      [
+        "Player",
+        "Not like this."
+      ],
+      [
+        "Nell",
+        "I used to find it distracting. Now I can't concentrate without it."
+      ]
+    ],
+    "lock-in/won_1": [
+      [
+        "Nell",
+        "Good Lord. I haven't been beaten that badly since my husband taught me to play."
+      ],
+      [
+        "Player",
+        "He must be quite good."
+      ],
+      [
+        "Nell",
+        "He certainly thinks so."
+      ]
+    ],
+    "lock-in/between": [
+      [
+        "Nora Pym",
+        "Friday, then?"
+      ],
+      [
+        "Mara",
+        "Friday. I'll have it for you."
+      ],
+      [
+        "Nora Pym",
+        "All right. Thank you."
+      ],
+      [
+        "Mara",
+        "Everybody thinks a full room means you're making money."
+      ],
+      [
+        "Player",
+        "Doesn't it?"
+      ],
+      [
+        "Mara",
+        "Not when you've got a band, two singers, rent and somebody from the brewery waiting at the door."
+      ]
+    ],
+    "lock-in/before_2": [
+      [
+        "Ellis",
+        "I watched you at the Green Rail."
+      ],
+      [
+        "Player",
+        "Were you playing there?"
+      ],
+      [
+        "Ellis",
+        "No. I went to watch. You've given them something to complain about for the rest of the winter."
+      ]
+    ],
+    "lock-in/won_2": [
+      [
+        "Ellis",
+        "That's the second time I've watched you do that."
+      ],
+      [
+        "Player",
+        "Any more I should be worried about?"
+      ],
+      [
+        "Ellis",
+        "Ask Iona. She's been watching longer than I have."
+      ]
+    ],
+    "lock-in/before_title": [
+      [
+        "Mara",
+        "Connie mentioned you were asking about Len."
+      ],
+      [
+        "Player",
+        "Nell asked me to keep an ear open."
+      ],
+      [
+        "Mara",
+        "I knew him. He was here quite often towards the end of the championship."
+      ],
+      [
+        "Player",
+        "Did he seem himself?"
+      ],
+      [
+        "Mara",
+        "Most of the time. There was something peculiar towards the end."
+      ],
+      [
+        "Player",
+        "What was that?"
+      ],
+      [
+        "Mara",
+        "He came in one afternoon and asked who'd been rehearsing the previous night. Nobody had. We'd been closed."
+      ],
+      [
+        "Player",
+        "Did he hear something from outside?"
+      ],
+      [
+        "Mara",
+        "That's what I thought. But he said he'd heard the same music in his room."
+      ],
+      [
+        "Mara",
+        "He hadn't been sleeping much. I told him to take a night off."
+      ],
+      [
+        "Player",
+        "Did he?"
+      ],
+      [
+        "Mara",
+        "No. He was twenty-seven and on his way to winning the championship. Would you have listened?"
+      ]
+    ],
+    "lock-in/won_title": [
+      [
+        "Mara",
+        "Well done. Connie was right, damn her."
+      ],
+      [
+        "Mara",
+        "That little brass thing came from a collection we had in the office. Never did find out what it belonged to."
+      ]
+    ],
+    "speakeasy/arrival": [
+      [
+        "Hester Bloom",
+        "You're the one Nell's been writing about."
+      ],
+      [
+        "Player",
+        "You know Nell?"
+      ],
+      [
+        "Hester Bloom",
+        "Everybody of a certain age knows Nell. We used to work together."
+      ],
+      [
+        "Player",
+        "She never mentioned that."
+      ],
+      [
+        "Hester Bloom",
+        "We were seventeen. I imagine she'd rather you didn't know half the things we got up to."
+      ]
+    ],
+    "speakeasy/before_1": [
+      [
+        "Iona",
+        "Would you mind signing this afterwards?"
+      ],
+      [
+        "Player",
+        "You want my signature?"
+      ],
+      [
+        "Iona",
+        "My son collects them. He'll be pleased."
+      ]
+    ],
+    "speakeasy/won_1": [
+      [
+        "Iona",
+        "There we are. He'll be even more pleased now."
+      ],
+      [
+        "Player",
+        "Does he play?"
+      ],
+      [
+        "Iona",
+        "Every evening after supper. Beats me more often than I'd care to admit."
+      ]
+    ],
+    "speakeasy/between": [
+      [
+        "Mae Orr",
+        "Have you a moment? I'm covering the championship."
+      ],
+      [
+        "Player",
+        "Certainly."
+      ],
+      [
+        "Mae Orr",
+        "Four titles already. All under the Copper Cellar's name. Did you know you're the first person from there to manage that since Leonard?"
+      ],
+      [
+        "Player",
+        "Nell's brother?"
+      ],
+      [
+        "Mae Orr",
+        "That's right. Extraordinary season he had."
+      ],
+      [
+        "Mae Orr",
+        "This was taken after the final. I've been looking through the old photographs for a piece on your run."
+      ],
+      [
+        "Player",
+        "Who's the man standing behind Len?"
+      ],
+      [
+        "Mae Orr",
+        "I couldn't tell you. One of the patrons, presumably. There were quite a few of them that year."
+      ]
+    ],
+    "speakeasy/before_2": [
+      [
+        "Ellis",
+        "I suppose he'll want a photograph of whichever of us wins."
+      ],
+      [
+        "Player",
+        "Probably."
+      ],
+      [
+        "Ellis",
+        "In that case, I'd better take this seriously. My wife's been telling her sisters I'm quite good."
+      ]
+    ],
+    "speakeasy/won_2": [
+      [
+        "Ellis",
+        "Well played."
+      ],
+      [
+        "Mae Orr",
+        "Would you both mind standing together?"
+      ],
+      [
+        "Ellis",
+        "Must we?"
+      ],
+      [
+        "Mae Orr",
+        "It'll make a nice photograph."
+      ],
+      [
+        "Ellis",
+        "For one of us."
+      ]
+    ],
+    "speakeasy/before_title": [
+      [
+        "Hester Bloom",
+        "Nell must be enjoying this."
+      ],
+      [
+        "Player",
+        "I hope so."
+      ],
+      [
+        "Hester Bloom",
+        "She deserves to. There haven't been many good years for her lately."
+      ],
+      [
+        "Player",
+        "Were you here when the harbour flooded?"
+      ],
+      [
+        "Hester Bloom",
+        "Yes. I lost my shop. Others lost considerably more."
+      ],
+      [
+        "Hester Bloom",
+        "It was a dreadful winter. People came here because it was somewhere warm to sit. Eventually somebody brought a pack of cards. We've been playing ever since."
+      ]
+    ],
+    "speakeasy/won_title": [
+      [
+        "Hester Bloom",
+        "That's a good win. Well deserved."
+      ],
+      [
+        "Mae Orr",
+        "Five titles. How far do you think you can go?"
+      ],
+      [
+        "Player",
+        "I'll find out when I get there."
+      ],
+      [
+        "Hester Bloom",
+        "Sensible answer."
+      ]
+    ],
+    "jazz/arrival": [
+      [
+        "Lionel Ash",
+        "Welcome. We've been expecting you."
+      ],
+      [
+        "Player",
+        "I hope that hasn't put the prices up."
+      ],
+      [
+        "Lionel Ash",
+        "Only for the people who came to watch you."
+      ]
+    ],
+    "jazz/before_1": [
+      [
+        "Odette Bell",
+        "I've been practising all week for this."
+      ],
+      [
+        "Player",
+        "Feeling confident?"
+      ],
+      [
+        "Odette Bell",
+        "I was until my friends arrived. Now I've got an audience to disappoint."
+      ]
+    ],
+    "jazz/won_1": [
+      [
+        "Odette Bell",
+        "I knew what I ought to have done."
+      ],
+      [
+        "Player",
+        "It was close."
+      ],
+      [
+        "Odette Bell",
+        "I know. That's what makes it worse."
+      ],
+      [
+        "Odette Bell",
+        "Anyway. Well played."
+      ]
+    ],
+    "jazz/between": [
+      [
+        "Mara",
+        "You're getting quite a following."
+      ],
+      [
+        "Player",
+        "I didn't expect to see you here."
+      ],
+      [
+        "Mara",
+        "Half my band plays here when they've got the evening free."
+      ],
+      [
+        "Lionel Ash",
+        "Mara tells me you've been asking about Len."
+      ],
+      [
+        "Player",
+        "Nell's trying to find out what happened to him."
+      ],
+      [
+        "Lionel Ash",
+        "I remember him coming here. More interested in the music than most of the players."
+      ],
+      [
+        "Mara",
+        "Did he ever mention hearing something at night?"
+      ],
+      [
+        "Lionel Ash",
+        "Not to me."
+      ]
+    ],
+    "jazz/before_2": [
+      [
+        "Iona",
+        "My sister's in the band tonight. I promised I'd make it to the final."
+      ],
+      [
+        "Player",
+        "I'll try not to take it personally."
+      ],
+      [
+        "Iona",
+        "Neither will I."
+      ]
+    ],
+    "jazz/won_2": [
+      [
+        "Iona",
+        "She'll give me hell for that."
+      ],
+      [
+        "Iona",
+        "Or perhaps not."
+      ]
+    ],
+    "jazz/before_title": [
+      [
+        "Lionel Ash",
+        "Have you ever played Royal Cassino?"
+      ],
+      [
+        "Player",
+        "Not competitively."
+      ],
+      [
+        "Lionel Ash",
+        "There's a Royal match at the Asylum for the winner here. The Voermans have hosted it for years."
+      ],
+      [
+        "Player",
+        "Will it count towards the championship?"
+      ],
+      [
+        "Lionel Ash",
+        "It's part of the circuit, but the game is a little different. They'll explain the arrangements."
+      ],
+      [
+        "Player",
+        "And they're good players?"
+      ],
+      [
+        "Lionel Ash",
+        "Neither likes losing. Particularly to the other."
+      ]
+    ],
+    "jazz/won_title": [
+      [
+        "Lionel Ash",
+        "Magnificent. Thank you for giving them a game worth watching."
+      ],
+      [
+        "Player",
+        "Thank you for having me."
+      ],
+      [
+        "Lionel Ash",
+        "Stay for a drink if you've time. You've earned one."
+      ]
+    ],
+    "jazz/departure": [
+      [
+        "Lionel Ash",
+        "I've sent your result over to the Asylum. They'll be expecting you."
+      ],
+      [
+        "Mara",
+        "Len played there, too."
+      ],
+      [
+        "Player",
+        "I take it everybody remembers him."
+      ],
+      [
+        "Mara",
+        "He was famous for a fortnight. Then something much bigger happened and everybody had their own troubles."
+      ],
+      [
+        "Player",
+        "The flood?"
+      ],
+      [
+        "Mara",
+        "Yes."
+      ]
+    ],
+    "carriage/arrival": [
+      [
+        "Enid Rusk",
+        "You're our champion from the Blue Note, aren't you?"
+      ],
+      [
+        "Player",
+        "That's right."
+      ],
+      [
+        "Enid Rusk",
+        "We've had a good number of bookings from people wanting to watch the matches. I suppose you've something to do with that."
+      ]
+    ],
+    "carriage/before_1": [
+      [
+        "Sable",
+        "Ever played on a moving train?"
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Sable",
+        "Keep your cards well away from the edge. I lost a perfectly good ace under a seat last year."
+      ]
+    ],
+    "carriage/won_1": [
+      [
+        "Sable",
+        "That's my championship finished before we've even arrived."
+      ],
+      [
+        "Player",
+        "Bad luck."
+      ],
+      [
+        "Sable",
+        "No matter. I've still got a weekend away. My wife's been looking forward to it."
+      ]
+    ],
+    "carriage/between": [
+      [
+        "Enid Rusk",
+        "I remember his sister coming to the station. Several times, poor woman."
+      ],
+      [
+        "Player",
+        "The police said somebody saw him board this train."
+      ],
+      [
+        "Enid Rusk",
+        "A porter. Frederick, wasn't it?"
+      ],
+      [
+        "Player",
+        "That's what Nell was told."
+      ],
+      [
+        "Enid Rusk",
+        "Which evening was it?"
+      ],
+      [
+        "Player",
+        "The evening after Len won the championship."
+      ],
+      [
+        "Enid Rusk",
+        "He couldn't have."
+      ],
+      [
+        "Player",
+        "Why?"
+      ],
+      [
+        "Enid Rusk",
+        "Frederick had injured his hand unloading a trunk. I arranged cover for him. He wasn't back until after the flood."
+      ],
+      [
+        "Player",
+        "He could have been at the station anyway."
+      ],
+      [
+        "Enid Rusk",
+        "I suppose he could. But he told the police he'd carried Len's luggage to the carriage. I remember reading that."
+      ],
+      [
+        "Player",
+        "And you don't think he did?"
+      ],
+      [
+        "Enid Rusk",
+        "No. I don't."
+      ],
+      [
+        "Enid Rusk",
+        "I should have thought about it at the time. We were all rather occupied with other things."
+      ]
+    ],
+    "carriage/before_2": [
+      [
+        "Vale",
+        "Everything all right? You look a little distracted."
+      ],
+      [
+        "Player",
+        "Just something I've been told."
+      ],
+      [
+        "Vale",
+        "Well, try to forget it for half an hour. I'd rather you didn't give me an excuse if I win."
+      ]
+    ],
+    "carriage/won_2": [
+      [
+        "Vale",
+        "No excuses from either of us, then."
+      ]
+    ],
+    "carriage/before_title": [
+      [
+        "Enid Rusk",
+        "I've been thinking about that porter."
+      ],
+      [
+        "Player",
+        "So have I."
+      ],
+      [
+        "Enid Rusk",
+        "I can check the old duty book when I'm back at the office. If your friend wants confirmation, she's welcome to it."
+      ],
+      [
+        "Player",
+        "She'd appreciate that."
+      ],
+      [
+        "Enid Rusk",
+        "Well. I think we've kept the others waiting long enough."
+      ]
+    ],
+    "carriage/won_title": [
+      [
+        "Enid Rusk",
+        "Very well played. I was hoping to defend the title at least once more."
+      ],
+      [
+        "Enid Rusk",
+        "I'll send word to Nell when I've checked the dates. She shouldn't have to come all the way up here again."
+      ]
+    ],
+    "salon/arrival": [
+      [
+        "June",
+        "Welcome. I've read about you in the Gazette."
+      ],
+      [
+        "Player",
+        "All favourable, I hope."
+      ],
+      [
+        "June",
+        "Mostly. They do rather enjoy describing you as an outsider."
+      ],
+      [
+        "Player",
+        "Do you mind?"
+      ],
+      [
+        "June",
+        "Not at all. I was one myself."
+      ]
+    ],
+    "salon/before_1": [
+      [
+        "Iona",
+        "I saw your match at the Blue Note."
+      ],
+      [
+        "Player",
+        "Enjoy it?"
+      ],
+      [
+        "Iona",
+        "Very much. I rather wish somebody else had won, now that I've drawn you."
+      ]
+    ],
+    "salon/won_1": [
+      [
+        "Iona",
+        "Well done."
+      ],
+      [
+        "Iona",
+        "Would you believe I've entered this competition every year since my husband died? Never got beyond the second round."
+      ],
+      [
+        "Player",
+        "Will you enter next year?"
+      ],
+      [
+        "Iona",
+        "Certainly. It's the one engagement in my diary I look forward to."
+      ]
+    ],
+    "salon/between": [
+      [
+        "June",
+        "Nell's brother was rather good at this, wasn't he?"
+      ],
+      [
+        "Player",
+        "You knew him?"
+      ],
+      [
+        "June",
+        "I met him once. The evening after he won."
+      ],
+      [
+        "Player",
+        "At the private gathering?"
+      ],
+      [
+        "June",
+        "You know about that?"
+      ],
+      [
+        "Player",
+        "Nell mentioned it."
+      ],
+      [
+        "June",
+        "I was engaged to sing. There were about a dozen guests, perhaps a few more."
+      ],
+      [
+        "Player",
+        "Where was it?"
+      ],
+      [
+        "June",
+        "The old building beyond the eastern headland. I didn't know the people who owned it."
+      ],
+      [
+        "Player",
+        "Was the Host there?"
+      ],
+      [
+        "June",
+        "He introduced me to Len. I remember that quite distinctly."
+      ],
+      [
+        "Player",
+        "Did you see Len leave?"
+      ],
+      [
+        "June",
+        "No. I was sent home before the evening finished."
+      ],
+      [
+        "June",
+        "A few days afterwards, someone came to see me. He asked me not to mention Len's name if anybody enquired about the engagement."
+      ],
+      [
+        "Player",
+        "Why?"
+      ],
+      [
+        "June",
+        "He said it was a private occasion. Then he told me that the people I'd performed for were responsible for quite a lot of my work."
+      ],
+      [
+        "Player",
+        "He threatened you?"
+      ],
+      [
+        "June",
+        "He didn't have to put it quite like that."
+      ]
+    ],
+    "salon/before_2": [
+      [
+        "Vale",
+        "Nell's player. Are you enjoying the grand establishments?"
+      ],
+      [
+        "Player",
+        "Some of them."
+      ],
+      [
+        "Vale",
+        "Sensible. A comfortable chair doesn't necessarily make for pleasant company."
+      ]
+    ],
+    "salon/won_2": [
+      [
+        "Vale",
+        "You've got a difficult match ahead of you. June's terribly good when she's in the right frame of mind."
+      ]
+    ],
+    "salon/before_title": [
+      [
+        "June",
+        "Do you think Nell would want to speak to me?"
+      ],
+      [
+        "Player",
+        "I think she'd appreciate knowing what you've told me."
+      ],
+      [
+        "June",
+        "I should have told her years ago."
+      ],
+      [
+        "Player",
+        "Why didn't you?"
+      ],
+      [
+        "June",
+        "My mother was ill. I was paying for her care. I couldn't afford to lose my engagements."
+      ],
+      [
+        "June",
+        "That's not much use to Nell, is it?"
+      ],
+      [
+        "Player",
+        "It helps explain what happened."
+      ],
+      [
+        "June",
+        "I hope so."
+      ],
+      [
+        "June",
+        "Shall we play? I'd rather not make a miserable evening of it."
+      ]
+    ],
+    "salon/won_title": [
+      [
+        "June",
+        "Well played. I enjoyed that more than I thought I would."
+      ],
+      [
+        "June",
+        "I never understood why that was included with the prizes. One of our patrons insisted upon it."
+      ],
+      [
+        "Player",
+        "Do you remember which patron?"
+      ],
+      [
+        "June",
+        "The gentleman who's been attending most of your matches. I believe you've met him."
+      ]
+    ],
+    "salon/departure": [
+      [
+        "June",
+        "I'll write to Nell."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "June",
+        "No. I should have done it without somebody asking."
+      ]
+    ],
+    "casino/arrival": [
+      [
+        "Marcel Finch",
+        "Welcome to the Palace. Your progress has generated considerable interest among our members."
+      ],
+      [
+        "Player",
+        "I've been enjoying the competition."
+      ],
+      [
+        "Marcel Finch",
+        "As have we. It's been some years since a competitor attracted quite this much attention."
+      ]
+    ],
+    "casino/before_1": [
+      [
+        "Sable",
+        "Did you really start at the Copper Cellar?"
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Sable",
+        "I've never been. What's it like?"
+      ],
+      [
+        "Player",
+        "Good players. Cheap drinks."
+      ],
+      [
+        "Sable",
+        "Sounds perfectly agreeable."
+      ]
+    ],
+    "casino/won_1": [
+      [
+        "Sable",
+        "Splendid game. Thank you."
+      ],
+      [
+        "Player",
+        "Likewise."
+      ],
+      [
+        "Sable",
+        "I might go down to the Cellar myself one evening. Would I be welcome?"
+      ],
+      [
+        "Player",
+        "If you're paying for your own drinks."
+      ],
+      [
+        "Sable",
+        "Fair enough."
+      ]
+    ],
+    "casino/between": [
+      [
+        "Alice Dyer",
+        "Have you seen the photographs they've got upstairs? The ones of the Palace before the flood?"
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Alice Dyer",
+        "Funny. It looks much the same now."
+      ],
+      [
+        "Player",
+        "Wasn't it damaged?"
+      ],
+      [
+        "Alice Dyer",
+        "Not a thing. Down our end, my mother's house was gone by morning."
+      ],
+      [
+        "Alice Dyer",
+        "They held a benefit here afterwards. I remember people buying tickets for more than we'd had to live on in a month."
+      ],
+      [
+        "Player",
+        "Did the money help?"
+      ],
+      [
+        "Alice Dyer",
+        "Some people got something. Some didn't."
+      ],
+      [
+        "Alice Dyer",
+        "I still come here. I like the cards. You'd think I'd have better sense."
+      ]
+    ],
+    "casino/before_2": [
+      [
+        "Quinn",
+        "I've heard quite a lot about you."
+      ],
+      [
+        "Player",
+        "Good things?"
+      ],
+      [
+        "Quinn",
+        "My father considers your run an excellent advertisement for the open championship. My brother considers it a damned nuisance."
+      ],
+      [
+        "Player",
+        "And you?"
+      ],
+      [
+        "Quinn",
+        "I'd like to beat you and form my own opinion."
+      ]
+    ],
+    "casino/won_2": [
+      [
+        "Quinn",
+        "Very good."
+      ],
+      [
+        "Quinn",
+        "I suppose my father will be insufferable at dinner."
+      ]
+    ],
+    "casino/before_title": [
+      [
+        "Marcel Finch",
+        "I understand you've been making enquiries about Leonard."
+      ],
+      [
+        "Player",
+        "His sister asked me to."
+      ],
+      [
+        "Marcel Finch",
+        "Yes. She's written to me on several occasions."
+      ],
+      [
+        "Player",
+        "Did you reply?"
+      ],
+      [
+        "Marcel Finch",
+        "Initially."
+      ],
+      [
+        "Player",
+        "And afterwards?"
+      ],
+      [
+        "Marcel Finch",
+        "I had nothing further to tell her."
+      ],
+      [
+        "Player",
+        "June said she saw him at the gathering."
+      ],
+      [
+        "Marcel Finch",
+        "I wasn't there. I dealt with some of the expenses afterwards."
+      ],
+      [
+        "Player",
+        "What expenses?"
+      ],
+      [
+        "Marcel Finch",
+        "Transport. Accommodation. Payments to various individuals."
+      ],
+      [
+        "Player",
+        "Did any of them concern Len?"
+      ],
+      [
+        "Marcel Finch",
+        "His outstanding wages were collected on instructions from one of the organisers."
+      ],
+      [
+        "Player",
+        "By Len?"
+      ],
+      [
+        "Marcel Finch",
+        "No."
+      ],
+      [
+        "Player",
+        "The police told Nell he'd collected them himself."
+      ],
+      [
+        "Marcel Finch",
+        "I know."
+      ],
+      [
+        "Player",
+        "You knew she believed that?"
+      ],
+      [
+        "Marcel Finch",
+        "Yes."
+      ],
+      [
+        "Player",
+        "Why didn't you tell her?"
+      ],
+      [
+        "Marcel Finch",
+        "The people who instructed me were also responsible for the financing of this establishment. They made their expectations perfectly clear."
+      ],
+      [
+        "Player",
+        "And that was enough?"
+      ],
+      [
+        "Marcel Finch",
+        "At the time, I told myself it was. I had staff who depended upon me. A business to protect."
+      ],
+      [
+        "Marcel Finch",
+        "I won't pretend it was a particularly brave thing to do."
+      ]
+    ],
+    "casino/won_title": [
+      [
+        "Marcel Finch",
+        "Congratulations."
+      ],
+      [
+        "Marcel Finch",
+        "I retained a duplicate of the payment instruction. I'll make it available."
+      ],
+      [
+        "Player",
+        "To Nell?"
+      ],
+      [
+        "Marcel Finch",
+        "Yes. And anybody else who has a legitimate interest in it."
+      ],
+      [
+        "Player",
+        "What about the people who finance the Palace?"
+      ],
+      [
+        "Marcel Finch",
+        "I imagine they'll have something to say."
+      ]
+    ],
+    "penthouse/arrival": [
+      [
+        "Sylvia Crane",
+        "Welcome. You'll have to excuse the state of the place. We've rather more work than room at present."
+      ],
+      [
+        "Player",
+        "What sort of work?"
+      ],
+      [
+        "Sylvia Crane",
+        "Observations, mostly. Though at this time of year we spend a considerable amount of time observing clouds."
+      ]
+    ],
+    "penthouse/before_1": [
+      [
+        "Dorian Quill",
+        "I missed your Palace match. I've been on the night watch all week."
+      ],
+      [
+        "Player",
+        "Looking at stars?"
+      ],
+      [
+        "Dorian Quill",
+        "When there are any to see. When there aren't, I play quite a lot of Cassino against myself."
+      ]
+    ],
+    "penthouse/won_1": [
+      [
+        "Dorian Quill",
+        "I shall have to find somebody better to practise against."
+      ],
+      [
+        "Player",
+        "You played well."
+      ],
+      [
+        "Dorian Quill",
+        "Thank you. I thought so, too, until about halfway through."
+      ]
+    ],
+    "penthouse/between": [
+      [
+        "Sylvia Crane",
+        "{instrument_question}"
+      ],
+      [
+        "Player",
+        "{fragment_source}"
+      ],
+      [
+        "Sylvia Crane",
+        "{instrument_tracing}"
+      ],
+      [
+        "Sylvia Crane",
+        "Look at the scale here. The divisions continue beyond the edge. It's part of a larger mechanism."
+      ],
+      [
+        "Player",
+        "A collector's been trying to buy them."
+      ],
+      [
+        "Sylvia Crane",
+        "Has he told you what they are?"
+      ],
+      [
+        "Player",
+        "An old instrument. Nothing more."
+      ],
+      [
+        "Sylvia Crane",
+        "Well, he's right about that much."
+      ],
+      [
+        "Sylvia Crane",
+        "These markings describe the positions of celestial bodies relative to one another. At least, some of them do."
+      ],
+      [
+        "Player",
+        "And the others?"
+      ],
+      [
+        "Sylvia Crane",
+        "I haven't the faintest idea."
+      ],
+      [
+        "Player",
+        "Could they be wrong?"
+      ],
+      [
+        "Sylvia Crane",
+        "Of course. It could be the work of somebody with more imagination than education."
+      ],
+      [
+        "Sylvia Crane",
+        "But it's remarkably accurate where it corresponds to anything we know. That's what I find peculiar."
+      ]
+    ],
+    "penthouse/before_2": [
+      [
+        "Celeste",
+        "Sylvia tells me you've found something interesting."
+      ],
+      [
+        "Player",
+        "She seems to think so."
+      ],
+      [
+        "Celeste",
+        "You should see her when somebody brings in an old telescope. We lose her for a fortnight."
+      ]
+    ],
+    "penthouse/won_2": [
+      [
+        "Celeste",
+        "Well, there's a free evening I hadn't expected."
+      ],
+      [
+        "Player",
+        "Plans?"
+      ],
+      [
+        "Celeste",
+        "Sleep. An extraordinary luxury in my profession."
+      ]
+    ],
+    "penthouse/before_title": [
+      [
+        "Sylvia Crane",
+        "I think the pieces would form something approximately egg-shaped when assembled. The sections appear to rotate independently."
+      ],
+      [
+        "Player",
+        "Would you know how to operate it?"
+      ],
+      [
+        "Sylvia Crane",
+        "Not without seeing the entire thing. I couldn't even tell you whether it was designed to measure something or locate it."
+      ],
+      [
+        "Player",
+        "The collector seems to know."
+      ],
+      [
+        "Sylvia Crane",
+        "Then I'd very much like to speak to him."
+      ],
+      [
+        "Sylvia Crane",
+        "Anyway, enough of that. I've got a championship to defend."
+      ]
+    ],
+    "penthouse/won_title": [
+      [
+        "Sylvia Crane",
+        "Oh, well done."
+      ],
+      [
+        "Sylvia Crane",
+        "I knew exactly what you were trying to do towards the end. I simply couldn't do anything about it."
+      ],
+      [
+        "Sylvia Crane",
+        "If you ever find out what that instrument was made to do, I'd appreciate hearing about it."
+      ]
+    ],
+    "penthouse/departure": [
+      [
+        "The Stranger",
+        "I understand Miss Crane has been examining the engravings."
+      ],
+      [
+        "Player",
+        "She thinks they're astronomical."
+      ],
+      [
+        "The Stranger",
+        "She's a clever woman."
+      ],
+      [
+        "Player",
+        "Perhaps you could tell her what they're for."
+      ],
+      [
+        "The Stranger",
+        "Perhaps I could. But I don't possess all the parts."
+      ],
+      [
+        "Player",
+        "You seem quite determined to get them."
+      ],
+      [
+        "The Stranger",
+        "I've spent a very long time looking."
+      ]
+    ],
+    "vault/arrival": [
+      [
+        "Dorian Quill",
+        "{player}. Welcome."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "Dorian Quill",
+        "Agnes has been following your results. I think she's rather hoping you'll beat me."
+      ],
+      [
+        "Agnes Roe",
+        "I've backed you every year, Dorian."
+      ],
+      [
+        "Dorian Quill",
+        "Exactly. She might like a change."
+      ]
+    ],
+    "vault/before_1": [
+      [
+        "Agnes Roe",
+        "You ought to know that every result in this room is checked twice."
+      ],
+      [
+        "Player",
+        "Has there been trouble before?"
+      ],
+      [
+        "Agnes Roe",
+        "No. We're just the sort of people who check everything twice."
+      ]
+    ],
+    "vault/won_1": [
+      [
+        "Agnes Roe",
+        "Would you mind if I checked the count?"
+      ],
+      [
+        "Player",
+        "By all means."
+      ],
+      [
+        "Agnes Roe",
+        "Yes. Quite right. Congratulations."
+      ]
+    ],
+    "vault/between": [
+      [
+        "Agnes Roe",
+        "June was here a few days ago. She told me what she'd said to you."
+      ],
+      [
+        "Player",
+        "About the gathering?"
+      ],
+      [
+        "Agnes Roe",
+        "Yes. I think it's time somebody showed you this."
+      ],
+      [
+        "Dorian Quill",
+        "The old observatory on the eastern headland was bought privately. Nine subscribers contributed to the purchase and restoration."
+      ],
+      [
+        "Player",
+        "Who were they?"
+      ],
+      [
+        "Dorian Quill",
+        "I think you'll recognise one of the names."
+      ],
+      [
+        "Player",
+        "What did they use it for?"
+      ],
+      [
+        "",
+        "The Host's name appears among the nine subscribers."
+      ],
+      [
+        "Dorian Quill",
+        "Scientific experiments, according to the account descriptions. Equipment, instruments and some fairly expensive work on the building."
+      ],
+      [
+        "Agnes Roe",
+        "Look at the date the payments stopped."
+      ],
+      [
+        "Player",
+        "Nothing afterwards?"
+      ],
+      [
+        "Dorian Quill",
+        "Not through this account."
+      ],
+      [
+        "Agnes Roe",
+        "There were a few smaller payments elsewhere. Coal, repairs, that sort of thing."
+      ],
+      [
+        "Player",
+        "Somebody was still using it?"
+      ],
+      [
+        "Dorian Quill",
+        "Possibly. We can establish what somebody paid for. We can't establish who was actually there."
+      ]
+    ],
+    "vault/before_2": [
+      [
+        "Vale",
+        "You look as though you've been reading something rather depressing."
+      ],
+      [
+        "Player",
+        "A little."
+      ],
+      [
+        "Vale",
+        "I know the feeling. I spent the morning doing the brewery's accounts."
+      ]
+    ],
+    "vault/won_2": [
+      [
+        "Vale",
+        "That's the closest I've ever come to the title match."
+      ],
+      [
+        "Player",
+        "There's always next year."
+      ],
+      [
+        "Vale",
+        "I hope so."
+      ]
+    ],
+    "vault/before_title": [
+      [
+        "Dorian Quill",
+        "I understand the Gazette intends to publish something about Leonard."
+      ],
+      [
+        "Player",
+        "They've been asking questions."
+      ],
+      [
+        "Dorian Quill",
+        "There'll be objections."
+      ],
+      [
+        "Player",
+        "From the people on that list?"
+      ],
+      [
+        "Dorian Quill",
+        "Among others."
+      ],
+      [
+        "Dorian Quill",
+        "I've spent rather too much of my professional life distinguishing between what I know and what I can comfortably afford to say."
+      ],
+      [
+        "Player",
+        "And now?"
+      ],
+      [
+        "Dorian Quill",
+        "Now I think the distinction has become inconvenient."
+      ]
+    ],
+    "vault/won_title": [
+      [
+        "Dorian Quill",
+        "Very good. You've beaten me fairly."
+      ],
+      [
+        "Agnes Roe",
+        "I wish Nell could have seen that."
+      ],
+      [
+        "Player",
+        "Has she been here before?"
+      ],
+      [
+        "Agnes Roe",
+        "Once or twice. Looking for Len, mostly."
+      ],
+      [
+        "Agnes Roe",
+        "We weren't much help to her, were we?"
+      ],
+      [
+        "Dorian Quill",
+        "No."
+      ]
+    ],
+    "vault/departure": [
+      [
+        "Mae Orr",
+        "I've been to see Miss Rusk. And Mr Finch."
+      ],
+      [
+        "Player",
+        "What did they tell you?"
+      ],
+      [
+        "Mae Orr",
+        "Enough to establish that the police account was wrong. Rather more than I'm comfortable printing without giving the people involved an opportunity to respond."
+      ],
+      [
+        "Player",
+        "Have you spoken to the Host?"
+      ],
+      [
+        "Mae Orr",
+        "I've asked for an interview. He's declined twice."
+      ],
+      [
+        "Player",
+        "I'll be seeing him soon enough."
+      ],
+      [
+        "Mae Orr",
+        "I imagine that's beginning to concern him."
+      ]
+    ],
+    "scarlet_ring/arrival": [
+      [
+        "Ida Knuckles",
+        "Well, look who's made it."
+      ],
+      [
+        "Player",
+        "Almost there."
+      ],
+      [
+        "Ida Knuckles",
+        "Almost. You've still got me."
+      ],
+      [
+        "Beatrice Pike",
+        "Nell wanted to come herself."
+      ],
+      [
+        "Player",
+        "Why didn't she?"
+      ],
+      [
+        "Beatrice Pike",
+        "Somebody's got to keep the Cellar open. She's listening out for the results."
+      ],
+      [
+        "Player",
+        "How is she?"
+      ],
+      [
+        "Beatrice Pike",
+        "Nervous. Proud. Not sleeping particularly well."
+      ],
+      [
+        "Beatrice Pike",
+        "She's had letters from June and Enid."
+      ],
+      [
+        "Player",
+        "Good."
+      ],
+      [
+        "Beatrice Pike",
+        "I think you've given her more in a few weeks than anybody else has managed in six years."
+      ]
+    ],
+    "scarlet_ring/before_1": [
+      [
+        "Gideon Slate",
+        "I've been trying to reach this final for eleven years."
+      ],
+      [
+        "Player",
+        "Best of luck."
+      ],
+      [
+        "Gideon Slate",
+        "Thank you. I mean that."
+      ]
+    ],
+    "scarlet_ring/won_1": [
+      [
+        "Gideon Slate",
+        "Eleven years."
+      ],
+      [
+        "Player",
+        "It was a good match."
+      ],
+      [
+        "Gideon Slate",
+        "Yes."
+      ],
+      [
+        "Gideon Slate",
+        "Give the Host a proper game, will you?"
+      ],
+      [
+        "Player",
+        "I'll do my best."
+      ]
+    ],
+    "scarlet_ring/between": [
+      [
+        "Ida Knuckles",
+        "You've heard what they're doing with next year's competition?"
+      ],
+      [
+        "Player",
+        "Something about invitations."
+      ],
+      [
+        "Ida Knuckles",
+        "The big houses want to choose their own fields. No more guaranteed open entry."
+      ],
+      [
+        "Player",
+        "Why?"
+      ],
+      [
+        "Ida Knuckles",
+        "Money, mostly. They reckon the famous players bring bigger crowds. Which is true enough."
+      ],
+      [
+        "Player",
+        "What happens to everybody else?"
+      ],
+      [
+        "Ida Knuckles",
+        "That's the trouble."
+      ],
+      [
+        "Ida Knuckles",
+        "Whoever wins gets to name a room. Last little bit of the old arrangement they haven't managed to get rid of."
+      ],
+      [
+        "Player",
+        "Would you name the Ring?"
+      ],
+      [
+        "Ida Knuckles",
+        "Probably not."
+      ],
+      [
+        "Player",
+        "Really?"
+      ],
+      [
+        "Ida Knuckles",
+        "We've got money. We've got members. We'd manage."
+      ],
+      [
+        "Ida Knuckles",
+        "Somewhere like the Cellar might not."
+      ]
+    ],
+    "scarlet_ring/before_2": [
+      [
+        "Otto Pines",
+        "I've watched you play half a dozen times now."
+      ],
+      [
+        "Player",
+        "Found anything useful?"
+      ],
+      [
+        "Otto Pines",
+        "A few things, I hope."
+      ]
+    ],
+    "scarlet_ring/won_2": [
+      [
+        "Otto Pines",
+        "Not enough, apparently."
+      ],
+      [
+        "Otto Pines",
+        "You've had a remarkable season."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ]
+    ],
+    "scarlet_ring/before_title": [
+      [
+        "Ida Knuckles",
+        "You ready?"
+      ],
+      [
+        "Player",
+        "As ready as I'll ever be."
+      ],
+      [
+        "Ida Knuckles",
+        "Good. I don't want to hear afterwards that you were thinking about something else."
+      ],
+      [
+        "Ida Knuckles",
+        "Just you, me and the cards. All right?"
+      ],
+      [
+        "Player",
+        "All right."
+      ]
+    ],
+    "scarlet_ring/won_title": [
+      [
+        "Ida Knuckles",
+        "Go on, then. Get yourself that cup."
+      ],
+      [
+        "Beatrice Pike",
+        "You're going to be sick of seeing your own photograph by the time this is finished."
+      ],
+      [
+        "Player",
+        "I hope so."
+      ],
+      [
+        "Beatrice Pike",
+        "Come here."
+      ],
+      [
+        "Beatrice Pike",
+        "You've done us proud."
+      ]
+    ],
+    "scarlet_ring/departure": [
+      [
+        "The Stranger",
+        "You've done exceptionally well. Not merely at the tables."
+      ],
+      [
+        "Player",
+        "You're still interested in the pieces?"
+      ],
+      [
+        "The Stranger",
+        "Very much so."
+      ],
+      [
+        "Player",
+        "You haven't told me what they do."
+      ],
+      [
+        "The Stranger",
+        "They were made to answer a question."
+      ],
+      [
+        "Player",
+        "What question?"
+      ],
+      [
+        "The Stranger",
+        "I don't think you'd find my explanation particularly convincing."
+      ],
+      [
+        "Player",
+        "Try me."
+      ],
+      [
+        "The Stranger",
+        "Another time, perhaps."
+      ]
+    ],
+    "host/arrival": [
+      [
+        "The Host",
+        "{player}. Welcome."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "The Host",
+        "I've been looking forward to meeting you properly. I watched your match at the Palace."
+      ],
+      [
+        "Player",
+        "I didn't realise you were there."
+      ],
+      [
+        "The Host",
+        "I generally find a seat somewhere."
+      ],
+      [
+        "The Host",
+        "{titles} titles. Quite an accomplishment."
+      ],
+      [
+        "Player",
+        "It's been a long season."
+      ],
+      [
+        "The Host",
+        "Yes. The good ones always are."
+      ]
+    ],
+    "host/before_title": [
+      [
+        "The Host",
+        "I understand you've been speaking to people about Leonard."
+      ],
+      [
+        "Player",
+        "His sister asked me to."
+      ],
+      [
+        "The Host",
+        "Nell."
+      ],
+      [
+        "Player",
+        "She deserves to know what happened."
+      ],
+      [
+        "The Host",
+        "I agree."
+      ],
+      [
+        "Player",
+        "Then why hasn't anybody told her?"
+      ],
+      [
+        "The Host",
+        "Because those of us who could have done so found it easier not to."
+      ],
+      [
+        "The Host",
+        "I've prepared something for the Gazette. Their reporter is here this evening."
+      ],
+      [
+        "Player",
+        "What is it?"
+      ],
+      [
+        "The Host",
+        "An account of what occurred after Leonard's disappearance. As much of it as I can honestly attest to."
+      ],
+      [
+        "Player",
+        "Will you give it to me?"
+      ],
+      [
+        "The Host",
+        "Yes."
+      ],
+      [
+        "The Host",
+        "I should like to finish the championship first. We've a room full of people who have come a considerable distance to watch us play."
+      ]
+    ],
+    "host/won_title": [
+      [
+        "The Host",
+        "That's the championship."
+      ],
+      [
+        "The Host",
+        "Congratulations."
+      ]
+    ],
+    "asylum/jeanette_arrival": [
+      [
+        "Jeanette Voerman",
+        "Well, aren't you lovely? You're the one everybody's been talking about."
+      ],
+      [
+        "Player",
+        "Depends what they've been saying."
+      ],
+      [
+        "Jeanette Voerman",
+        "Nothing nearly as interesting as I was hoping."
+      ],
+      [
+        "Jeanette Voerman",
+        "Jeanette. And you are?"
+      ],
+      [
+        "Player",
+        "{player}"
+      ],
+      [
+        "Jeanette Voerman",
+        "Much nicer than having to read it off a scorecard."
+      ]
+    ],
+    "asylum/therese_arrival": [
+      [
+        "Therese Voerman",
+        "Therese Voerman. I don't believe we've been introduced."
+      ],
+      [
+        "Player",
+        "{player}"
+      ],
+      [
+        "Therese Voerman",
+        "Of course. I've been following the results. You've made quite an impression."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "Therese Voerman",
+        "I reserve my judgement until I've played somebody myself. Shall we?"
+      ]
+    ],
+    "asylum/jeanette_before": [
+      [
+        "Jeanette Voerman",
+        "Your admirer was here earlier."
+      ],
+      [
+        "Player",
+        "Which admirer?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Tall. Expensive coat. Buys drinks for people and doesn't touch his own."
+      ],
+      [
+        "Player",
+        "The collector?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Is that what he's calling himself?"
+      ],
+      [
+        "Player",
+        "He's interested in some of the prizes."
+      ],
+      [
+        "Jeanette Voerman",
+        "So I gathered. He wanted me to speak to Therese about putting certain things in the prize cases. Very particular about it, too."
+      ],
+      [
+        "Player",
+        "Did she agree?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Darling, Therese doesn't even let me choose what's in the drinks cabinet."
+      ],
+      [
+        "Jeanette Voerman",
+        "Come on. Let's see whether you're as good as they say."
+      ]
+    ],
+    "asylum/therese_before": [
+      [
+        "Therese Voerman",
+        "I understand you've been approached by a collector who attends the championship."
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Therese Voerman",
+        "He offered to underwrite part of our programme next season. A considerable sum."
+      ],
+      [
+        "Player",
+        "You turned him down?"
+      ],
+      [
+        "Therese Voerman",
+        "He wanted approval over the prizes. I asked him why that was necessary. His explanation was unsatisfactory."
+      ],
+      [
+        "Player",
+        "He's interested in some old metalwork."
+      ],
+      [
+        "Therese Voerman",
+        "Apparently. There are more straightforward ways of purchasing antiques than financing a gambling competition."
+      ],
+      [
+        "Therese Voerman",
+        "In any event, I have no intention of surrendering control of my establishment."
+      ]
+    ],
+    "asylum/jeanette_won": [
+      [
+        "Jeanette Voerman",
+        "Oh, you little devil."
+      ],
+      [
+        "Jeanette Voerman",
+        "I was rather hoping to impress you."
+      ],
+      [
+        "Player",
+        "You did."
+      ],
+      [
+        "Jeanette Voerman",
+        "Careful. I might believe you."
+      ],
+      [
+        "Jeanette Voerman",
+        "I knew Len. He came here a few times."
+      ],
+      [
+        "Player",
+        "Nell asked me to find out what I could about him."
+      ],
+      [
+        "Jeanette Voerman",
+        "Has she really been looking all this time?"
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Jeanette Voerman",
+        "I saw him. After he disappeared."
+      ],
+      [
+        "Player",
+        "Where?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Across the road. I was coming home. I called to him and he just stood there."
+      ],
+      [
+        "Player",
+        "Did he recognise you?"
+      ],
+      [
+        "Jeanette Voerman",
+        "No. He asked me what year it was."
+      ],
+      [
+        "Player",
+        "What did you tell him?"
+      ],
+      [
+        "Jeanette Voerman",
+        "I told him. He looked absolutely terrified."
+      ],
+      [
+        "Player",
+        "What happened then?"
+      ],
+      [
+        "Jeanette Voerman",
+        "A motorcar came between us. By the time I got across the road he'd gone."
+      ],
+      [
+        "Player",
+        "Did you tell Nell?"
+      ],
+      [
+        "Jeanette Voerman",
+        "No."
+      ],
+      [
+        "Player",
+        "Why not?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Because I couldn't find him again. Because I thought I might have been mistaken. Because I kept putting it off."
+      ],
+      [
+        "Jeanette Voerman",
+        "Pick whichever answer makes me sound least awful."
+      ]
+    ],
+    "asylum/therese_won": [
+      [
+        "Therese Voerman",
+        "Very good."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "Therese Voerman",
+        "I dislike being beaten, but I appreciate a competent opponent."
+      ],
+      [
+        "Therese Voerman",
+        "I arranged accommodation for him during his visit. Perfectly pleasant young man."
+      ],
+      [
+        "Player",
+        "Do you remember the night he disappeared?"
+      ],
+      [
+        "Therese Voerman",
+        "I received a telephone call a day or two afterwards. I was told he had left Cloverleaf and that his accommodation was no longer required."
+      ],
+      [
+        "Player",
+        "Who called?"
+      ],
+      [
+        "Therese Voerman",
+        "One of the championship's patrons. Someone whose word I had no particular reason to doubt at the time."
+      ],
+      [
+        "Therese Voerman",
+        "My sister subsequently claimed to have seen him."
+      ],
+      [
+        "Player",
+        "After he'd left?"
+      ],
+      [
+        "Therese Voerman",
+        "Several months afterwards. She was quite insistent."
+      ],
+      [
+        "Player",
+        "What did she say?"
+      ],
+      [
+        "Therese Voerman",
+        "That he hadn't recognised her. He asked her what year it was and disappeared before she could speak to him properly."
+      ],
+      [
+        "Player",
+        "Did you believe her?"
+      ],
+      [
+        "Therese Voerman",
+        "No. I thought she'd mistaken somebody else for him."
+      ],
+      [
+        "Player",
+        "And now?"
+      ],
+      [
+        "Therese Voerman",
+        "Now I find it rather troubling that someone was so anxious to have his affairs concluded."
+      ],
+      [
+        "Therese Voerman",
+        "I should at least have made further enquiries."
+      ]
+    ],
+    "asylum/jeanette_invite": [
+      [
+        "Jeanette Voerman",
+        "Are you going straight back to your room?"
+      ],
+      [
+        "Player",
+        "I hadn't decided."
+      ],
+      [
+        "Jeanette Voerman",
+        "Stay with me tonight."
+      ],
+      [
+        "Player",
+        "Is that how you entertain every champion?"
+      ],
+      [
+        "Jeanette Voerman",
+        "No."
+      ],
+      [
+        "Jeanette Voerman",
+        "I'd like you to stay. That's all."
+      ]
+    ],
+    "asylum/therese_invite": [
+      [
+        "Therese Voerman",
+        "Do you have somewhere you need to be this evening?"
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Therese Voerman",
+        "Good. I've finished my appointments. I should like you to stay."
+      ],
+      [
+        "Player",
+        "With you?"
+      ],
+      [
+        "Therese Voerman",
+        "I thought that was sufficiently clear."
+      ],
+      [
+        "Therese Voerman",
+        "I don't make the invitation lightly."
+      ]
+    ],
+    "final/account": [
+      [
+        "The Host",
+        "Leonard was my guest at the Tide Observatory on the evening he disappeared."
+      ],
+      [
+        "Player",
+        "What happened there?"
+      ],
+      [
+        "The Host",
+        "There was an experiment. An instrument had been brought to the building. Something occurred during its operation, and Leonard disappeared."
+      ],
+      [
+        "Player",
+        "Disappeared?"
+      ],
+      [
+        "The Host",
+        "He was present one moment. He was not present the next. I appreciate how that sounds."
+      ],
+      [
+        "Player",
+        "And nobody reported it?"
+      ],
+      [
+        "The Host",
+        "We discussed it. Several of the people present were extremely concerned about the consequences of an investigation."
+      ],
+      [
+        "Player",
+        "So you told the police he'd left town."
+      ],
+      [
+        "The Host",
+        "Yes."
+      ],
+      [
+        "Player",
+        "His wages?"
+      ],
+      [
+        "The Host",
+        "I authorised their collection. One of the clerks acted on our instructions."
+      ],
+      [
+        "Player",
+        "The porter?"
+      ],
+      [
+        "The Host",
+        "He was paid to provide a statement."
+      ],
+      [
+        "Player",
+        "Nell believed you."
+      ],
+      [
+        "The Host",
+        "I know."
+      ],
+      [
+        "Player",
+        "She thought he'd abandoned her."
+      ],
+      [
+        "The Host",
+        "She came to see me. More than once."
+      ],
+      [
+        "The Host",
+        "I told her I had no information that would be of assistance."
+      ],
+      [
+        "Player",
+        "For six years?"
+      ],
+      [
+        "The Host",
+        "Yes."
+      ],
+      [
+        "The Host",
+        "I've put my own involvement in writing. I'm prepared to answer for it."
+      ],
+      [
+        "The Host",
+        "It should have been done a long time ago."
+      ]
+    ],
+    "final/return": [
+      [
+        "Kit",
+        "What did I tell you?"
+      ],
+      [
+        "Beatrice Pike",
+        "You said they'd lose at the Palace."
+      ],
+      [
+        "Kit",
+        "I said they might lose at the Palace. Entirely different thing."
+      ],
+      [
+        "Beatrice Pike",
+        "Of course."
+      ],
+      [
+        "Nell",
+        "Leave them alone, both of you."
+      ],
+      [
+        "Kit",
+        "We could fill that with beer."
+      ],
+      [
+        "Nell",
+        "Let me see it."
+      ],
+      [
+        "Nell",
+        "I'd forgotten how big it was."
+      ],
+      [
+        "Nell",
+        "You've done wonderfully."
+      ]
+    ],
+    "final/truth": [
+      [
+        "Player",
+        "I spoke to the Host."
+      ],
+      [
+        "Nell",
+        "And?"
+      ],
+      [
+        "Player",
+        "Len never collected his wages."
+      ],
+      [
+        "Nell",
+        "What?"
+      ],
+      [
+        "Player",
+        "Someone collected them on the Host's instructions. The porter was paid to say he'd seen Len leave."
+      ],
+      [
+        "Nell",
+        "He didn't take them?"
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Nell",
+        "His wages?"
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Nell",
+        "I was so angry with him."
+      ],
+      [
+        "Nell",
+        "I'd been putting money aside for a new stove. He said he'd pay the other half when he got his wages. I thought he'd taken the lot and gone."
+      ],
+      [
+        "Nell",
+        "I spent months being angry with him."
+      ],
+      [
+        "Player",
+        "You believed what you were told."
+      ],
+      [
+        "Nell",
+        "Yes."
+      ],
+      [
+        "Nell",
+        "Those bastards."
+      ],
+      [
+        "Nell",
+        "All that time."
+      ],
+      [
+        "Nell",
+        "Thank you for finding out."
+      ]
+    ],
+    "tide/ninth": [
+      [
+        "The Host",
+        "May I see something? The pieces you've been collecting."
+      ],
+      [
+        "The Host",
+        "All eight."
+      ],
+      [
+        "Player",
+        "You recognise them?"
+      ],
+      [
+        "The Host",
+        "Yes."
+      ],
+      [
+        "The Host",
+        "I've had this for six years."
+      ],
+      [
+        "Player",
+        "Why?"
+      ],
+      [
+        "The Host",
+        "Because I didn't want anyone putting the instrument together again."
+      ],
+      [
+        "Player",
+        "What happened to the other pieces?"
+      ],
+      [
+        "The Host",
+        "We divided them among ourselves after the experiment. Nine people. Nine pieces. It seemed the safest arrangement at the time."
+      ],
+      [
+        "Player",
+        "And now they're championship prizes."
+      ],
+      [
+        "The Host",
+        "Some of those men are dead. Their possessions have been sold or dispersed. Your collector has evidently been quite industrious."
+      ],
+      [
+        "Player",
+        "You know him?"
+      ],
+      [
+        "The Host",
+        "I know what he wants."
+      ],
+      [
+        "Player",
+        "Which is?"
+      ],
+      [
+        "The Host",
+        "To repeat the experiment."
+      ],
+      [
+        "The Host",
+        "How much has he offered you?"
+      ],
+      [
+        "Player",
+        "{trade_offer}"
+      ],
+      [
+        "The Host",
+        "And you kept the pieces."
+      ],
+      [
+        "Player",
+        "I wanted to know what they were."
+      ],
+      [
+        "The Host",
+        "Six years ago, I was convinced Leonard was dead. Then your friends at the Asylum said they'd seen him."
+      ],
+      [
+        "Player",
+        "You believe them?"
+      ],
+      [
+        "The Host",
+        "I believe it's possible."
+      ],
+      [
+        "The Host",
+        "I don't know whether there's anything left to find. But I think you deserve the opportunity to look."
+      ]
+    ],
+    "tide/assemble": [
+      [
+        "Sylvia Crane",
+        "Good heavens."
+      ],
+      [
+        "Sylvia Crane",
+        "The sections move independently. I was right about that."
+      ],
+      [
+        "Player",
+        "Can you make it work?"
+      ],
+      [
+        "Sylvia Crane",
+        "I can establish how these markings are meant to align."
+      ],
+      [
+        "Player",
+        "And then?"
+      ],
+      [
+        "Sylvia Crane",
+        "Then I'd strongly advise against doing anything until we understand what it is."
+      ],
+      [
+        "Sylvia Crane",
+        "These figures correspond to the latitude of the old observatory. Or sufficiently close to it."
+      ],
+      [
+        "Player",
+        "That's where it was used before."
+      ],
+      [
+        "Sylvia Crane",
+        "Who told you that?"
+      ],
+      [
+        "Player",
+        "The man who kept the final piece."
+      ],
+      [
+        "Sylvia Crane",
+        "What happened when they used it?"
+      ],
+      [
+        "Player",
+        "Someone disappeared."
+      ],
+      [
+        "Sylvia Crane",
+        "You might have mentioned that earlier."
+      ]
+    ],
+    "tide/len": [
+      [
+        "Len",
+        "You've taken your time."
+      ],
+      [
+        "Player",
+        "Len?"
+      ],
+      [
+        "Len",
+        "Yes."
+      ],
+      [
+        "Len",
+        "How's Nell?"
+      ],
+      [
+        "Player",
+        "She's been looking for you."
+      ],
+      [
+        "Len",
+        "I know."
+      ],
+      [
+        "Player",
+        "For six years."
+      ],
+      [
+        "Len",
+        "Is that how long it's been?"
+      ],
+      [
+        "Player",
+        "You don't know?"
+      ],
+      [
+        "Len",
+        "Sometimes."
+      ],
+      [
+        "Len",
+        "I was at the dinner. We came down here afterwards. There was a light, or something like one. Everybody started shouting."
+      ],
+      [
+        "Len",
+        "I thought I'd fallen asleep."
+      ],
+      [
+        "Player",
+        "You've been here ever since?"
+      ],
+      [
+        "Len",
+        "Not here exactly."
+      ],
+      [
+        "Len",
+        "You've got the cup, haven't you?"
+      ],
+      [
+        "Player",
+        "How do you know about that?"
+      ],
+      [
+        "Len",
+        "Nell put it on the table. Kit wanted to fill it with beer."
+      ],
+      [
+        "Player",
+        "You weren't there."
+      ],
+      [
+        "Len",
+        "No."
+      ],
+      [
+        "Len",
+        "But I remember it."
+      ]
+    ],
+    "tide/watch": [
+      [
+        "Len",
+        "Did she tell you about Father's watch?"
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Len",
+        "She used to wind it every evening, even after it stopped working."
+      ],
+      [
+        "Len",
+        "I told her she was wasting her time. She said it wasn't my watch."
+      ],
+      [
+        "Len",
+        "She told you she'd left it exactly where I'd put it, didn't she?"
+      ],
+      [
+        "Player",
+        "How could you know that?"
+      ],
+      [
+        "Len",
+        "I don't know."
+      ]
+    ],
+    "tide/approach": [
+      [
+        "Len",
+        "We ought to move."
+      ],
+      [
+        "Player",
+        "Why?"
+      ],
+      [
+        "Len",
+        "It starts like that."
+      ],
+      [
+        "Player",
+        "What does?"
+      ],
+      [
+        "Len",
+        "Don't look out of the window."
+      ],
+      [
+        "",
+        "The sea reaches up into the sky. For a moment you can see the edge of something built beneath it."
+      ],
+      [
+        "Player",
+        "Can we get out?"
+      ],
+      [
+        "Len",
+        "I've tried."
+      ],
+      [
+        "Len",
+        "Sit down a moment."
+      ],
+      [
+        "Player",
+        "What?"
+      ],
+      [
+        "Len",
+        "The cards. I can remember the cards."
+      ],
+      [
+        "Len",
+        "When I can remember the order of things, the room stays where it is."
+      ],
+      [
+        "Len",
+        "Four cards each. Four on the table."
+      ]
+    ],
+    "tide/before": [
+      [
+        "Cthulhu",
+        "You have been here before."
+      ],
+      [
+        "Player",
+        "No."
+      ],
+      [
+        "Cthulhu",
+        "You will be."
+      ]
+    ],
+    "tide/during": [
+      [
+        "Cthulhu",
+        "Your sister is waiting."
+      ],
+      [
+        "Cthulhu",
+        "The water has not yet risen."
+      ],
+      [
+        "Cthulhu",
+        "You remember the drowning."
+      ]
+    ],
+    "tide/won": [
+      [
+        "Len",
+        "There you are."
+      ],
+      [
+        "Len",
+        "I thought I'd lost you."
+      ]
+    ],
+    "tide/rescue": [
+      [
+        "Player",
+        "Come on. Nell's waiting for you."
+      ],
+      [
+        "Len",
+        "Can we go?"
+      ],
+      [
+        "Player",
+        "We're going to try."
+      ],
+      [
+        "Len",
+        "What if I've already been back?"
+      ],
+      [
+        "Player",
+        "Then you're coming back again."
+      ]
+    ],
+    "tide/home": [
+      [
+        "Nell",
+        "Len?"
+      ],
+      [
+        "Len",
+        "Hello, Nell."
+      ],
+      [
+        "Nell",
+        "Oh, God."
+      ],
+      [
+        "Len",
+        "You've cut your hair."
+      ],
+      [
+        "Nell",
+        "Six years, you bloody idiot."
+      ],
+      [
+        "Len",
+        "I know."
+      ],
+      [
+        "Nell",
+        "Where have you been?"
+      ],
+      [
+        "Len",
+        "I don't know how to tell you."
+      ],
+      [
+        "Nell",
+        "It doesn't matter."
+      ]
+    ],
+    "tide/reunion": [
+      [
+        "Kit",
+        "We'll have you back playing before the week's out."
+      ],
+      [
+        "Len",
+        "What year did you win the Cellar title?"
+      ],
+      [
+        "Kit",
+        "I haven't won it."
+      ],
+      [
+        "Len",
+        "Oh."
+      ]
+    ],
+    "tide/destroy": [
+      [
+        "Len",
+        "You'll have to go first."
+      ],
+      [
+        "Player",
+        "Come with me."
+      ],
+      [
+        "Len",
+        "I don't think I can. Not if you're going to break it."
+      ],
+      [
+        "Player",
+        "There must be another way."
+      ],
+      [
+        "Len",
+        "I've had quite a long time to look."
+      ],
+      [
+        "Len",
+        "Tell Nell I didn't leave her."
+      ]
+    ],
+    "tide/alone": [
+      [
+        "Player",
+        "I found him."
+      ],
+      [
+        "Nell",
+        "Where?"
+      ],
+      [
+        "Nell",
+        "And you left him there?"
+      ],
+      [
+        "Player",
+        "I couldn't bring him back without keeping the instrument."
+      ],
+      [
+        "Nell",
+        "Was he alive?"
+      ],
+      [
+        "Player",
+        "Yes."
+      ],
+      [
+        "Nell",
+        "I need a minute."
+      ],
+      [
+        "Nell",
+        "Did he say anything about me?"
+      ],
+      [
+        "Player",
+        "He wanted you to know he didn't leave you."
+      ],
+      [
+        "Nell",
+        "Thank you for telling me."
+      ]
+    ],
+    "tide/keep": [
+      [
+        "Len",
+        "You're taking it with you?"
+      ],
+      [
+        "Player",
+        "There's more to understand."
+      ],
+      [
+        "Len",
+        "There always is."
+      ],
+      [
+        "Len",
+        "That's what they said before they used it."
+      ]
+    ],
+    "tide/encore": [
+      [
+        "The Stranger",
+        "I understand you've been to the Observatory."
+      ],
+      [
+        "Player",
+        "I have."
+      ],
+      [
+        "The Stranger",
+        "And the instrument?"
+      ],
+      [
+        "Player",
+        "I still have it."
+      ],
+      [
+        "The Stranger",
+        "Then perhaps we have something to discuss."
+      ]
+    ],
+    "fest/early/arrival": [
+      [
+        "{organiser}",
+        "Entries over here, please. If you're looking for the exhibition tables, they're at the other end."
+      ],
+      [
+        "Kit",
+        "There you are! We thought you'd got lost."
+      ],
+      [
+        "Player",
+        "I didn't realise you were coming."
+      ],
+      [
+        "Kit",
+        "Wouldn't miss it."
+      ],
+      [
+        "Beatrice Pike",
+        "He's been telling everyone he taught you how to play."
+      ],
+      [
+        "Kit",
+        "I offered a few words of advice."
+      ],
+      [
+        "Beatrice Pike",
+        "You told them not to lose."
+      ],
+      [
+        "Kit",
+        "And they haven't."
+      ]
+    ],
+    "fest/early/before": [
+      [
+        "{opponent}",
+        "My children are watching, so try not to make me look too foolish."
+      ],
+      [
+        "Player",
+        "I'll see what I can do."
+      ],
+      [
+        "{opponent}",
+        "No, don't you dare. They'll know."
+      ]
+    ],
+    "fest/early/won": [
+      [
+        "Child",
+        "You lost."
+      ],
+      [
+        "{opponent}",
+        "I noticed, thank you."
+      ],
+      [
+        "Child",
+        "Can we play now?"
+      ],
+      [
+        "{opponent}",
+        "Come on, then."
+      ]
+    ],
+    "fest/early/between": [
+      [
+        "{stallholder}",
+        "Would you like a pack? We've got the old championship designs and this year's commemorative ones."
+      ],
+      [
+        "Player",
+        "Are those all previous winners?"
+      ],
+      [
+        "{stallholder}",
+        "Most of them."
+      ],
+      [
+        "{stallholder}",
+        "Leonard. He was very popular that year."
+      ],
+      [
+        "Player",
+        "You remember him?"
+      ],
+      [
+        "{stallholder}",
+        "Everybody did. Shame what happened afterwards."
+      ],
+      [
+        "Player",
+        "You mean his disappearance?"
+      ],
+      [
+        "{stallholder}",
+        "That and everything else. Wasn't much of a summer after the flood."
+      ]
+    ],
+    "fest/early/close": [
+      [
+        "Beatrice Pike",
+        "It's lovely seeing it this busy again."
+      ],
+      [
+        "Player",
+        "Was it always like this?"
+      ],
+      [
+        "Beatrice Pike",
+        "Before the flood? Yes."
+      ],
+      [
+        "Beatrice Pike",
+        "Getting there, isn't it?"
+      ]
+    ],
+    "fest/middle/arrival": [
+      [
+        "{organiser}",
+        "We've had rather more spectators than anticipated."
+      ],
+      [
+        "Mae Orr",
+        "Would you mind standing over here for a moment?"
+      ],
+      [
+        "Player",
+        "Another photograph?"
+      ],
+      [
+        "Mae Orr",
+        "I'm afraid you're getting popular."
+      ],
+      [
+        "Young competitor",
+        "{festival_record}"
+      ],
+      [
+        "Young competitor",
+        "I'm going to enter next year."
+      ],
+      [
+        "Player",
+        "Where do you play?"
+      ],
+      [
+        "Young competitor",
+        "At home, mostly. My mother's teaching me."
+      ]
+    ],
+    "fest/middle/before": [
+      [
+        "{opponent}",
+        "I'll tell you something. When I entered this year, I didn't think I'd be playing in front of this many people."
+      ],
+      [
+        "Player",
+        "Neither did I."
+      ],
+      [
+        "{opponent}",
+        "Rather wonderful, isn't it?"
+      ]
+    ],
+    "fest/middle/won": [
+      [
+        "{opponent}",
+        "Well done."
+      ],
+      [
+        "{opponent}",
+        "Don't rush off. Give them a wave."
+      ]
+    ],
+    "fest/middle/between": [
+      [
+        "Mara",
+        "That collector's been speaking to half the proprietors here."
+      ],
+      [
+        "Player",
+        "About the prizes?"
+      ],
+      [
+        "Mara",
+        "Money. Next year's fixtures. Sponsorship. He certainly knows what people want to hear."
+      ],
+      [
+        "Connie Reed",
+        "I'd listen if somebody offered to cover the Green Rail's expenses."
+      ],
+      [
+        "Mara",
+        "So would I. That's precisely the trouble."
+      ]
+    ],
+    "fest/middle/close": [
+      [
+        "Mae Orr",
+        "How far do you think you'll go?"
+      ],
+      [
+        "Player",
+        "As far as I can."
+      ],
+      [
+        "Mae Orr",
+        "Leonard said something very similar when I interviewed him."
+      ],
+      [
+        "Player",
+        "You interviewed him personally?"
+      ],
+      [
+        "Mae Orr",
+        "Once. Charming young man. Rather overwhelmed by the attention."
+      ]
+    ],
+    "fest/later/arrival": [
+      [
+        "Festival spectator",
+        "That's Nell's player."
+      ],
+      [
+        "Second spectator",
+        "I know who it is."
+      ],
+      [
+        "Festival spectator",
+        "My brother reckons they'll take the whole thing."
+      ],
+      [
+        "Second spectator",
+        "Your brother said that about Beatrice."
+      ],
+      [
+        "{opponent}",
+        "I was hoping I'd draw you again."
+      ],
+      [
+        "Player",
+        "Looking for revenge?"
+      ],
+      [
+        "{opponent}",
+        "I'd settle for a respectable score."
+      ]
+    ],
+    "fest/later/before": [
+      [
+        "{opponent}",
+        "There's quite a lot being said about you."
+      ],
+      [
+        "Player",
+        "Such as?"
+      ],
+      [
+        "{opponent}",
+        "That you're asking questions about the old championship."
+      ],
+      [
+        "Player",
+        "Someone asked me to."
+      ],
+      [
+        "{opponent}",
+        "Well, I hope you find whatever you're looking for."
+      ]
+    ],
+    "fest/later/won": [
+      [
+        "{opponent}",
+        "I can see why they're worried about you."
+      ],
+      [
+        "Player",
+        "The other players?"
+      ],
+      [
+        "{opponent}",
+        "Them too."
+      ]
+    ],
+    "fest/later/close": [
+      [
+        "Alice Dyer",
+        "My mother would have loved this."
+      ],
+      [
+        "Player",
+        "Did she play?"
+      ],
+      [
+        "Alice Dyer",
+        "Every Sunday. She used to say it was the only time my father listened to a word she said."
+      ],
+      [
+        "Alice Dyer",
+        "Funny what you miss."
+      ]
+    ],
+    "fest/final/arrival": [
+      [
+        "Kit",
+        "I've got a good feeling about this."
+      ],
+      [
+        "Beatrice Pike",
+        "You've been saying that since the Boiler Room."
+      ],
+      [
+        "Kit",
+        "And I've been right, haven't I?"
+      ]
+    ],
+    "fest/final/before": [
+      [
+        "{opponent}",
+        "My father's coming to the championship final. He's been going every year since he was a boy."
+      ],
+      [
+        "Player",
+        "Will he be backing you?"
+      ],
+      [
+        "{opponent}",
+        "Whoever's playing the Host, I expect. He likes seeing the old order upset."
+      ]
+    ],
+    "fest/final/won": [
+      [
+        "{opponent}",
+        "I suppose he'll be backing you, then."
+      ]
+    ],
+    "fest/final/between": [
+      [
+        "Connie Reed",
+        "If they do away with the open entry, half the people here won't be playing next year."
+      ],
+      [
+        "Mara",
+        "Some will still come to watch."
+      ],
+      [
+        "Connie Reed",
+        "That's not the same thing."
+      ],
+      [
+        "Beatrice Pike",
+        "It wasn't watching that got Len into the championship."
+      ],
+      [
+        "Beatrice Pike",
+        "Or {player}, for that matter."
+      ]
+    ],
+    "fest/final/close": [
+      [
+        "{organiser}",
+        "The championship final will take place at the Host's Room. Results will be posted at all participating establishments."
+      ]
+    ],
+    "carriage/vampire": [
+      [
+        "Passenger",
+        "Is that the Cellar player?"
+      ],
+      [
+        "Second passenger",
+        "Yes."
+      ],
+      [
+        "Passenger",
+        "Rather like the other one, isn't it?"
+      ]
+    ],
+    "tide/notes": [
+      [
+        "",
+        "The last entry is dated the night Len disappeared. The instrument continued operating after they believed it had stopped."
+      ],
+      [
+        "",
+        "Another entry in the same hand is dated several years in the future."
+      ]
+    ],
+    "asylum/jeanette_offer": [
+      [
+        "Jeanette",
+        "There's something you ought to know about me before this goes any further."
+      ]
+    ],
+    "asylum/therese_offer": [
+      [
+        "Therese",
+        "I need you to understand precisely what I'm offering. You cannot simply decide against it tomorrow morning."
+      ]
+    ],
+    "asylum/jeanette_changed": [
+      [
+        "Player",
+        "Who's outside?"
+      ],
+      [
+        "Jeanette Voerman",
+        "Nobody outside the room. That's downstairs."
+      ]
+    ],
+    "asylum/therese_changed": [
+      [
+        "Player",
+        "Who's outside?"
+      ],
+      [
+        "Therese Voerman",
+        "Nobody outside the room. That's downstairs."
+      ]
+    ],
+    "asylum/jeanette_decline": [
+      [
+        "Jeanette",
+        "Pity."
+      ],
+      [
+        "Jeanette",
+        "Come and see me again when you've won that enormous cup."
+      ]
+    ],
+    "asylum/therese_decline": [
+      [
+        "Therese",
+        "Very well."
+      ],
+      [
+        "Therese",
+        "I would have enjoyed your company. Good luck with the remainder of the championship."
+      ]
+    ],
+    "asylum/jeanette_kind": [
+      [
+        "Player",
+        "You could still tell her."
+      ],
+      [
+        "Jeanette Voerman",
+        "I know. I think about that more often than you'd imagine."
+      ]
+    ],
+    "asylum/jeanette_critical": [
+      [
+        "Player",
+        "She had a right to know."
+      ],
+      [
+        "Jeanette Voerman",
+        "Yes. She did."
+      ]
+    ],
+    "asylum/jeanette_neutral": [
+      [
+        "Player",
+        "I'll remember what you told me."
+      ],
+      [
+        "Jeanette Voerman",
+        "Please do."
+      ]
+    ],
+    "final/disclosure_nell": [
+      [
+        "Player",
+        "Nell should decide what happens to this."
+      ],
+      [
+        "The Host",
+        "Of course. It's her brother."
+      ]
+    ],
+    "final/disclosure_gazette": [
+      [
+        "Player",
+        "People ought to know what happened."
+      ],
+      [
+        "The Host",
+        "Then they'll know my part in it as well."
+      ],
+      [
+        "The Host",
+        "You may print it."
+      ]
+    ],
+    "final/disclosure_authorities": [
+      [
+        "Player",
+        "This belongs with the police."
+      ],
+      [
+        "The Host",
+        "I'll make myself available to them."
+      ]
+    ],
+    "final/disclosure_private": [
+      [
+        "Player",
+        "I'd rather resolve this without making it public."
+      ],
+      [
+        "The Host",
+        "I understand."
+      ],
+      [
+        "Player",
+        "Nell still gets the truth."
+      ],
+      [
+        "The Host",
+        "Yes."
+      ]
+    ],
+    "final/disclosed_nell": [
+      [
+        "Nell",
+        "I want to read it properly before I decide what I'm going to do. I think I've earned that much."
+      ]
+    ],
+    "final/disclosed_gazette": [
+      [
+        "Nell",
+        "People have been coming in all morning. Some of them haven't spoken to me in years."
+      ],
+      [
+        "Player",
+        "What have they said?"
+      ],
+      [
+        "Nell",
+        "That they're sorry. Some of them actually mean it."
+      ]
+    ],
+    "final/disclosed_authorities": [
+      [
+        "Nell",
+        "They've asked me to come to the station tomorrow. They want to go through the whole thing again."
+      ],
+      [
+        "Player",
+        "Will you?"
+      ],
+      [
+        "Nell",
+        "Oh, yes. I'll be there before they open."
+      ]
+    ],
+    "final/disclosed_private": [
+      [
+        "Nell",
+        "I don't know what I'll do about him yet. I'm glad you've told me. But I need some time before I decide anything else."
+      ]
+    ],
+    "final/nominate_prompt": [
+      [
+        "Clerk",
+        "Before we conclude the proceedings, there's the matter of next year's open entry."
+      ],
+      [
+        "The Host",
+        "The champion's nomination."
+      ],
+      [
+        "Clerk",
+        "Quite. Which establishment would you like to name?"
+      ]
+    ],
+    "final/nominate_cellar": [
+      [
+        "Player",
+        "The Copper Cellar."
+      ],
+      [
+        "The Host",
+        "Appropriate, I think."
+      ],
+      [
+        "Clerk",
+        "The Copper Cellar it is."
+      ]
+    ],
+    "final/nominate_other": [
+      [
+        "Player",
+        "{nominee}"
+      ],
+      [
+        "Clerk",
+        "Very well. I'll have it entered into the record."
+      ],
+      [
+        "The Host",
+        "I hope they make good use of it."
+      ]
+    ],
+    "final/next_year_cellar": [
+      [
+        "Kit",
+        "Where do you want this chair?"
+      ],
+      [
+        "Beatrice Pike",
+        "With the other chairs, Kit."
+      ],
+      [
+        "Kit",
+        "Yes, but which end?"
+      ],
+      [
+        "Beatrice Pike",
+        "Oh, give it here."
+      ],
+      [
+        "New player",
+        "Is this where you put your name down?"
+      ],
+      [
+        "Nell",
+        "That's right. Have you played before?"
+      ],
+      [
+        "New player",
+        "Not competitively."
+      ],
+      [
+        "Nell",
+        "You'll soon get used to it."
+      ]
+    ],
+    "final/next_year_other": [
+      [
+        "Nell",
+        "I would've liked it here. But it was your decision to make. You won it."
+      ]
+    ],
+    "boiler/stranger": [
+      [
+        "The Stranger",
+        "Congratulations. I enjoyed your match."
+      ],
+      [
+        "Player",
+        "Thank you."
+      ],
+      [
+        "The Stranger",
+        "Are you intending to see the championship through?"
+      ],
+      [
+        "Player",
+        "That's the idea."
+      ],
+      [
+        "The Stranger",
+        "Excellent. I collect old metalwork. Some of the establishments you'll be visiting have pieces I've been trying to acquire for a number of years."
+      ],
+      [
+        "Player",
+        "What sort of pieces?"
+      ],
+      [
+        "The Stranger",
+        "Small engraved objects. They occasionally turn up among the prizes. Quite distinctive workmanship."
+      ],
+      [
+        "Player",
+        "Why not buy them from the proprietors?"
+      ],
+      [
+        "The Stranger",
+        "I've tried. Some aren't particularly interested in selling."
+      ],
+      [
+        "The Stranger",
+        "Should you acquire anything of that description, I'd be happy to make you an offer."
+      ]
+    ],
+    "fest/later/jeanette_stayed": [
+      [
+        "Jeanette Voerman",
+        "You've been keeping yourself busy, sweetheart. I was beginning to think I'd have to enter the championship just to see you again."
+      ]
+    ],
+    "fest/later/jeanette_left": [
+      [
+        "Jeanette Voerman",
+        "Look at you. Half the town's in love with you now. I was clearly ahead of the fashion."
+      ]
+    ],
+    "fest/later/therese_stayed": [
+      [
+        "Therese Voerman",
+        "I'm pleased to see you looking well. I trust you've been managing the... arrangements we discussed."
+      ]
+    ],
+    "fest/later/therese_left": [
+      [
+        "Therese Voerman",
+        "Congratulations on your continued success. I had rather hoped you might make it this far."
+      ]
+    ],
+    "asylum/jeanette_consent": [
+      [
+        "Jeanette Voerman",
+        "There's something you ought to know about me before this goes any further."
+      ]
+    ],
+    "asylum/therese_consent": [
+      [
+        "Therese Voerman",
+        "I need you to understand precisely what I'm offering. You cannot simply decide against it tomorrow morning."
+      ]
+    ],
+    "lock-in/hinge_offer": [
+      [
+        "The Stranger",
+        "May I see the metal piece you've just won?"
+      ],
+      [
+        "The Stranger",
+        "Yes. That's one of them."
+      ],
+      [
+        "Player",
+        "What is it from?"
+      ],
+      [
+        "The Stranger",
+        "An old instrument. I've been looking for the surviving parts."
+      ],
+      [
+        "Player",
+        "What sort of instrument?"
+      ],
+      [
+        "The Stranger",
+        "I couldn't tell you with any certainty until I'd seen the others."
+      ],
+      [
+        "The Stranger",
+        "Would you consider selling it?"
+      ]
+    ],
+    "stranger/refused": [
+      [
+        "Player",
+        "I think I'll keep it."
+      ],
+      [
+        "The Stranger",
+        "Naturally. It belongs to you."
+      ],
+      [
+        "The Stranger",
+        "My offer stands, should you change your mind."
+      ]
+    ],
+    "stranger/sold": [
+      [
+        "Player",
+        "All right. It's yours."
+      ],
+      [
+        "The Stranger",
+        "Much obliged. You've saved me a considerable amount of trouble."
+      ]
+    ]
+  },
+  "letters": {
+    "lantern": {
+      "subject": "A letter from Nell",
+      "text": "Saw your photograph. Kit's bought three copies of the Gazette and is pretending they're for other people. Beatrice sends her regards.\n\nDon't go spending all your winnings in those expensive rooms.\n\nNell."
+    }
+  },
+  "festival_stages": {
+    "big_top": "early",
+    "floating_exchange": "early",
+    "frost_baths": "early",
+    "blackwater_railway": "middle",
+    "tallow_stage": "middle",
+    "lantern_cinema": "later",
+    "low_water_pavilion": "later",
+    "cable_house": "later",
+    "last_oil": "final"
+  }
+}

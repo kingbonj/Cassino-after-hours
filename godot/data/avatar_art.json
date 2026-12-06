@@ -1,0 +1,312 @@
+{
+ "deal_standard": {"sheet": "res://assets/art/scarlet_ring/tally_clip.png"},
+ "portrait_Bina Cross": {"sheet": "res://assets/art/standing/festival_tallow_reserves.png", "region": [157, 0, 253, 253]},
+ "portrait_Arthur Sorrell": {"sheet": "res://assets/art/standing/festival_tallow_reserves.png", "region": [614, 0, 254, 254]},
+ "portrait_Kezia Penn": {"sheet": "res://assets/art/standing/festival_tallow_reserves.png", "region": [1118, 13, 259, 259]},
+ "portrait_Mabel Kersey": {"sheet": "res://assets/art/standing/identity_table_reserves.png", "region": [1638, 66, 524, 630]},
+ "portrait_Wes Halden": {"sheet": "res://assets/art/standing/identity_table_reserves.png", "region": [1096, 62, 522, 634]},
+ "portrait_Rose Mercer": {"sheet": "res://assets/art/standing/identity_table_reserves.png", "region": [554, 54, 522, 642]},
+ "portrait_Ada Finch": {"sheet": "res://assets/art/standing/identity_table_reserves.png", "region": [10, 63, 524, 633]},
+ "seat_iris": {"sheet": "res://assets/art/standing/identity_locksmith_standing.png", "region": [150, 12, 577, 940]},
+ "seat_vera": {"sheet": "res://assets/art/standing/identity_packet_house.png", "region": [196, 4, 371, 492]},
+ "seat_otto": {"sheet": "res://assets/art/standing/identity_dealer_and_server.png", "region": [117, 10, 266, 400]},
+ "portrait_Catrin Price": {"sheet": "res://assets/art/standing/identity_tides_and_galley.png", "region": [1451, 13, 714, 706]},
+ "portrait_Lila Prowse": {"sheet": "res://assets/art/standing/identity_tides_and_galley.png", "region": [417, 11, 652, 709]},
+ "portrait_Lady Agatha Wren": {"sheet": "res://assets/art/standing/identity_palace.png", "region": [1548, 4, 615, 714]},
+ "portrait_Nellie Pike": {"sheet": "res://assets/art/standing/identity_wharf_and_cellar.png", "region": [524, 41, 567, 669]},
+ "seat_agnes": {"sheet": "res://assets/art/standing/identity_engineer.png", "region": [1146, 6, 295, 402]},
+ "portrait_Nora Pym": {"sheet": "res://assets/art/standing/nora_pym.png", "region": [275, 0, 350, 350]},
+ "portrait_nell": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [0, 0, 362, 362]},
+ "portrait_kit": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [362, 0, 362, 362]},
+ "portrait_rook": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [724, 0, 362, 362]},
+ "portrait_mara": {"sheet": "res://assets/art/standing/champion_lock-in_portrait.png"},
+ "portrait_ellis": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [0, 362, 362, 362]},
+ "portrait_iona": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [362, 362, 362, 362]},
+ "portrait_vale": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [724, 362, 362, 362]},
+ "portrait_june": {"sheet": "res://assets/art/standing/champion_salon_portrait.png"},
+ "portrait_sable": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [0, 724, 362, 362]},
+ "portrait_quinn": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [362, 724, 362, 362]},
+ "portrait_celeste": {"sheet": "res://assets/art/characters/portrait_cutouts_01.png", "region": [724, 724, 362, 362]},
+ "portrait_the_host": {"sheet": "res://assets/art/standing/champion_host_portrait.png"},
+ "portrait_osric": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [0, 0, 362, 362]},
+ "portrait_maris": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [362, 0, 362, 362]},
+ "portrait_gideon": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [724, 0, 362, 362]},
+ "portrait_ida": {"sheet": "res://assets/art/standing/champion_scarlet_ring_portrait.png"},
+ "portrait_cress": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [0, 362, 362, 362]},
+ "portrait_vera": {"sheet": "res://assets/art/standing/identity_packet_house.png", "region": [768, 1, 996, 886]},
+ "portrait_silas": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [362, 362, 362, 362]},
+ "portrait_elspeth": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [724, 362, 362, 362]},
+ "portrait_milo": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [1086, 362, 362, 362]},
+ "portrait_agnes": {"sheet": "res://assets/art/standing/identity_engineer.png", "region": [1522, 41, 600, 605]},
+ "portrait_otto": {"sheet": "res://assets/art/standing/identity_dealer_and_server.png", "region": [405, 45, 668, 652]},
+ "portrait_bea": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [0, 724, 362, 362]},
+ "portrait_hollis": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [362, 724, 362, 362]},
+ "portrait_ren": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [724, 724, 362, 362]},
+ "portrait_juno": {"sheet": "res://assets/art/characters/portrait_cutouts_02.png", "region": [1086, 724, 362, 362]},
+ "portrait_edwin": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [0, 0, 362, 362]},
+ "portrait_marnie": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [362, 0, 362, 362]},
+ "portrait_lev": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [724, 0, 362, 362]},
+ "portrait_odette": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [1086, 0, 362, 362]},
+ "portrait_moss": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [0, 362, 362, 362]},
+ "portrait_iris": {"sheet": "res://assets/art/standing/identity_locksmith.png", "region": [471, 18, 967, 960]},
+ "portrait_suri": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [362, 362, 362, 362]},
+ "portrait_elias_vane": {"sheet": "res://assets/art/standing/identity_palace.png", "region": [468, 5, 572, 715]},
+ "portrait_len": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [724, 362, 362, 362]},
+ "portrait_alice_dyer": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [1086, 362, 362, 362]},
+ "portrait_ruth_dyer": {"sheet": "res://assets/art/characters/portrait_cutouts_03.png", "region": [0, 724, 362, 362]},
+ "portrait_beatrice_pike": {"sheet": "res://assets/art/standing/champion_cellar_portrait.png"},
+ "portrait_ambrose_flint": {"sheet": "res://assets/art/standing/champion_boiler_portrait.png"},
+ "portrait_connie_reed": {"sheet": "res://assets/art/standing/champion_billiards_portrait.png"},
+ "portrait_hester_bloom": {"sheet": "res://assets/art/standing/champion_speakeasy_portrait.png"},
+ "portrait_lionel_ash": {"sheet": "res://assets/art/standing/champion_jazz_portrait.png"},
+ "portrait_enid_rusk": {"sheet": "res://assets/art/standing/champion_carriage_portrait.png"},
+ "portrait_marcel_finch": {"sheet": "res://assets/art/standing/champion_casino_portrait.png"},
+ "portrait_sylvia_crane": {"sheet": "res://assets/art/standing/champion_penthouse_portrait.png"},
+ "portrait_dorian_quill": {"sheet": "res://assets/art/standing/champion_vault_portrait.png"},
+ "portrait_original_player": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [0, 362, 362, 362]},
+ "portrait_Nikola Tesla": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [724, 362, 362, 362]},
+ "portrait_H. P. Lovecraft": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [1086, 362, 362, 362]},
+ "portrait_Jeanette Voerman": {"sheet": "res://assets/art/standing/champion_asylum_jeanette_j2_fan.png", "region": [282, 0, 390, 390]},
+ "portrait_Therese Voerman": {"sheet": "res://assets/art/standing/champion_asylum_therese_bronze.png", "region": [332, 0, 350, 350]},
+ "portrait_registry_0": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [362, 362, 362, 362]},
+ "portrait_registry_1": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [724, 362, 362, 362]},
+ "portrait_registry_2": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [1086, 362, 362, 362]},
+ "portrait_registry_3": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [0, 724, 362, 362]},
+ "portrait_registry_4": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [362, 724, 362, 362]},
+ "portrait_registry_5": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [724, 724, 362, 362]},
+ "portrait_registry_6": {"sheet": "res://assets/art/standing/player_profile_6.png", "region": [1010, 18, 685, 685]},
+ "portrait_registry_7": {"sheet": "res://assets/art/standing/player_profile_7.png", "region": [950, 32, 665, 665]},
+ "portrait_registry_8": {"sheet": "res://assets/art/standing/player_profile_8.png", "region": [949, 26, 675, 675]},
+ "portrait_registry_9": {"sheet": "res://assets/art/standing/player_profile_9.png", "region": [994, 0, 660, 660]},
+ "portrait_registry_10": {"sheet": "res://assets/art/standing/player_profile_10.png", "region": [932, 7, 700, 700]},
+ "portrait_registry_11": {"sheet": "res://assets/art/standing/player_profile_11.png", "region": [996, 9, 690, 690]},
+ "portrait_Ubbo-Sathla": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [0, 724, 362, 362]},
+ "portrait_Shub-Niggurath": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [362, 724, 362, 362]},
+ "portrait_Nyarlathotep": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [724, 724, 362, 362]},
+ "portrait_Yog-Sothoth": {"sheet": "res://assets/art/characters/portrait_cutouts_04.png", "region": [1086, 724, 362, 362]},
+ "portrait_Cthulhu": {
+  "sheet": "res://assets/art/standing/dialogue_57_0.png",
+  "region": [
+   340,
+   12,
+   512,
+   512
+  ]
+ },
+ "portrait_Azathoth": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [0, 0, 362, 362]},
+ "seat_elias_vane": {"sheet": "res://assets/art/standing/identity_palace.png", "region": [89, 0, 266, 405]},
+ "seat_len": {
+  "sheet": "seated_cast_0.png",
+  "region": [
+   576,
+   115,
+   510,
+   492
+  ]
+ },
+ "seat_alice_dyer": {
+  "sheet": "seated_cast_0.png",
+  "region": [
+   1086,
+   110,
+   543,
+   495
+  ]
+ },
+ "seat_ruth_dyer": {
+  "sheet": "seated_cast_0.png",
+  "region": [
+   1629,
+   107,
+   497,
+   503
+  ]
+ },
+ "seat_beatrice_pike": {
+  "sheet": "seated_cast_1.png",
+  "region": [
+   23,
+   110,
+   520,
+   504
+  ]
+ },
+ "seat_ambrose_flint": {
+  "sheet": "seated_cast_1.png",
+  "region": [
+   544,
+   107,
+   537,
+   518
+  ]
+ },
+ "seat_connie_reed": {
+  "sheet": "seated_cast_1.png",
+  "region": [
+   1099,
+   107,
+   530,
+   518
+  ]
+ },
+ "seat_hester_bloom": {
+  "sheet": "seated_cast_1.png",
+  "region": [
+   1629,
+   98,
+   523,
+   521
+  ]
+ },
+ "seat_lionel_ash": {
+  "sheet": "seated_cast_2.png",
+  "region": [
+   10,
+   178,
+   413,
+   407
+  ]
+ },
+ "seat_enid_rusk": {
+  "sheet": "seated_cast_2.png",
+  "region": [
+   441,
+   165,
+   428,
+   419
+  ]
+ },
+ "seat_marcel_finch": {
+  "sheet": "seated_cast_2.png",
+  "region": [
+   869,
+   183,
+   434,
+   397
+  ]
+ },
+ "seat_sylvia_crane": {
+  "sheet": "seated_cast_2.png",
+  "region": [
+   1303,
+   178,
+   435,
+   406
+  ]
+ },
+ "seat_dorian_quill": {
+  "sheet": "seated_cast_2.png",
+  "region": [
+   1738,
+   180,
+   421,
+   409
+  ]
+ },
+ "portrait_Ida Sill": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [362, 0, 362, 362]},
+ "portrait_Dot Pike": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [724, 0, 362, 362]},
+ "portrait_Gus Vale": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [1086, 0, 362, 362]},
+ "portrait_Alf Wick": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [0, 362, 362, 362]},
+ "portrait_Vi Croft": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [362, 362, 362, 362]},
+ "portrait_Ivy Ames": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [724, 362, 362, 362]},
+ "portrait_Martin Fuse": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [1086, 362, 362, 362]},
+ "portrait_Will Lark": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [0, 724, 362, 362]},
+ "portrait_Pearl Finch": {"sheet": "res://assets/art/standing/identity_lantern_and_observatory.png", "region": [469, 8, 623, 711]},
+ "portrait_Sylvie Day": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [362, 724, 362, 362]},
+ "portrait_Otto Reed": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [724, 724, 362, 362]},
+ "portrait_Bess Snow": {"sheet": "res://assets/art/characters/portrait_cutouts_05.png", "region": [1086, 724, 362, 362]},
+ "portrait_Edna Spur": {"sheet": "res://assets/art/standing/identity_night_mail.png", "region": [1575, 71, 576, 582]},
+ "portrait_Leo Birch": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [0, 0, 362, 362]},
+ "portrait_Flora Wren": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [362, 0, 362, 362]},
+ "portrait_Jean Clare": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [724, 0, 362, 362]},
+ "portrait_Conrad Silk": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [1086, 0, 362, 362]},
+ "portrait_Roy Mott": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [0, 362, 362, 362]},
+ "portrait_Avis Gale": {"sheet": "res://assets/art/standing/identity_lantern_and_observatory.png", "region": [1539, 3, 633, 716]},
+ "portrait_Elsie March": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [362, 362, 362, 362]},
+ "portrait_Silas Key": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [724, 362, 362, 362]},
+ "portrait_Min Shaw": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [1086, 362, 362, 362]},
+ "portrait_Alma Veil": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [0, 724, 362, 362]},
+ "portrait_Sid Moss": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [362, 724, 362, 362]},
+ "portrait_Mercy Fenn": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [724, 724, 362, 362]},
+ "portrait_Ned Sound": {"sheet": "res://assets/art/characters/portrait_cutouts_06.png", "region": [1086, 724, 362, 362]},
+ "portrait_Etta Pail": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [0, 0, 362, 362]},
+ "portrait_Vic Pool": {"sheet": "res://assets/art/standing/identity_dealer_and_server.png", "region": [1484, 45, 658, 652]},
+ "portrait_Lionel Frost": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [362, 0, 362, 362]},
+ "portrait_Cora Keen": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [724, 0, 362, 362]},
+ "portrait_Della North": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [1086, 0, 362, 362]},
+ "portrait_Ian Shoal": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [0, 362, 362, 362]},
+ "portrait_Stan Bellows": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [362, 362, 362, 362]},
+ "portrait_Lucy Wale": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [724, 362, 362, 362]},
+ "portrait_Dora Slate": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [1086, 362, 362, 362]},
+ "portrait_Reg Cash": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [0, 724, 362, 362]},
+ "portrait_Ernie Nib": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [362, 724, 362, 362]},
+ "portrait_Lena Bond": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [724, 724, 362, 362]},
+ "portrait_Violet Lake": {"sheet": "res://assets/art/characters/portrait_cutouts_07.png", "region": [1086, 724, 362, 362]},
+ "portrait_Art Gale": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [0, 0, 362, 362]},
+ "portrait_Effie Ash": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [362, 0, 362, 362]},
+ "portrait_Lou Bray": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [724, 0, 362, 362]},
+ "portrait_Percy Burr": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [1086, 0, 362, 362]},
+ "portrait_Mae Tong": {"sheet": "res://assets/art/standing/identity_key_cupboard_and_cabin.png", "region": [369, 75, 590, 648]},
+ "portrait_Rosa Wake": {"sheet": "res://assets/art/standing/identity_key_cupboard_and_cabin.png", "region": [1343, 75, 596, 648]},
+ "portrait_Tim Keel": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [0, 362, 362, 362]},
+ "portrait_Nora Hem": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [362, 362, 362, 362]},
+ "portrait_Gil Cross": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [724, 362, 362, 362]},
+ "portrait_Hal Fold": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [1086, 362, 362, 362]},
+ "portrait_Ada Press": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [0, 724, 362, 362]},
+ "portrait_Palace clerk": {"sheet": "res://assets/art/standing/identity_clerk_and_band.png", "region": [512, 53, 555, 647]},
+ "portrait_The conductor": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [362, 724, 362, 362]},
+ "portrait_Mae Orr": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [724, 724, 362, 362]},
+ "portrait_Leon Bellamy": {"sheet": "res://assets/art/characters/portrait_cutouts_08.png", "region": [1086, 724, 362, 362]},
+ "portrait_Keeper": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [0, 0, 362, 362]},
+ "portrait_The purser": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [362, 0, 362, 362]},
+ "portrait_Hettie Pike": {
+  "sheet": "res://assets/art/standing/circuit_regulars.png",
+  "region": [
+   174,
+   15,
+   203,
+   203
+  ]
+ },
+ "portrait_Dev Malik": {
+  "sheet": "res://assets/art/standing/circuit_regulars.png",
+  "region": [
+   702,
+   0,
+   208,
+   208
+  ]
+ },
+ "portrait_Mabel Reed": {
+  "sheet": "res://assets/art/standing/circuit_regulars.png",
+  "region": [
+   1236,
+   17,
+   202,
+   202
+  ]
+ },
+ "portrait_Julian Bellis": {
+  "sheet": "res://assets/art/standing/circuit_regulars.png",
+  "region": [
+   1783,
+   0,
+   208,
+   208
+  ]
+ },
+ "portrait_May Salter": {
+  "sheet": "res://assets/art/standing/may_salter.png",
+  "region": [
+   325,
+   0,
+   350,
+   350
+  ]
+ },
+ "portrait_Gallery porter": {"sheet": "res://assets/art/standing/identity_cloakroom.png", "region": [441, 6, 1090, 1012]},
+ "portrait_Asylum cornet player": {"sheet": "res://assets/art/standing/identity_clerk_and_band.png", "region": [1570, 19, 600, 682]},
+ "portrait_Tram schoolgirl": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [724, 0, 362, 362]},
+ "portrait_Odette Bell": {"sheet": "res://assets/art/characters/portrait_cutouts_09.png", "region": [1086, 0, 362, 362]},
+ "portrait_Cellar cashier": {"sheet": "res://assets/art/standing/identity_wharf_and_cellar.png", "region": [1574, 41, 564, 669]}
+}

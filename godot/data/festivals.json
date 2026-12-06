@@ -1,0 +1,1583 @@
+{
+  "big_top": {
+    "ladder_keepsake": {"condition": "streak", "value": 12},
+    "ladder_legendary": {"condition": "relay", "value": 33},
+    "ladder_puzzle": "the_short_cue",
+    "ladder_souvenir_note": "Ned printed the evening acts on one side and left the other blank for the Cassino scorer.",
+    "ladder_opponents": ["Maud Renshaw", "Ned Bellows", "Sora Morita"],
+    "ladder_summary": "The circus has taken the Salt Meadow. Maud runs the Ringmaster’s Cup, Ned prints the bills and Sora goes up after the second bell.",
+    "ladder_act_lines": {
+      "1": "Sora takes the lower rope tonight. Her feet find the ladder, then another shadow crosses the upper canvas. Two children applaud. One of the riggers looks down at the rigging book.",
+      "2": "The riggers take down the high ropes while Maud counts the gate in the light of a wagon lamp. Ned folds a spare handbill around the coins for the next town."
+    },
+    "name": "Salt Meadow Big Top",
+    "address": "Salt Meadow, beyond the railway embankment",
+    "opening": [
+      11,
+      7,
+      14
+    ],
+    "rounds": [
+      5,
+      9,
+      12
+    ],
+    "map": [
+      164,
+      294
+    ],
+    "table": "cellar",
+    "felt": "742b30",
+    "headline": "Circus wagons due at the Salt Meadow",
+    "programme": "Maud Renshaw brings her travelling company to the Salt Meadow. The ring opens by lantern light. Follow the flags from the railway embankment for the midway, evening acts and the Ringmaster’s Cup.",
+    "fixture": "The Ringmaster’s Cup seats four, then three, then two. Lowest score leaves after the first two two-deal matches. The final is first to 21. A tied last place adds another deal.",
+    "summary": "The circus has taken the Salt Meadow. Maud runs the Ringmaster’s Cup while Bram checks the rig and Ned prints the bills. Sora goes up after the second bell.",
+    "attire": "Embroidered circus waistcoat",
+    "legendary": "The Ringmaster’s Deck",
+    "cast_art": "cast_1927",
+    "cast": [
+      {
+        "name": "Maud Renshaw",
+        "role": "Ringmaster",
+        "style": "builder",
+        "lore": "The West yard offered us covered boards and a bigger purse if I came without the rope crew. I brought them anyway. Take your seat if you like. They paid for the cloth out of the good Sunday gate.",
+        "after": "I signed off on the low turn. That shadow was high enough to cross the old crossbar. Bram’s been over every rope twice for me.",
+        "topic": "Why bring the whole crew?",
+        "answer": "There are seven names on the wagon mortgage, including Ned’s. A manager once paid me first and trusted me to do the dividing. I had to borrow my own cab fare from Bram by the time I’d finished. We sign together now.",
+        "closing": "The yard would have paid me enough to buy out two wagons. I’d have had to send Bram and his daughter back to the winter sheds. He hasn’t asked what they offered. I hope he never does.",
+        "tell": "If you mean to win my cup, do it at the table. If you mean to impress me, bring your chair in when you’re done."
+      },
+      {
+        "name": "Ned Bellows",
+        "role": "Clown and bill printer",
+        "style": "collector",
+        "lore": "I used to set death notices. Now I sell a man his own hat twice in the ring. The trick works best if you wait for him to discover his pockets are empty. My mother still calls it honest employment.",
+        "after": "I cut the shadow trick from the afternoon bill. The children were standing on the benches laughing when it happened anyway.",
+        "topic": "Who was Pip in the old handbill?",
+        "answer": "Pip’s the boy in the old engraving. That was me at eleven. They drew me with a full set of teeth, which I took as a kindness from the printer.",
+        "closing": "Look at the old block and there’s room for a third figure behind the ladder. There always was. I used to fill it with a barrel so the empty paper wouldn’t bother me.",
+        "tell": "I know how to make a crowd look at my left hand. Trouble is, at cards I can never remember what my right hand was doing."
+      },
+      {
+        "name": "Sora Morita",
+        "role": "Aerialist",
+        "style": "sweeper",
+        "lore": "Bram measures every catch rope himself. I asked him to lower the turn after the rain. I’d rather come down short than have the girl after me think she has to try it at full height.",
+        "after": "I was already on the ladder. I had both feet on it when everyone looked up. I didn’t see what they saw.",
+        "topic": "What do you do when you miss a catch?",
+        "answer": "I go back to the little ladder and do the catch where I know my feet can find the rungs. I was taught to bow first. I had to unlearn that before I could teach anybody.",
+        "closing": "The little ladder goes on the wagon first. Someone from the Palace asked to buy it, as though that were the part of the act worth keeping. Tell them I need it for work.",
+        "tell": "People watch the turn. I watch where the catch ends. I play cards much the same way."
+      },
+      {
+        "name": "Bram Fenn",
+        "role": "Rigging foreman",
+        "style": "defender",
+        "lore": "I take a thumb’s width out of the hemp after rain. Salt stiffens it again before morning. Anyone who tells you a rope’s sound because it looks clean can do their own climbing.",
+        "after": "I checked the high wire after the crowd went. It hadn’t been strung since Tuesday. You can ask Sora who took it down.",
+        "topic": "How do you keep a travelling rig straight?",
+        "answer": "I mark each peg with the wagon it belongs to. Ned tried to help once and numbered them in the order they came out of the ground. We spent an afternoon putting up one side of the tent twice.",
+        "closing": "There’s a dry stripe where the ladder stood. There’s another fifteen feet behind it. I’m putting the canvas on the wagon wet. Better mildew than another night of the lads climbing up to look.",
+        "tell": "Three spades in your pile and you’re already counting seven. Finish the job before you count it."
+      }
+    ],
+    "acts": [
+      "Ned sets a good bowler on the sawdust, sells it to its owner and somehow produces another from under the ring boards. The man checks his pockets before he starts laughing.",
+      "Sora takes the lower rope tonight. Her feet find the ladder, then another shadow crosses the upper canvas. Two children applaud. Bram looks down at the rigging book.",
+      "Bram and two riggers take down the high ropes while Maud counts the gate in the light of a wagon lamp. Ned folds a spare handbill around the coins for the next town."
+    ],
+    "game": "Lantern ring toss",
+    "competition": "Ringmaster’s Cup",
+    "contest": "knockout",
+    "watch": "Watch the act",
+    "act_prompt": "What crossed the canvas after Sora came down?",
+    "closing_prompt": "What are you taking to the next town?",
+    "travel": [
+      "Follow the lanterns from the railway embankment.",
+      "The last lantern hangs beyond the railway fence."
+    ],
+    "seat": "cellar",
+    "credit_tip": "Two rings in three throws earn four credits once each season.",
+    "garment": 36,
+    "signup": "Enter the cup",
+    "watch_title": "From the rail",
+    "souvenir": [
+      "Salt Meadow handbill",
+      "Ned’s handbill for the current edition. Its little bowler-hat cut is the same one he sets above the early act."
+    ],
+    "locals": {
+      "Osric Bell": "I brought change for the ring, not my sample case. Ned put a sixpence behind my ear and I nearly asked him about wholesale terms.",
+      "Suri Bellweather": "Ned’s printed the old woodblock a fraction off centre. You only see the second edge if you hold the bill up to a lamp. I hope he did it on purpose.",
+      "Marnie Flint": "Those wagon steps came from an old ferry. I offered Maud two sound replacements. She said hers were good yet, then put both replacements on the wagon herself."
+    },
+    "reward_regions": {
+      "legendary": [
+        207,
+        39,
+        513,
+        776
+      ],
+      "attire": [
+        1014,
+        29,
+        604,
+        811
+      ]
+    }
+  },
+  "floating_exchange": {
+    "ladder_keepsake": {"condition": "haul", "value": 13},
+    "ladder_legendary": {"condition": "rival_build", "value": 42},
+    "ladder_summary": "Two market lighters are moored by the ropewalk. Quill calls the lots, Nasser checks the weights and the Copper Weights Plate is played on deck.",
+    "ladder_puzzle": "the_other_pocket",
+    "ladder_souvenir_note": "Nasser stamped this slip with the little copper weight he keeps beside the scales.",
+    "ladder_opponents": ["Beatrice Quill", "Mahmoud Nasser", "Tilda Norn"],
+    "ladder_act_lines": {
+      "2": "The clerks stack the trestles. Downstream, a line pulls briefly taut across the empty landing before one of the men goes over to coil it."
+    },
+    "name": "Floating Exchange",
+    "address": "Commercial Quay, off the ropewalk steps",
+    "opening": [
+      1,
+      14,
+      9
+    ],
+    "rounds": [
+      6
+    ],
+    "map": [
+      431,
+      383
+    ],
+    "table": "billiards",
+    "seat": "billiards",
+    "felt": "26564f",
+    "competition": "Copper Weights Plate",
+    "contest": "royal",
+    "headline": "The floating exchange ties up at Commercial Quay",
+    "programme": "The cargo lighters will open their decks to the public after the harbour bell. Beatrice Quill is taking names for the Copper Weights Plate at the scale. The ropewalk steps are the only way aboard. The downstream landing stays closed to passengers.",
+    "fixture": "Four players sit for one deal of Royal Cassino. Jacks, queens and kings count as 11, 12 and 13. Highest score wins the Plate. If two players share the lead, play another deal and add the scores.",
+    "summary": "Two market lighters have been moored beside the ropewalk. Quill will call the lots while Nasser checks the weights. The Copper Weights Plate is played at the counting table after the last sale.",
+    "attire": "Tide clerk’s brass-button waistcoat",
+    "legendary": "The Copper Weights Deck",
+    "cast": [
+      {
+        "name": "Beatrice Quill",
+        "role": "Auction crier",
+        "style": "builder",
+        "lore": "I took the horn off my husband when I caught him selling the same keg of nails as two lots. One was perfectly good. I’m still waiting for the other to come in.",
+        "topic": "What sold before the public came aboard?",
+        "answer": "Swing doors from the baths. The buyer wanted the hinges the way they hung, so I had the lads mark them top and bottom. He paid extra for the chalk marks. The doors themselves are still under our tarp.",
+        "after": "I called seventeen. The man on the quay said ‘held over’ before I’d even opened my mouth to call eighteen. Nasser had him count the bids himself. I let him keep the pencil.",
+        "closing": "I promised the lightermen one dry shift. We’ll take the lots ashore by the steps and let the next tide swing this deck empty.",
+        "tell": "I always repeat a fair bid. I’ve no objection to making you count twice."
+      },
+      {
+        "name": "Mahmoud Nasser",
+        "role": "Marine weighman",
+        "style": "controller",
+        "lore": "The harbour bought a new set of brass weights last year. I still carry my own quarter-pound. The customs men say that’s impertinent. I invite them to bring their scale and make an afternoon of it.",
+        "topic": "Why won’t you weigh the white chest?",
+        "answer": "The crew was paid by the pound to unload it. A boy came off the lighter with a split boot and a ruined instep. I can give you an honest weight when the boy’s had his wages.",
+        "after": "The beam sat level with no weight in either pan. I thought that meant everything was right until I tried to lift the empty pan. Ask Tilda whether the lantern was lit at the time.",
+        "closing": "My small weight goes in my pocket. The company can keep their big brass set. Whoever counts them in should count them back out one at a time.",
+        "tell": "I can wait a long time for the pans to come level. Can you?"
+      },
+      {
+        "name": "Tilda Norn",
+        "role": "Lantern repairer",
+        "style": "keeper",
+        "lore": "Put a lamp too close to the hawser and the men read the rope as orange. Move half a foot back and they can see which strands are coming out. Ask me again why I move the lamps after the committee’s gone.",
+        "topic": "Where did you learn to mend them?",
+        "answer": "The lightship keeper hated buying spares. He said there was enough glass in a good whisky bottle to see any ship past. I put a green one in his bunk as a Christmas present.",
+        "after": "I’d taken the wick out of that lamp. It was smoking through a hole in the chimney with the wick on my apron back here. I threw the paraffin over the side. The smoke carried on.",
+        "closing": "I’ll mend that crooked chimney if the buyer brings it to me empty. Having seen how it goes here, I think that’s a fair condition.",
+        "tell": "A court card’s no use unless it reaches the right corner of the table."
+      },
+      {
+        "name": "Silas Wren",
+        "role": "Lighterman",
+        "style": "poacher",
+        "lore": "I can tell which plank will talk before I’ve put my boot on it. Father called it knowing the grain. His own lighter’s been firewood six years and I still hear her nosing up to the steps when the tide turns.",
+        "topic": "Why leave a line on the empty landing?",
+        "answer": "I tied it for my father’s boat. The foreman cuts it every morning. I know I’m wasting rope. He can take it out of my pay if he thinks that’ll stop me.",
+        "after": "I heard a bid from the empty landing. I thought it was the water going up the steps until it named the lot. I had my coat on before I heard anybody say sold.",
+        "closing": "I’ll coil the line myself. This year I’ll remember which direction it was running before I tell the story in the pub.",
+        "tell": "My trade’s getting through the gap just before someone closes it."
+      }
+    ],
+    "acts": [
+      "Quill knocks the horn against her heel and calls the first lot. Two sisters bid against one another for a coal scuttle. They buy it together on the third call.",
+      "The beam of Nasser’s empty scale dips towards the quay. A hanging lamp should be reflected below it, but the light in the water is one mooring farther out. Quill waits a full breath before she calls the next lot.",
+      "The clerks stack the trestles. Downstream, a line pulls briefly taut across the empty landing before Silas walks over to coil it."
+    ],
+    "game": "Balance the lots",
+    "watch": "Watch the auction",
+    "act_prompt": "What happened to the light beside the scale?",
+    "closing_prompt": "What will you take ashore?",
+    "travel": [
+      "Take the public gangplank at the ropewalk steps.",
+      "The harbour drops away on both sides of the boards."
+    ],
+    "credit_tip": "Balance two lots at Nasser’s scale to earn four credits once each season.",
+    "lots": [
+      {
+        "name": "Bag of copper hinges",
+        "target": 9,
+        "weights": [
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Crate of salvaged clock faces",
+        "target": 13,
+        "weights": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Tin of lamp fittings",
+        "target": 11,
+        "weights": [
+          1,
+          2,
+          4,
+          6
+        ]
+      }
+    ],
+    "reward_regions": {
+      "legendary": [
+        187,
+        5,
+        513,
+        874
+      ],
+      "attire": [
+        1006,
+        4,
+        629,
+        875
+      ]
+    },
+    "garment": 37,
+    "signup": "Enter the plate",
+    "watch_title": "At the auction",
+    "souvenir": [
+      "Stamped copper weight slip",
+      "Nasser’s signed slip certifies the lots you weighed. He has pencilled his own small weight in the margin."
+    ],
+    "locals": {
+      "Osric Bell": "I came for the doors and left with twelve hinges. Happens whenever I go somewhere without the sample case to remind me which side of the counter I’m on.",
+      "Suri Bellweather": "Nasser’s weighing slips have room for the name of the jobber as well as the merchant. I wish we’d thought of that at the press.",
+      "Marnie Flint": "The clock faces are mine. I said I’d take the money if someone wanted them for clocks. The first man offered to hang one on his boat and call it a compass."
+    }
+  },
+  "frost_baths": {
+    "ladder_keepsake": {"condition": "spades", "value": 15},
+    "ladder_legendary": {"condition": "sweep", "value": 37},
+    "ladder_puzzle": "four_coppers",
+    "ladder_souvenir_note": "A glazed winter-club token. Pearl wrapped it in an offcut from the linen ledger.",
+    "ladder_opponents": ["Nadezhda Vasko"],
+    "ladder_summary": "The winter club has reopened the municipal baths. Vasko leads the plunge. There are dry seats and a Diamond Cassino table in the gallery.",
+    "ladder_act_lines": {
+      "1": "The second whistle sounds just after Vasko’s cap disappears. An attendant reaches for a towel before looking down. On the water, a line of bubbles heads for the steps she’s already climbed.",
+      "2": "The swimmers leave in pairs to share the cold walk up the breakwater. An attendant puts one dry towel in the warming cupboard. The gauge reading goes in the council book."
+    },
+    "name": "Frost Baths",
+    "address": "Municipal Salt Baths, at the North Breakwater",
+    "opening": [
+      2,
+      8,
+      9
+    ],
+    "rounds": [
+      6
+    ],
+    "map": [
+      691,
+      438
+    ],
+    "table": "speakeasy",
+    "seat": "speakeasy",
+    "felt": "296269",
+    "competition": "Frost Diamond Challenge",
+    "contest": "diamond",
+    "garment": 38,
+    "signup": "Enter the challenge",
+    "headline": "Winter bathing club opens the old salt baths",
+    "programme": "The North Breakwater baths will open for nine evenings under the winter club’s management. Spectators may take tea on the glazed gallery while the club swims. Put your name down with Effie Marwick for the Diamond Cassino match against Nadezhda Vasko.",
+    "ladder_programme": "The North Breakwater baths have opened under the winter club’s management. Take tea in the glazed gallery while the club swims. Put your name on the gallery slate for the Diamond Cassino match against Nadezhda Vasko.",
+    "fixture": "Play Diamond Cassino against Nadezhda Vasko, first to 11. The courts are removed and each hand has three cards. Most cards, most diamonds, the seven of diamonds and sweeps score one point each. A complete set of aces, sixes or sevens scores two.",
+    "summary": "Marwick has reopened the municipal baths for the winter club. Vasko gives the plunge demonstration from the shallow steps. The gallery stays open to spectators, with dry seats and a Diamond match.",
+    "attire": "Winter club’s cream bath coat",
+    "legendary": "The Frost Diamond Deck",
+    "cast": [
+      {
+        "name": "Effie Marwick",
+        "role": "Baths superintendent",
+        "style": "controller",
+        "lore": "At the last committee meeting I asked whether a warm changing room counted as a luxury. The chairman said it depended who was using it. Well, tonight he can change at home.",
+        "topic": "Why open the salt baths in February?",
+        "answer": "The winter club brought me eighty signatures and a coal allowance in a pillowcase. Nobody had asked them for a speech. I found three rules we could follow and a week when the building would be empty.",
+        "after": "We sounded once. I was outside the starting office myself. I’ve stopped having the steam man ring for the next heat until he can see both sets of flags.",
+        "closing": "We dry the keys before we put them away. Last year I got them out in August and they still smelt of the sea.",
+        "tell": "Anyone can write a rule on a board. Staying on the right side of it is the game."
+      },
+      {
+        "name": "Nadezhda Vasko",
+        "role": "Winter swimmer",
+        "style": "hunter",
+        "lore": "When I stayed with a cousin in Yorkshire I went in with the men. She wouldn’t watch. She came a week later and sat right where I could see her woolly red knees when I turned.",
+        "topic": "What did you win that medal for?",
+        "answer": "Walking myself out under my own strength. I let go halfway through the year before. The committee scratched out second place and engraved the date I made it back.",
+        "after": "I heard the second whistle through the water. Above it I heard nothing. These days I turn when I see the tiles, no matter who calls.",
+        "closing": "I leave the medal in the little safe till I come back. Keeps it from turning up in every photograph people take of me.",
+        "tell": "At eleven I stop. That’s the first thing the cold taught me."
+      },
+      {
+        "name": "Ernest Bidwell",
+        "role": "Steam engineer",
+        "style": "builder",
+        "lore": "My father liked to thump a gauge when he disapproved of the number. I used to copy him till I realised he only did it with the committee in the room. We’ve a dry practice stand if you fancy trying an honest gauge.",
+        "topic": "Did the new pipes stop the knocking?",
+        "answer": "At the boiler, yes. Beside the high lockers it got louder. I touched each new pipe. Felt it most where the old line’s capped off. Could still be one of the timber brackets.",
+        "after": "Both whistles feed from one line now. The second whistle hasn’t had a reed since November. It was in a tin on my bench when she heard it.",
+        "closing": "I’ll ask the council for a brass reed and leave it in the tin. If it goes in the whistle I’d have to explain what we needed the new one for.",
+        "tell": "I like a build you can still get at once the rest of the table’s been put round it."
+      },
+      {
+        "name": "Pearl Nairn",
+        "role": "Linen attendant",
+        "style": "collector",
+        "lore": "The swimmers always leave one sock in the hamper. The only way to get the other is to tell them you’ve put it on the public shelf. It’s their pride that brings them down the stairs, not the sock.",
+        "topic": "Who left the towel on the high hook?",
+        "answer": "I put it there. My brother was too short to reach it and used to jump for it. I haven’t moved it since the winter he went away. I wash it Fridays the same as the rest.",
+        "after": "I heard the swimmers come out and called the count from the linen desk. One more towel was wet than I’d given out. I put it back on the high hook. It dried on its own.",
+        "closing": "I’ll leave one towel in the warm cupboard. They always tell me everyone’s gone before the very last person comes back for theirs.",
+        "tell": "I can tell when a pile’s short. I’ve had three years of counting linen."
+      }
+    ],
+    "acts": [
+      "Vasko stands on the shallow steps until the brass whistle sounds. The first swimmer manages two lengths. A woman in the gallery unbuttons her coat and goes to ask for a towel.",
+      "The second whistle sounds just after Vasko’s cap disappears. Pearl reaches for a towel before looking down. On the water, a line of bubbles heads for the steps she’s already climbed.",
+      "The swimmers leave in pairs to share the cold walk up the breakwater. Pearl puts one dry towel in the warming cupboard while Bidwell writes the gauge reading for the council."
+    ],
+    "game": "Set the practice valves",
+    "watch": "Watch the winter swim",
+    "watch_title": "Above the plunge",
+    "act_prompt": "Who sounded the second whistle?",
+    "closing_prompt": "What are you leaving in the baths?",
+    "travel": [
+      "Follow the breakwater lamps to the frosted gates.",
+      "The glazed windows light the last stretch of the breakwater."
+    ],
+    "credit_tip": "Set the practice valves for both demonstrations to earn four credits once each season.",
+    "drills": [
+      {
+        "title": "Fill the practice tank",
+        "prompt": "Bidwell points to an empty test bowl. Feed it with cold water, then hold the level steady so the gauge can settle.",
+        "actions": [
+          "Feed cold water",
+          "Close the inlet",
+          "Open the drain"
+        ],
+        "order": [
+          0,
+          1
+        ],
+        "fail": "The level hasn’t settled. Empty the test bowl and begin with the inlet."
+      },
+      {
+        "title": "Clear the demonstration line",
+        "prompt": "The feed is closed. Ease the air out first. Then let the water into the return tank and close the return before resetting.",
+        "actions": [
+          "Open the return",
+          "Bleed the air",
+          "Close the return"
+        ],
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "fail": "The gauge kicks. Bidwell resets the practice stand. Start by bleeding the air."
+      }
+    ],
+    "reward_regions": {
+      "legendary": [
+        220,
+        41,
+        507,
+        792
+      ],
+      "attire": [
+        1058,
+        21,
+        449,
+        827
+      ]
+    },
+    "souvenir": [
+      "Glazed winter-club token",
+      "Marwick gave you a glazed practice token. Pearl wraps it in an offcut from the linen ledger."
+    ],
+    "locals": {
+      "Osric Bell": "I offered the superintendent a set of brass hooks. She asked if I could swim. I was halfway through answering when I realised she’d already turned me down on the hooks.",
+      "Suri Bellweather": "I drew the stripes on the old diving rules. Effie brought me back the proof with “no skylarking” underlined and my own name beside it.",
+      "Marnie Flint": "That iron cap on the old pipe is good work. Bidwell made me promise I’d leave it where it is. I didn’t have to promise twice."
+    },
+    "drill_step": "The gauge steadies.",
+    "drill_next": "Bidwell nods and brings over the second practice line.",
+    "drill_done": "Both gauges hold. Bidwell puts away the practice stand."
+  },
+  "blackwater_railway": {
+    "ladder_keepsake": {"condition": "first", "value": 18},
+    "ladder_legendary": {"condition": "last", "value": 35},
+    "ladder_summary": "Gaunt’s scenic railway runs through the goods shed. Trevelyan works the signals. Ask Baptiste where to board or enter the Signal Cup.",
+    "ladder_puzzle": "the_foremans_clock",
+    "ladder_souvenir_note": "A punched return from Trevelyan’s stand, with the departure and return marked on opposite sides.",
+    "ladder_opponents": ["Frank Trevelyan", "Zora Petrovic", "Martin Gaunt", "Davy Baptiste", "Connie Reed", "Enid Rusk", "Kit"],
+    "name": "Blackwater Scenic Railway",
+    "address": "Blackwater goods shed, beyond the disused coal siding",
+    "opening": [
+      3,
+      13,
+      13
+    ],
+    "rounds": [
+      8,
+      8,
+      8
+    ],
+    "map": [
+      115,
+      506
+    ],
+    "table": "carriage",
+    "seat": "carriage",
+    "felt": "472d5b",
+    "competition": "Blackwater Signal Cup",
+    "contest": "bracket",
+    "garment": 39,
+    "signup": "Enter the cup",
+    "headline": "The Blackwater Scenic Railway takes passengers",
+    "programme": "The Scenic Railway has laid its narrow-gauge track in the Blackwater goods shed. Take the footpath beyond the old coal siding. Leave your name with Trevelyan before the evening bell for the first running of the Signal Cup.",
+    "ladder_programme": "The Scenic Railway has laid its narrow-gauge track in the Blackwater goods shed. Take the footpath beyond the old coal siding. Trevelyan is taking names for the Signal Cup.",
+    "fixture": "Eight entrants, three head-to-head knockout rounds in a single evening. Each fixture is one deal of Draw Cassino. Draw a card after playing until the stock is exhausted. Highest deal score goes through. A tie adds another deal to decide the seat.",
+    "ladder_fixture": "Eight entrants play three head-to-head knockout rounds. Each fixture is one deal of Draw Cassino. Draw a card after playing until the stock is exhausted. The highest deal score goes through. A tie adds another deal to decide the seat.",
+    "summary": "Gaunt’s company has built a scenic railway on the old goods siding. Trevelyan works the signals and Baptiste collects the tickets. There’s a place on the loading platform to watch the ride or play for the Signal Cup.",
+    "attire": "Blackwater signal crew coat",
+    "legendary": "The Blackwater Signal Deck",
+    "cast": [
+      {
+        "name": "Frank Trevelyan",
+        "role": "Retired signalman",
+        "style": "controller",
+        "lore": "At Blackwater proper they let you go when you could no longer recognise a mate by his lantern a hundred yards off. I missed one in fog. The fog got another twenty years on the line.",
+        "topic": "Why keep a red lamp at the tunnel?",
+        "answer": "So Davy can see whether I’ve taken it down. We don’t send a car in when the lamp isn’t there. Gaunt tried to save paraffin by putting a red sign up. I told him to stand inside and hold it.",
+        "after": "The red lamp stayed in my hand. It went out on the platform wall, then came back. The lads on the car say they passed it in the tunnel. I asked them what colour they saw.",
+        "closing": "I take the lamp home in my bag. I’ll put it out in the scullery before I look for anybody’s lights down the road.",
+        "tell": "I keep two moves in mind, same way I keep a warning signal between me and the stop."
+      },
+      {
+        "name": "Zora Petrovic",
+        "role": "Track surveyor",
+        "style": "builder",
+        "lore": "Gaunt paid me to mark the last curve with enough room to clear a child’s fingers. I drove a nail for each inch between the seat and wall. He asked if I was going to put my name on them all.",
+        "topic": "Where does your plan come to an end?",
+        "answer": "At the brick abutment. The shed roof is eight inches out of true; I wrote that on every copy. Someone ordered a second roll of paper to carry the line through. At least they spelt my name properly on the requisition.",
+        "after": "I measured behind the abutment again. Three yards before the buffer. I took Davy with me and gave him the tape. He stopped reading numbers out when he ran out of tape. We had our answer.",
+        "closing": "I’m giving the original plan to the shed keeper. I’ve ruled a line where the brick starts so he can show the insurance man where I stopped.",
+        "tell": "A good plan lets you leave a way back to the starting point."
+      },
+      {
+        "name": "Martin Gaunt",
+        "role": "Railway showman",
+        "style": "poacher",
+        "lore": "I sold photographs at the last fair. Someone complained they couldn’t be sure the splashes were real. You should have seen the size of the bucket we had to carry.",
+        "topic": "What did you sell as a through ticket?",
+        "answer": "A round trip and tea. There’s a lady at the footpath who swears we owe her the outward half. The printer gave her a blue ticket. I only ordered red and yellow.",
+        "after": "I won’t make an advertisement of it. Bad for business if somebody goes looking for trouble and finds it on our lot.",
+        "closing": "The blue punch is staying in the shed. I can keep it out of the next bill if it stays out of my case.",
+        "tell": "I don’t mind a losing hand as long as you keep buying tickets."
+      },
+      {
+        "name": "Davy Baptiste",
+        "role": "Ride porter",
+        "style": "keeper",
+        "lore": "My sister says I got into this to get out of long walks. I’ve walked the line six times today. You can tell her that if you see her on the bandstand steps.",
+        "topic": "What’s the ticket in your hat for?",
+        "answer": "Train fare for the morning I find a line out to where they’re putting the new bathing steps in. Gaunt says he can get me a ride home. One day I’ll make that the place I ask him to go.",
+        "after": "I clipped nine tickets in the car and counted eight people getting off. I still had two halves of the ninth ticket. I laid them out so they’d be there if somebody came back for them.",
+        "closing": "The last car leaves empty. I’ll walk behind and put my own lantern out when it reaches the shed.",
+        "tell": "I wait till I see the last card in the queue before I let anything out of my hand."
+      }
+    ],
+    "acts": [
+      "Davy lifts the rope and fills the first car. One knee sticks out of each bench so two strangers can sit side by side. Frank waits until every coat is folded inside the door.",
+      "Frank shades his red lamp at the tunnel mouth. For a moment the ring of light on the wall is facing him from inside. Davy puts one half of a ticket on the rail and stays until the rest come back.",
+      "Zora rolls the survey while Gaunt takes down the fare board. The last empty car returns from the tunnel with the bell rope tucked neatly behind the brakes."
+    ],
+    "game": "Work the practice signals",
+    "watch": "Watch the railway",
+    "watch_title": "By the buffer",
+    "act_prompt": "Who carried the lamp inside?",
+    "closing_prompt": "What will you leave at Blackwater?",
+    "travel": [
+      "Follow the coal-siding path until the lamps come into view.",
+      "The platform screens the harbour wind."
+    ],
+    "credit_tip": "Clear both practice runs to earn four credits once each season.",
+    "drills": [
+      {
+        "title": "Dry run at the signal box",
+        "prompt": "Hold the departure first. Check the points while the platform is clear, then show the crew the line is ready.",
+        "actions": [
+          "Set the red lamp",
+          "Check the points",
+          "Clear the line"
+        ],
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "fail": "Frank calls you back to the lamp. Hold the car at the platform before touching the points."
+      },
+      {
+        "title": "Recover a stalled car",
+        "prompt": "Keep the tunnel closed to departures. Bring the stalled car back to the buffer, then check the passenger count.",
+        "actions": [
+          "Count passengers",
+          "Set the red lamp",
+          "Bring the car back"
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "fail": "The stand rings twice. Put the red lamp up before you signal the return."
+      }
+    ],
+    "souvenir": [
+      "Blackwater return ticket",
+      "A punched return from Trevelyan’s practice stand, with the departure and the return marked on opposite sides."
+    ],
+    "locals": {
+      "Osric Bell": "I used to sell to the goods office at Blackwater. My case still has the receipt where they wrote ‘deliver to the first shed’. That was before they knocked the first two down.",
+      "Suri Bellweather": "The printer got £2 for the woodcut on that old ticket. I think he charged by the bogie. Gaunt wanted all the carriages under one roof and he drew every one.",
+      "Marnie Flint": "Zora’s wooden survey pegs are made from old window sashes. I offered her rail spikes instead. She said she only marks points that can be carried out in a woman’s coat."
+    },
+    "reward_regions": {
+      "legendary": [
+        227,
+        13,
+        486,
+        860
+      ],
+      "attire": [
+        1004,
+        16,
+        614,
+        853
+      ]
+    },
+    "drill_step": "Trevelyan checks the signal.",
+    "drill_next": "The practice car gets through. Trevelyan resets the points for the next run.",
+    "drill_done": "Trevelyan files both practice runs as clear.",
+    "reserves": [
+      {
+        "name": "Fred Ashcroft",
+        "role": "Axle fitter",
+        "style": "builder",
+        "lore": "Gaunt keeps asking me to paint the axle ends red. I keep asking him to pay my apprentice. We get on all right so long as neither of us brings a brush.",
+        "topic": "Can you tell what's wrong without taking the wheels off?",
+        "answer": "I put two fingers on the bearing after each run. It ought to be warm enough to know it’s done a turn. If it’s too hot to touch, I stop the car. I learnt that from a man who used to say it as if I already knew.",
+        "after": "I was getting down to feel the bearings on the spare car when the light turned inwards. Our car hadn’t moved. There was a boy with his boot on the step. I asked him afterwards if he’d seen the light. He’d only been watching me.",
+        "closing": "Two wedges and the long jack. I asked the shed keeper to leave them where a short lad could reach. Next spring he can show me if he’s learnt to lift it on his own.",
+        "tell": "The join takes the weight. That’s where I keep my eye."
+      },
+      {
+        "name": "Hetty Connolly",
+        "role": "Ticket inspector",
+        "style": "controller",
+        "lore": "Children keep a used ticket better than adults keep a pension book. I started carrying mine in the same purse as my fare home. Only one of the two will get me through the gate, and it isn’t the pretty one.",
+        "topic": "Why do the tickets have two serials?",
+        "answer": "Same number twice. If Davy keeps one half and you lose the other, I can still find your party in the book. A gentleman asked whether he could use that to find his wife. I told him he could begin by looking in the car he’d booked for her.",
+        "after": "Davy showed me the half from the rail. The other one in his hand matched it, right down to the broken figure on the six. Neither half had changed hands while I was looking. I put down exactly what he handed me.",
+        "closing": "The lost-property book. Three gloves and a silver whistle still in it. Somebody will come for the whistle after they’ve stopped being ashamed of losing it.",
+        "tell": "There’s only one spare ticket. I’ll know if you’ve got it."
+      },
+      {
+        "name": "Tomas Farkas",
+        "role": "Scenic painter",
+        "style": "poacher",
+        "lore": "The girl from the grocer’s school stood at the front and told me mountains don’t go purple. I borrowed her coloured pencils. She did me a better mountain in two minutes and then wanted to know how we split the wages.",
+        "topic": "How do you paint a landscape for a moving car?",
+        "answer": "I leave the foreground rough and give the eye one good thing in the distance. A bit of snow will do. Nobody sees your brushmarks until the train stops, and by then I’m usually hoping they’ll look at the people.",
+        "after": "I painted the lit windows on the outside face. From behind you see a row of battens and a screw where I hung my coat. I can’t account for a picture that looks right from both sides. Next time I’ll go round with you.",
+        "closing": "The fir trees stay. There’s good canvas in them if the shed roof leaks. I’ve only asked for the little white peak back, for the girl who drew it.",
+        "tell": "The trick is to step round before the paint’s dry."
+      },
+      {
+        "name": "Ivy Hallagan",
+        "role": "Camp cook",
+        "style": "collector",
+        "lore": "The crew takes their bowls out to the bench and brings back the one with a crack last. I know who does it. He’s the one who carries it so carefully I can see it at the other end of the yard.",
+        "topic": "Who gets the first bowl?",
+        "answer": "Whoever comes off the line coldest. Some nights that’s Fred and sometimes it’s one of the boys waiting for a father to take him home. I count the potatoes before I ask for anybody’s ticket.",
+        "after": "I heard the bell from the cookhouse and went out with a good coat to lend. Everybody I could see was facing the tunnel. I never got close enough to see a lamp. Fred took the coat in the end, which was what I’d gone out for.",
+        "closing": "A jar of salt on the high shelf. Davy told me he wouldn’t touch my stores. I told him what things cost at the corner shop and he said he’d look after the jar.",
+        "tell": "I’ve soup on the stove, so keep the cards coming."
+      }
+    ]
+  },
+  "tallow_stage": {
+    "ladder_keepsake": {"condition": "face", "value": 12},
+    "ladder_legendary": {"condition": "streak", "value": 31},
+    "ladder_summary": "Cora’s company has made a theatre from two stage wagons. Leila plays a landlady tonight. The Footlights Pairs League meets in the yard.",
+    "ladder_puzzle": "the_ivory_stop",
+    "ladder_souvenir_note": "Cora’s spare prompt leaf. Pencil crosses pick out each practical light.",
+    "ladder_opponents": ["Cora Lyle", "Ivor Pymm", "Leila Haddad", "Kitty Osbourne", "Suri Bellweather", "Rook", "Odette Bell"],
+    "name": "Tallow Stage",
+    "address": "Tallow Yard, through the arch opposite Cooper’s Lane",
+    "opening": [
+      4,
+      11,
+      12
+    ],
+    "rounds": [
+      4,
+      6,
+      9
+    ],
+    "map": [
+      409,
+      514
+    ],
+    "table": "salon",
+    "seat": "salon",
+    "felt": "325b39",
+    "competition": "Footlights Pairs League",
+    "contest": "pairs_league",
+    "garment": 40,
+    "signup": "Enter the league",
+    "headline": "Travelling players fit out the old Tallow Yard",
+    "programme": "Cora Lyle’s theatre opens behind Cooper’s Lane after the works bell. An evening play and its music are included with admission. The Footlights Pairs League plays in the yard on three advertised evenings.",
+    "ladder_programme": "Cora Lyle’s theatre has opened behind Cooper’s Lane. The Footlights Pairs League plays in the yard. The play and its music are included with admission.",
+    "fixture": "Four partnerships meet once each in a three-night Classic Cassino league. Play one deal per fixture. A win earns three league points, a tie earns one. Cassino point difference settles level league scores. If that is also level at the top, play a deciding deal on the final night.",
+    "ladder_fixture": "Four partnerships play a Classic Cassino league. Play one deal against each rival pair. A win earns three league points and a tie earns one. Cassino point difference settles level league scores. If that is also level at the top, play a deciding deal.",
+    "summary": "Lyle’s company has made a theatre from two stage wagons in Tallow Yard. Tonight they are rehearsing a lodging-house comedy. Leila will partner you in the Footlights league if you put your name down.",
+    "attire": "Tallow Stage crew jacket",
+    "legendary": "The Footlights Deck",
+    "cast": [
+      {
+        "name": "Cora Lyle",
+        "role": "Stage manager",
+        "style": "controller",
+        "lore": "The company used to cut one rehearsal and call it a saving. The time came out of the dresser’s supper. I asked her to add the value of the supper to the production book. Now we put the rehearsal back in.",
+        "topic": "Why work out of wagons?",
+        "answer": "The second wagon’s ours. No landlord can ring the bell and turn the seats round for a trades dinner while we’re trying to get the second act straight.",
+        "after": "Leila had the right cue. Someone walked through the false door before I’d lit the proper room behind it. I called the blackout from my chair. I’m going to check what they heard in the stalls.",
+        "closing": "I kept the call sheet the way it was. We put a line through the unscheduled entrance and leave the space so the next company will see where it happened.",
+        "tell": "We work in pairs here. Watch your partner before you reach for the cards."
+      },
+      {
+        "name": "Ivor Pymm",
+        "role": "Scenic carpenter",
+        "style": "builder",
+        "lore": "The floor tilts an inch towards the works. Let the desk roll in with the slope and you save half a man moving it. Tie the weights back before you go to supper, which is the bit they forget.",
+        "topic": "What’s behind the wallpaper door?",
+        "answer": "A brace, a foot of platform and Kitty’s hatbox. That’s why I asked them to put a lock on the door. The stage directions say Leila’s meant to shut it in a man’s face.",
+        "after": "I checked the brace while the house was still dark. Kitty’s hatbox was on the other side of the wallpaper. I took it away and nailed the door from the audience side.",
+        "closing": "I’ve saved the knobs. Nobody’s paying to cart that one flat to another yard. It can go back to the timber merchant along with the old nails.",
+        "tell": "Give me a build with both ends square and I can hold it till the next act."
+      },
+      {
+        "name": "Leila Haddad",
+        "role": "Leading player",
+        "style": "sweeper",
+        "lore": "I walk on in one pair of boots and change behind the door. It makes the lodger sound like two people even if the audience never gets a look at the feet.",
+        "topic": "Who taught you the double steps?",
+        "answer": "My mother used to step out in my uncle’s shoes to stop people coming round with bills they’d already been paid. She was better at it in the kitchen than I am with a whole stage to myself.",
+        "after": "The other steps were ahead of mine. I waited for them to stop. Cora called black before I had to turn my back to see who’d made them.",
+        "closing": "I asked Kitty to keep the boots loose in the trunk. I’d like to just walk on for the next part, one pair at a time.",
+        "tell": "If I clear the table, watch what the next player puts down. We can set that back up between us."
+      },
+      {
+        "name": "Kitty Osbourne",
+        "role": "Costume dresser",
+        "style": "keeper",
+        "lore": "The last proprietor told me to ask the girls to lend their own clothes for the show. I asked him to lend us his shirt before the midday matinee. We got a wardrobe budget on Thursday.",
+        "topic": "Why tie a blue thread round that key?",
+        "answer": "Blue comes out last in a costume change. If the thread’s wound round the housing I can feel which key opens the trunk, even if I’ve got a sleeve over my head and Leila needs both hands.",
+        "after": "I found my hatbox empty and tied. Inside there was a key on blue thread. I still had mine on my wrist. I gave the other one to Cora in a jam jar.",
+        "closing": "There’s enough wax in the stub for another night’s sewing. I’ll pack it with the needles. I won’t be packing the jam jar.",
+        "tell": "If you want to know what I’m keeping, you can ask the wardrobe when we’ve finished."
+      }
+    ],
+    "acts": [
+      "Leila changes boots behind the wallpaper door and plays the lodger’s two callers herself. When the landlord puts his hat on the wrong peg, Kitty changes the peg during the laugh.",
+      "Something crosses the boards in Leila’s heavier boots before she reaches the wallpaper door. Cora kills the practicals. The audience claps, thinking the next scene is starting.",
+      "Cora calls the last bow from the floor. Ivor drops the flats one at a time. Kitty lets the cast wear the good coats to supper while she stays to put the needles away."
+    ],
+    "game": "Call the stage cues",
+    "watch": "Watch the play",
+    "watch_title": "From the stalls",
+    "act_prompt": "Whose steps crossed the set?",
+    "closing_prompt": "What are you packing tonight?",
+    "travel": [
+      "Follow the lamp over the Cooper’s Lane arch.",
+      "Wait at the rope until the wagons have stopped moving."
+    ],
+    "credit_tip": "Call both rehearsal sequences to earn four credits once each season.",
+    "reserves": [
+      {
+        "name": "Bina Cross",
+        "role": "Stage electrician",
+        "style": "controller",
+        "lore": "I rented out my good voltmeter once. It came back in a hatbox with a crack in the glass. Now the actors can borrow the hatbox.",
+        "topic": "Why number the plugs as well as the lamps?",
+        "answer": "Because an actor can swap two lamps before supper. It takes Ivor to move a wall socket. Paint the numbers somewhere permanent and I can find the fault in the dark.",
+        "after": "I had one hand on the switch when the footsteps crossed. Cora gave the black cue and every lamp I wired went out. I couldn’t tell you what the people in the stalls saw.",
+        "closing": "The wire belongs to the company. I’ll put the porcelain sockets in my own case. Every theatre wants the same ones and every railway porter puts the heavy case on top.",
+        "tell": "Leave a live line on the table and I’ll trace it back to your hand."
+      },
+      {
+        "name": "Arthur Sorrell",
+        "role": "Pit-band pianist",
+        "style": "keeper",
+        "lore": "The piano came out of a chapel where the relief committee meets. I promised them the keys back by Sunday. The leather on this case used to be the strap on its cover.",
+        "topic": "Which tune do you play under the argument?",
+        "answer": "Eight bars of an old polka. The landlord gets the strong beat because he thinks he owns it. When Leila puts him in his place I drop my left hand and give the laugh a little room.",
+        "after": "I heard a heel on the boards in the rest before her entrance. My page says to wait for the voice. No voice came, so I held the silence.",
+        "closing": "I’ll take out the loose leaf with the polka. The young man who tunes the piano can have it. He always starts playing before I’ve put the lid down.",
+        "tell": "I can wait a whole bar for the card I’m after."
+      },
+      {
+        "name": "Kezia Penn",
+        "role": "Box-office clerk",
+        "style": "poacher",
+        "lore": "I set aside the aisle chairs for people who come straight from the late shift. The proprietor says he could sell them dearer. I told him to try selling the play without anyone there to laugh.",
+        "topic": "What do you keep the punched stubs for?",
+        "answer": "The wage share goes by chairs sold. I pin every stub down by its corner. Last spring a promoter tried to count the same chairs again after the interval. I’d tied his numbers to the board.",
+        "after": "From the door I could see the front row turn towards the set together. I was out of their line of sight. An usher can tell you when the room heard something. You need to ask somebody else what it was.",
+        "closing": "I’ll send the stubs home with the wage book. There are two still on the nail for the women who helped strike the yard last year. They made it just before the last bow.",
+        "tell": "Once you put a card down I count it in the door."
+      }
+    ],
+    "drill_step": "Cora checks the cue on the call sheet.",
+    "drill_next": "Cora brings the company back for the scene change.",
+    "drill_done": "The company gets through both scenes. Cora signs the call sheet.",
+    "drills": [
+      {
+        "title": "Open the first scene",
+        "prompt": "Open the stage curtains in darkness. Fade up the practicals when the opening is clear, then give Leila the entrance cue.",
+        "actions": [
+          "Give the entrance cue",
+          "Open the curtains",
+          "Raise the lights"
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "fail": "Cora calls a hold. Open the curtains before you light the room."
+      },
+      {
+        "title": "Call the scene change",
+        "prompt": "Take the lights down before Ivor moves the flat. Call the next entrance once he is in the wings.",
+        "actions": [
+          "Call the entrance",
+          "Bring in the flat",
+          "Blackout"
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "fail": "Cora calls a hold. Get Ivor out of the light before putting a flat in his hands."
+      }
+    ],
+    "souvenir": [
+      "Tallow Stage prompt leaf",
+      "The leaf Cora signed after you called both rehearsals. Pencil crosses pick out each practical light."
+    ],
+    "locals": {
+      "Suri Bellweather": "I knew Kitty by the stitched hem of her coat, then she asked me to measure the curtains in picas. She does all her sums the opposite way from a printer.",
+      "Osric Bell": "They’ve borrowed my broken display frame for the lodger’s mirror. I told Cora it creaks. She said that was why she wanted it.",
+      "Marnie Flint": "The hinges on that false door cost nothing. I gave Ivor a box of them in exchange for his best advice on packing a wagon."
+    },
+    "reward_regions": {
+      "legendary": [
+        250,
+        11,
+        522,
+        858
+      ],
+      "attire": [
+        1012,
+        14,
+        480,
+        855
+      ]
+    }
+  },
+  "lantern_cinema": {
+    "ladder_keepsake": {"condition": "mixed", "value": 13},
+    "ladder_legendary": {"condition": "face", "value": 31},
+    "ladder_summary": "Etta is showing Walter’s harbour pictures at the Lantern Electric, with Abdul at the piano. The Silver Screen Cup plays in the foyer.",
+    "ladder_puzzle": "double_booking",
+    "ladder_souvenir_note": "Etta’s continuity slip has an empty line for the next operator’s note.",
+    "ladder_opponents": ["Etta Quince", "Abdul Durrani", "Vi Tapper", "Walter Goss", "Mae Orr", "Suri Bellweather", "H. P. Lovecraft"],
+    "name": "Lantern Electric Cinema",
+    "address": "Lantern Electric hall, through the arch off Ropemakers’ Walk",
+    "opening": [
+      5,
+      12,
+      12
+    ],
+    "rounds": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "map": [
+      472,
+      336
+    ],
+    "table": "salon",
+    "seat": "salon",
+    "felt": "573449",
+    "competition": "Silver Screen Cup",
+    "contest": "cinema_groups",
+    "garment": 41,
+    "signup": "Enter the Cup",
+    "headline": "Lantern Electric brings working harbour films to the evening bill",
+    "programme": "The Lantern Electric opens its hired hall off Ropemakers’ Walk for twelve evenings of silent pictures and live piano. The Silver Screen Cup has eight seats across two groups, with public scores in the foyer.",
+    "ladder_programme": "The Lantern Electric has opened its hired hall off Ropemakers’ Walk for silent pictures and live piano. The Silver Screen Cup has eight seats across two groups. Scores are posted in the foyer.",
+    "fixture": "Play Classic Cassino head-to-head in a group of four on 16, 18 and 20 May. A win earns three group points and a draw earns one. Point difference, then the public draw order, settles ties in the standings. The winner of each group plays the final on 22 May. A tied final needs another deal.",
+    "ladder_fixture": "Play three head-to-head Classic Cassino matches in a group of four. A win earns three group points and a draw earns one. Point difference, then the public draw order, settles ties in the standings. The two group winners meet in the final. A tied final needs another deal.",
+    "summary": "A travelling film company has set up in the tiled electric hall. Etta Quince is showing Walter Goss’s working harbour pictures with Abdul Durrani at the piano. Vi Tapper keeps the Cassino slate in the foyer.",
+    "attire": "Lantern Electric usher’s jacket",
+    "legendary": "The Silver Frame Deck",
+    "cast": [
+      {
+        "name": "Etta Quince",
+        "role": "Projectionist",
+        "style": "keeper",
+        "lore": "The hall committee bought four new lamps for the foyer. I asked them for a foot of leader and they said there was nothing left in the budget. Next time I’ll ask them to watch a lamp for ninety minutes.",
+        "topic": "Why keep the film in separate tins?",
+        "answer": "So the next operator can take over without having to put my head back together first. A tin needs a place, a number and a label someone else can read. Make that last bit half the job.",
+        "after": "I checked the splice twice. The frame of the closed gate was in the copy I threaded. There was no join where the gate opened. I marked the edge with a grease pencil. The mark walked through the projector right where it should.",
+        "closing": "We’re sending a clean print to the next hall, with Walter’s original frames in their own tin. If they ask why I’ve made notes on both copies, tell them I should like them to keep both notes.",
+        "tell": "You remember the last picture. I keep track of the one that made it possible."
+      },
+      {
+        "name": "Abdul Durrani",
+        "role": "Silent-film pianist",
+        "style": "controller",
+        "lore": "I played the shipyard opening in four different towns. In two of them the workers laughed when the director wanted them to cheer. After that I started watching the rows nearest the doors.",
+        "topic": "How do you know when to leave a picture quiet?",
+        "answer": "When a woman at the back stopped eating her toffee each time the fisherman reached into his pocket, I left the next reach alone. She started again when he took his hand away. We heard more of the scene that way.",
+        "after": "I played a little descending figure for the first print. Tonight I stopped at the gate. Someone behind me still finished the phrase on the same note I would have chosen. I had the cover half down already.",
+        "closing": "I’ll take the tune with me and give the paper copy to Vi. She can play it once the hall is hers to close. I’d like the last bar to belong to her for a change.",
+        "tell": "Give the silence its proper count. People rush straight past the place you can win the hand."
+      },
+      {
+        "name": "Vi Tapper",
+        "role": "Usherette",
+        "style": "sweeper",
+        "lore": "We give the front row to apprentices when they bring their tea tins. They fit behind the knees better than boots do. I had two promises of dinner this week and got a screw for my torch from the only boy I asked.",
+        "topic": "Why leave a seat by the aisle?",
+        "answer": "Mrs Toulson’s eyes are bad and her knees are worse. If I sell it she’ll sit through until the last person leaves rather than ask anyone to get up. I started putting the ticket in my apron before we opened.",
+        "after": "I knew the gate because Walter had me carry the tripod past it. I thought the door had opened in the photograph, then I saw the brass seat numbers in the picture. They were ours, only half an hour before the doors opened.",
+        "closing": "The hall keeps the folding aisle seat. I made a man from the committee sit in it until he noticed it needed a new hinge. We had a very useful conversation thereafter.",
+        "tell": "Leave me one seat loose by the aisle and I’ll make a tidy sweep of the whole row."
+      },
+      {
+        "name": "Walter Goss",
+        "role": "Newsreel cameraman",
+        "style": "collector",
+        "lore": "A foreman tells you to film the high crane. The best picture is the woman holding a sack under a funnel they swore would never leak. I promised her I’d let her see the film before her foreman did.",
+        "topic": "Why are some faces left out of your film?",
+        "answer": "A lad asked me to take his picture out before a man from the hiring office saw it. I could have told him it was only a few frames. I had a father who asked the same thing of the photograph at his works.",
+        "after": "The tide was up and I took the camera home before supper. I know what I shot. For the archive Etta can keep the print that turned up tonight, provided she keeps it somewhere other than my can.",
+        "closing": "I left the tripod marks where I found them. The council wanted them washed off the quay, so I took a picture of the marks as well. A man ought to have some proof of how high he had to set a camera.",
+        "tell": "A pile is a story. I pick up the scraps people expect me to cut."
+      }
+    ],
+    "reserves": [
+      {
+        "name": "Lottie Ferrier",
+        "role": "Wardrobe repairer",
+        "style": "keeper",
+        "lore": "I’ve let out the usher’s good jacket three times. I pretend it’s the cloth that’s shrunk. He always brings me a piece of cake on the nights I make another inch.",
+        "topic": "Why turn the cuffs before you replace them?",
+        "answer": "Wear comes on the outside where people lean. The other side’s usually good for twice as long if you mind where the fold goes. My sister did the same for my school coat and I hated being made to thank her. I’ve been thanking her since.",
+        "after": "I was in the aisle sewing a cuff when the gate opened on the screen. When I looked up, one of the brass seat numbers caught the light. I went back to the jacket. The woman wearing it still had to get home in it.",
+        "closing": "A needle case in the usher’s valise and a second button under each lapel. I tell every new hall you can run a show with one good jacket if you give the person inside it time to eat.",
+        "tell": "I'll keep the straight seam even if you turn the whole garment inside out."
+      },
+      {
+        "name": "Graham Fen",
+        "role": "Poster hanger",
+        "style": "builder",
+        "lore": "The paste pot froze on a job up north. We carried it into the theatre and the manager caught us warming it beside the flowers he’d sent the leading lady. I’ve had warmer receptions since, but none with better flowers.",
+        "topic": "Why is one corner of the bill loose?",
+        "answer": "A sheet of paper isn’t much to hang up for twelve nights and throw in the fire. A woman from the quay asked if she could take the picture of the crane home. I’ve left an edge she can get her nail under.",
+        "after": "The gate on my poster came from Walter’s still. I drew the latch myself so it would read from the tram. When it moved on the screen I could see the bolt was on the other side. That’s no business of mine unless Etta asks for a second bill.",
+        "closing": "A fresh sheet for the front board. I’ve left a strip at the bottom for the next town to print its own prices. We had to paste ours over somebody else’s, and you could still read the old ones by lamplight.",
+        "tell": "I paste the strips from the middle. Try to pick up my corner before it dries."
+      },
+      {
+        "name": "Myra Birch",
+        "role": "Reel runner",
+        "style": "sweeper",
+        "lore": "Etta paid me by the trip. I told her a flight of stairs should count if there’s a hot tin at the top and a cold tin at the bottom. She paid me the extra and told me to ask again in front of the committee.",
+        "topic": "What makes a good run with a film tin?",
+        "answer": "I keep it level with the number facing out. That way Etta can point at the one she wants while I’m still on the landing. Somebody once wrote the number on the lid alone. You’d think he’d never swapped a lid in his life.",
+        "after": "Abdul’s hands were off the keys when I came in with the next tin. I thought the last note was from the rehearsal upstairs until I remembered they’d gone home with the tuning stool. I waited till Etta put her lamp out to hand over the tin.",
+        "closing": "Two tins in a parcel, with Etta’s writing tucked where the string won’t cut it. I’d like to take them myself. I’ve carried a year’s pictures as far as the landing and the landing’s still all I’ve seen.",
+        "tell": "Give me the full reel. I’d rather make one clean run."
+      },
+      {
+        "name": "Alec Niall",
+        "role": "Circle usher",
+        "style": "controller",
+        "lore": "Standing in the circle all night does your feet no favours. My first theatre gave us one break if the third act went well. The leading man was an ass, but I wished him every success.",
+        "topic": "Why do you check the back row yourself?",
+        "answer": "You go up and you put your hand on every loose chair. People climb past each other in the dark and never tell you which one gave way. If I have to write a complaint, I’d rather be the first name on it.",
+        "after": "The circle didn’t empty until Vi gave the word. I kept an eye on the stair. There was a man insisting he’d seen his seat up there on the screen. His ticket was for the stalls, so I asked him to show me which one.",
+        "closing": "Vi’s drawing of the broken aisle hinge. There’s room for a proper repair in the next hall’s budget if their committee sees ours first. I’ve put my name on it so she doesn’t have to be the one who annoys both committees.",
+        "tell": "Tell me who thought this was an unreserved seat."
+      }
+    ],
+    "acts": [
+      "Abdul plays two measured chords while Walter’s picture comes into focus. On the screen a yard woman waves a sack at the crane driver. Someone in the stalls calls her by name and the screen fills with children running for the camera.",
+      "Abdul stops playing as the old quay gate comes into view. With nobody at the latch it opens onto a row of numbered cinema seats. Etta drops the shutter. A pianist nobody can see plays one descending note under the noise of the chairs.",
+      "At the last show Vi brings the aisle lights up before the credits. Etta marks two separate tins. Walter sits with the people he filmed and takes down four names for the next bill. Abdul leaves Vi his handwritten last bar."
+    ],
+    "game": "Cut the newsreel",
+    "watch": "Watch the silent programme",
+    "watch_title": "In the stalls",
+    "act_prompt": "What came through the quay gate?",
+    "closing_prompt": "What will the next hall get?",
+    "travel": [
+      "Go under the Ropemakers’ arch to the illuminated poster case.",
+      "The night tram throws its last light across the ticket glass."
+    ],
+    "credit_tip": "Finish the three cutting-room checks to earn four credits once each season.",
+    "puzzle_done": "Etta packs the finished newsreel with the new continuity card.",
+    "puzzles": [
+      {
+        "name": "Put the harbour shots in order",
+        "prompt": "A watchman locks a gate while a porter is outside with a parcel. The porter passes it through the bars. Which order makes one continuous scene?",
+        "choices": [
+          "The gate locks, the porter arrives, the parcel passes through",
+          "The parcel passes through, the porter arrives, the gate locks",
+          "The porter opens the gate, the parcel passes through, the gate locks"
+        ],
+        "answer": 0,
+        "feedback": "The gate stays locked throughout the hand-over. Etta pencil-marks that order.",
+        "wrong": "The locked gate explains why the porter has to pass the parcel through the bars."
+      },
+      {
+        "name": "Check the camera exchange",
+        "prompt": "In the wide shot a porter’s left hand takes the parcel. Walter’s close-up must match it. Which shot can Etta cut straight in?",
+        "choices": [
+          "The parcel in the porter’s right hand",
+          "A close-up of the parcel back on the table",
+          "The parcel in the porter’s left hand"
+        ],
+        "answer": 2,
+        "feedback": "The hands match. The close-up can follow on the same action.",
+        "wrong": "The parcel needs to stay in the left hand through the cut."
+      },
+      {
+        "name": "Replace a lost title card",
+        "prompt": "Etta’s sheet says the watchman calls to a boat on his way home. A picture shows him raising a lamp to an answering boat. Which title tells the viewer only what is needed?",
+        "choices": [
+          "‘The boat carried fourteen men and two dogs.’",
+          "‘One light for the home boat.’",
+          "‘The watchman fell asleep.’"
+        ],
+        "answer": 1,
+        "feedback": "The title gives the signal its meaning and leaves the action to the picture.",
+        "wrong": "The new title should explain the lamp signal without inventing anything about the boat."
+      }
+    ],
+    "souvenir": [
+      "Lantern Electric continuity slip",
+      "Etta has initialled your paper continuity slip. Her ink loops around a gap left for the next operator’s own notes."
+    ],
+    "locals": {
+      "Suri Bellweather": "I set a title card for Bellis once. It looked perfectly respectable on the bench and like a gravestone at the other end of the hall. You learn to leave the ink room now and then.",
+      "Osric Bell": "I lent Walter a sample case for the harbour picture. I thought he’d open it. He filmed a little boy using it as a step so he could see over the wall.",
+      "Marnie Flint": "There’s an old motor under the lamp shelf worth a whole week's fittings. Etta repaired it without getting anybody from the council attached to her bill."
+    },
+    "reward_regions": {
+      "legendary": [
+        160,
+        0,
+        567,
+        887
+      ],
+      "attire": [
+        906,
+        10,
+        829,
+        865
+      ]
+    }
+  },
+  "low_water_pavilion": {
+    "ladder_keepsake": {"condition": "sweep", "value": 15},
+    "ladder_legendary": {"condition": "mixed", "value": 32},
+    "ladder_puzzle": "the_second_ledger",
+    "ladder_souvenir_note": "Hester’s folding tide card marks the safest part of the upper rail in blue.",
+    "ladder_opponents": ["Hester Rooke", "Lila Prowse", "Bert Tamlin"],
+    "ladder_summary": "The rowing crews have roofed their old landing. Hester keeps the water board, Bert checks the gangway and Lila calls the boats in.",
+    "ladder_act_lines": {
+      "0": "Lila brings the novice crew round the landing under a row of lamps. Bert shows a child how to hold the spare oar without pinching her fingers. Someone at the supper rail hands a hot cup to each of the last pair ashore.",
+      "1": "After the crews come ashore Hester chalks one mark against the tide staff. Its reflection rises past the next notch. An empty shell slips by with one oar absent, and a dry jug rings against the rail.",
+      "2": "Bert and Lila pull the lower step up for winter. Hester turns the tide slate over. Someone has drawn both legs of the Plate in chalk on the back."
+    },
+    "name": "Low Water Pavilion",
+    "address": "Rented regatta pavilion below the South Steps, by the upper gangway",
+    "opening": [
+      7,
+      9,
+      10
+    ],
+    "rounds": [
+      4,
+      7
+    ],
+    "map": [
+      776,
+      465
+    ],
+    "table": "billiards",
+    "seat": "billiards",
+    "felt": "31595a",
+    "competition": "Two Tides Plate",
+    "contest": "pavilion_pairs",
+    "garment": 42,
+    "signup": "Enter the Plate",
+    "headline": "South Steps crews bring back the summer low-water supper",
+    "programme": "The South Steps rowing crews are opening the Low Water Pavilion to visitors. Follow the upper gangway after dark to see the return boats, share the supper rail and enter the Two Tides Plate. Lila Prowse will partner a visitor in the Plate.",
+    "fixture": "Four players sit as two fixed partnerships. Play one deal of Classic Cassino on 13 July and another on 16 July. Both hand scores go towards the same team total. The highest aggregate takes the Plate, with another deal on the final evening if the teams are level.",
+    "ladder_fixture": "Four players sit as two fixed partnerships. Play a deal of Classic Cassino in each of the two legs. Both scores count towards the same team total. The highest aggregate takes the Plate. If the teams are level, play a deciding deal.",
+    "summary": "At the South Steps the rowing crews have put a roof over their old landing. Hester Rooke keeps a water board, Bert checks the gangway, and Mina runs the kettle. Lila calls the boats in and is looking for a partner for the Two Tides Plate.",
+    "attire": "Low Water rowing blazer",
+    "legendary": "The Two Tides Deck",
+    "cast": [
+      {
+        "name": "Hester Rooke",
+        "role": "Retired tide clerk",
+        "style": "controller",
+        "lore": "I spent twenty-seven years listing the right hour for men who’d already made up their minds. The ones still here never asked me to make the water agreeable. They asked me to read the small print.",
+        "topic": "Which tide table do you trust?",
+        "answer": "I use the printed table for a first answer and the gauge for a second. I put anyone who gives me a third answer on the step with a chalk to see whether it stays dry.",
+        "after": "There was one lift in the gauge and two in the reflection on the piling. I chalked the height I could touch. Lila used that line when she brought the next crew home.",
+        "closing": "I’ve put my tide gauge in the upstairs locker. Come next year we’ll use Bert’s new board and check whether the measure has changed or the step has.",
+        "tell": "I count both tides. It’s no good racing ahead if your partner has to carry you back."
+      },
+      {
+        "name": "Lila Prowse",
+        "role": "Coxswain",
+        "style": "sweeper",
+        "lore": "I took my first race in a pair of borrowed trousers that filled with rain at the ankle. Bert always remembered the trousers. I had to tell him twice whose boat we’d beaten.",
+        "topic": "What do you listen for in the boat?",
+        "answer": "A new crew pulls when I shout. A good crew knows how late to finish the stroke without waiting to hear it. If I have to shout every time I’ve left it too late to tell them anything useful.",
+        "after": "I counted my crew off the boat and sent the last one back for his scarf. The empty one went past after we'd pulled the landing chain. I saw that its port scull was missing. Nobody called out from it.",
+        "closing": "On the club slate I’ve put everyone I heard answer me, including the reserve we borrowed for the last race. I have left the other boat’s line blank. It can come back and give its name if it likes.",
+        "tell": "Don't watch me when you ought to be watching the cards. I'll make sure you have room for a stroke."
+      },
+      {
+        "name": "Bert Tamlin",
+        "role": "Pavilion carpenter",
+        "style": "builder",
+        "lore": "The first time we put boards on these steps the rates man made us lift them to prove there wasn’t any town timber underneath. It took him a week to find his footing after we agreed with him.",
+        "topic": "Why build a second gangway?",
+        "answer": "I was tired of people saying the supper was for oarsmen when my sister couldn't get up the old step. Put down a longer rail and suddenly everybody calls it the racing entrance. I don’t mind the name.",
+        "after": "I hammered a nail into the piling with a lamp in my other hand. The board knocked one beat ahead of me. I moved the lamp, then I moved the nail. I’m out of explanations but the rail holds.",
+        "closing": "The lower step goes in the rack for winter. I’ve marked it with a crooked notch. I’d rather a child put it back upside down than a manager sell it as sound timber at the sale.",
+        "tell": "I make builds the way I put down planks. You can tell which one is carrying the weight."
+      },
+      {
+        "name": "Mina Sorensen",
+        "role": "Supper keeper",
+        "style": "keeper",
+        "lore": "A race committee can argue until the last pot boils dry. I put the little plates out first so people with children get bread before they decide whose subscription bought it.",
+        "topic": "Who is the extra bowl for?",
+        "answer": "A rower who promised a sister he’d bring back her wedding jug. He did, and forgot to feed himself. I said any tale that good was worth a bowl the next time somebody lost track of their supper.",
+        "after": "The jug on the rail shook when the empty boat went by. I thought someone had knocked the shelf. When I picked it up the handle was dry and the inside was full of brine. I washed it before I put the kettle on again.",
+        "closing": "I’ll keep the first bowl hot for Bert. He said he could work until closing without it. He said the same last year and I found him asleep with his bootlaces in his hands.",
+        "tell": "A pair that keeps a little back can still pour for the late comers."
+      }
+    ],
+    "acts": [
+      "Lila brings the novice crew round the landing under a row of lamps. Bert shows a child how to hold the spare oar without pinching her fingers. From the supper rail Mina gets a cup to the coldest pair before they can refuse it.",
+      "After the crews come ashore Hester chalks one mark against the tide staff. Its reflection rises past the next notch. An empty shell slips by with one oar absent, and Mina’s dry jug rings against the rail.",
+      "Bert and Lila pull the lower step up for winter while Mina puts an extra bowl by the kettle. Hester turns the tide slate over. Someone has drawn both legs of the Plate in chalk on the back."
+    ],
+    "game": "Read the tides",
+    "watch": "Watch the boats",
+    "watch_title": "On the supper rail",
+    "act_prompt": "Which boat came past after the crews were in?",
+    "closing_prompt": "What will stay at the pavilion?",
+    "travel": [
+      "Take the upper gangway under its blue landing lamps.",
+      "The South Steps fall away towards the dark water."
+    ],
+    "credit_tip": "Finish the three tide-board checks to earn four credits once each season.",
+    "puzzle_done": "Hester initials your tide-board corrections and leaves Lila a clean copy.",
+    "puzzles": [
+      {
+        "name": "Allow for the landing",
+        "prompt": "The printed low water is 8.10. Tonight the South Steps gauge puts the turn 20 minutes later. What time should Hester print for the local turn?",
+        "choices": [
+          "7.50",
+          "8.30",
+          "8.10"
+        ],
+        "answer": 1,
+        "feedback": "The South Steps turn is twenty minutes later. Lila can check the mark at 8.30.",
+        "wrong": "Later means add the twenty minutes to the printed time."
+      },
+      {
+        "name": "Bring the novice boat in",
+        "prompt": "The lower steps are safe until 9.05. The novice crew takes 12 minutes from the turn. What is their latest departure time?",
+        "choices": [
+          "9.17",
+          "8.47",
+          "8.53"
+        ],
+        "answer": 2,
+        "feedback": "Twelve minutes from 8.53 brings the crew in at the 9.05 limit.",
+        "wrong": "Work back twelve minutes from the landing deadline."
+      },
+      {
+        "name": "Choose the upper rail",
+        "prompt": "The upper rail stays open at all three marks. The lower rail needs at least 4 feet of water. The gauge reads 3 feet at 9.20, 4 feet at 9.35 and 5 feet at 9.50. At which of those times must Lila use the upper rail?",
+        "choices": [
+          "9.20",
+          "9.35",
+          "9.50"
+        ],
+        "answer": 0,
+        "feedback": "At the first mark the lower rail is too shallow. The upper rail is clear.",
+        "wrong": "Four feet meets the lower limit. Look for the time strictly below it."
+      }
+    ],
+    "souvenir": [
+      "Low Water tide tab",
+      "Hester has initialled this folding card at both official turns. The upper rail is inked in blue as the safe standing place."
+    ],
+    "locals": {
+      "Suri Bellweather": "I thought about cutting a print from the mooring line’s reflection. Blaine once told me to draw the line I could tie off first. I’ve made a start on that one instead.",
+      "Osric Bell": "Mina gets her cups in trade for breakfast. I send a dozen with the heel of the handle left rough. You try holding the smooth ones with wet fingers in a cold boat.",
+      "Marnie Flint": "Bert found the steps in the back of my yard. I told him the third board was coffin wood to get him to put it down. The old word still gets you a sensible inspection now and then."
+    },
+    "reward_regions": {
+      "legendary": [
+        213,
+        11,
+        465,
+        863
+      ],
+      "attire": [
+        917,
+        9,
+        730,
+        868
+      ]
+    }
+  },
+  "cable_house": {
+    "ladder_keepsake": {"condition": "build", "value": 15},
+    "ladder_legendary": {"condition": "own_build", "value": 40},
+    "ladder_puzzle": "the_stair_landing",
+    "ladder_souvenir_note": "Two clear readings from the practice wire, still joined on one strip.",
+    "ladder_opponents": ["Agnes Baird", "Rowan Saye", "Nikola Tesla"],
+    "ladder_summary": "The old landing station has its line board working again. Agnes calls the signals, Rowan lays out cable specimens and Tesla inspects the sounder.",
+    "ladder_act_lines": {
+      "0": "Rowan holds up a slice of cable with its layers showing. Agnes sends a short greeting between the practice benches. A child carries the slip across the room, then asks to send one back.",
+      "1": "The practice wire lies loose at the sea wall end. Before Agnes releases the key, a second sounder answers from the empty wall bracket. Tesla asks her to send the greeting again. Rowan goes to fetch the bolt key.",
+      "2": "For the last public test, Rowan puts the end of the cable where everybody can see it. Agnes signs the duty sheet and folds the two copies into separate envelopes."
+    },
+    "name": "Cable House",
+    "address": "Former cable landing station beneath the East Sea Wall",
+    "opening": [
+      9,
+      4,
+      9
+    ],
+    "rounds": [
+      6
+    ],
+    "map": [
+      799,
+      270
+    ],
+    "table": "boiler",
+    "seat": "boiler",
+    "felt": "313e5d",
+    "competition": "First Word Cup",
+    "contest": "cable_claim",
+    "garment": 43,
+    "signup": "Enter the Cup",
+    "headline": "The cable hands unlock the old landing station",
+    "programme": "Former cable hands are opening the Cable House beneath the East Sea Wall. Their demonstration board and old messenger slips can be inspected each evening. The First Word Cup is a four-seat game with live scoring and a formal claim.",
+    "fixture": "The First Word Cup opens on 10 September. Four players play Twenty-one Point Cassino. Points are counted as they are won. A player reaches for victory by making the claim at 21 or more. A premature claim forfeits the match.",
+    "ladder_fixture": "Four players play Twenty-one Point Cassino for the First Word Cup. Points are counted as they are won. Claim victory at 21 or more. A premature claim forfeits the match.",
+    "summary": "The old cable landing station has its brass line board working for visitors. Agnes Baird calls the practice signals, Rowan prepares the hand specimens, Salim checks the traces and Effie carries out the finished messages.",
+    "attire": "Cable House clerk’s jacket",
+    "legendary": "The Signal Brass Deck",
+    "cast": [
+      {
+        "name": "Agnes Baird",
+        "role": "Senior telegraphist",
+        "style": "controller",
+        "lore": "The works manager called my first line report ‘a woman’s guess’. I folded it where the reading ended and let him pay for a boat to substantiate it. He carried the paper himself the next time.",
+        "topic": "What makes you halt a transmission?",
+        "answer": "When the other station can read my request back to me but can’t tell me who sent the message. Neither of us gets paid to deliver the easy part twice.",
+        "after": "The circuit on the stand stops at the dummy load. That reply sounded before Rowan let go of the key. It had the old landing call in it. I copied what it said and noted which terminal was empty.",
+        "closing": "I’ll send the committee the duty book with my name by each ordinary call. I’ve left the extra line open and put the original paper in Salim’s envelope. Some work is worth signing for.",
+        "tell": "I wait until the count comes through. You won't hear me cry twenty-one on somebody else's figures."
+      },
+      {
+        "name": "Rowan Saye",
+        "role": "Cable jointer",
+        "style": "builder",
+        "lore": "You get a better wage for finding a break than for stopping one before it happens. I carry the offcuts home and keep my list there, in a place nobody from accounts can send back unsigned.",
+        "topic": "What are the layers around the wire for?",
+        "answer": "The conductor carries the message, the covering keeps the sea out, and the outside takes the rubbing. I slice a section after each job so an apprentice can see the bit he’ll never get to see at the bottom.",
+        "after": "The floor cable was pulled back through the wall years ago. This was a shop length with its other end on the bench. I fetched a basin in case the old entrance had leaked. Agnes heard it click again while I was gone.",
+        "closing": "The practice wire goes back in the teaching rack. I’ll keep the section of the old landing cable in its drawer. The apprentices can touch the layers and make up their own minds what ought to have been connected.",
+        "tell": "I put a build together to hold, even at a table where people keep trying to take the next word out of my mouth."
+      },
+      {
+        "name": "Salim Mistry",
+        "role": "Trace clerk",
+        "style": "keeper",
+        "lore": "They used to tell me the first trace was a fair copy and the one afterwards was merely evidence. I filed the two together one day. They sent me a second filing cabinet and left me to get on with it.",
+        "topic": "Why is there a line through that message?",
+        "answer": "It was made whilst the line was under test. I draw one stroke under the time so anyone can see the words and whose bench they came from. An eraser is for a mistake you can see being made.",
+        "after": "I put Agnes’s first trace under the board and ran fresh paper. The marks at the ends tell you where the test began and finished. That extra group sits outside both. I’ve left room for another clerk to read it.",
+        "closing": "I have two copies. One goes to the organiser and one through the door with Effie. If the organiser sends for another, I shall have a very pleasant afternoon asking which of the two he wants.",
+        "tell": "Give me the original tally, with the crossed-out figures in it. That’s where a careless claim shows."
+      },
+      {
+        "name": "Effie Marlow",
+        "role": "Wire courier",
+        "style": "poacher",
+        "lore": "I was issued a short bag and a long list of people who weren’t to hear the messages. At first I ran in my boots. Now I wear an old pair of canvas slippers in the passages and keep my boots ready in the yard.",
+        "topic": "How do you find a late recipient?",
+        "answer": "Start with the person who heard the bad news before they ever had a letter. In this town someone at a kitchen door usually knows how to get you halfway home.",
+        "after": "The old entrance was bolted and I had both keys. When I came back, there was a wet run across the step to the outside, none coming in. I checked the bolt before I told Agnes anything.",
+        "closing": "Salim has two envelopes and the council wanted both. I’ve delivered the one with the council office on it. Someone else will get the other, if they’re in when I knock.",
+        "tell": "If I can slip in between your last capture and the next claim, you may well have to chase me down the stairs."
+      }
+    ],
+    "acts": [
+      "Rowan holds up a slice of cable with its layers showing. Agnes sends a short greeting between the practice benches, and Effie crosses the room with the slip. A child who was given the first message asks to send one back.",
+      "The practice wire lies loose at the sea wall end. Before Agnes releases the key, a second sounder answers from the empty wall bracket. Salim copies both lines. From the outside Effie tries the old landing door, then comes back with the bolt key in her hand.",
+      "For the last public test, Rowan puts the end of the cable on the bench where everybody can see it. Agnes signs the duty sheet. Salim ties two separate envelopes and sends Effie out by the ordinary stairs."
+    ],
+    "game": "Mend the wire",
+    "watch": "Watch the signal demonstration",
+    "watch_title": "At the practice board",
+    "act_prompt": "Who sent the second reply?",
+    "closing_prompt": "Where are the extra traces going?",
+    "travel": [
+      "Follow the East Sea Wall under the three hooded station lamps.",
+      "The sound of the surf fades at the foot of the stone stairs."
+    ],
+    "credit_tip": "Complete the three practice-board repairs to earn four credits once each season.",
+    "puzzle_done": "Rowan passes Salim the signed tests for all three joins.",
+    "puzzles": [
+      {
+        "name": "Find the mute bench",
+        "prompt": "On Rowan’s board the sending key lights its own test lamp. The same lamp lights at the middle join but goes dark at the receiving desk. Which span should you isolate first?",
+        "choices": [
+          "Sending key to the middle join",
+          "Middle join to the receiving desk",
+          "The sending key itself"
+        ],
+        "answer": 1,
+        "feedback": "Rowan sets the meter over the stretch where the test stops.",
+        "wrong": "The test passes at the join. Look downstream from that point."
+      },
+      {
+        "name": "Reconstruct the slip",
+        "prompt": "The far desk sends a practice delivery. The top strip says ‘MEET AT’. The middle strip has the location ‘OLD STEPS’. The last strip says ‘NINE’. Which reading belongs in Effie’s bag?",
+        "choices": [
+          "‘OLD STEPS MEET AT NINE’",
+          "‘MEET AT NINE STEPS OLD’",
+          "‘MEET AT OLD STEPS NINE’"
+        ],
+        "answer": 2,
+        "feedback": "The repaired slip has a call, a place and a time. Effie puts it in the right section of her satchel.",
+        "wrong": "Keep the reference to the steps together, before the time at the end."
+      },
+      {
+        "name": "Return the right reply",
+        "prompt": "Agnes marks two strips TEST A and TEST B. A got ‘READABLE’. B got ‘REPEAT’. Salim can file one delivery and send one back. Which needs to go back?",
+        "choices": [
+          "TEST B",
+          "TEST A",
+          "Both strips"
+        ],
+        "answer": 0,
+        "feedback": "The good copy can be filed. The doubtful one goes back with its number intact.",
+        "wrong": "‘REPEAT’ means the far desk wants that particular strip resent."
+      }
+    ],
+    "souvenir": [
+      "Cable House practice trace",
+      "Salim has kept both clean practice readings on one long strip so the joins can be inspected without losing the order."
+    ],
+    "locals": {
+      "Suri Bellweather": "I asked Salim if the traces could be printed in two inks. He said only if the press tells the apprentices which line got to the shore first.",
+      "Osric Bell": "There used to be a footman who signed my delivery slips from inside the station. Effie makes the hands come up to the door. Saves a man three weeks’ argument about whose handwriting it was.",
+      "Marnie Flint": "I saved a rack of wire from a knockdown at the far wall. Rowan stripped a length to show it was useless for messages, then taught me which lengths would tie a gate all winter."
+    },
+    "reward_regions": {
+      "legendary": [
+        194,
+        12,
+        499,
+        862
+      ],
+      "attire": [
+        925,
+        11,
+        807,
+        850
+      ]
+    }
+  },
+  "last_oil": {
+    "ladder_keepsake": {"condition": "black", "value": 11},
+    "ladder_legendary": {"condition": "haul", "value": 31},
+    "ladder_summary": "The oil sheds shut earlier every year. Marion has opened the yard for a supper and the Last Lamp Open. Abel will light the old lamps.",
+    "ladder_puzzle": "a_claim_in_brass",
+    "ladder_souvenir_note": "The front lists lamps sent to the kitchen. Catrin marked each hot supper on the other side.",
+    "ladder_opponents": ["Marion Gault", "Abel Stroud", "Nellie Pike", "Catrin Price", "Agnes Roe", "Ambrose Flint", "Della North"],
+    "name": "Last Oil Festival",
+    "address": "Federated oil yard, beyond the last working shed on Oil Quay",
+    "opening": [
+      10,
+      17,
+      11
+    ],
+    "rounds": [
+      4,
+      6,
+      8
+    ],
+    "map": [
+      255,
+      445
+    ],
+    "table": "cellar",
+    "seat": "cellar",
+    "felt": "69522d",
+    "competition": "Last Lamp Open",
+    "contest": "oil_swiss",
+    "garment": 44,
+    "signup": "Enter the Open",
+    "headline": "Oil Quay hands lay the slate for their annual supper",
+    "programme": "The former oil shed crews are opening the Federated Yard for eleven nights, with lantern demonstrations, the cooperative supper and the Last Lamp Open. The old trade is winding down. Anyone who wants to know whose work kept the lamps up can see the signed pay slate.",
+    "ladder_programme": "The former oil shed crews have opened the Federated Yard for lantern demonstrations, a cooperative supper and the Last Lamp Open. The old trade is winding down. Anyone who wants to know whose work kept the lamps up can see the signed pay slate.",
+    "fixture": "The Last Lamp Open plays head-to-head Classic Cassino on 21, 23 and 25 October. Win three standing points or draw for one. Each night matches players on similar standing where possible, with a different opponent. Standing points decide the Open, followed by point difference and the public draw order.",
+    "ladder_fixture": "The Last Lamp Open plays three rounds of head-to-head Classic Cassino. A win earns three standing points and a draw earns one. Each round pairs players on similar standing where possible, with a different opponent. Standing points decide the Open, followed by point difference and the public draw order.",
+    "summary": "The oil sheds shut earlier every year. Marion Gault uses the Federated Yard for a cooperative supper and the Last Lamp Open. Abel keeps the lamps, Nellie takes apart the retired casks and Catrin serves from the old crew galley.",
+    "attire": "Last Oil market coat",
+    "legendary": "The Last Lamp Deck",
+    "cast": [
+      {
+        "name": "Marion Gault",
+        "role": "Union tally clerk",
+        "style": "controller",
+        "lore": "The company keeps a list of what it sold. I keep a list of who lifted it. Every autumn somebody tries to call the first one a history of the works. That’s when we set the two books down side by side.",
+        "topic": "Why does the slate list a closed shed?",
+        "answer": "The repair money for its roof was still coming out of the crews’ pay two months after it shut. I asked for the sum back and was told the men had already forgotten it. Next day every one of them came in with a wage envelope.",
+        "after": "I had counted the last lamp and written it as returned. The next mark had no worker beside it. I asked Abel to take down the lamp with the unlabelled hook. I can tell you who was on the yard. That was somebody else’s tally.",
+        "closing": "At the end of the night I’m printing both sides of the ledger. Catrin wanted twelve copies, one for each bed she can lend out next winter. I'll print thirteen so we can keep the official copy honest.",
+        "tell": "We write every result down, including the one that would be easier to mislay."
+      },
+      {
+        "name": "Abel Stroud",
+        "role": "Lamp repairer",
+        "style": "keeper",
+        "lore": "My first job was scraping the soot off the company lamps. Now the company has switches, the yard wants someone who remembers how to make a flame stay at a sensible height.",
+        "topic": "Why do you leave one lamp unpainted?",
+        "answer": "That one has three good brass parts and two different generations of mistakes. I’d rather teach a boy where the old repairs are than sell him a new-looking lamp he won’t know to keep an eye on.",
+        "after": "I had the wick out of the lamp Marion counted. It was a short flame on the unlabelled hook I saw, straight up in a draught. When I got out the step ladder there was only the hook. I fixed the loose bracket anyway.",
+        "closing": "I’m sending two good lamps to the night kitchen. The last one stays unpainted in the tool rack so someone can learn the job after I've gone home.",
+        "tell": "Keep a good card in reserve and you’ll still have a light when the rest of the table goes dark."
+      },
+      {
+        "name": "Nellie Pike",
+        "role": "Oil cooper",
+        "style": "builder",
+        "lore": "A dealer wanted me to split the good old casks to make decorative signs. I said I’d do half for cash and turn half into hens’ feeders. Apparently my grandfather would have been furious. He would have wanted the hens.",
+        "topic": "What do the old marks on the hoops mean?",
+        "answer": "One set tells you the size. The other tells you who checked it. Some men used the hole as a signature and brought the hoop over after the barrel cracked. That’s how you find out who ought to pay for the boards.",
+        "after": "There was a fresh check on the hoop off the scrapped cask. I put it alongside Marion's lamp slate. There isn’t a new barrel in the yard to go with it. I work in wood, so after that I let her see to the figures.",
+        "closing": "The cask mark goes to the auction with a note saying where I found it. If anybody wants a present from the old days I can give them a feeder with my own name on it. That bit still means I made it.",
+        "tell": "Give me a straight capture or the right pieces to make a sound build. Leave the decorative work to the winners."
+      },
+      {
+        "name": "Catrin Price",
+        "role": "Crew cook",
+        "style": "sweeper",
+        "lore": "The company used to count how many times we filled the pot. On quiet days I filled it twice with water and took the good vegetables home. The crews got their supper either way. There’s more than one sort of thrift.",
+        "topic": "Who keeps the old galley open?",
+        "answer": "The crews put the good brass pot into my hands when the galley closed. Some still come in thinking I owe them supper in company hours. I tell them to bring an onion and sit down. We manage.",
+        "after": "I took a bowl to the bench when I saw the extra lamp and the mark by the old shed. A man on his way off shift ate it. Whoever put the mark there didn’t come to ask for anything. I won’t count it as their meal.",
+        "closing": "Last thing I pack the clean bowls. I leave one for a night porter who always says he missed us by five minutes. Let him get there when his work lets him.",
+        "tell": "A good sweep is getting the last warm plate away before you pull the fire."
+      }
+    ],
+    "reserves": [
+      {
+        "name": "Bertie Moon",
+        "role": "Ice-house tallyman",
+        "style": "collector",
+        "lore": "We used to tip the ice off the truck before dawn and sell what hadn't run down the drain by dinner. I still tuck my pencil into my sleeve. There’s no ice left in the shed, but there’s nobody to lend you a pencil either.",
+        "topic": "Why is there a dry column and a wet one?",
+        "answer": "The dry figure is what the office say they sent. The wet one is what we charged for across the counter. I had to put a line through each difference and give a reason. Once I wrote ‘August’ on seventeen lines running.",
+        "after": "I dropped a pencil by the hook early on and left it till the crew finished counting. When I fetched it there was wax across the lead. I can tell you what was on the pencil. Marion would have to tell you whose mark went in the book.",
+        "closing": "Abel put one by the steps for the women going to the kitchen. I’ve charged it to the yard instead of putting it on the list headed ‘returned’. They can bring it back when they’ve got light of their own.",
+        "tell": "Track every little piece. We got paid on the gross and lost money on the melt."
+      },
+      {
+        "name": "Mabel Kersey",
+        "role": "Wick braider",
+        "style": "keeper",
+        "lore": "I learnt this work from two sisters. One swore you should braid to the right and the other to the left. They only agreed that I was too slow. Neither of them could tell whose wick was whose once the lamps were lit.",
+        "topic": "What makes a wick smoke?",
+        "answer": "An end that curls into the flame. Trim it flat and keep it low until it warms through. You can tell a client the same thing six times and they’ll still ask whether they bought the wrong oil.",
+        "after": "Abel brought me the wick he'd taken out and I put it through my fingers. It was dry at both ends. If I could tell you how that other light was made, dear, I'd have had a better price for my work all these years.",
+        "closing": "I’m taking a little table lamp to the woman who winds my cotton. She’s been threading her needle at a gas jet over the stairs. I told her she could pay me back by letting somebody else have the good chair for once.",
+        "tell": "If the loose end is still showing, I have a thread left to pull."
+      },
+      {
+        "name": "Ilu Pritchard",
+        "role": "Dray driver",
+        "style": "sweeper",
+        "lore": "The first horse I drove could find the yard without me. Mrs Kelly watched us come round with the wagon one night and swore I’d been asleep. I was, but I’ve always thought she might have given the horse the credit.",
+        "topic": "Why did you leave that space by the rail?",
+        "answer": "So a man with a load can get round a woman carrying somebody’s tea without either of them having to go into the road. It’s a better use of space than stacking another two crates of somebody else’s bottles.",
+        "after": "I was knotting the load when the dogs went quiet. My horse stared at the gap by the shed but he didn’t pull the traces. He’s been at this yard longer than I have. I left the side gate open while he had his look.",
+        "closing": "Kitchen lamps ride in front by my feet. Last year someone put the clean chimneys in a sack with three brass weights. Everyone wondered why they rang the whole way to town.",
+        "tell": "Give me the whole quay and I’ll clear it before the cart bell."
+      },
+      {
+        "name": "Brigid Morrow",
+        "role": "Brine tester",
+        "style": "poacher",
+        "lore": "I had a foreman who watered the brine and called it improving the yield. When I brought the spoiled fish into his office he took me off the testing bench. That lasted until his wife opened a cask from the same lot.",
+        "topic": "How do you take a fair sample?",
+        "answer": "I dip from the bottom and the middle before I touch the top. Never use a cup somebody’s handed you ready full. If the job’s sound they’ll be glad to see you choose your own barrel.",
+        "after": "I was testing from the old shed’s last cask. The flame made a clear mark in my brass cup. When I came up for a better look, it was still in the cup and gone off the hook. I put the sample down till my hand steadied.",
+        "closing": "The inspection lamp goes under glass on my kitchen bench. Anyone can bring a sample round and see me test it. I’m leaving the company stamp with Marion. It’s done its share of work for me.",
+        "tell": "A cup at the top of a barrel won’t tell me what you’re hiding underneath."
+      }
+    ],
+    "acts": [
+      "Nellie lays a broken cask hoop beside the tools that made it. Abel shows the yard how far to turn the wick down. The tally of casks for this year fits on one side of the slate, leaving room for Catrin’s supper lists.",
+      "Marion signs for the lamps being returned. After Abel carries the last one away, a flame hangs from the unlabelled hook. Nellie finds a fresh maker’s punch in a hoop she dismantled last autumn. Catrin takes an extra bowl to the bench and waits.",
+      "Catrin puts the last bowls out as Marion reads the names from the pay slate. The clean lamps have already gone to the night kitchen. Abel leaves the one with the replacement handle where next year’s apprentices can find it."
+    ],
+    "game": "Balance the oil slate",
+    "watch": "Watch the lamp round",
+    "watch_title": "By the oil sheds",
+    "act_prompt": "Who signed for the extra lamp?",
+    "closing_prompt": "Where are the lamps going after tonight?",
+    "travel": [
+      "Follow the amber lamps beyond the last working oil shed.",
+      "The coopers have left a dry drag-way through the yard."
+    ],
+    "credit_tip": "Check the three oil slates to earn four credits once each season.",
+    "puzzle_done": "Marion signs the balanced slate and Catrin calls the remaining crew to supper.",
+    "puzzles": [
+      {
+        "name": "Reconcile the casks",
+        "prompt": "Twelve full casks came in. Four went for sale, and two leaks were logged and emptied. How many full casks should be left on the yard slate?",
+        "choices": [
+          "Six",
+          "Eight",
+          "Fourteen"
+        ],
+        "answer": 0,
+        "feedback": "The emptied casks have their own line. Six full ones belong on the slate.",
+        "wrong": "Subtract the four sent away and the two that stopped being full."
+      },
+      {
+        "name": "Count the crew’s wages",
+        "prompt": "Three hands loaded casks for one shift at eight shillings apiece. Six shillings in total was already paid out as advances. What cash must Marion take to the shed this evening?",
+        "choices": [
+          "Twenty-four shillings",
+          "Six shillings",
+          "Eighteen shillings"
+        ],
+        "answer": 2,
+        "feedback": "That makes twenty-four for the work, with six already in the hands’ pockets.",
+        "wrong": "Add the three equal wages first. The advance is one deduction of six shillings."
+      },
+      {
+        "name": "Find the check that is missing",
+        "prompt": "Abel signed for lamp 4. Nellie signed for lamp 5. Lamp 6 hangs on its hook but there is no name beside it. What belongs on the pay slate?",
+        "choices": [
+          "Write 'Abel' because he repairs lamps",
+          "Mark it present and leave custody unsigned",
+          "Strike lamp 6 off the count"
+        ],
+        "answer": 1,
+        "feedback": "The lamp is visible. A name needs its own proof. Marion draws an open signature line.",
+        "wrong": "Keep the physical count and the worker’s signature separate."
+      }
+    ],
+    "souvenir": [
+      "Last Oil supper tally",
+      "One side counts the lamps sent on to the kitchen. On the other Catrin has marked every crew member who took a hot supper."
+    ],
+    "locals": {
+      "Suri Bellweather": "Marion wants the pay numbers in bigger type than the cask totals. The company sent me the opposite instructions. I printed her side first and laid it out to dry on the big table.",
+      "Osric Bell": "I used to come with samples of lamp chimney. Abel made me fill a tray and carry it across the quay in a good wind. I come with socks now, and he buys two pairs before I've set the case down.",
+      "Marnie Flint": "Someone put a price on the empty oil shed like it could still pay twelve men. Nellie showed him the casks she'd already turned into feeders. He asked for a family discount and she called me over to witness it."
+    },
+    "reward_regions": {
+      "legendary": [
+        166,
+        8,
+        553,
+        869
+      ],
+      "attire": [
+        987,
+        8,
+        685,
+        871
+      ]
+    }
+  }
+}

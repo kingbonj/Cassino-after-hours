@@ -1,0 +1,2669 @@
+{
+  "Gus Vale": [
+    [
+      "The pump whistle",
+      "Three short blasts and I put all the glasses down. A player once asked me to wait till he’d made his build. What would you have told him?",
+      [
+        [
+          "The glass can wait. So can his build.",
+          "Good. I've only got two hands and the pump takes both.",
+          1
+        ],
+        [
+          "Tell him why the whistle matters.",
+          "I did, once his mouth stopped moving.",
+          0
+        ],
+        [
+          "Give him time to finish the play.",
+          "You can explain that to the bloke under the pump.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Alf’s torn cuff",
+      "Alf caught his cuff on the cylinder guard again. See that white thread? He’ll tell you it was his fault. Can you stand where he stands and tell me what you see?",
+      [
+        [
+          "There’s barely room for a tray. Move the empty cask.",
+          "Take the other handle. There. Let him try it with three bowls before we call it fixed.",
+          1
+        ],
+        [
+          "Have the fitting moved. I’ll hold the lamp.",
+          "Mind your thumb. I’ll mark the new holes and get the fitter down before we open.",
+          1
+        ],
+        [
+          "Tell Alf to roll his sleeves up.",
+          "Roll yours up and carry this tray. Didn’t give you any more room, did it? I’ll get the fitter.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The tin beside the pump",
+      "Has Alf tried the passage?",
+      [
+        [
+          "I’ll take a biscuit round to him.",
+          "Two, please. He gives one to the boy who brings the coal.",
+          1
+        ],
+        [
+          "Save them for his break. I’ll keep you company.",
+          "I know a good silence when I hear one. Give us a minute and I’ll put the kettle on.",
+          1
+        ],
+        [
+          "His break is his own. I’ll head back to the table.",
+          "Fair enough. Leave the stool here, would you? Alf likes his tea sitting down.",
+          0
+        ]
+      ],
+      {
+        "site": "boiler",
+        "after": "Alf’s torn cuff",
+        "prompts": [
+          "Alf wore his best cuffs to work to prove a point. That guard’s on the wall now. I was cross with you last time. Would you take him a biscuit?",
+          "Alf brought three bowls through together. First time I’ve seen him do it without turning sideways. Where shall I put his biscuit tin?",
+          "See that tray? Alf’s carried supper through there three times. Never touched his cuffs. I’ve kept his break free. Want a cup while he’s off?"
+        ]
+      }
+    ]
+  ],
+  "Alf Wick": [
+    [
+      "A night’s sleep",
+      "My lad can sleep through the whistle now. His mother says that’s a blessing. I say I’d rather he lived somewhere he could hear birds. Would you move?",
+      [
+        [
+          "I’d ask the lad.",
+          "He'd ask if he could take the cat. After that he might give me an answer.",
+          0
+        ],
+        [
+          "I’d get used to it.",
+          "You do. That’s the part I don’t like.",
+          -1
+        ],
+        [
+          "If we could afford the rent, yes.",
+          "That's the column I keep coming back to.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Vi Croft": [
+    [
+      "The level table",
+      "There’s a penny under the last leg. A committee man called that cheating when it stopped his favourite roll. Would you leave the penny in?",
+      [
+        [
+          "Take it out if the committee says so.",
+          "Then he gets a slope and I get a queue of complaints.",
+          -1
+        ],
+        [
+          "If the table’s level, leave it.",
+          "Exactly. He can try learning to strike it straight.",
+          1
+        ],
+        [
+          "Fetch a proper shim and show him the level.",
+          "I'll do that when he buys the wood.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Ivy Ames": [
+    [
+      "Whose turn?",
+      "Two people ask for tea at once. One's paying for the whole party. The other asked first. Whose cup would you bring?",
+      [
+        [
+          "The one who asked first.",
+          "Right. The payer can afford another minute.",
+          1
+        ],
+        [
+          "Pour both if there’s room on the tray.",
+          "That's what I do when the saucers match.",
+          0
+        ],
+        [
+          "The payer’s, of course.",
+          "Aye, and I get to tell the first one where they stand.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Martin Fuse": [
+    [
+      "The spare bowl",
+      "The landlord counts heads. Mara counts bowls. I took a spare upstairs for the night porter and it put the list out. Would you write his name in?",
+      [
+        [
+          "Ask the porter what he wants written.",
+          "He'd probably ask me to bring a spoon and forget the book.",
+          0
+        ],
+        [
+          "Write him down or don’t take it.",
+          "Try saying that to him when he smells the stew.",
+          -1
+        ],
+        [
+          "Put his bowl on the count. His name can stay upstairs.",
+          "That's what Mara did. The pot knows nothing about surnames.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Will Lark": [
+    [
+      "The wash-up",
+      "A man tipped me for bringing his winnings down in a bowl. The cooks washed it with the rest. Who earned the tip?",
+      [
+        [
+          "Depends whether you had to count it.",
+          "I counted the chips twice and the spoons once.",
+          -1
+        ],
+        [
+          "Split it with the people who did the work.",
+          "I bought the kitchen a loaf. Came back to half of it, buttered.",
+          1
+        ],
+        [
+          "You carried his money. It’s yours.",
+          "That's what he said. He never saw the kitchen.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Pearl Finch": [
+    [
+      "The last carnation",
+      "Hester brings flowers for the late shift. A fellow tries to buy the last one every night. I tell him it's spoken for. Would you sell it?",
+      [
+        [
+          "Ask Hester. She brought it for someone.",
+          "That's the answer he doesn’t want to hear.",
+          1
+        ],
+        [
+          "Offer him a flower from tomorrow's delivery.",
+          "If he can wait for tomorrow, he can speak to Hester himself.",
+          0
+        ],
+        [
+          "A sale’s a sale.",
+          "So is the next one. I’d like Hester to keep coming in.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Second set",
+      "The pianist asked me what I keep doing behind the bar when he plays the slow number. I said accounts. I’ve been trying to learn the left hand with two spoons on the counter. Would you tell him?",
+      [
+        [
+          "Ask him to show you after closing.",
+          "I’ll ask him for the bit where I always stop. I can practise the rest where nobody can see.",
+          1
+        ],
+        [
+          "Ask him what he can hear from the piano.",
+          "If he says two spoons and a cash drawer, I’ll admit the cash drawer is mine.",
+          0
+        ],
+        [
+          "Keep it to yourself. He might expect you to play.",
+          "I’d rather he expected me to learn. There’s a difference.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Sylvie Day": [
+    [
+      "The right coat",
+      "I can tell a regular by the way they hold out their coat. One man gives me the sleeves first so I can feel how cold he is. Why do you think he does it?",
+      [
+        [
+          "Maybe he’s trying to make it easier to hang.",
+          "That's what he says if anybody's listening.",
+          0
+        ],
+        [
+          "He’s holding it wrong.",
+          "And yet the hook still does its job.",
+          -1
+        ],
+        [
+          "So someone notices he’s had a hard night.",
+          "I put his coat by the stove. Never made him ask twice.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Otto Reed": [
+    [
+      "An extra chorus",
+      "A customer asked the band to play through the count. Half the room wanted music. Half wanted to hear who won. Whose night was it?",
+      [
+        [
+          "Whoever paid for the band.",
+          "They paid the pianist. They didn’t buy everybody’s ears.",
+          -1
+        ],
+        [
+          "Let them call the score, then give the band another chorus.",
+          "Exactly. You can hear both if people take turns.",
+          1
+        ],
+        [
+          "Ask the band before promising anything.",
+          "They might have liked a minute to wet their throats.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Bess Snow": [
+    [
+      "The chipped saucer",
+      "A woman brings her own saucer. Says ours ring too loudly. I keep it under the till between visits. Would you charge her for storage?",
+      [
+        [
+          "She comes back. That’s enough.",
+          "She does. Twice a week, same seat.",
+          1
+        ],
+        [
+          "Ask if she wants to take it home.",
+          "She likes having a thing that’s hers here.",
+          0
+        ],
+        [
+          "If everybody brings one, you’d have to.",
+          "I'll worry about everybody when I see a second saucer.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Edna Spur": [
+    [
+      "The late edition",
+      "People read the scores before they read the stations. One chap missed his stop because a tally went to a second line. Would you wake him next time?",
+      [
+        [
+          "Ask which stop when he buys the paper.",
+          "That would save us both guessing in the dark.",
+          0
+        ],
+        [
+          "His ticket is his business.",
+          "Fair enough, till it’s your luggage he takes by mistake.",
+          -1
+        ],
+        [
+          "Yes. A stop won’t wait like a newspaper.",
+          "I did. He left me the back page.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Leo Birch": [
+    [
+      "The cup at the bend",
+      "A woman told me she could balance a cup better than I could. I put hers down just before the bend. She caught it. What would you have done after that?",
+      [
+        [
+          "Tell her to hold the cup properly.",
+          "She was holding it properly. I was the one with the wet cuffs.",
+          -1
+        ],
+        [
+          "Ask her to show you how.",
+          "She had her thumb outside the handle. I use it now.",
+          1
+        ],
+        [
+          "Give her a steadier saucer.",
+          "She'd have hated that. She liked being right.",
+          0
+        ]
+      ]
+    ],
+    [
+      "The spoon from home",
+      "There’s a spoon in my tray that belongs to my mother. She gave it to me for my first shift. It’s got a shorter handle than the company’s. A boy asked to take it on his first round. Would you lend it?",
+      [
+        [
+          "Lend him the spoon and tell him where you got it.",
+          "He’ll feel it’s something worth bringing back. My mother would like him to have it for the night.",
+          1
+        ],
+        [
+          "Ask if he’s worried about spilling anything.",
+          "Everybody is till they’ve done the bend. I can walk it with him.",
+          0
+        ],
+        [
+          "Keep the good spoon at home.",
+          "It would be safe there. It wouldn’t be much company.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Flora Wren": [
+    [
+      "The last dance",
+      "A regular books the last dance and spends it sitting with her sister. Another guest says it’s a waste. Would you give the dance away?",
+      [
+        [
+          "Let someone else dance.",
+          "There’s room for dancing without taking her evening off her.",
+          -1
+        ],
+        [
+          "She booked the time. Let her spend it how she likes.",
+          "Quite. Why do people think they know what another person came for?",
+          1
+        ],
+        [
+          "See if she wants to change her booking.",
+          "I’d ask gently. Her sister’s the reason she makes it out at all.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Jean Clare": [
+    [
+      "A loose hem",
+      "A man offered to pay me double if I fixed his hem while his opponent waited. The other fellow had already missed his train. Whose time would you count?",
+      [
+        [
+          "Say how long the sewing takes and let them decide.",
+          "Ten minutes if he takes the trousers off. Longer if he stands there explaining.",
+          0
+        ],
+        [
+          "Double pay would settle it.",
+          "For me, perhaps. It wouldn’t buy back the train.",
+          -1
+        ],
+        [
+          "Give the other fellow the choice to wait or go.",
+          "That’s what I did. The man with the hem found a safety pin.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Conrad Silk": [
+    [
+      "A clean cuff",
+      "A player borrowed my cufflinks for the final. Said they made people treat him as if he’d earned a seat. Would you lend them again?",
+      [
+        [
+          "Let him buy his own.",
+          "That’s easily said by somebody who already has two.",
+          -1
+        ],
+        [
+          "Yes, if he’d earned it and needed to look the part.",
+          "He won his qualifier. I’d lend him the jacket too.",
+          1
+        ],
+        [
+          "Tell him to ask the doorman what’s required.",
+          "The doorman would tell him to borrow a cufflink.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Roy Mott": [
+    [
+      "The corner seat",
+      "Offered a man a better seat and he turned it down. Said the corner was the one place he didn’t have to hear his brother offer advice. Would you move him anyway?",
+      [
+        [
+          "Ask his brother to give him some room.",
+          "I tried. His brother thought that was advice for him.",
+          0
+        ],
+        [
+          "Move him so the whole room can see the game.",
+          "He’s playing the hand. I’ll leave the speeches to the rail.",
+          -1
+        ],
+        [
+          "Leave him where he wants to sit.",
+          "Right. I brought his tea round through the other door.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Avis Gale": [
+    [
+      "An open window",
+      "Somebody upstairs asked me to shut the window. Said the cheers were distracting him. Same fellow complains the town takes no interest in his matches. Would you shut it?",
+      [
+        [
+          "Ask him which complaint he wants me to believe.",
+          "You can try. I’d sooner spare the waiter the argument.",
+          -1
+        ],
+        [
+          "Shut it for the deal, open it for the result.",
+          "That’s my job. A room he can play in and a score they can hear.",
+          1
+        ],
+        [
+          "He paid for the room. Shut it.",
+          "For the hand, yes. I still have to give the people downstairs the result.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Elsie March": [
+    [
+      "The first slate",
+      "I’m helping a young scorer practise. She never misses a total until somebody stands over her. How would you tell her she’s ready?",
+      [
+        [
+          "Put her under pressure until she gets used to it.",
+          "People do that to her already. It hasn’t helped.",
+          -1
+        ],
+        [
+          "Let her call a hand without a crowd at her shoulder.",
+          "She did last night. Louder than I’d ever heard her speak.",
+          1
+        ],
+        [
+          "Ask her what would make her comfortable.",
+          "She said a slate she didn’t have to stand on tiptoe to reach.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Silas Key": [
+    [
+      "The duplicate",
+      "A clerk says keeping two copies means you don’t trust the first. I say it means you’ve worked in a room with a leaking pipe. Which is it?",
+      [
+        [
+          "Make the second copy before you need it.",
+          "That's the trouble with the young clerks. They wait for the drip.",
+          1
+        ],
+        [
+          "Depends who’s allowed to read the spare.",
+          "Fair. I keep mine folded with the writing inwards.",
+          0
+        ],
+        [
+          "One good copy should do.",
+          "I used to think that. Cost me a month's figures.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Min Shaw": [
+    [
+      "The clerk’s chair",
+      "Someone once made me wait standing while he hunted for my appointment. I wasn’t late. He just liked to look up at people. Do you offer a chair first?",
+      [
+        [
+          "Ask if they want one.",
+          "Fair. I don’t like sitting if I can help it.",
+          0
+        ],
+        [
+          "Only if they’re going to be a while.",
+          "They don't know how long you're going to keep them.",
+          -1
+        ],
+        [
+          "Always, if I have one.",
+          "Good. People tell you more when their feet stop hurting.",
+          1
+        ]
+      ]
+    ]
+  ],
+  "Alma Veil": [
+    [
+      "At the rail",
+      "You see the same people argue about whose count is final. Then you see the one person who did the counting go home on her own. Who would you ask?",
+      [
+        [
+          "The one chair with the authority.",
+          "Easy to ask a chair. Harder to make it answer for the count.",
+          -1
+        ],
+        [
+          "The scorer. Let her finish before anyone chimes in.",
+          "That is what I do. The argument is usually shorter.",
+          1
+        ],
+        [
+          "Ask who still has their slips.",
+          "Paper helps. It helps more with the person who wrote it.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Sid Moss": [
+    [
+      "Going home",
+      "I take my shoes off at the bottom of the stairs. The man below me starts work before dawn. Would you do it every night?",
+      [
+        [
+          "If it let him sleep, yes.",
+          "He puts his boots on outside for me. We never had to talk about it.",
+          1
+        ],
+        [
+          "I'd ask whether he could hear me first.",
+          "He never said a word. I heard him taking his off, and guessed.",
+          0
+        ],
+        [
+          "I’d wear my shoes in my own house.",
+          "I do. Just not on those stairs.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Kit": [
+    [
+      "The loose chair",
+      "A man offered me a shilling to mend his chair before the fixture. I did the wobbly ones on the rail first. Would you have taken the shilling?",
+      [
+        [
+          "Fix the rail first. Half the room has to stand there.",
+          "That’s what I thought. His chair was good enough to complain from.",
+          1
+        ],
+        [
+          "Ask him whether he’d mind waiting.",
+          "I did. He minded. His chair still waited.",
+          0
+        ],
+        [
+          "Take the shilling. You were doing the work either way.",
+          "True. But next night I’d have had another man buying his way to the front.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The workshop stool",
+      "One of the apprentices polished my father’s stool and asked if he could take it to his own shop when he leaves. I’d always meant to keep it.",
+      [
+        [
+          "Ask him to send you a picture of it in his new shop.",
+          "I could put that up where the stool used to be.",
+          1
+        ],
+        [
+          "Tell him to make his own stool.",
+          "He can. That isn’t why he asked.",
+          -1
+        ]
+      ],
+      {
+        "after": "The loose chair",
+        "prompts": [
+          "The fool’s paid me another shilling to touch up his chair. I’d rather be talking about my father’s stool. One of the lads wants to take it when he sets up on his own.",
+          "I asked the people on the rail whether they mind me doing the chairs while they’re still here. Nobody minds except my apprentice. He wants my father’s stool for his own shop.",
+          "The gallery’s stopped wobbling. There’s just my father’s stool to think about now. The lad who helped wants to take it to his own shop. I’d always meant to keep it."
+        ]
+      }
+    ],
+    [
+      "The saw in the window",
+      "A woman came in to buy a saw for her daughter. The man in the window handed her the smallest thing in the shop. The girl took the longer one off the wall and asked if she could try it. Who taught you to judge a tool?",
+      [
+        [
+          "Someone let me make a crooked cut first. Give her a bit of scrap.",
+          "I did. She made one crooked cut and asked me to sharpen the saw.",
+          1
+        ],
+        [
+          "I learnt by borrowing what was available.",
+          "That’s how I started. I spent a year thinking a good plane ought to leave scratches.",
+          0
+        ],
+        [
+          "I let the shopkeeper choose. It’s their business.",
+          "The cutting is hers. By the time she finds that out, he’ll have her money.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Mara": [
+    [
+      "The last bowl",
+      "A boy waited till closing to ask for a second bowl. Didn’t want his sister seeing him ask. I had one left. Would you have made him tell me who it was for?",
+      [
+        [
+          "No. He knew who needed it.",
+          "So did I. I gave him a lid so no one on the stairs could see.",
+          1
+        ],
+        [
+          "I’d ask whether he had a bowl to carry it in.",
+          "Good question. The stairs take most of a supper without a lid.",
+          0
+        ],
+        [
+          "I’d want the name for the kitchen book.",
+          "Then you’d have a name and a bowl getting cold.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Monday soup",
+      "Mum brings her own ladle on Mondays now. When the room fills she stops calling me by my name and asks for the owner. Would you correct her?",
+      [
+        [
+          "Ask if she needs another pair of hands.",
+          "I can get the bowls out without making her ask twice.",
+          1
+        ],
+        [
+          "Tell her whose room this is.",
+          "She knows. She’s the one who taught me how to run it.",
+          -1
+        ]
+      ],
+      {
+        "after": "The last bowl",
+        "prompts": [
+          "Last time you wanted a name for the second bowl. Mum’s bringing her ladle on Mondays and everybody calls her ‘ma’am’ till she asks them to clear their own plates. Would you correct her when she asks for the owner?",
+          "You asked about the lid for the boy’s supper. Mum puts one on every bowl she sends out now. In a full kitchen she calls me ‘the owner’ instead of Mara. Would you say anything?",
+          "I sent that boy round with another bowl. Still haven’t asked his sister’s name. Mum’s been helping on Mondays. When the queue starts she asks for ‘the owner’ instead of ‘Mara’. Would you correct her?"
+        ]
+      }
+    ]
+  ],
+  "Ellis": [
+    [
+      "The spare peg",
+      "I leave the lowest coat peg empty for a boy who can never reach the rest. Someone put a wet umbrella over it today. Would you have shifted it?",
+      [
+        [
+          "Move it up. The umbrella can reach.",
+          "Exactly. The boy can’t, no matter how nicely you ask.",
+          1
+        ],
+        [
+          "Ask the owner where they’d like it.",
+          "If I knew whose it was, I might. It came in with half the street.",
+          0
+        ],
+        [
+          "First come, first served.",
+          "That’s easy to say when all the pegs are at your height.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The right spanner",
+      "He came in to true another wheel and asked me to mind the bench while he did it himself. I almost picked up his spanner. What would you have done?",
+      [
+        [
+          "Hold the lamp if he asks and leave him the spanner.",
+          "He asked for the lamp once he got to the bent spoke.",
+          1
+        ],
+        [
+          "Take over the awkward part. You know the work.",
+          "That’s what I did the first time he asked for help.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Vale": [
+    [
+      "The late train",
+      "A passenger asked me to put down that he’d caught the eleven when he came on the quarter past. The office charges him if he’s late. What would you write?",
+      [
+        [
+          "The time he arrived, and why he missed the earlier one if you know.",
+          "Two entries. At least the one standing by the clock can answer for his.",
+          1
+        ],
+        [
+          "Ask him to explain it to the office himself.",
+          "He will. I’d rather the record gave him something to point to.",
+          0
+        ],
+        [
+          "Write eleven. You’d save him the money.",
+          "And the next man gets charged because the two clocks disagree.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Between the clocks",
+      "They’ve given me a little carriage clock for thirty years. It gains five minutes every time I put it on the mantel. I’ve spent thirty years telling people not to rely on a clock they can’t check. Where would you put it?",
+      [
+        [
+          "By the front door, where you can see it and hear the station bell.",
+          "That’ll do. I’d rather be reminded of the men who got me home than the company who bought it.",
+          1
+        ],
+        [
+          "Put it beside another clock and let them disagree.",
+          "I could do that. It might be nice to leave two clocks to their quarrel for once.",
+          0
+        ],
+        [
+          "Take it back and ask them to exchange it.",
+          "They might give me one that works. It’d still have the chairman’s name on it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "June": [
+    [
+      "Before the last dance",
+      "The band learnt a slow number for me. The subscribers want their usual waltz. I’ve time for one. Which would you ask for?",
+      [
+        [
+          "Your number. They’ve never heard it in this room.",
+          "Good. If they want their own back, they can ask me after they’ve listened.",
+          1
+        ],
+        [
+          "Tell the band what happened and let them decide.",
+          "They’d choose the new one. They’ve had to rehearse the end twice.",
+          0
+        ],
+        [
+          "The usual waltz. It’s what they came for.",
+          "It’s what they expected. I might still give them something to talk about on the way home.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The old cue sheet",
+      "A caller brought me an old running order and asked me to announce the winning player the way they used to. The name on it belongs to somebody who never got paid.",
+      [
+        [
+          "Announce her name and tell the room what she was owed.",
+          "I can give her a minute before the music starts.",
+          1
+        ],
+        [
+          "Keep it cheerful. Leave the wages out.",
+          "Then it’s the same announcement they made the first time.",
+          -1
+        ]
+      ],
+      {
+        "after": "Before the last dance",
+        "prompts": [
+          "The regulars are asking for the old announcements as well as the old waltz now. I found the running order. There’s a woman on this sheet who always won and never got paid.",
+          "I asked the band what it remembers about the old running order. They gave me this sheet. Look here. This woman was announced as the winner, but her name isn’t in the pay book.",
+          "They listened to the new tune. Afterward one of the band brought me the old running order. He asked if I’d read this woman’s name out. She was announced as the winner. They never paid her."
+        ]
+      }
+    ]
+  ],
+  "Celeste": [
+    [
+      "The return fare",
+      "A patron offered me his car. The chauffeur would have to drive back empty after midnight. My tram ticket’s paid for. Which would you take?",
+      [
+        [
+          "The tram. Somebody else has to get home too.",
+          "I took it. Upstairs they think the car goes away when they close the door.",
+          1
+        ],
+        [
+          "Ask the chauffeur. He might already be going that way.",
+          "Fair. Nobody asked him while they were offering me the seat.",
+          0
+        ],
+        [
+          "The car. That’s what it’s there for.",
+          "It's there for the man with the key. The other fellow just has the driving of it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Elias Vane": [
+    [
+      "A seat of your own",
+      "Father always wants me in the box. I play better downstairs where I can hear the other chairs. Would you tell him why you moved?",
+      [
+        [
+          "Tell him you can hear the game better downstairs.",
+          "I could say that much without asking his approval.",
+          1
+        ],
+        [
+          "Take the seat first. Explain later if he asks.",
+          "He’ll ask before I’ve sat down. Still, I can sit down.",
+          0
+        ],
+        [
+          "Use the box. It’s an advantage somebody else paid for.",
+          "That’s what he says. I’m trying to find out which part of the game is mine.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Nell": [
+    [
+      "Ruth’s photograph",
+      "Ruth’s girl sent me a photograph of her garden. I can see one of her mother’s old tins on the wall. What would you put in the reply?",
+      [
+        [
+          "Ask what she’s growing in the tin.",
+          "That gives her something to write back about. I’d like that.",
+          1
+        ],
+        [
+          "Tell her to keep the tin indoors.",
+          "She’s growing things in it. Ruth was the one who showed her where to put the holes.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Rook": [
+    [
+      "The matinee coat",
+      "The matinee king had one coat for exile and another for his death. I’ve lent his daughter the exile coat for a show she’s putting on. What if she cuts it up?",
+      [
+        [
+          "Then she’s found a use for it.",
+          "I’ll give her the good scissors.",
+          1
+        ],
+        [
+          "Put a condition on the loan.",
+          "I spent thirty years telling actors where they could put their arms. I’ve had enough.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Iona": [
+    [
+      "A build left overnight",
+      "A woman at my practice table went home sick before she could finish the deal. I’ve left her hand face down beside her chair. One of the regulars wants to put the cards away and start again. She’s been trying all week to learn how to take her own build. Would you keep the table for her till tomorrow?",
+      [
+        [
+          "Keep the cards in order. Let her finish when she’s well.",
+          "I’ve an empty cigar tin. I’ll mark whose turn it was, pack the cards and let the others have the table.",
+          1
+        ],
+        [
+          "Put them away. You can teach her with a fresh deal.",
+          "I could. She thought this one through herself, though. I wish the chap who wanted her chair had seen that.",
+          0
+        ]
+      ]
+    ]
+  ],
+  "Sable": [
+    [
+      "Which side of the counter",
+      "A girl came to my old shop with four pennies she’d counted as a shilling. I had authority to let it go exactly once. What would you do?",
+      [
+        [
+          "Show her the coins and let her choose what to keep.",
+          "Then she can shop when I’m gone, too.",
+          1
+        ],
+        [
+          "Tell her the till won’t open for four pennies.",
+          "A till has never been my excuse for anything.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Quinn": [
+    [
+      "The second exit",
+      "They want to paint over the arrow to the back exit because people keep taking it to the bar. Have you a better idea?",
+      [
+        [
+          "Put up a sign for the bar and leave the exit marked.",
+          "Good. I’ll paint them both before opening.",
+          1
+        ],
+        [
+          "Leave the back exit for staff.",
+          "Smoke doesn’t distinguish staff from paying guests.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "The Host": [
+    [
+      "The bell cord",
+      "One of the boys rings when he’s sure nobody would notice him leaving. Yesterday I waited for a second ring. Would you?",
+      [
+        [
+          "Answer the first. You can ask what he wants then.",
+          "Yes. One bell should be enough.",
+          1
+        ],
+        [
+          "If he needs you he’ll ring again.",
+          "Some people work up to ringing only once.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The back row",
+      "Someone wrote to complain that I moved his father from the front. His father asked for the back. He says nobody can see him give up his chair between deals. Would you answer the son?",
+      [
+        [
+          "Say you’ll pass his letter on to his father.",
+          "That is what I’ll do. He can worry about whether it needs an answer.",
+          1
+        ],
+        [
+          "Ask why he thinks his father wanted the front.",
+          "I think he remembers what his father wanted before it got hard to stand.",
+          0
+        ],
+        [
+          "Give the father his old seat back.",
+          "He’ll have the best view in the house. He’ll have to ask permission every time he stands up.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Osric Bell": [
+    [
+      "The sample case",
+      "A woman at my last stop wanted to buy the case and none of the contents. She offered enough to make me count twice. Would you take it?",
+      [
+        [
+          "Ask what she wants to carry.",
+          "Two violin bows, it turns out. I’m fitting her a lining.",
+          1
+        ],
+        [
+          "Double the price if she wants it that badly.",
+          "I’ve been the person who needed an empty case.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Maris Venn": [
+    [
+      "The empty chair",
+      "A customer asked me to read her brother’s cards without him there. She brought his hat. Would you have let her lay it on the chair?",
+      [
+        [
+          "Offer to read for the person who came in.",
+          "She did have a question of her own, once she sat.",
+          1
+        ],
+        [
+          "Make it a two-person reading.",
+          "The hat hadn’t asked me to read anything.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Gideon Slate": [
+    [
+      "The torn ace",
+      "The boy who sorts my cards found my old torn ace. I can tell what it is with my eyes shut. Where would you keep it?",
+      [
+        [
+          "Pin it somewhere away from the table.",
+          "Then I can tell him what to look for in the next pack.",
+          1
+        ],
+        [
+          "Slip it back in and teach him to find it.",
+          "I want him to learn Cassino. That’s a different lesson.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ida Knuckles": [
+    [
+      "The grocer’s sacks",
+      "The grocer wants me to judge the lifting contest. It’s the same man who paid me half my brother’s wages. Would you take the job?",
+      [
+        [
+          "Name your fee before you agree.",
+          "I’ve put both our old wages on the invoice.",
+          1
+        ],
+        [
+          "Do it for nothing so he can’t call you bitter.",
+          "He can call me what he likes after he pays.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Cress Vale": [
+    [
+      "An honest disagreement",
+      "I’ve been hawking from my pockets for fifteen years. There’s a counter to let by the Copper Cellar where I could put a price on everything and let people browse. The market committee wants two traders to vouch for me. Both have said yes in private. Neither wants his name on the form till he sees the other fellow’s. How would you get them round the same table?",
+      [
+        [
+          "Invite them both to see the counter. Let them sign together.",
+          "I’ll put the prices out first. If either man walks away, at least he’ll have seen what he was asked to back.",
+          1
+        ],
+        [
+          "Tell each man the other has signed. Get it done.",
+          "I could sell them that. Then my first act as an honest broker would be lying to the two men who vouched for me. I’ll take the form back blank.",
+          -1
+        ],
+        [
+          "Try a week’s stall before you ask either man to vouch.",
+          "There’s a Saturday pitch I can hire with cash. I’ll take my stock there and keep the receipts. Come by the Cellar and ask me how I got on.",
+          0
+        ]
+      ]
+    ],
+    [
+      "Opening the shutters",
+      "How did you get on with the counter?",
+      [
+        [
+          "What was the first thing anybody asked you for?",
+          "Change for the tram. I had it, too. I reckon that counts as my first customer.",
+          0
+        ],
+        [
+          "Will you still come round the tables?",
+          "After I shut up, certainly. You can deal me in without buying anything.",
+          0
+        ]
+      ],
+      {
+        "site": "cellar",
+        "after": "An honest disagreement",
+        "prompts": [
+          "I took the unsigned form back. The market clerk gave me a day pitch instead. No guarantors. No roof, either. I’ve been turning my collar up all evening.",
+          "Sold three combs on Saturday. Nobody haggled. One of the men came to look at the receipts afterwards, and asked what a whole week would cost me.",
+          "You should’ve seen them at the counter. One tried the shutters, the other tried the lock. By the time I’d found my pencil they were arguing about the rent on my behalf. Both signed."
+        ]
+      }
+    ]
+  ],
+  "Vera Lark": [
+    [
+      "Her turn to ask",
+      "A man sent back my drink because he said he’d rather buy the first. Is it worth ordering a second?",
+      [
+        [
+          "Only if you still want his company.",
+          "I think I wanted the drink more.",
+          1
+        ],
+        [
+          "Buy another. He might take the hint.",
+          "He heard me the first time.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Silas Wick": [
+    [
+      "The light in fog",
+      "A fisherman asked for a second flash to tell him his boy had arrived safely ashore. The other crews would read it as a course signal. What would you say?",
+      [
+        [
+          "Keep the signal and send word down to the pier.",
+          "The boatman can meet him with the right news.",
+          1
+        ],
+        [
+          "One extra flash won’t hurt.",
+          "A man at sea has to be able to trust even one flash.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Elspeth Vane": [
+    [
+      "A saved chair",
+      "They saved me a seat at the Fourth Lamp even when there was someone better to play. Who would you save a seat for?",
+      [
+        [
+          "The player nobody has taught the rules to yet.",
+          "Then I’d save the seat beside mine so I could teach them.",
+          1
+        ],
+        [
+          "The best player. Make the room worth coming to.",
+          "I was the worst player there for months.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Milo Chen": [
+    [
+      "The last spoon",
+      "There’s a spoon left after every shift. One lad stays to wash it even when I tell him to go. I think he’s waiting for me to ask him something.",
+      [
+        [
+          "Ask what he wants before you reach for the spoon.",
+          "He wants to learn to score. I can do that with the spoons still dirty.",
+          1
+        ],
+        [
+          "Leave it for him. Some people like a last job.",
+          "He doesn’t like washing. I’ve seen his face.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Agnes Roe": [
+    [
+      "The odd screw",
+      "The kitchen lock’s a Dutch job. I’ve one screw that fits it and the foreman wants it for a wager. Who gets it?",
+      [
+        [
+          "Fix the kitchen lock. Take the old screw to the foreman.",
+          "I can put it in an envelope so he thinks it cost money.",
+          1
+        ],
+        [
+          "Let the foreman win his wager.",
+          "Then he can come round and hold the door shut.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Kit’s spare key",
+      "Got the kitchen door closing properly. Kit asked for a spare key for the early shift. Where would you leave it?",
+      [
+        [
+          "Give it to the cook who opens up.",
+          "She’s on the half-five train. I can give it to her here and still get a cup of tea.",
+          1
+        ],
+        [
+          "Hang it where both shifts can find it.",
+          "Inside the scullery, then. Hang it outside and I might as well take the lock off again.",
+          0
+        ]
+      ],
+      {
+        "site": "billiards",
+        "after": "The odd screw",
+        "prompts": [
+          "You said to give the foreman his wager. I let him keep the screw till supper. Made him come and hold the door while the cook ate. Kit’s asked for a spare key for the early shift. Who gets it?",
+          "Got the kitchen door closing properly. Kit asked for a spare key for the early shift. Where would you leave it?",
+          "That envelope worked a treat. Foreman’s got the old screw on his watch chain. Kitchen door closes first time. Kit’s asked for a spare key for the early shift. Who gets it?"
+        ]
+      }
+    ]
+  ],
+  "Otto Pines": [
+    [
+      "Time on the clock",
+      "A player asks me how much thinking time he’s got. The same man told the last player to hurry. What do I tell him?",
+      [
+        [
+          "Give him the same time you gave her.",
+          "I can turn the clock where both of them can see it.",
+          1
+        ],
+        [
+          "Make him play at once.",
+          "Then the loudest man wrote two different rules.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Bea Finch": [
+    [
+      "The wrong number",
+      "I promised the new piano tuner I’d deliver his bill. He repaired a piano for a family in the terraces. The address he gave me is number nine. His envelope’s come back sealed with ‘Moved’ on it. The neighbour who wrote that has put her own number underneath. I could knock after my shift. How much would you tell her?",
+      [
+        [
+          "Ask where they moved, without naming the sender.",
+          "That gets me closer without putting their business in the street.",
+          1
+        ],
+        [
+          "Let the neighbour read it in case it’s theirs.",
+          "I can find out who it belongs to without breaking a seal.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Hollis Park": [
+    [
+      "The engraved cup",
+      "A woman wants to sell a trophy with someone else’s name on it. She says the winner owed her a month’s pay. What do you price?",
+      [
+        [
+          "The silver. Ask before you put the trophy on display.",
+          "She can choose who gets to read the name.",
+          1
+        ],
+        [
+          "Pay for the scandal. It’ll sell.",
+          "It might. She would still have to live here.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ren Navarro": [
+    [
+      "When to come in",
+      "The new pianist watches my sleeve for the cue. The old one wants her to listen for it. She’s playing her first crowded room on Saturday.",
+      [
+        [
+          "Give her the cue she knows and practise the other one later.",
+          "Saturday’s enough trouble without changing how we count.",
+          1
+        ],
+        [
+          "Make her listen Saturday. She’ll learn quicker.",
+          "So will everybody we’ve sold a ticket to.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Juno Maddox": [
+    [
+      "The visiting chair",
+      "We’ve one chair outside the ward after visiting hours. One family has been sending a different cousin every twenty minutes. What would you do?",
+      [
+        [
+          "Ask the patient who they’d like to keep beside them.",
+          "I can tell the rest when to come in.",
+          1
+        ],
+        [
+          "Set the chair out in the corridor and lock the door.",
+          "That spares me a conversation and costs the patient theirs.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Edwin Glass": [
+    [
+      "Two minutes fast",
+      "My watch is two minutes fast. I used to correct it every night. Since my apprentice left I have been letting it run. Would you set it right?",
+      [
+        [
+          "Ask what those two minutes are for.",
+          "That’s how early he liked to be at the shop. I rather miss hearing him turn the key.",
+          1
+        ],
+        [
+          "Set it by the station clock.",
+          "I can do that. I was asking whether I wanted to.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Marnie Flint": [
+    [
+      "Under the varnish",
+      "A customer wants me to sand a cupboard flat. There’s a name and height scratched on the inside. I can save that panel if I ask her first.",
+      [
+        [
+          "Ask whose height it is before you do the work.",
+          "If she knows, she can decide. If she doesn’t, we’ll still have the panel.",
+          1
+        ],
+        [
+          "The customer asked for it flat.",
+          "They did. They might still want the bit with the name.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lev Solano": [
+    [
+      "The extra column",
+      "An apprentice put his own wages in the wrong column, beside the missing money. Somebody’s already talking about docking him.",
+      [
+        [
+          "Show him both columns so he can correct it himself.",
+          "I’ve kept the original slip. We can initial the correction together.",
+          1
+        ],
+        [
+          "Dock him a little. It’ll teach him.",
+          "He’s already learnt what a mistake costs in this office.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Odette March": [
+    [
+      "The front row",
+      "A woman in the front row wants to know how I palmed her wedding ring. I’m due to use that trick all week. What do I owe her?",
+      [
+        [
+          "Give back the ring and ask what worried her.",
+          "It was a loose stone. I changed the trick that night.",
+          1
+        ],
+        [
+          "Tell her in public. It’s only a trick.",
+          "She asked quietly. So could I.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Moss Calder": [
+    [
+      "The station breakfast",
+      "A signalman came in early for breakfast after his wife died. He still ordered two fried eggs the way she liked them. Would you have said anything?",
+      [
+        [
+          "Put the plate where he usually sits. Let him speak first.",
+          "That’s where I put it. He asked for toast the next morning.",
+          1
+        ],
+        [
+          "Tell him he can change his order now.",
+          "Nobody had told him he couldn’t.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Iris Dune": [
+    [
+      "A spare key",
+      "A woman wants a spare made for her room and asked me not to tell the man who usually collects her bills. Would you leave it in an envelope?",
+      [
+        [
+          "Let her tell you where she wants to collect it.",
+          "She’s coming for it herself. I can stop there.",
+          1
+        ],
+        [
+          "Post it to the room. It’s her address.",
+          "Somebody else may already be opening the post.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Suri Bellweather": [
+    [
+      "The first proof",
+      "There’s a misplaced letter in the first proof of the winners’ list. My editor says bin the sheet. I want to see where the error came in.",
+      [
+        [
+          "Mark the mistake and keep it with the proof.",
+          "Then the next compositor can check what I changed.",
+          1
+        ],
+        [
+          "Destroy it before anyone sees it.",
+          "That makes the fault easier to repeat.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Beatrice Pike": [
+    [
+      "The sixth dinner",
+      "One of my regulars has been paying for the sixth supper. He wants to start choosing who gets it. What would you tell him?",
+      [
+        [
+          "He can buy the meal. You choose who needs it.",
+          "I said he could come in and eat with us if he wants a say in the conversation.",
+          1
+        ],
+        [
+          "Let him pick. You could use the money.",
+          "Then I’ll have five dinners again the moment he goes away.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "Two crusts",
+      "We kept bread for the players who came off the last shift. One night the league bought us a brass warmer, to put a plaque on. It dries the bread to a board. Would you ask the league to take it back?",
+      [
+        [
+          "Ask them for a better bread box instead.",
+          "I could show them where the cloth was worn through on the old one.",
+          1
+        ],
+        [
+          "Keep their plaque and give the warmer to somebody who can use it.",
+          "The church hall could warm gloves in it. They’ve got plenty of bread boxes.",
+          0
+        ],
+        [
+          "Put the warmer out on big nights and leave the bread cold.",
+          "Then I’d be feeding the plaque. I’m going to feed the men.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ambrose Flint": [
+    [
+      "A valve singing flat",
+      "The pipe was singing flat last night. The foreman says wait until it leaks before pulling the shift off. What would you do?",
+      [
+        [
+          "Isolate the valve and show him what you found.",
+          "I can get the men onto the other line while we check.",
+          1
+        ],
+        [
+          "Wait for a leak. He’ll have to believe you then.",
+          "He will. I’m thinking about the men on the floor.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Connie Reed": [
+    [
+      "One for the board",
+      "Will you settle something with me? A girl at the practice table took a pair of eights. Her father marked himself a sweep from the turn before. She says there was still a king on the cloth when he finished. I saw it too. He’s put his cue back in its case and she’s waiting for me to chalk up his win.",
+      [
+        [
+          "Show them the table and let her explain the leftover card.",
+          "I’ll fetch the king. She can set it where it lay and I’ll take the extra point off his score.",
+          1
+        ],
+        [
+          "Let it stand. It’s only one point.",
+          "He only won by that point. I don’t fancy asking her to shake on it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Hester Bloom": [
+    [
+      "The quiet wreath",
+      "A woman sent a wreath to the back door and asked me to leave her name off. The family wants to know who paid. What would you say?",
+      [
+        [
+          "Tell them she asked to stay anonymous.",
+          "It’s enough they know somebody thought of him.",
+          1
+        ],
+        [
+          "Give them her address. They can thank her.",
+          "They won’t get it from my delivery book.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lionel Ash": [
+    [
+      "The missing measure",
+      "Leon came in a bar early. I got the band round with him before the room heard. Do I tell him afterward?",
+      [
+        [
+          "Show him where it happened when you’re rehearsing.",
+          "I can make it sound like something we can fix, then.",
+          1
+        ],
+        [
+          "Tell him on the stand so he can fix it next time.",
+          "We’ve still got a whole set to play together.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Enid Rusk": [
+    [
+      "The odd fare punch",
+      "The night car’s ticket punch cut a square into a paid fare. An inspector says it proves the passenger used the wrong car. What do you check?",
+      [
+        [
+          "Collect another ticket from the same punch.",
+          "It leaves a cut in the corner as well. Both tickets had one.",
+          1
+        ],
+        [
+          "Take the inspector’s word.",
+          "I’ve inherited better habits from my father than that.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Marcel Finch": [
+    [
+      "Chips on the floor",
+      "A gentleman’s short two chips. His server found them under his chair and he still says the bank took them. Where would you count them back?",
+      [
+        [
+          "At his seat, where his server can see.",
+          "That spares the server another accusation.",
+          1
+        ],
+        [
+          "Call the room over to watch him lose face.",
+          "I need to settle two chips. I don’t need a second dispute.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Sylvia Crane": [
+    [
+      "Between floors",
+      "A woman stayed in the lift when I opened upstairs. I could hear the person she’d come to see on the landing. Do I hold the car?",
+      [
+        [
+          "Ask quietly where she wants to go.",
+          "She asked for the ground floor. I took her down.",
+          1
+        ],
+        [
+          "Call her host over. They can sort it out.",
+          "She had her hand on the close button for a reason.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Dorian Quill": [
+    [
+      "The index in the back room",
+      "The trustees want a second copy of the index in the cabinet with the originals. It looks very safe when the drawer shuts. Where would you keep it?",
+      [
+        [
+          "In another building, with someone who can find it.",
+          "I’m asking the reading room. They’ll want a proper key.",
+          1
+        ],
+        [
+          "Keep both together so nothing gets misfiled.",
+          "One fire and we won’t even know what went missing.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "A name in the margin",
+      "I left a donor out of our index after he called my father a ragman. Yesterday a girl looking up her grandfather went home empty-handed. Do I put him back without a word?",
+      [
+        [
+          "Put him back. Initial the correction so she knows whom to ask.",
+          "Hand me the fine nib. I’ll send her the shelf number in the morning.",
+          1
+        ],
+        [
+          "Tell the girl first. She deserves to hear it from you.",
+          "Yes. I can write that letter myself. It may take most of the evening.",
+          0
+        ],
+        [
+          "Leave him out. He insulted your father.",
+          "He did. His granddaughter didn’t. I shall put him back.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The binder’s detective novel",
+      "Did the girl come back?",
+      [
+        [
+          "Lend me the detective novel. I’ll bring it back.",
+          "Page sixty is loose. Don’t skip it. The glove is on the wrong hand.",
+          1
+        ],
+        [
+          "Keep the book. Let me help with her catalogue slips.",
+          "Pull up a chair. She’s being paid for her shift, so we’ll take the dull part.",
+          1
+        ]
+      ],
+      {
+        "site": "vault",
+        "after": "A name in the margin",
+        "prompts": [
+          "She found him. I have asked her to check the next drawer for omissions, at the binders’ rate. She caught me reading a dreadful detective novel over dinner.",
+          "She brought the letter back. My father taught her grandfather to sew signatures. I hadn’t known. Her first paid shift starts tonight. Shall I lend you the book he mended?",
+          "My initials are there for anyone to see. She found him in ten minutes. I’ve given her paid work checking the next drawer. Now, do you like truly dreadful detective novels?"
+        ]
+      }
+    ]
+  ],
+  "Hettie Pike": [
+    [
+      "The laundry scores",
+      "Elsie says the girls should chalk up the dealer’s name as well as the winner’s. I told her it’d take the length of the boiler. What would you put up?",
+      [
+        [
+          "Put the dealer down if she dealt the whole thing.",
+          "We’ll use the space where they put the washing times.",
+          1
+        ],
+        [
+          "Just chalk the winner. Everybody else can look it up.",
+          "Nobody prints who dealt a laundry game.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Dev Malik": [
+    [
+      "The upstairs hand",
+      "Two passengers missed their stops arguing whether to hold the two of spades. I’ve still got their names on the back of the tickets. Settle it for them?",
+      [
+        [
+          "Ask them to show what else was left on the table.",
+          "That’ll get us round another circuit. I’ll tell the driver.",
+          1
+        ],
+        [
+          "Give it to whoever spoke first.",
+          "That’s how all the arguments get started.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Mabel Reed": [
+    [
+      "The blank on the board",
+      "There’s a spare line on the board. The doorman wants to sell it for an advertisement. I’d like to put the new qualifiers up there.",
+      [
+        [
+          "Give the qualifiers a week. See who comes to watch.",
+          "I’ll tell the doorman to count the extra coats.",
+          1
+        ],
+        [
+          "Sell the space. People can ask who’s playing.",
+          "They can only ask if they’re already through the door.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Julian Bellis": [
+    [
+      "The short reel",
+      "I cut a minute from the last reel. It’s the minute the loser stays to shake hands. The boy in the booth says that’s the bit he wants to show.",
+      [
+        [
+          "Leave it in. The boy knows what made him stay.",
+          "I’ll run it with the lights down to the very end.",
+          1
+        ],
+        [
+          "Get to the winners sooner. People have a tram to catch.",
+          "The tram can’t be the only thing they remember.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Mercy Fenn": [
+    [
+      "No minute hand",
+      "We used to have a second clock. It stopped at the same hour as the first, though we wound them separately. Would you put it back up?",
+      [
+        [
+          "Only if someone needs to see which one stopped first.",
+          "I kept the pencil mark from the night we took it down.",
+          1
+        ],
+        [
+          "Wind them both until you get a different answer.",
+          "We wound plenty of things that night.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ned Sound": [
+    [
+      "The saucer ringing",
+      "You hear a cup before it touches the saucer here. The first time I told somebody, he asked how much I’d had. What would you do?",
+      [
+        [
+          "Put the cup down yourself and listen.",
+          "Here. The empty one does it too.",
+          1
+        ],
+        [
+          "I’d take a night off if I were you.",
+          "I have. The cups were very ordinary at home.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Etta Pail": [
+    [
+      "Behind the coal scuttle",
+      "I put a good bottle away for the man who cleaned the stove. His boss found it and wants it on his own tab.",
+      [
+        [
+          "Keep it for the person who did the work.",
+          "I’ll tuck it underneath his coat on the peg.",
+          1
+        ],
+        [
+          "Let him buy it back on his tab.",
+          "The boss has already bought plenty with other men’s work.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Vic Pool": [
+    [
+      "Grit on the tray",
+      "The ceiling rains mortar when they stamp upstairs after a deal. I can cover the drinks or ask them to stop stamping.",
+      [
+        [
+          "Cover the drinks tonight. Then ask for the ceiling to be looked at.",
+          "I’ll keep the grit so the landlord can see how much comes down.",
+          1
+        ],
+        [
+          "It’s just the room cheering. Leave it.",
+          "I’ve seen how it looks in a white cup.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lionel Frost": [
+    [
+      "A chairman’s receipt",
+      "The chairman calls it mineral water. Then the committee asks me why it costs as much as brandy. What do I put on the invoice?",
+      [
+        [
+          "Put down what you sold and let him sign it.",
+          "His signature would save me a great deal of trouble.",
+          1
+        ],
+        [
+          "Mark it down as water and make up the price elsewhere.",
+          "That makes the next invoice a lie as well.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Cora Keen": [
+    [
+      "Out of expenses",
+      "They keep asking for the loose coasters before I write up the bar bill. I found one with a junior clerk’s name under the glass ring.",
+      [
+        [
+          "Ask the clerk about it before it reaches accounts.",
+          "He’ll know whether he even ordered it.",
+          1
+        ],
+        [
+          "Add it to his tab. His name’s there.",
+          "So are a dozen wet rings.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Della North": [
+    [
+      "Ink on the soundings",
+      "An old pilot drew a new channel on my chart. The ink washed off a week later. Another pilot wants to use it tonight.",
+      [
+        [
+          "Send him to the man who drew it.",
+          "He’s still on the first boat tomorrow. I can call down.",
+          1
+        ],
+        [
+          "Draw the line back in from memory.",
+          "You can steer through your own pencil marks.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ian Shoal": [
+    [
+      "A dry corner",
+      "They asked me to put the tea on the chart. The corner they pointed to used to be my street. Where would you put the tray?",
+      [
+        [
+          "On a side table, then ask about the street.",
+          "The shop on the bend had a parrot. It used to swear at the pilots.",
+          1
+        ],
+        [
+          "Put it there. It’s dry land on the drawing.",
+          "It’s almost all water this side of the bend now.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Stan Bellows": [
+    [
+      "The seal and the stain",
+      "Two clerks have put the same red ring down as a seal on different days. I can show both of them the bottom of the bottle.",
+      [
+        [
+          "Do that before either certificate leaves the room.",
+          "I’ll borrow a clean blotter and make the ring again.",
+          1
+        ],
+        [
+          "Let the clerks settle it between themselves.",
+          "The certificates go to people who can’t come down here to check.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lucy Wale": [
+    [
+      "The wet blotter",
+      "Last night the quay clerk spilt tea across my order book. The names survived but the date ran. His office pays for meals on the late shift. He’s offered to copy the names onto a fresh page before I send the bill. If it comes back unpaid, it’ll come out of my tips.",
+      [
+        [
+          "Keep both pages and ask him to initial the change.",
+          "Then I can tell his correction from anybody else’s.",
+          1
+        ],
+        [
+          "Hand him a clean sheet and forget this one.",
+          "Somebody always comes later asking how the date was changed.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Dora Slate": [
+    [
+      "The short ceiling",
+      "The men upstairs say a raised floor makes the public room look grand. Down here I can’t carry a tray without ducking.",
+      [
+        [
+          "Have them carry a full tray along your aisle.",
+          "I’ll lend them the good glasses so they go carefully.",
+          1
+        ],
+        [
+          "Get a smaller tray.",
+          "A smaller tray won’t make me any shorter.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Reg Cash": [
+    [
+      "The narrow aisle",
+      "A gentleman kept his chair back during service. The lad with the soup never asked him to move. Want to know how it ended?",
+      [
+        [
+          "I hope somebody asked the gentleman to stand.",
+          "I did. He stood when his own soup was stuck on the tray.",
+          1
+        ],
+        [
+          "Sounds like the lad should manage his tray better.",
+          "The lad doesn’t get to choose where they put the chairs.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ernie Nib": [
+    [
+      "Witnesses on the tab",
+      "Two dockhands came in before their wage hearing. Both saw the same accident. They asked for separate tables so nobody could say they’d rehearsed their answers. Now their foreman’s offered to pay for tea, but only if I put them together. I can find two tables. It’s his bill I’m wondering about.",
+      [
+        [
+          "Give them separate tables anyway. You can sort out the bill.",
+          "I can put the tea down as staff expense.",
+          1
+        ],
+        [
+          "His money, his choice.",
+          "Then he can spend it in a room with fewer chairs.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lena Bond": [
+    [
+      "The dry receipt",
+      "A woman came in with a receipt for a whisky. Her husband found it in her coat and thinks she’s drinking again. She says she paid for a neighbour’s round and had ginger beer herself. I waited on that row last night. I remember serving her ginger beer. She asked if I’d check whose order she paid for.",
+      [
+        [
+          "Check the order stub. Find out who asked for the glass.",
+          "The whisky went to seat four. She was in six. I’ll write that on the stub for her. She can decide whether to show him.",
+          1
+        ],
+        [
+          "Give her another receipt and send her home.",
+          "She’ll still have the same man and the same piece of paper.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Violet Lake": [
+    [
+      "A chair facing the door",
+      "A witness sits with his back to the entrance because he doesn’t want to catch the eye of his foreman. Where could I move him?",
+      [
+        [
+          "Ask if he’d prefer a different time or room.",
+          "I can meet him before the foreman finishes his shift.",
+          1
+        ],
+        [
+          "Make him sit by the door like everybody else.",
+          "He came to tell us something. I’d like him to stay.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Art Gale": [
+    [
+      "A glass of water",
+      "One witness took an hour to drink a glass of water. The clerk asked me if he was stalling. What would you have told him?",
+      [
+        [
+          "He can wait until the witness is ready.",
+          "I brought another tumbler for the clerk. It kept him quiet a minute.",
+          1
+        ],
+        [
+          "Ask the witness to get on with it.",
+          "He’d been trying for an hour to get that first word out.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Effie Ash": [
+    [
+      "The damper handle",
+      "The stoker went home without his gloves. He says he’ll manage the first shift barehanded. Would you let him?",
+      [
+        [
+          "Leave yours on his peg and tell him where they are.",
+          "Mine fit him. He can bring them back when it’s warm.",
+          1
+        ],
+        [
+          "He can earn another pair after the shift.",
+          "Not if he has to work the damper barehanded.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Lou Bray": [
+    [
+      "The covered cup",
+      "They say the man by the coke shed wants his tea black. That’s because all the milk used to get dust in it before it reached him.",
+      [
+        [
+          "Ask how he wants it now you cover the cup.",
+          "Two drops. He asked like I was lending him money.",
+          1
+        ],
+        [
+          "Leave it black if that’s what he always takes.",
+          "He used to leave half of it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Percy Burr": [
+    [
+      "Whose blank",
+      "A man left a lock with no name and now two people want to collect it. One knows what fits it. The other has a receipt.",
+      [
+        [
+          "Ask where it came from before either takes it.",
+          "I know the brass marks the door left on it. We can compare stories.",
+          1
+        ],
+        [
+          "Give it to whoever has the receipt.",
+          "I’ve written receipts for locks people don’t own yet.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Mae Tong": [
+    [
+      "The swollen shelf",
+      "Rain swells the shelf and I have to shoulder it shut. A joiner wants a pint for fixing it and the manager won’t pay.",
+      [
+        [
+          "Ask the manager to shut it once himself.",
+          "He uses the shelf for the whisky. He’ll have the chance tonight.",
+          1
+        ],
+        [
+          "Keep shoving it. You know how.",
+          "I know exactly where it catches my thumb.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Rosa Wake": [
+    [
+      "An inside berth",
+      "A first-time passenger says he will pay for an inside berth only after he sees someone else sleep there. What would you show him?",
+      [
+        [
+          "Show him how to open it from the inside.",
+          "That’s what he really wanted to know.",
+          1
+        ],
+        [
+          "Tell him the outside berths have all gone.",
+          "I’ve got to sail with the man after I sell him the berth.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Tim Keel": [
+    [
+      "The wedged saucer",
+      "I wedge every saucer before the crossing. The purser leaves his loose. I could do his for him, but he says he likes to hear it rattle.",
+      [
+        [
+          "Ask what the rattle tells him.",
+          "His father used to use it to tell when the boat was turning.",
+          1
+        ],
+        [
+          "Wedge it when he isn’t looking.",
+          "It’s his cup. I’d like him to drink from it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Nora Hem": [
+    [
+      "The violet mark",
+      "A borrowed coat came back with a violet mark an inch from the cuff. The owner swears it was his size when he lent it. Who do I ask first?",
+      [
+        [
+          "Ask the wearer where the tailor took the measure.",
+          "Then I can find out if someone turned up the cuff or just marked it.",
+          1
+        ],
+        [
+          "Bill the wearer for alterations.",
+          "We might only need to brush off the chalk.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Gil Cross": [
+    [
+      "Four pins",
+      "I count the pins before I put the tray down. One fell through the gap in the boards. Would you tell the tailor?",
+      [
+        [
+          "Tell him which board. He may check with his fingertips.",
+          "I’ll mark it before he comes back.",
+          1
+        ],
+        [
+          "It’s under the floor. Leave it there.",
+          "The last one stuck up where the next man knelt.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Hal Fold": [
+    [
+      "The unclaimed linen",
+      "We keep a separate pile for unclaimed linen. A woman came in asking for a square with her mother’s stitches. She can’t describe it, but says she can find it.",
+      [
+        [
+          "Lay the squares out and give her time.",
+          "I can open the pile before the porter collects it.",
+          1
+        ],
+        [
+          "A name or a receipt. Otherwise anyone could ask.",
+          "Her mother couldn’t write her name.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ada Press": [
+    [
+      "Short one napkin",
+      "They charge us if a napkin goes missing. The guest at the corner table puts his in his pocket every week. How would you ask for it?",
+      [
+        [
+          "Ask if he’d like you to take it with his plate.",
+          "Then he can give it back without a row.",
+          1
+        ],
+        [
+          "Take one out of his coat while he plays.",
+          "I’d like to keep my job long enough to get my pay.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Cellar cashier": [
+    [
+      "The pencilled penny",
+      "Rose taps a dot beside Nell’s name. ‘I mark a penny here for players who have to walk home. The owner wants to know what the dots mean. What would you tell him?’",
+      [
+        [
+          "Tell him what it costs to keep a chair filled.",
+          "A penny against an empty chair. I reckon I can show him those figures.",
+          1
+        ],
+        [
+          "Does Nell know what the dot means?",
+          "Of course. She started putting pennies in when she could spare them.",
+          0
+        ],
+        [
+          "Stop marking the book. It’s his money.",
+          "It’s mine. He just lent me the pencil.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "The purser": [
+    [
+      "An unclaimed purse",
+      "Arthur has an envelope on his knee. ‘She won it on Tuesday. She asked me to send it to her mother, but the steward wants her to collect it in person. The steward reads the names aloud. What would you do?’",
+      [
+        [
+          "Ask her permission to send it registered.",
+          "I can pay the registration myself. Let the steward ask me for a receipt.",
+          1
+        ],
+        [
+          "Did she say why she couldn’t collect it?",
+          "She said her mother needed it more. That was enough for me.",
+          0
+        ],
+        [
+          "Read her name and get it over with.",
+          "I’m glad I asked before I lent you the ledger.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "The conductor": [
+    [
+      "One more carriage",
+      "Walter folds the late timetable into quarters. ‘They want to drop the last carriage on Thursdays. It’s nearly empty going out, but the shift hands fill it coming home. I can put one column in front of the superintendent. Which would you use?’",
+      [
+        [
+          "Count both ways and hand him the return tally first.",
+          "That’s the one I’ve been keeping in my breast pocket.",
+          1
+        ],
+        [
+          "What time do the shift hands finish?",
+          "Ten past eleven. Six minutes to get from the gate to my step.",
+          0
+        ],
+        [
+          "Take the empty carriage off and save the coal.",
+          "You can tell the women from the laundry how far the walk is.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Palace clerk": [
+    [
+      "A ticket kept back",
+      "Edith runs her thumbnail down a seat stub. ‘The manager keeps this chair for men who send him Christmas hampers. A girl came in with the exact entry fee. Nobody wanted to tell her why she couldn’t spend it.’",
+      [
+        [
+          "Put the girl on the waiting list and let her see the number.",
+          "I’ll put it in my own hand. She can point to it when she comes back.",
+          1
+        ],
+        [
+          "Does the reserved player ever turn up?",
+          "Two Tuesdays out of seven. I keep all his unused stubs.",
+          0
+        ],
+        [
+          "Tell her to find a cheaper room.",
+          "With that entry fee she could have found a fairer one.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Gallery porter": [
+    [
+      "Whose coat is this?",
+      "Albert carries a raincoat out from under the stairs. ‘The chap in the gallery swears this is his. It’s got somebody else’s tram pass in the pocket. I can spare him embarrassment and still ask a question. What would you ask?’",
+      [
+        [
+          "Ask him which pocket he keeps his ticket in.",
+          "That’ll do. He can fetch his own coat without making a scene.",
+          1
+        ],
+        [
+          "What do you do with things left overnight?",
+          "Put them by the pipe to dry. I once kept a hat there six weeks.",
+          0
+        ],
+        [
+          "Read the name on the pass to everyone.",
+          "I worked at a hotel that did business like that. I left.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Asylum cornet player": [
+    [
+      "The last eight bars",
+      "Frank turns his mouthpiece in a handkerchief. ‘Nora’s written a finish for the tune. I’ve played mine for nine years. The crowd knows when to clap. Would you give her the last eight?’",
+      [
+        [
+          "Give her eight and let the crowd learn where to come in.",
+          "I’ll stay off the notes till she gives me the nod.",
+          1
+        ],
+        [
+          "Have you played her finish together yet?",
+          "Once on the stairs. The porter stopped halfway up with a crate.",
+          0
+        ],
+        [
+          "Keep the ending they paid to hear.",
+          "I can hear the booking man saying that in his sleep.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Keeper": [
+    [
+      "A lamp below the quay",
+      "Jonah opens the lantern and tests the wick between his fingers. ‘My sister asks why I light this stair after the last launch. Nobody pays for the oil. Would you leave the lamp lit?’",
+      [
+        [
+          "Ask the launch crews when they last used it.",
+          "Three of them have my spare matches. I suppose I should ask for those back too.",
+          1
+        ],
+        [
+          "How long does a tank last?",
+          "Eight hours if I cut the wick square.",
+          0
+        ],
+        [
+          "Put it out when they stop paying for oil.",
+          "That’s plain enough. Come up before the tide turns.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Len": [
+    [
+      "The torn satchel",
+      "A boy at the depot has tied his satchel shut with signal cord. I can mend it during the break. He says he doesn’t want anyone knowing he can’t buy another. What would you tell him?",
+      [
+        [
+          "Tell him it needs a better knot. Mend it while you show him.",
+          "That’s good. He can tell the other boys he did it himself.",
+          1
+        ],
+        [
+          "Offer him the needle and ask what he wants to do.",
+          "I’ll leave the needle beside his lunch.",
+          0
+        ],
+        [
+          "Tell him the foreman can buy one.",
+          "Then everybody at the depot gets to hear how much his father’s earning.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Alice Dyer": [
+    [
+      "The Sunday boat",
+      "I took people across for shopping before I could see over the tiller. One woman paid in turnips because I looked hungry. What’s the oddest fare somebody ever gave you?",
+      [
+        [
+          "A lift home for a lift home. It felt like a fair exchange.",
+          "Better than most fares. I’ve a feeling she’d have paid me to eat lunch.",
+          1
+        ],
+        [
+          "I’d rather hear what you did with the turnips.",
+          "I weighed the boat down with them and sold half on the far side.",
+          0
+        ],
+        [
+          "I’d have charged her next time.",
+          "She’d have paid, too. Then I’d have missed the turnips.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Ruth Dyer": [
+    [
+      "Nobody’s best shirt",
+      "A man brought me a shirt inside out and asked if I could get blood out of it. I could. He looked about ready to drop. I said he could wait by the copper. What would you have asked him?",
+      [
+        [
+          "Whether he needed a chair.",
+          "I did not ask till I’d got one from the hall. He sat down as if I’d told him he could sleep.",
+          1
+        ],
+        [
+          "Whether the shirt needed to be ready tonight.",
+          "That would have bought him a minute to decide what to tell me.",
+          0
+        ],
+        [
+          "Whose blood it was.",
+          "It was his. The shirt’s collar had rubbed an old cut raw.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Mae Orr": [
+    [
+      "The delivery boy",
+      "The boy who runs the late papers wants his name on a story. He says he can tell me who actually bought the last seat. I’d rather he brought me a story he wants to write. What did you want to be good at when you were fifteen?",
+      [
+        [
+          "Something people couldn’t do for me. I’d let him pick the story.",
+          "I’ll give him two inches in the corner. He can complain about the size after it’s printed.",
+          1
+        ],
+        [
+          "What does he write about when nobody’s asking?",
+          "Ships that never make the notices. He knows which windows watch them go.",
+          0
+        ],
+        [
+          "Getting paid. Print his tip and give him sixpence.",
+          "Sixpence is easy. It took a good editor to ask me for a second story.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Leon Bellamy": [
+    [
+      "The wrong song",
+      "I spent a week learning a tune for a woman who always sat behind the piano. The night I played it she thanked me for playing something else. What would you have said?",
+      [
+        [
+          "Ask her to hum the one she heard.",
+          "She did, next time. Turned out she knew the drummer’s part better than mine.",
+          1
+        ],
+        [
+          "I’d take the thanks and ask her next time.",
+          "That’s what I managed without swallowing my mouthpiece.",
+          0
+        ],
+        [
+          "Tell her what tune it was.",
+          "I could. That would have made it a lesson instead of a night out.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "May Salter": [
+    [
+      "The small hook",
+      "Everybody asks whether I miss the whaling boats. I miss my sister bringing supper out in an enamel pot. The young lads want to hang our iron on the wall. Would you give them the hook she brought the bread on?",
+      [
+        [
+          "Let them hang it if they’ll put her name beside it.",
+          "I could tell them what she wrapped around the bread when the wind came up.",
+          1
+        ],
+        [
+          "Ask your sister what she’d like done with it.",
+          "She’d tell me to use it till it broke. She’s probably right.",
+          0
+        ],
+        [
+          "Give them a new hook. They won’t know the difference.",
+          "I will, every time I go in there.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Nikola Tesla": [
+    [
+      "Two identical sounds",
+      "The foreman heard a bad bearing before I did. I had three instruments in front of me. He’d had the afternoon off and came in whistling. Have you ever missed something because you were measuring something else?",
+      [
+        [
+          "I have at the table. Someone at the rail saw it first.",
+          "Then we should both learn to ask the man without a pencil.",
+          1
+        ],
+        [
+          "What did the foreman hear?",
+          "The pause was a fraction longer after each turn. I’d been measuring the loud part.",
+          0
+        ],
+        [
+          "I’d still trust the three instruments.",
+          "They were perfectly correct about the wrong question.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "The Sunday repair",
+      "The foreman who heard that bearing has invited me to Sunday dinner. He expressly forbade me to bring tools. Have you ever been invited somewhere because somebody wanted you there and had no job for you?",
+      [
+        [
+          "Yes. Take something he can eat after you’ve gone.",
+          "A plum cake, perhaps. I know the back of the bakery better than the front, but I can master the counter.",
+          1
+        ],
+        [
+          "Ask whether you can bring a bottle.",
+          "A bottle has the advantage that one can open it without appearing to inspect the hinge.",
+          0
+        ],
+        [
+          "Bring the tools anyway. Something will need attention.",
+          "I had already put them by the door. I suppose that is what he meant.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "H. P. Lovecraft": [
+    [
+      "The boarding-house cat",
+      "A cat on the third stair has better habits than the tenants. It comes down at four, leaves when the tea is cold and has never once asked what I’m writing. Would you let it in if it scratched at midnight?",
+      [
+        [
+          "Of course. It must have a reason to break its routine.",
+          "I did. It walked straight past me and went to sleep on the mantel.",
+          1
+        ],
+        [
+          "I’d look out and see if it was raining.",
+          "That would be a sensible precaution. My landlady thinks I let the weather in with it.",
+          0
+        ],
+        [
+          "Leave it on the stairs. You have work to do.",
+          "So I have, and here I am still talking about the cat.",
+          -1
+        ]
+      ]
+    ],
+    [
+      "A note on the stairs",
+      "The landlady has put up a card asking us to wipe our shoes. Yesterday somebody added ‘please’ in pencil. I have been wondering whether to thank the landlady or the pencil. Do you ever answer things that were addressed to nobody in particular?",
+      [
+        [
+          "Sometimes. It’s good to know someone actually read it.",
+          "Then a second line will do. I can thank whoever has been leaving the old newspapers out for the cat as well.",
+          1
+        ],
+        [
+          "I’d just wipe my shoes.",
+          "A reply in kind. There’s an intelligence to that which a letter can’t improve upon.",
+          0
+        ],
+        [
+          "Cross out the pencil. It isn’t their card.",
+          "I confess I like a hand that can improve a sentence without signing it.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Odette Bell": [
+    [
+      "The empty stool",
+      "They offered me a second piano in the new room. I told them the one I have will do as soon as they give its neighbour a chair. Who would you have sit there?",
+      [
+        [
+          "Somebody who’s never had a whole band wait for them.",
+          "Good. I can leave eight bars clear. Let’s see if they fill them.",
+          1
+        ],
+        [
+          "Who would you ask if you got first pick?",
+          "A woman from home who plays with her coat on. She’s never sure how long they’ll let her stay.",
+          0
+        ],
+        [
+          "Someone the crowd will recognise.",
+          "The room’s already full of people they recognise.",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "Tram schoolgirl": [
+    [
+      "A scoreboard for the tram",
+      "Mum says I can keep scores on the tram if I don’t write strangers' names down. I thought I’d draw a hat for every player. How would you tell two men in the same hat apart?",
+      [
+        [
+          "Draw how they’re holding it.",
+          "One took his off for every capture. I can draw the other one sitting on his.",
+          1
+        ],
+        [
+          "Give each hat a different brim.",
+          "That’s all right if I remember which one to make wider.",
+          0
+        ]
+      ]
+    ]
+  ]
+}

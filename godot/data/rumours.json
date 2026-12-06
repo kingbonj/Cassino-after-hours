@@ -1,0 +1,828 @@
+{
+  "Nell": {
+    "talk": [
+      "The night driver calls a sweep over his shoulder. Three stops later the passengers are still arguing the count.",
+      "{n:Len} used to fold a fish out of his ticket when the bus was empty. If it swam left, he said I owed him tea."
+    ],
+    "quiet": "All quiet till the last bus."
+  },
+  "Kit": {
+    "talk": [
+      "The rail at the {p:Green Rail} dips where the old billiards scoreboard stood. They still chalk last night's Cassino there.",
+      "A man asked me to mend his lucky stool. It was sound. He'd lost twice and couldn't bear to blame his own count."
+    ],
+    "quiet": "Nothing I could put a square against."
+  },
+  "Rook": {
+    "talk": [
+      "They called the interval at the theatre early once so the pit could hear the district final. The leading lady had money on the wrong side.",
+      "{n:Iona} can tell whether a room is listening by the sound of the glasses when she stops singing."
+    ],
+    "quiet": "No fresh lines for me tonight."
+  },
+  "Mara": {
+    "talk": [
+      "At the {p:Blind Door} the kitchen used to chalk both suppers and scores on one board. We stopped when someone tried to pay for stew with a perfect sweep.",
+      "{n:Will Lark} knows exactly which lodgers need a second helping. Watch how often he claims he ladled too much."
+    ],
+    "quiet": "Nothing that belongs to the room."
+  },
+  "Ellis": {
+    "talk": [
+      "A coat went unclaimed at the {p:Paper Lantern} for three weeks. Its owner was still coming in. He was testing whether anyone checked the tickets.",
+      "I learned to number every leaf from a publican who had to prove he worked through a holiday."
+    ],
+    "quiet": "Haven't heard another word worth keeping."
+  },
+  "Iona": {
+    "talk": [
+      "Someone left me a chorus written on a {i:Folded Bar Napkin}. By the second verse everybody thought it was about them.",
+      "{n:Ren Navarro} won't start while a waiter is counting change. Says a room deserves to finish its own rhythm first."
+    ],
+    "quiet": "The band hasn't sent me any more news."
+  },
+  "Vale": {
+    "talk": [
+      "A porter punched every hole in a ticket as he counted the last hand over again. Needless to say it didn't get him a return.",
+      "The night carriage staff can tell who won from how many passengers ask for hot tea after the stop."
+    ],
+    "quiet": "Nothing since the last departure."
+  },
+  "June": {
+    "talk": [
+      "Someone at the {p:Velvet Salon} asked the orchestra to play slower so he could finish counting. They played faster for a week.",
+      "{n:Flora Wren} says a closed door is the best seat in the house if you've got a good ear."
+    ],
+    "quiet": "Nothing new to dance to."
+  },
+  "Sable": {
+    "talk": [
+      "The cashier at the {p:Glass Palace Floor} once counted a button in a purse. The winner wanted interest on it.",
+      "At the old shop you'd know a lad had lost when he asked to change his tram fare into six pennies."
+    ],
+    "quiet": "No change in the till tonight."
+  },
+  "Quinn": {
+    "talk": [
+      "Somebody drew arrows to the exits at the {p:Counting Room}. The clerks only followed them after someone added the toilets.",
+      "{n:Dorian Quill} can tell a forged label by how it lines up with the shelf above it."
+    ],
+    "quiet": "That's the lot. I counted."
+  },
+  "Celeste": {
+    "talk": [
+      "One of the lamps in the {p:Penthouse} has a replaced glass panel. The original cracked on the night a whole rail stamped its feet for a sweep.",
+      "{n:Sylvia Crane} makes the lift ride a little slower for anyone who asks to see the boats."
+    ],
+    "quiet": "Nothing new to piece together."
+  },
+  "The Host": {
+    "talk": [
+      "The house has declined a sponsor who wanted the final played at noon. Our scorers have occupations.",
+      "A man once offered to pay for the settlement pencil. He seemed quite put out when the clerk gave him a spare."
+    ],
+    "quiet": "I have no further notices for the room."
+  },
+  "Osric Bell": {
+    "talk": [
+      "My last customer wanted a case with room for cards and a pie. I asked which mattered most. He bought two cases.",
+      "On trains west of here, “playing for the fare” means the porter will keep a tally until you get there."
+    ],
+    "quiet": "If I hear another thing worth carrying, you'll know."
+  },
+  "Maris Venn": {
+    "talk": [
+      "At the fête they asked whether the winner would be a woman. She'd already handed the ribbon for first prize to the steward.",
+      "{n:Rook} knows how to stand in a bad light. Most people spend all evening trying to get out of it."
+    ],
+    "quiet": "Nothing more in the room just now."
+  },
+  "Gideon Slate": {
+    "talk": [
+      "A fellow at the rail kept calling my cuff lucky. Didn't notice I was wearing his coat.",
+      "The hardest people to fool are the ones who don't mind sitting quietly until they know the count."
+    ],
+    "quiet": "No new business up either sleeve."
+  },
+  "Ida Knuckles": {
+    "talk": [
+      "My old corner man says a loss on points keeps you awake longer than a broken nose.",
+      "Two boxers agreed to settle a purse at Cassino. They fought over who had to deal."
+    ],
+    "quiet": "That's all I've picked up between rounds."
+  },
+  "Cress Vale": {
+    "talk": [
+      "There's a man selling foolproof score slips. Put the purchaser's name straight in the winner's box.",
+      "People will pay for a stamped envelope if you promise they'll never need to open it."
+    ],
+    "quiet": "I'd need a better story to keep you here."
+  },
+  "Vera Lark": {
+    "talk": [
+      "The top rooms at {p:The Packet House} are quieter once the engines stop. Then the passengers talk twice as loudly.",
+      "I keep two cups by the desk. Half the fellows who ask for the second just want someone to stay while they drink."
+    ],
+    "quiet": "I'd only be making it up for company now."
+  },
+  "Silas Wick": {
+    "talk": [
+      "There's a gallery seat at {p:Widow’s Light} too. We use a chair by the stove and count while the foghorn goes.",
+      "{n:May Salter} remembers where the lamp oil came from before the whalers sold the last barrel."
+    ],
+    "quiet": "Nothing through the fog since then."
+  },
+  "Elspeth Vane": {
+    "talk": [
+      "The committee bought a cushion for every chair except the secretary's. They said I wouldn't be sitting down long enough.",
+      "{n:Elias Vane} used to bring his own pencil to supper. His father kept using the good one to add up the bill."
+    ],
+    "quiet": "I have no new minutes to share."
+  },
+  "Milo Chen": {
+    "talk": [
+      "If you polish a tray well enough, the punters use it to check their ties. Then the bar gets the blame for the fingerprints.",
+      "The flour sacks behind the bar go to the school on Tuesday. Children write their Cassino sums on the clean side."
+    ],
+    "quiet": "Nothing made it past the washbasin."
+  },
+  "Agnes Roe": {
+    "talk": [
+      "I found a deck of cards wrapped round a pump washer. It had kept the rain off for years.",
+      "People swear the old engine misses a beat on Sundays. It misses a beat when the fitter puts the kettle on."
+    ],
+    "quiet": "Nothing loose enough to point at tonight."
+  },
+  "Otto Pines": {
+    "talk": [
+      "A man kept demanding a fresh pack. The dealer gave him the same one in a fresh wrapper. He won.",
+      "The quickest way to learn who counts cards is to ask who dealt. Surprising how many didn't look."
+    ],
+    "quiet": "I'd be dealing the same story again."
+  },
+  "Bea Finch": {
+    "talk": [
+      "The night post uses a different bell from daytime. The dogs can tell the difference. Their owners can't.",
+      "One Saturday I carried a purse, two roses and a complaint, all to the same person."
+    ],
+    "quiet": "Nothing else in my round."
+  },
+  "Hollis Park": {
+    "talk": [
+      "A fellow pawned his good coat and tried to redeem the buttons separately. I asked what had happened to the coat. He'd won it back.",
+      "It's usually the cheap objects that come with the longest stories. People fetch those first on payday."
+    ],
+    "quiet": "Nothing else across my counter."
+  },
+  "Ren Navarro": {
+    "talk": [
+      "One of our old posters says the band will stop for the final score. By popular demand the band now reads it between songs.",
+      "{n:Bess Snow} can carry four glasses through a crowd without missing the end of the chorus."
+    ],
+    "quiet": "No new verse since you asked."
+  },
+  "Juno Maddox": {
+    "talk": [
+      "Patients used to bet the last orange on who could count a sweep fastest. We started cutting it into shares.",
+      "The ward window won't shut unless you lift the frame. The fellow who fixed it in summer has the bed beside it now."
+    ],
+    "quiet": "I've heard nothing I'd pass on."
+  },
+  "Edwin Glass": {
+    "talk": [
+      "Keep a pencil behind the {p:Mariners’ Reading Room} clock. It's flat at the back so the man on closing can reach it.",
+      "When I started fixing watches, railway men wanted them fast by one minute. Now it's Cassino scorers who ask."
+    ],
+    "quiet": "Nothing since the last tick."
+  },
+  "Marnie Flint": {
+    "talk": [
+      "The best timber from the whale-oil hoist went to the school. The children wanted to know what all the extra bolt holes were for.",
+      "A man bought an old drawer off me to keep his winning slips in. Three months later he came back for the desk."
+    ],
+    "quiet": "Nothing else turned up in the salvage."
+  },
+  "Lev Solano": {
+    "talk": [
+      "The committee has two sets of accounts for pencils. One list is for money. The other has the names of those who borrowed them.",
+      "A small change in the rounding makes a generous man out of a cashier for one night."
+    ],
+    "quiet": "No further figures worth quoting."
+  },
+  "Odette March": {
+    "talk": [
+      "I once made a winning slip disappear before the signer had read it. That was a trick. The row afterwards was real.",
+      "A performer offered to make a {i:Tin Sweeper Badge} vanish. The crowd only wanted to see him put it back."
+    ],
+    "quiet": "Nothing hidden up this sleeve."
+  },
+  "Moss Calder": {
+    "talk": [
+      "A porter sent back his breakfast because the toast didn't have enough crunch to break a run of losses.",
+      "The broth at the station is thicker on the day the fish carts miss their train. Nobody complains."
+    ],
+    "quiet": "The pot's given up its news."
+  },
+  "Iris Dune": {
+    "talk": [
+      "People order new locks when the old keys go missing. If the keys turn up, it's the locks they won't trust.",
+      "A landlord asked for a key that couldn't be copied. I said he should stop letting it out of his hand."
+    ],
+    "quiet": "My key ring's quiet for now."
+  },
+  "Suri Bellweather": {
+    "talk": [
+      "The printers put the final league score on the reverse of a wedding invitation once. Nobody tore those invitations up.",
+      "{n:Mae Orr} can read a whole row of hot type backwards without putting her tea down."
+    ],
+    "quiet": "No fresh impression tonight."
+  },
+  "Len": {
+    "talk": [
+      "The youngest scorer brings a piece of chalk in a matchbox so it doesn't turn his pockets white.",
+      "At home {n:Nell} won't let me practise my sevens on the good table. She says I lean too hard."
+    ],
+    "quiet": "Nothing new on my slate."
+  },
+  "Elias Vane": {
+    "talk": [
+      "My father has his name on a chair in a room he hasn't entered in years. The porter still keeps it polished.",
+      "The first cue I ever gave a dealer was too quiet for him to hear. I still overdo it when I call a build."
+    ],
+    "quiet": "That's all I'm prepared to repeat."
+  },
+  "Alice Dyer": {
+    "talk": [
+      "Half the dock shift followed the final from the sound of the men cheering across the water.",
+      "{n:Ruth Dyer} learnt the names of all four suits before she'd trust me to look after her score."
+    ],
+    "quiet": "Only the shift whistle now."
+  },
+  "Ruth Dyer": {
+    "talk": [
+      "The school tally has our league teams alongside the spelling marks. More people check the league teams.",
+      "{n:Alice Dyer} taught me the rule about the last capture with buttons so I wouldn't spoil her cards."
+    ],
+    "quiet": "I'm keeping the rest for Mum."
+  },
+  "Nikola Tesla": {
+    "talk": [
+      "A scorekeeper once consulted me about broadcasting a count straight from a switchboard. I asked who would turn the handle when the count was disputed.",
+      "The table above my workshop stops rattling whenever the second pump starts. I have offered to fix it. They say they like the warning."
+    ],
+    "quiet": "Only the usual noise from the coils."
+  },
+  "H. P. Lovecraft": {
+    "talk": [
+      "In the print room a man would swear he heard the bell from the sea, though it was plainly the printer's tea kettle.",
+      "Someone put last Tuesday's scores in an old almanac. The almanac has since been borrowed more than any of the new books."
+    ],
+    "quiet": "Nothing I could commit to a letter."
+  },
+  "Jeanette Voerman": {
+    "talk": [
+      "The cornet player says the gallery porter dances with his broom after the bars close. I say let him lead.",
+      "A man wanted his favourite chair put in the rules. He'd just lost from it twice. Some people can't be helped."
+    ],
+    "quiet": "All out of delicious indiscretions."
+  },
+  "Therese Voerman": {
+    "talk": [
+      "We paid for new chairs at {p:The Asylum} after three complaints about bad luck. The carpenter found two loose feet.",
+      "A member wanted his name kept out of the programme until he won. He needn't have paid for the extra typesetting."
+    ],
+    "quiet": "The house has issued all its notices."
+  },
+  "Beatrice Pike": {
+    "talk": [
+      "At the {p:Copper Cellar}, a boy once asked to have his league winnings paid in meat pies. His mum sent him back to get the change.",
+      "The lads from the docks pretend they can't count portions. Let a spade go unmarked and they'll have plenty to say."
+    ],
+    "quiet": "No news until the next sitting."
+  },
+  "Ambrose Flint": {
+    "talk": [
+      "The fitters chalked the district result on the boiler casing. Nobody can rub it off till the pipe cools.",
+      "{n:Agnes Roe} can tell a loose fitting by the sound it makes while the kettle's up. I prefer to wait till things go quiet."
+    ],
+    "quiet": "Nothing but the gauge at present."
+  },
+  "Connie Reed": {
+    "talk": [
+      "The billiards men offered Cassino the smaller room one winter. That's the room they use now.",
+      "Somebody put chalk marks on the floor so the scorer could see through the crowd. They're still there under the good mat."
+    ],
+    "quiet": "There's nothing else on the board."
+  },
+  "Hester Bloom": {
+    "talk": [
+      "They bought every red carnation in the shop on the night the team in red lost. It was the winners who bought them.",
+      "{n:Flora Wren} keeps a flower from every evening she wants to forget. She's running out of room in the press."
+    ],
+    "quiet": "No more news from the delivery doors."
+  },
+  "Lionel Ash": {
+    "talk": [
+      "The band has been asked to play the same tune after every sweep. The drummer refuses to learn another ending.",
+      "{n:Leon Bellamy} can play into a room full of shouting without raising his head. He does it better when somebody he likes is losing."
+    ],
+    "quiet": "Wait for the next set."
+  },
+  "Enid Rusk": {
+    "talk": [
+      "Men who can count every ticket in a carriage will sometimes lose count of thirteen spades.",
+      "I know a player who uses the hole in his old ticket to see whether a card was marked. He's never found one."
+    ],
+    "quiet": "No more between stops."
+  },
+  "Marcel Finch": {
+    "talk": [
+      "Not everyone who buys a new rack wants to win. A few want to look as if they've been there before.",
+      "The people who ask for a second count are sometimes right. I never let the first cashier leave before they finish."
+    ],
+    "quiet": "The figures are all in for tonight."
+  },
+  "Sylvia Crane": {
+    "talk": [
+      "Nobody asks which floor you're going to while the last hand's on. They can tell from the number of people waiting.",
+      "{n:Celeste} once rode all the way up holding a plate in both hands. I took every floor very gently."
+    ],
+    "quiet": "Nothing new has come down."
+  },
+  "Dorian Quill": {
+    "talk": [
+      "The trustees asked me to file losing scores in a separate cabinet. I sent them the price of the extra cabinet.",
+      "I try to keep a copy of every correction. People remember errors much better than they remember when they were fixed."
+    ],
+    "quiet": "There's nothing further in the index."
+  },
+  "Hettie Pike": {
+    "talk": [
+      "Our laundry girls stitched a fish into the winner's apron. The forewoman cut it out and stitched it into hers.",
+      "I keep a space on the board for the Sunday result in case a match runs late into breakfast."
+    ],
+    "quiet": "Nothing since we took the washing off."
+  },
+  "Dev Malik": {
+    "talk": [
+      "A passenger paid an extra fare to finish explaining his build. I let him, but made him ring for his own stop.",
+      "I still carry a {i:Bent Tram Token} for people who say they can tell an old fare by touch. They usually can."
+    ],
+    "quiet": "That's the end of my round."
+  },
+  "Mabel Reed": {
+    "talk": [
+      "The first fixture board I painted went out in the rain. You could still read the winner's name, but only if you turned it over.",
+      "The girls at the lettering shop can tell how you've done from how much room the man leaves above your score."
+    ],
+    "quiet": "My brush is clean for tonight."
+  },
+  "Julian Bellis": {
+    "talk": [
+      "At {p:Bellis’s Picture House} they will sit through a spliced reel if you promise to project the scores afterwards.",
+      "A star once asked for the good stool at the booth. It's the one with a nail sticking out of the leg. I gave her the chair."
+    ],
+    "quiet": "There's nothing else after the credits."
+  },
+  "Ida Sill": {
+    "talk": [
+      "See the {i:Cellar Matchbook}? The league paid to print the fixture on the back. Every week I hear about it from the man whose club we misspelled.",
+      "{n:Dot Pike} won't serve the last order until both players have seen the score. Saves me a row every Friday."
+    ],
+    "quiet": "Try again after the next crowd."
+  },
+  "Dot Pike": {
+    "talk": [
+      "The men from the late shift stack their empties in order by suit. Someone's bound to invent a game out of it.",
+      "{n:Ida Sill} keeps buttons in a jar for people who burst their cuffs leaning over the felt."
+    ],
+    "quiet": "Nothing on the tray for you this time."
+  },
+  "Gus Vale": {
+    "talk": [
+      "On Sundays the boiler room sounds like a railway platform. All whistles and arguments about the last sweep.",
+      "Somebody made a brass copy of the old {i:Copper Washer}. The fitters use it to mark who deals first."
+    ],
+    "quiet": "Only the old pipes talking now."
+  },
+  "Alf Wick": {
+    "talk": [
+      "The fitters bet which pipe would knock during the final. The winner had quietly turned the stopcock.",
+      "The fellow who writes up the shift scores is two fingers short. He still chalks faster than me."
+    ],
+    "quiet": "Nobody's said anything since the whistle."
+  },
+  "Vi Croft": {
+    "talk": [
+      "A billiards captain asked for his green cloth back. I showed him his team's old scores underneath the Cassino chalk.",
+      "{n:Ivy Ames} can judge a crooked table by putting an empty tumbler at each end."
+    ],
+    "quiet": "Nothing else off this rail."
+  },
+  "Ivy Ames": {
+    "talk": [
+      "I saw a man practise his victory bow in a dark window. Pity to waste a good bow on second place.",
+      "They've started bringing deck chairs to watch the Sunday match. We may have to lay a beach."
+    ],
+    "quiet": "Nothing worth chalking up."
+  },
+  "Martin Fuse": {
+    "talk": [
+      "The landlord once asked that we finish on time. He'd have been the first person to complain if we left a game unfinished.",
+      "{n:Mara} doesn't keep a list of who owes the kitchen. She knows who'll pay and who never could."
+    ],
+    "quiet": "That's all that's come through the door."
+  },
+  "Will Lark": {
+    "talk": [
+      "A regular tried to bring his own doorbell. Said he'd recognise his friends by how they rang it.",
+      "After the last deal you can hear the cooks wash up from the street. Only then do people speak quietly enough to notice."
+    ],
+    "quiet": "Nothing else to open the door for."
+  },
+  "Pearl Finch": {
+    "talk": [
+      "People ask why the curtains are so heavy. If they'd heard the last final from the other side of the road they'd understand.",
+      "{n:Sylvie Day} can dress a room for a wedding in half an hour, even when the tables are occupied."
+    ],
+    "quiet": "I've no fresh talk for the till."
+  },
+  "Sylvie Day": {
+    "talk": [
+      "A bouquet went round the room after the winner forgot to collect it. Someone left a flower by every score slip.",
+      "In winter {n:Hester Bloom} wraps her stems in old fixture sheets. You can tell who's a regular by which part they read."
+    ],
+    "quiet": "Nothing new in the wrapping paper."
+  },
+  "Otto Reed": {
+    "talk": [
+      "A trombonist asked us to count applause by suit. I told him he could have any applause he could count himself.",
+      "{n:Bess Snow} knows when the band has missed a chorus. She always has a glass ready to cover the silence."
+    ],
+    "quiet": "Nothing between this set and the last."
+  },
+  "Bess Snow": {
+    "talk": [
+      "A man tried to settle the score with a tuning fork. He was terribly offended when the bass player told him it was flat.",
+      "The old balcony creaks one beat before the band starts. It never creaks for the tourists."
+    ],
+    "quiet": "No more to serve with that."
+  },
+  "Edna Spur": {
+    "talk": [
+      "A first-class passenger complained the bread was colder on the losing side. The steward turned the whole tray round.",
+      "We tie the tea glasses to their saucers in rough weather. The card players say it spoils the music."
+    ],
+    "quiet": "Nothing else down the line."
+  },
+  "Leo Birch": {
+    "talk": [
+      "Players were chalking numbers on the window before the score rail was put in. You could read the standings from the platform.",
+      "{n:Edna Spur} lets the deaf passenger watch every count from the aisle. Says he's better at catching a missed spade."
+    ],
+    "quiet": "That's the last of what's been called."
+  },
+  "Flora Wren": {
+    "talk": [
+      "Someone's still sending invitations to the same champion every year under two spellings. He comes twice for the supper.",
+      "The paper called our balcony a gallery once. For a week visitors spoke in whispers as if the pictures could hear."
+    ],
+    "quiet": "If anyone says more, I'll hear it."
+  },
+  "Jean Clare": {
+    "talk": [
+      "A gentleman complained that the rail was in the way. I asked him which side he wanted to be on. He went very quiet.",
+      "{n:June} remembers who watched the cards from the stairs when there wasn't a seat to spare."
+    ],
+    "quiet": "Nothing else while I've got chairs to move."
+  },
+  "Conrad Silk": {
+    "talk": [
+      "Visitors call the cashier's grille a cage. The cashiers say it keeps the winners out.",
+      "A tourist offered a dozen American coins after a sweep. Our lad counted them twice, then asked for his shilling."
+    ],
+    "quiet": "Nothing else I'd put in a till."
+  },
+  "Roy Mott": {
+    "talk": [
+      "A cleaner found an ivory chip under a rack everyone swore was full. Three accountants had a very long morning.",
+      "{n:Marcel Finch} always gives the novice the largest pile to count. Says they'll take the least on trust."
+    ],
+    "quiet": "Every chip's in the rack just now."
+  },
+  "Avis Gale": {
+    "talk": [
+      "The view makes people sentimental. They tip more if they can still see the tram they missed.",
+      "Somebody asked for a mirror in the lift to see whether he looked like a champion yet."
+    ],
+    "quiet": "No more from this floor tonight."
+  },
+  "Elsie March": {
+    "talk": [
+      "The lift operator carries a second pair of gloves for people afraid to touch the brass. They always say their hands are cold.",
+      "A boy came up just to count the lighted windows in losing clubs. He thought the winners would leave theirs on."
+    ],
+    "quiet": "Nothing else on the up journey."
+  },
+  "Silas Key": {
+    "talk": [
+      "The auditor filed a score slip under “Miscellaneous” and started a quarrel that lasted two years.",
+      "People think the big key opens the vault. It's for the upstairs lavatory. The real key doesn't leave my pocket."
+    ],
+    "quiet": "The drawer is shut for now."
+  },
+  "Min Shaw": {
+    "talk": [
+      "One trustee wanted a facsimile of his winning slip stamped “original”. The copy clerk nearly swallowed his tea.",
+      "{n:Dorian Quill} will let a child handle the old ledgers if she brings clean hands and a good question."
+    ],
+    "quiet": "That's all I've stamped today."
+  },
+  "Alma Veil": {
+    "talk": [
+      "A guest once forgot his own name when the porter called him to the table. He remembered the losing score perfectly.",
+      "The old house list has the name of a woman who never played. She kept every score and had the only reserved chair."
+    ],
+    "quiet": "I've no more callers to announce."
+  },
+  "Sid Moss": {
+    "talk": [
+      "Two brothers wore the same coat to get past me. The first one remembered my name and the second one remembered the score.",
+      "I can tell who has money on the game by who stands sideways at the rope."
+    ],
+    "quiet": "Nothing else has come past me."
+  },
+  "Mercy Fenn": {
+    "talk": [
+      "When the tide swings the kettle ticks on the iron. The people upstairs tell one another it's the clock.",
+      "A deck kept near the quay curls the same way every winter, whichever side you put face up."
+    ],
+    "quiet": "Just the usual tides for me."
+  },
+  "Ned Sound": {
+    "talk": [
+      "Voices bounce under the stair. A man sounds quite certain of a sum until he hears it come back to him.",
+      "I can tell a scored sweep from a dropped tray without getting up. They sound different at the far end."
+    ],
+    "quiet": "Nothing else has carried this far."
+  },
+  "Etta Pail": {
+    "talk": [
+      "There's a plank under the coal where the old scorer used to keep dry paper. The bar still puts a blanket on it in winter.",
+      "People think I keep the good cordial in the cellar. The cellar's where I keep what nobody will miss."
+    ],
+    "quiet": "Nothing more to bring up."
+  },
+  "Vic Pool": {
+    "talk": [
+      "A winning slip floats face down for a surprisingly long time. I found that out doing the washing up.",
+      "You can measure a room's mood by whether people put their glasses gently in the pail."
+    ],
+    "quiet": "The wash is clear for now."
+  },
+  "Lionel Frost": {
+    "talk": [
+      "One chairman had a house rule printed on the menus. Nobody noticed until they took his order.",
+      "The committee spends more time on the type for the final than on who is allowed to play in it."
+    ],
+    "quiet": "The meeting has adjourned."
+  },
+  "Cora Keen": {
+    "talk": [
+      "The minutes say “a short discussion”. It went on until the janitor put out the lights.",
+      "I leave a little space after a tied match. Someone always wants to add what they meant to say."
+    ],
+    "quiet": "No more for the minutes."
+  },
+  "Della North": {
+    "talk": [
+      "The older charts mark the whaling stairs with a blot of blue ink. The new surveyors thought it was a mistake.",
+      "A player used one of my charts to mark his route around the league. His losing tables were all marked in pencil."
+    ],
+    "quiet": "There's no new mark on the chart."
+  },
+  "Ian Shoal": {
+    "talk": [
+      "The harbor launch leans towards the side with the match crowd, even when there's nothing to watch but black water.",
+      "If the pilot says there's still room, he means one person, never two."
+    ],
+    "quiet": "Nothing coming up on the lead."
+  },
+  "Stan Bellows": {
+    "talk": [
+      "A winning captain left his speech between two pages in the lending book. He kept borrowing the wrong volume.",
+      "The upper shelves are for things people say they must see again but never ask for twice."
+    ],
+    "quiet": "Nothing else has left its shelf."
+  },
+  "Lucy Wale": {
+    "talk": [
+      "The library took in last year's league cuttings. The missing ones are always from somebody's first win.",
+      "A borrower's bookmark can tell the exact minute the man got up to look at the score."
+    ],
+    "quiet": "You've reached the back cover."
+  },
+  "Dora Slate": {
+    "talk": [
+      "A ceiling tells you where the spectators are standing. Leave room for the ones who never sit down.",
+      "The cellar beams were supposed to come out years ago. Nobody's found a week without a fixture on the floor above."
+    ],
+    "quiet": "Nothing else through the boards."
+  },
+  "Reg Cash": {
+    "talk": [
+      "I fetched a hammer to fix a shelf and brought it home with a fresh league tally on the handle.",
+      "The new inspector ducked too late last Thursday. His hat still has a straight line across it."
+    ],
+    "quiet": "That's all from down here."
+  },
+  "Ernie Nib": {
+    "talk": [
+      "A customer carried a clean claim form for eleven years. When he finally filled it, he used it to challenge his brother's score.",
+      "Most people imagine the signature goes first. I prefer them to read the figures while the nib dries."
+    ],
+    "quiet": "My pen has nothing else to say."
+  },
+  "Lena Bond": {
+    "talk": [
+      "Someone offered a fixture ticket as security. It would have been worth a little more if he'd kept his name off it.",
+      "I once had two witnesses agree on every card except who played it."
+    ],
+    "quiet": "No more to witness tonight."
+  },
+  "Violet Lake": {
+    "talk": [
+      "The best view of the table is often from the door. People who sit close can only see their own end.",
+      "A man asked me to swear he'd won fair and square. I said I could swear he won."
+    ],
+    "quiet": "I've told you everything I saw."
+  },
+  "Art Gale": {
+    "talk": [
+      "I tell the same hand different when the winner's round. He always notices.",
+      "The most exciting part of calling a score is the breath before the room hears it. You can hear that on the wireless if the set's good."
+    ],
+    "quiet": "There isn't another yarn in me just now."
+  },
+  "Effie Ash": {
+    "talk": [
+      "If a sweeper wins at the stoker's bench they give him the long broom to carry home. Nobody's kept it overnight yet.",
+      "The shift keeps a deck in a tin behind the water bucket. They salt the cards on hot evenings without meaning to."
+    ],
+    "quiet": "Nothing fresh out of the fire."
+  },
+  "Lou Bray": {
+    "talk": [
+      "Someone wanted a bell over the bench to announce a capture. The foreman said the crowbar made enough noise already.",
+      "A lad cut the deck with gloves last winter. Nobody challenged him. There was ice in the glass."
+    ],
+    "quiet": "Only the old shovels clanging."
+  },
+  "Percy Burr": {
+    "talk": [
+      "A man gave his key a name so I wouldn't cut him the wrong duplicate. He'd named all his cards too.",
+      "The most worn key on a ring is often the one that never opens anything. People just like holding it."
+    ],
+    "quiet": "That's the full ring for now."
+  },
+  "Mae Tong": {
+    "talk": [
+      "We label the cupboard keys with scraps of old match cards. There's still a fuss if anybody gets the ten of diamonds.",
+      "The finest lock they bought for the room took two days to fit and two minutes to lose the key to."
+    ],
+    "quiet": "The other hooks are empty."
+  },
+  "Rosa Wake": {
+    "talk": [
+      "The first mate marked a tie as “weather”. The league accepted it on the grounds that nobody could hear the count.",
+      "You can tell which deck of cards belongs to a ferry crew by the salt along the short edges."
+    ],
+    "quiet": "All quiet below decks."
+  },
+  "Tim Keel": {
+    "talk": [
+      "At the far berth the last capture wins the washing up. The lads have stopped arguing about leftover cards.",
+      "You'd be surprised how many ropes get coiled during the hour the radio reads the standings."
+    ],
+    "quiet": "Nothing more off this watch."
+  },
+  "Nora Hem": {
+    "talk": [
+      "I stitched a winning slip into a coat lining once. He came back after a loss and asked whether I could take just the seams in.",
+      "The best thing about sewing at a match is you can look down whenever the scorer gets something wrong."
+    ],
+    "quiet": "Nothing else left in the seam."
+  },
+  "Gil Cross": {
+    "talk": [
+      "People ask to have good luck sewn into their pockets. They never want to pay enough for a lining.",
+      "I saved the silver thread from a losing captain's sash. It stitched up his son's school coat beautifully."
+    ],
+    "quiet": "There's nothing else on the cutting board."
+  },
+  "Hal Fold": {
+    "talk": [
+      "The washing gets a chalk number for every match it's worked. The oldest cloth has to be unfolded to read the last row.",
+      "One customer wanted his hanky back unwashed because he'd gripped it while his sister won."
+    ],
+    "quiet": "Nothing else in the hamper."
+  },
+  "Ada Press": {
+    "talk": [
+      "The iron steams more on a rainy night. The score slip on my shelf still stayed dry.",
+      "Some of the regulars bring a second shirt if the final is close. Saves their wives pressing an extra one at midnight."
+    ],
+    "quiet": "Nothing more to press out of me."
+  },
+  "Palace clerk": {
+    "talk": [
+      "A signer once wrote his nickname on the official line. It took three witnesses to confirm he'd ever had another name.",
+      "The letterhead costs more than the pencils. Nobody notices until a clerk hands them a bill on plain paper."
+    ],
+    "quiet": "There is no further public notice."
+  },
+  "The conductor": {
+    "talk": [
+      "A father asked me to stop after every scores bulletin. I told him we already had a slower train with fewer stops.",
+      "The first person to cheer on a quiet carriage is usually the one who said he didn't follow the league."
+    ],
+    "quiet": "No news at the next stop yet."
+  },
+  "Mae Orr": {
+    "talk": [
+      "We once read “forty” instead of “fourteen”. The phones rang all night and none of the callers was related to the winner.",
+      "{n:Dev Malik} can tell which streets heard the wireless from how many passengers quote the score exactly."
+    ],
+    "quiet": "Nothing else on the late wire."
+  },
+  "Leon Bellamy": {
+    "talk": [
+      "Somebody asked the drummer for a flourish at every build. The drummer asked how many arms the man thought he had.",
+      "The band counts its split after the audience leaves. So far we've had less trouble than the scorer."
+    ],
+    "quiet": "I'm down to rests now."
+  },
+  "Keeper": {
+    "talk": [
+      "That iron stair sounds different at high water. It's the locked gate rattling, not footsteps.",
+      "A young man asked if the quay stairs went straight through the ground. I told him to start by looking down."
+    ],
+    "quiet": "Nothing else on these steps."
+  },
+  "The purser": {
+    "talk": [
+      "We keep the spare ledger under the dry berth. It has outlived three captains and no fewer than eleven pencils.",
+      "A sensible passenger gets his slip signed before the gangway comes up, whatever he thinks he heard on the radio."
+    ],
+    "quiet": "The rest belongs in the log."
+  },
+  "May Salter": {
+    "talk": [
+      "The shed where we played on pay nights was cold enough to see whose breath shook first.",
+      "They took down the old hoist in one day. It took three weeks to stop people giving directions by it."
+    ],
+    "quiet": "Nothing else came in with the tide."
+  },
+  "Gallery porter": {
+    "talk": [
+      "A fellow insisted his invitation had been signed at the table. I told him that's where we sign the results.",
+      "People often ask whether the last chair is free. They mean the first chair they can see."
+    ],
+    "quiet": "Nothing new on my list."
+  },
+  "Asylum cornet player": {
+    "talk": [
+      "We once played the opening set before either proprietor came down. Naturally both knew exactly which note I split.",
+      "A punter wanted to borrow the {i:ivory baton} for luck. I gave him eight bars to count his own cards."
+    ],
+    "quiet": "No more news between breaths."
+  },
+  "Nora Pym": {
+    "talk": [
+      "The piano goes quiet when somebody in the gallery clears the table. I learnt to leave them a beat before coming back in.",
+      "One of the dancers keeps her winnings in a cornet mute. She says nobody who plays the thing would ever look there."
+    ],
+    "quiet": "That’s all I’ve heard. Frank’s counting us in."
+  },
+  "Tram schoolgirl": {
+    "talk": [
+      "Our teacher says Cassino isn't arithmetic. She still checks the league column before she marks our sums.",
+      "Two girls kept the score in tram tickets and left the whole thing on the seat. I checked it on my way home."
+    ],
+    "quiet": "I haven't got anything else before my stop."
+  },
+  "Odette Bell": {
+    "talk": [
+      "Back home a fellow would shout for a break and then miss it by counting his change. This town's got him beat. They do it counting spades.",
+      "I heard {n:Otto Reed} say he took no requests. He played three for a woman who didn't ask for any."
+    ],
+    "quiet": "Nothing else till the band comes in."
+  },
+  "Cellar cashier": {
+    "talk": [
+      "There's a space between the two carbons for the pencil that always disappears. I keep a second one in my cuff.",
+      "Every player wants his slip folded a different way. They're easy to tell apart until they start winning."
+    ],
+    "quiet": "There's nothing else in the drawer."
+  }
+}

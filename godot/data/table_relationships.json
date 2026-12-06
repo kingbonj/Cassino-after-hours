@@ -1,0 +1,1523 @@
+{
+  "Nell": {
+    "friend": [
+      "You let me count it twice, you rascal.",
+      "That’s my fare home, thanks.",
+      "You had me counting my winnings already."
+    ],
+    "rival": [
+      "Took mine again. Happy now?",
+      "That one pays you back.",
+      "I should know your game by now."
+    ],
+    "wary": "I had plans for those cards."
+  },
+  "Kit": {
+    "friend": [
+      "Ha! Had the right card handy, did you?",
+      "Here, I’ll take that off your hands.",
+      "Nice fit. Nothing I can do about that."
+    ],
+    "rival": [
+      "Must you pick mine apart?",
+      "Mine fits your build perfectly.",
+      "Should’ve kept my fingers off that lot."
+    ],
+    "wary": "I can count. I see it’s yours."
+  },
+  "Rook": {
+    "friend": [
+      "Had me fooled, and I’m hard to fool.",
+      "Watch my hand. There goes your build.",
+      "How long were you saving that one?"
+    ],
+    "rival": [
+      "Enjoy the applause while it lasts.",
+      "Recognise the trick? You taught me.",
+      "You wanted me to build that, didn’t you?"
+    ],
+    "wary": "No need to play it twice."
+  },
+  "Mara": {
+    "friend": [
+      "Seconds already? Go on, take them.",
+      "You set that up beautifully. For me.",
+      "All yours, love. I was too slow."
+    ],
+    "rival": [
+      "Had your eye on mine all along.",
+      "I’ll take those before you help yourself again.",
+      "Always my pile you come after."
+    ],
+    "wary": "Those were mine. I noticed."
+  },
+  "Ellis": {
+    "friend": [
+      "You worked that one out before I did.",
+      "All that figuring, and I’ve got your build.",
+      "I gave you the sum and the answer."
+    ],
+    "rival": [
+      "I missed something. You didn’t.",
+      "Check my figures. Your build’s mine.",
+      "I should have waited a turn."
+    ],
+    "wary": "You can put the pencil down. I see."
+  },
+  "Iona": {
+    "friend": [
+      "Oh, you glorious pickpocket.",
+      "Just borrowing your build. Permanently.",
+      "I’d pay to see your face just then."
+    ],
+    "rival": [
+      "You do enjoy emptying my corner.",
+      "My turn to do the lifting.",
+      "Don’t expect me to applaud the thief."
+    ],
+    "wary": "Well. Quite the appetite."
+  },
+  "Vale": {
+    "friend": [
+      "Glad one of us could afford that build.",
+      "I’ll take those off the account.",
+      "Should’ve charged you admission for that."
+    ],
+    "rival": [
+      "Cost me dearly, that one.",
+      "Put your build against my losses.",
+      "You’ve taken enough off me already."
+    ],
+    "wary": "I’ll count the cost myself."
+  },
+  "June": {
+    "friend": [
+      "Good timing. I came in too early.",
+      "That’s my cue. Hand those over.",
+      "You waited just long enough, didn’t you?"
+    ],
+    "rival": [
+      "Must you always come in first?",
+      "You let me back in. I’ll take yours.",
+      "I’d have liked one more beat."
+    ],
+    "wary": "Let me finish counting those."
+  },
+  "Sable": {
+    "friend": [
+      "Drinks are on you after that.",
+      "I’ll put this one on your bill.",
+      "I saw your hand twitch. Too late."
+    ],
+    "rival": [
+      "Another point off my tab, is it?",
+      "Time to settle up. Your build, please.",
+      "You’re getting expensive to play."
+    ],
+    "wary": "I’ll check that total myself."
+  },
+  "Quinn": {
+    "friend": [
+      "Ha! I walked straight into that.",
+      "You left me a way in there.",
+      "I should’ve noticed which pile you were watching."
+    ],
+    "rival": [
+      "You knew where I was going.",
+      "Found my way to your pile this time.",
+      "I’ll take a different route next hand."
+    ],
+    "wary": "Mind where my build ends up."
+  },
+  "Celeste": {
+    "friend": [
+      "Oh, beautifully taken. I wanted those dreadfully.",
+      "Do pass that lovely build over.",
+      "I can’t even begrudge you that one."
+    ],
+    "rival": [
+      "You’ve taken quite enough, surely.",
+      "At last. Something of yours for me.",
+      "Do try to look less delighted."
+    ],
+    "wary": "Very well. Those belong to you."
+  },
+  "The Host": {
+    "friend": [
+      "Even the house can learn a thing or two.",
+      "You’ll forgive the house for collecting.",
+      "I see why they saved you a seat."
+    ],
+    "rival": [
+      "I gave you one opening. You took it.",
+      "The house collects your build.",
+      "A guest could leave me something."
+    ],
+    "wary": "I acknowledge the capture."
+  },
+  "Osric Bell": {
+    "friend": [
+      "Ha! My lovely figures, all yours.",
+      "A bargain. Your entire build for one card.",
+      "You got your money’s worth there."
+    ],
+    "rival": [
+      "My losses seem to suit you.",
+      "That improves my figures considerably.",
+      "Quite a return on my work."
+    ],
+    "wary": "I want those counted separately."
+  },
+  "Maris Venn": {
+    "friend": [
+      "I read your face quite wrong, didn’t I?",
+      "I saw you watching that build.",
+      "You have a very good innocent face."
+    ],
+    "rival": [
+      "I refuse to call that luck.",
+      "I read your hand this time.",
+      "I ought to trust your smile less."
+    ],
+    "wary": "I see where your hand went."
+  },
+  "Gideon Slate": {
+    "friend": [
+      "Good hands. Never saw that coming.",
+      "Left it unguarded, friend.",
+      "Had you down for a different card."
+    ],
+    "rival": [
+      "Didn’t think you’d try mine again.",
+      "That’s how you take a guarded build.",
+      "I saw it coming too late."
+    ],
+    "wary": "I’ll keep a closer watch."
+  },
+  "Ida Knuckles": {
+    "friend": [
+      "Oof. Clean hit, I’ll give you that.",
+      "Keep your guard up. That’s my build now.",
+      "Ha! Right past my guard."
+    ],
+    "rival": [
+      "You’re quick. Don’t get cocky.",
+      "That one’s for the last bout.",
+      "I’d like another crack at that hand."
+    ],
+    "wary": "I felt that. Enough crowing."
+  },
+  "Cress Vale": {
+    "friend": [
+      "I really did hand you those, didn’t I?",
+      "My compliments. I’ll take the lot.",
+      "You could sell that innocent look."
+    ],
+    "rival": [
+      "I’ve bought that act before.",
+      "No bargaining. Your build’s mine.",
+      "You get more brazen every deal."
+    ],
+    "wary": "No sales pitch needed. I see your card."
+  },
+  "Vera Lark": {
+    "friend": [
+      "Oh, that smile gave you away too late.",
+      "Never mind my smile. Watch your build.",
+      "You can have them for that grin."
+    ],
+    "rival": [
+      "You’d steal the table if it counted.",
+      "Now who’s smiling at whose build?",
+      "Couldn’t leave mine alone, could you?"
+    ],
+    "wary": "You can spare me the wink."
+  },
+  "Silas Wick": {
+    "friend": [
+      "I was watching the wrong pile, mate.",
+      "Spotted that opening from my chair.",
+      "Should’ve kept my eyes on your hand."
+    ],
+    "rival": [
+      "Didn’t see that card till you laid it.",
+      "Kept watch on yours this time.",
+      "I’ll watch you more closely next round."
+    ],
+    "wary": "Don’t hurry me. I saw your card."
+  },
+  "Elspeth Vane": {
+    "friend": [
+      "Ha! Give me back my pride, at least.",
+      "Very kind of you to build for me.",
+      "You make losing look almost respectable."
+    ],
+    "rival": [
+      "I do know when I’m being had.",
+      "I believe those belong on my side now.",
+      "You’ll excuse me for keeping count."
+    ],
+    "wary": "There’ll be no fuss. Take them."
+  },
+  "Milo Chen": {
+    "friend": [
+      "Oh, well nicked! I nearly had those.",
+      "You stack them. I’ll carry them.",
+      "I built you a nice fat pile."
+    ],
+    "rival": [
+      "You leave me all the empty space.",
+      "My turn to clear your place.",
+      "Mine’s the pile you always want."
+    ],
+    "wary": "Give me room to see the take."
+  },
+  "Agnes Roe": {
+    "friend": [
+      "You saw how that fitted before I did.",
+      "Let me try my card against yours.",
+      "Right size, too. Can’t argue with that."
+    ],
+    "rival": [
+      "I could kick myself for building that.",
+      "Measured that one right. Over it comes.",
+      "The fault was mine. Don’t elaborate."
+    ],
+    "wary": "Leave them there till I’ve checked."
+  },
+  "Otto Pines": {
+    "friend": [
+      "Somebody taught you too well, friend.",
+      "I’ll take those and pour you another later.",
+      "I’d toast that, if my hands were free."
+    ],
+    "rival": [
+      "I should charge you for the lesson.",
+      "Consider your build my tip.",
+      "You’ll get no free build next time."
+    ],
+    "wary": "Do let me see what you played."
+  },
+  "Bea Finch": {
+    "friend": [
+      "Ha, sent my build to the wrong address.",
+      "Special delivery. Your build goes to me.",
+      "You’ve been waiting to collect that lot."
+    ],
+    "rival": [
+      "Always first to collect from me.",
+      "Your build’s coming back with me.",
+      "Should have kept that one closer."
+    ],
+    "wary": "I’d like to see the card you used."
+  },
+  "Hollis Park": {
+    "friend": [
+      "My loss, your gain. Fair enough.",
+      "Nice little profit on your build.",
+      "That’s quite a profit on one card."
+    ],
+    "rival": [
+      "Your margin keeps coming out of mine.",
+      "I’ve recovered something at your expense.",
+      "Another entry on the wrong side."
+    ],
+    "wary": "Let me balance my own pile."
+  },
+  "Ren Navarro": {
+    "friend": [
+      "That’s worth writing up. Nice take.",
+      "I’ll take yours. Quote me accurately.",
+      "I missed your tell. Wish I’d seen it."
+    ],
+    "rival": [
+      "You’ll want that one in print.",
+      "There’s your headline. I’ve taken your build.",
+      "I’ll leave the cheering to someone else."
+    ],
+    "wary": "The score will speak for itself."
+  },
+  "Juno Maddox": {
+    "friend": [
+      "Ouch! Nice clean take, though.",
+      "Hold still. I’m taking this build.",
+      "I think my pulse just jumped."
+    ],
+    "rival": [
+      "You know exactly where that hurts.",
+      "Your turn to feel a little sting.",
+      "I can stand losing. Just."
+    ],
+    "wary": "I felt that one, thank you."
+  },
+  "Edwin Glass": {
+    "friend": [
+      "You had a second to spare there.",
+      "Perfectly timed. Your build comes over.",
+      "I waited one turn too long."
+    ],
+    "rival": [
+      "Should’ve known you’d be punctual.",
+      "Your timing slipped. I’ll have that.",
+      "Another second would’ve been enough."
+    ],
+    "wary": "I saw when you played it."
+  },
+  "Marnie Flint": {
+    "friend": [
+      "All that work and you pocket it!",
+      "Cheers for doing the hard bit.",
+      "Ha! That’s my shift finished early."
+    ],
+    "rival": [
+      "I built it. You got paid.",
+      "I’ll take the easy end this time.",
+      "Next time you can build your own."
+    ],
+    "wary": "Mind your hands till I’ve checked it."
+  },
+  "Lev Solano": {
+    "friend": [
+      "Ha! There goes my share of the takings.",
+      "I’d say your build covers my expenses.",
+      "I let you have that too cheaply."
+    ],
+    "rival": [
+      "You always do well at my expense.",
+      "My side’s due a payment.",
+      "I could’ve done with those points."
+    ],
+    "wary": "That goes against my total, then."
+  },
+  "Odette March": {
+    "friend": [
+      "Now that was a handsome little steal.",
+      "Eyes here. Your build’s gone.",
+      "I watched both hands and missed it."
+    ],
+    "rival": [
+      "That trick’s getting expensive for me.",
+      "I can make your build disappear too.",
+      "I know the trick. Still fell for it."
+    ],
+    "wary": "We both saw where those went."
+  },
+  "Moss Calder": {
+    "friend": [
+      "Get stuck in, then. I made plenty.",
+      "Your build looks ready. I’ll take it.",
+      "You came back for the best bit."
+    ],
+    "rival": [
+      "I did the work. You lick the spoon.",
+      "I’ll take what you’ve been preparing.",
+      "Next time I’m keeping the good bits."
+    ],
+    "wary": "You’ve got it. Leave the rest where they are."
+  },
+  "Iris Dune": {
+    "friend": [
+      "Right card for the lock. Clever.",
+      "I’ve got just the card for yours.",
+      "No use locking up after that."
+    ],
+    "rival": [
+      "You always find the weak spot.",
+      "I’ve found my way into your build.",
+      "I left you too much room."
+    ],
+    "wary": "I’ll keep the rest under watch."
+  },
+  "Suri Bellweather": {
+    "friend": [
+      "Hold that grin. That’s a lovely capture.",
+      "Take a good look. Your build’s mine.",
+      "I wish we’d had that one on film."
+    ],
+    "rival": [
+      "You’ll be wanting your picture taken now.",
+      "That puts my name on your build.",
+      "Rather it was somebody else’s loss in print."
+    ],
+    "wary": "I won’t be applauding for the picture."
+  },
+  "Len": {
+    "friend": [
+      "Nell would’ve laughed at me for that.",
+      "I can take yours! Look here.",
+      "I was just thinking those cards were safe."
+    ],
+    "rival": [
+      "I know what you’re doing now.",
+      "Got yours before you could stop me.",
+      "I nearly had that one to myself."
+    ],
+    "wary": "All right, I know it’s gone."
+  },
+  "Elias Vane": {
+    "friend": [
+      "I’ll put that down as well played.",
+      "Give me yours. I’ll mark the score.",
+      "Can’t fault the arithmetic there."
+    ],
+    "rival": [
+      "I know what the rules say.",
+      "Enter that build on my side.",
+      "I don’t have to like the result."
+    ],
+    "wary": "Leave the score where I can read it."
+  },
+  "Alice Dyer": {
+    "friend": [
+      "Good take. You earned every one.",
+      "You built it soundly. I’ve got the capture.",
+      "That’s the move I’d have made too."
+    ],
+    "rival": [
+      "Fair take, much as it pains me.",
+      "I earned that build fair and square.",
+      "Don’t expect me to gift you another."
+    ],
+    "wary": "I’ll ask only for a fair count."
+  },
+  "Ruth Dyer": {
+    "friend": [
+      "You rascal. I was saving those.",
+      "Come along, build. You’re with me.",
+      "I thought I knew every trick you had."
+    ],
+    "rival": [
+      "I’m tired of watching mine go your way.",
+      "Here’s one you won’t keep.",
+      "Another build I’ll have to win back."
+    ],
+    "wary": "I saw it. No need to point."
+  },
+  "Nikola Tesla": {
+    "friend": [
+      "Ah! My calculation omitted your card.",
+      "Precisely the value I required. Thank you.",
+      "I should have tested that possibility."
+    ],
+    "rival": [
+      "I allowed for every card except yours.",
+      "My prediction holds. I’ll take those.",
+      "I dislike being surprised twice."
+    ],
+    "wary": "Permit me to verify the sum."
+  },
+  "H. P. Lovecraft": {
+    "friend": [
+      "My poor build had a very short life.",
+      "Allow me to conclude your little enterprise.",
+      "I confess I dreaded precisely that card."
+    ],
+    "rival": [
+      "Must mine always meet this fate?",
+      "I had foreseen an unhappy end for yours.",
+      "I shall remember what became of that pile."
+    ],
+    "wary": "I see no cause for celebration."
+  },
+  "Jeanette Voerman": {
+    "friend": [
+      "Oh, darling, I was playing with that.",
+      "I liked yours better, kitten.",
+      "Mm. I do like a bold thief."
+    ],
+    "rival": [
+      "Greedy tonight, aren’t we?",
+      "You can look. I’m keeping yours.",
+      "Couldn’t keep your hands off mine, could you?"
+    ],
+    "wary": "Taking liberties already, I see."
+  },
+  "Therese Voerman": {
+    "friend": [
+      "An excellent capture. I left you an opening.",
+      "I’ll have that build, with your compliments.",
+      "You took exactly what I put at risk."
+    ],
+    "rival": [
+      "You’ve capitalised on my oversight.",
+      "Your oversight has cost you the build.",
+      "An error on my part. I know which one."
+    ],
+    "wary": "The capture is valid. Proceed."
+  },
+  "Beatrice Pike": {
+    "friend": [
+      "Goodness, love, you took the whole helping.",
+      "Pass those down here. I’ve earned them.",
+      "I should have saved myself a helping."
+    ],
+    "rival": [
+      "Do you ever leave me a bite?",
+      "My turn for the generous helping.",
+      "Always the biggest portion off my plate."
+    ],
+    "wary": "That’ll do. You’ve had your share."
+  },
+  "Ambrose Flint": {
+    "friend": [
+      "Ha! I did the heavy lifting for you.",
+      "You built it. I’ll shift it.",
+      "That went quicker than a change of shift."
+    ],
+    "rival": [
+      "I didn’t sweat over that for your benefit.",
+      "Your work goes on my pile this time.",
+      "Should’ve made you do some of the work."
+    ],
+    "wary": "Easy with those. I know the count."
+  },
+  "Connie Reed": {
+    "friend": [
+      "Caught mine before I could signal. Nice.",
+      "I saw the opening. Your build’s away.",
+      "I had you a turn behind."
+    ],
+    "rival": [
+      "You beat me to my own cards.",
+      "My turn to take yours out on time.",
+      "Next build won’t be waiting for you."
+    ],
+    "wary": "I see you’ve claimed that lot."
+  },
+  "Hester Bloom": {
+    "friend": [
+      "Ooh, you picked the best of mine.",
+      "I’ll pick yours while it’s ready.",
+      "There’s my best bunch in your hands."
+    ],
+    "rival": [
+      "Why is it always mine you pick?",
+      "Let me take something choice of yours.",
+      "I ought to have kept that one back."
+    ],
+    "wary": "I do keep count of what goes."
+  },
+  "Lionel Ash": {
+    "friend": [
+      "Fine timing! I came in a beat late.",
+      "Right on the beat. Your build, please.",
+      "I should’ve heard that card coming."
+    ],
+    "rival": [
+      "Must we hear your encore already?",
+      "I’ll take the lead on your build.",
+      "I’d have liked my turn in the spotlight."
+    ],
+    "wary": "Spare me the flourish at the end."
+  },
+  "Enid Rusk": {
+    "friend": [
+      "There’s no stopping you when you’ve got the fare.",
+      "There’s my ticket to your build.",
+      "You got aboard before I could whistle."
+    ],
+    "rival": [
+      "You won’t ride free on my next build.",
+      "Ticket checked. Those cards travel with me.",
+      "I should’ve shut the gate sooner."
+    ],
+    "wary": "Show me the card again, please."
+  },
+  "Marcel Finch": {
+    "friend": [
+      "Nicely done. You can keep the proceeds.",
+      "Quite a handsome return you’ve built me.",
+      "Excellent play. Terrible for my investment."
+    ],
+    "rival": [
+      "You seem fond of my capital.",
+      "I’ll recover my losses from your build.",
+      "Quite an expensive compliment to your skill."
+    ],
+    "wary": "I prefer a clear account of the capture."
+  },
+  "Sylvia Crane": {
+    "friend": [
+      "Oh, up it goes. Nice lift.",
+      "Going my way? Your build is.",
+      "I’d have taken those up myself."
+    ],
+    "rival": [
+      "You never let me keep the good ones.",
+      "I can lift a build as well.",
+      "A turn sooner and they’d be mine."
+    ],
+    "wary": "I saw the pile change hands."
+  },
+  "Dorian Quill": {
+    "friend": [
+      "Worth a note. You read my build nicely.",
+      "I have the matching card on record.",
+      "I’ll underline that one in your favour."
+    ],
+    "rival": [
+      "Another correction to my total, courtesy of you.",
+      "Record that capture under my name.",
+      "I could do without another such entry."
+    ],
+    "wary": "I’ll record the transfer myself."
+  },
+  "Hettie Pike": {
+    "friend": [
+      "I’d cheer louder if those weren’t mine.",
+      "Now watch what happens to yours.",
+      "That’s worth a clap. Just one."
+    ],
+    "rival": [
+      "Of course they cheer when you take mine.",
+      "Let’s hear it for my capture now.",
+      "I wish they’d cheer my builds before they disappear."
+    ],
+    "wary": "Please don’t play to the gallery."
+  },
+  "Dev Malik": {
+    "friend": [
+      "I counted that every way except yours.",
+      "Exact match. I’ll take your build.",
+      "I like your arithmetic better than mine."
+    ],
+    "rival": [
+      "I know precisely how much that cost.",
+      "Count again. Those come to me.",
+      "I left you just the sum you wanted."
+    ],
+    "wary": "Wait while I check the addition."
+  },
+  "Mabel Reed": {
+    "friend": [
+      "That belongs in my scrapbook, even against me.",
+      "Mine’s the pile to put yours in.",
+      "I’d keep a cutting of that capture."
+    ],
+    "rival": [
+      "I won’t be saving a cutting of this.",
+      "Here’s one you’ll have to credit to me.",
+      "You got my good pile again."
+    ],
+    "wary": "I’ll mark the change in pencil."
+  },
+  "Julian Bellis": {
+    "friend": [
+      "Good entrance. Mine was the supporting build.",
+      "Allow me one scene with your build.",
+      "I admit, you got me that time."
+    ],
+    "rival": [
+      "Must you take every good scene?",
+      "The build goes to me this scene.",
+      "You could let my build finish its entrance."
+    ],
+    "wary": "No applause from this end."
+  },
+  "Ida Sill": {
+    "friend": [
+      "I could swear I had another turn, love.",
+      "Slide yours here while the tea’s hot.",
+      "My fault for watching your cup, then."
+    ],
+    "rival": [
+      "I’ll mind my own cards next time.",
+      "You can have the tea. I’ll have those.",
+      "I hadn’t finished with that build."
+    ],
+    "wary": "Don’t mix those in till I’ve seen them."
+  },
+  "Dot Pike": {
+    "friend": [
+      "Steady there! Those were nearly in my hands.",
+      "Here, I can carry your build too.",
+      "Good hands. Mine were half a turn late."
+    ],
+    "rival": [
+      "You keep snatching the nicest stack.",
+      "Hold still. Your build’s coming with me.",
+      "I do wish you’d leave me something."
+    ],
+    "wary": "Careful. I saw which cards were mine."
+  },
+  "Gus Vale": {
+    "friend": [
+      "Ha! Got both hands burnt on that build.",
+      "Your build’s ready. Off it comes.",
+      "You got there while I was still counting."
+    ],
+    "rival": [
+      "Took the lot I’d worked up, didn’t you?",
+      "Stand back. I’ve got your build.",
+      "I hate building a pile for you."
+    ],
+    "wary": "Don’t rush me through that count."
+  },
+  "Alf Wick": {
+    "friend": [
+      "Fine catch. I looked away an instant.",
+      "Checked the lot. Yours fits mine.",
+      "I’ll blame that on the long shift."
+    ],
+    "rival": [
+      "I’d nearly seen that build through.",
+      "Your build’s my job now.",
+      "I won’t blink next time you reach over."
+    ],
+    "wary": "Give me a moment with that sum."
+  },
+  "Vi Croft": {
+    "friend": [
+      "That’s one I’ll chalk up for you.",
+      "Get the chalk. Your build’s coming over.",
+      "I wiped my own points off for you."
+    ],
+    "rival": [
+      "I’ll need less chalk at this rate.",
+      "Mark that on my side for once.",
+      "There goes a perfectly good mark of mine."
+    ],
+    "wary": "I’m holding the chalk, thanks."
+  },
+  "Ivy Ames": {
+    "friend": [
+      "You’ve sharp elbows when there’s a build going.",
+      "Room for one more in my pile.",
+      "Ha! You got in ahead of me."
+    ],
+    "rival": [
+      "I’d like room for one play of my own.",
+      "My turn to edge you out.",
+      "Mine looked safe till you moved."
+    ],
+    "wary": "Mind your elbows while you take it."
+  },
+  "Martin Fuse": {
+    "friend": [
+      "Good catch. I left mine wide open.",
+      "I got to yours before you closed up.",
+      "You’re a little too good at that, mate."
+    ],
+    "rival": [
+      "Next one’s staying shut till I’m ready.",
+      "Yours wasn’t nearly as safe as you thought.",
+      "I should’ve closed that opening sooner."
+    ],
+    "wary": "Don’t reach for the rest."
+  },
+  "Will Lark": {
+    "friend": [
+      "Can’t catch you once you’ve spotted a build.",
+      "I caught yours this time, pal.",
+      "I ought to watch your hands more closely."
+    ],
+    "rival": [
+      "Didn’t you take enough last time?",
+      "I’ve caught you out at last.",
+      "I’d been keeping that pile for myself."
+    ],
+    "wary": "I know which cards just left."
+  },
+  "Pearl Finch": {
+    "friend": [
+      "Darling, that was worth the price of admission.",
+      "My compliments. I can use those.",
+      "I’ll save you a table after that one."
+    ],
+    "rival": [
+      "You take the best pile in the room.",
+      "There’s an opening. I’ll take your build.",
+      "Never enough for you, is it?"
+    ],
+    "wary": "Do leave the rest in order."
+  },
+  "Sylvie Day": {
+    "friend": [
+      "I was about to take those! Oh, nicely played.",
+      "I’ll gather yours in, thank you kindly.",
+      "I’d have wrapped it if I’d known."
+    ],
+    "rival": [
+      "Next time I’ll keep the ribbon and cards.",
+      "No parcel for you. Yours comes here.",
+      "All my trouble and you carry it off."
+    ],
+    "wary": "I’ll thank you to count them properly."
+  },
+  "Otto Reed": {
+    "friend": [
+      "I’d play a request for that capture.",
+      "Here’s the return you asked for.",
+      "Encore? I’d rather keep my next build."
+    ],
+    "rival": [
+      "You keep asking for my best pile.",
+      "I take requests. I also take builds.",
+      "I wish you’d request somebody else’s build."
+    ],
+    "wary": "I’ll skip the music for that one."
+  },
+  "Bess Snow": {
+    "friend": [
+      "Lovely timing, darling. Those are yours.",
+      "Just my tempo. I’ll take your build.",
+      "I came in late and you knew it."
+    ],
+    "rival": [
+      "Why’s it always my turn you interrupt?",
+      "Your build’s mine before the next beat.",
+      "I’m tired of accompanying your best plays."
+    ],
+    "wary": "You needn’t sing about it."
+  },
+  "Edna Spur": {
+    "friend": [
+      "Straight through. You had the right card.",
+      "Next stop for that build is my pile.",
+      "Proper ticket. Can’t keep you off."
+    ],
+    "rival": [
+      "You knew exactly where to cut in.",
+      "Your ticket ran out. I’ll have those.",
+      "I should charge you double next trip."
+    ],
+    "wary": "I’ll inspect the card before it goes."
+  },
+  "Leo Birch": {
+    "friend": [
+      "Who’d have guessed you held the matching card?",
+      "There’s the match. Your build belongs here.",
+      "You looked innocent enough till that card dropped."
+    ],
+    "rival": [
+      "I won’t trust that innocent face again.",
+      "You missed the card I’d been holding.",
+      "I played right into your hands there."
+    ],
+    "wary": "Nobody’s disputing it. Just take them."
+  },
+  "Flora Wren": {
+    "friend": [
+      "Wait till I tell them how you got mine.",
+      "They’ll hear about me taking yours.",
+      "That’s a capture worth telling over supper."
+    ],
+    "rival": [
+      "That’s one story I shan’t be telling.",
+      "Somebody else gets to tell this capture.",
+      "You’ll tell everybody you took my build."
+    ],
+    "wary": "I’d rather keep the commentary brief."
+  },
+  "Jean Clare": {
+    "friend": [
+      "I’d clap, but you’ve taken my best pile.",
+      "Make room. I’m taking your stack upstairs.",
+      "Well played. I heard that from your corner."
+    ],
+    "rival": [
+      "You’ll have the whole staircase cheering again.",
+      "They can cheer this one for me.",
+      "Mine always gets the rotten end of the cheer."
+    ],
+    "wary": "Save the ovation for later."
+  },
+  "Conrad Silk": {
+    "friend": [
+      "I seem to have given you excellent change.",
+      "Even exchange? I’ll take your entire build.",
+      "You got a better bargain than I did."
+    ],
+    "rival": [
+      "That’s a steep price for my mistake.",
+      "My turn to get the better price.",
+      "You drive a hard bargain with my cards."
+    ],
+    "wary": "I’ll check what changed hands."
+  },
+  "Roy Mott": {
+    "friend": [
+      "Shined those up nicely for you, did I?",
+      "You’ve kept that build lovely for me.",
+      "There goes my prettiest stack. Good take."
+    ],
+    "rival": [
+      "I do all the work on those cards.",
+      "I’ll take the tidy pile for once.",
+      "You could at least build your own stack."
+    ],
+    "wary": "Spread them out. I want the count."
+  },
+  "Avis Gale": {
+    "friend": [
+      "That’s a generous measure I’ve poured you.",
+      "A full measure for me, then.",
+      "You can have that build with my compliments."
+    ],
+    "rival": [
+      "I won’t be pouring another like that.",
+      "Your turn to supply my winnings.",
+      "You always take the fullest measure."
+    ],
+    "wary": "I know a generous take when I see one."
+  },
+  "Elsie March": {
+    "friend": [
+      "Oh! Mine was the pile you wanted!",
+      "I’ve room for your build on mine.",
+      "You went up a place on my cards."
+    ],
+    "rival": [
+      "You’re rising at my expense again.",
+      "Your build’s taking me up this time.",
+      "Must it be my pile that goes down?"
+    ],
+    "wary": "I’ll mind my own side, thanks."
+  },
+  "Silas Key": {
+    "friend": [
+      "There’s the key. You had it all along.",
+      "This card gets me into your build.",
+      "Fair enough. You’ve brought the right card."
+    ],
+    "rival": [
+      "I wish you’d mislay that matching card.",
+      "Mine opens your build nicely.",
+      "You always find a way into mine."
+    ],
+    "wary": "I’ll see your match before they go."
+  },
+  "Min Shaw": {
+    "friend": [
+      "I’ll check it gladly. You earned those.",
+      "Everything adds up. I’ll have that build.",
+      "Good figure. I missed it entirely."
+    ],
+    "rival": [
+      "You needn’t do my addition for me.",
+      "That’s one debit on your side now.",
+      "I see the loss quite clearly."
+    ],
+    "wary": "Give me time to audit the count."
+  },
+  "Alma Veil": {
+    "friend": [
+      "I ought to reserve you my next build.",
+      "I’ve reserved that nice build for myself.",
+      "Evidently I’d set those out for you."
+    ],
+    "rival": [
+      "You never take your eyes off my cards.",
+      "There’s a place for yours over here.",
+      "Must you claim everything I set out?"
+    ],
+    "wary": "I hadn’t offered the rest."
+  },
+  "Sid Moss": {
+    "friend": [
+      "Straight past me with the right card, eh?",
+      "My card gets me past your guard.",
+      "I could do with you on the door."
+    ],
+    "rival": [
+      "I shouldn’t have let you through that gap.",
+      "I’ll slip past your guard for once.",
+      "I’m keeping a closer door next turn."
+    ],
+    "wary": "I see you’ve got past."
+  },
+  "Mercy Fenn": {
+    "friend": [
+      "That was quicker than putting the kettle on.",
+      "Here, I’ll take that while it’s ready.",
+      "Good hands. I’d only just finished building."
+    ],
+    "rival": [
+      "Couldn’t give me one quiet turn?",
+      "I’ll help myself while you’re waiting.",
+      "You didn’t give my build a minute."
+    ],
+    "wary": "No hurry. Show me your card."
+  },
+  "Ned Sound": {
+    "friend": [
+      "Heard that slap. There goes my build.",
+      "Listen to that. Your build hitting mine.",
+      "I heard you laugh before you took it."
+    ],
+    "rival": [
+      "I know the sound of losing those.",
+      "I like the sound of yours coming over.",
+      "Must you slap the card down quite so hard?"
+    ],
+    "wary": "I heard it. Once was plenty."
+  },
+  "Etta Pail": {
+    "friend": [
+      "I’ll drink to that after I’ve finished sulking.",
+      "Your build will do nicely with mine.",
+      "All yours. You’ve earned a good measure."
+    ],
+    "rival": [
+      "You always take the last decent drop.",
+      "I’ll take your whole measure this time.",
+      "Not another card left of my build."
+    ],
+    "wary": "That’s your lot. Mind the rest."
+  },
+  "Vic Pool": {
+    "friend": [
+      "There goes my build. Nice catch, pal.",
+      "Fished yours out before you could.",
+      "Ha! I was saving those for myself."
+    ],
+    "rival": [
+      "I dislike seeing mine land in your pile.",
+      "That’s one good catch off your side.",
+      "I thought I had that lot secured."
+    ],
+    "wary": "I won’t call it lucky. Just take them."
+  },
+  "Lionel Frost": {
+    "friend": [
+      "I’d gladly announce that capture, even against me.",
+      "Here’s the news. Your build’s mine.",
+      "That was a fine play from your chair."
+    ],
+    "rival": [
+      "I won’t give that capture a second announcement.",
+      "The next announcement concerns my capture.",
+      "I’d hoped to announce a different result."
+    ],
+    "wary": "No commentary needed. We saw it."
+  },
+  "Cora Keen": {
+    "friend": [
+      "That’s going in my notes. Beautifully timed.",
+      "Mark my name against your build, please.",
+      "I wrote mine down a touch too soon."
+    ],
+    "rival": [
+      "I don’t enjoy correcting my own totals.",
+      "For the record, your build goes here.",
+      "I know whose name goes beside that."
+    ],
+    "wary": "I’ll enter it myself, thank you."
+  },
+  "Della North": {
+    "friend": [
+      "I ought to have charted that possibility.",
+      "I kept the card for yours, mate.",
+      "Good eyes. I missed that opening completely."
+    ],
+    "rival": [
+      "Always my pile you set your course for.",
+      "I’ve a clear run at yours now.",
+      "That capture wasn’t on my chart."
+    ],
+    "wary": "I can follow the count quite well."
+  },
+  "Ian Shoal": {
+    "friend": [
+      "Ah, my build ran straight into yours.",
+      "Safe passage for your cards over here.",
+      "Good take. I never saw the danger."
+    ],
+    "rival": [
+      "That was my pile you ran off with.",
+      "My turn to take a haul from you.",
+      "Should’ve given your hand a wider berth."
+    ],
+    "wary": "I’ll watch where that haul goes."
+  },
+  "Stan Bellows": {
+    "friend": [
+      "I’ll clear the shelf. You earned the lot.",
+      "I’ve shelf room for your whole build.",
+      "Help yourself. I stacked them rather nicely."
+    ],
+    "rival": [
+      "You always empty the best shelf.",
+      "I’ve emptied your corner this time.",
+      "I should’ve left mine unbuilt."
+    ],
+    "wary": "Leave the other piles in place."
+  },
+  "Lucy Wale": {
+    "friend": [
+      "I didn’t see that capture coming, dear reader.",
+      "I think I’ve found the ending to yours.",
+      "I thought mine had another turn in it."
+    ],
+    "rival": [
+      "I’ve read this particular loss before.",
+      "Here’s a different ending for your build.",
+      "Must I always recognise the ending too late?"
+    ],
+    "wary": "I can read the cards myself."
+  },
+  "Dora Slate": {
+    "friend": [
+      "Well, that’s worth waking the neighbours for.",
+      "Pass mine here. I’ll keep the cheering down.",
+      "I nearly shouted when you took those."
+    ],
+    "rival": [
+      "They’ll hear you gloating through the wall.",
+      "You can hear my build land for once.",
+      "I don’t want the neighbours hearing me lose."
+    ],
+    "wary": "Let’s keep the celebration down."
+  },
+  "Reg Cash": {
+    "friend": [
+      "Good catch, mate. I ducked too late.",
+      "Mind your head. I’m taking yours now.",
+      "Didn’t leave me much standing room there."
+    ],
+    "rival": [
+      "I saw that coming and still lost mine.",
+      "Caught you looking the other way this time.",
+      "That’s another build I couldn’t hang onto."
+    ],
+    "wary": "I’ll keep an eye on what’s left."
+  },
+  "Ernie Nib": {
+    "friend": [
+      "My pen was halfway through writing my name.",
+      "My ink this time. Your build, please.",
+      "Ha! I’d best correct the score in ink."
+    ],
+    "rival": [
+      "I hate crossing out my own points.",
+      "I can ink that build in under mine.",
+      "Another blot against me, is it?"
+    ],
+    "wary": "I haven’t marked your take yet."
+  },
+  "Lena Bond": {
+    "friend": [
+      "I’d have sworn that build was safe.",
+      "Your build looks like excellent security.",
+      "I should’ve asked what you’d got in hand."
+    ],
+    "rival": [
+      "I don’t like losing my own security.",
+      "This time I’ll take your collateral.",
+      "I had too much riding on that pile."
+    ],
+    "wary": "I’ll keep a tally of my loss."
+  },
+  "Violet Lake": {
+    "friend": [
+      "You smiled before you took mine. I noticed.",
+      "You saw me looking, didn’t you? Mine.",
+      "I saw you spot the build too late."
+    ],
+    "rival": [
+      "I recognise that look when you reach over.",
+      "I saw your opening before you closed it.",
+      "Yes, I saw who took my build."
+    ],
+    "wary": "There’s no question whose hand that was."
+  },
+  "Art Gale": {
+    "friend": [
+      "They’ll swear I let you. Well taken.",
+      "Tell them I took your build fair.",
+      "Ha! I can hear the story already."
+    ],
+    "rival": [
+      "I’ll never hear the end of that capture.",
+      "Here’s one you can tell against yourself.",
+      "I know how you’ll tell that one."
+    ],
+    "wary": "Let’s stick to what happened."
+  },
+  "Effie Ash": {
+    "friend": [
+      "Hot hands! Mine were barely down.",
+      "I’ll take yours while it’s still warm.",
+      "That singed a bit. Fine capture."
+    ],
+    "rival": [
+      "I can’t keep a build warm around you.",
+      "Your turn to get your fingers singed.",
+      "Always my pile you snatch first."
+    ],
+    "wary": "I’ll handle what’s left myself."
+  },
+  "Lou Bray": {
+    "friend": [
+      "All my heavy lifting paid you, mate.",
+      "I’ll haul yours across for you.",
+      "I made you a tidy load there."
+    ],
+    "rival": [
+      "Pull your own weight on the next build.",
+      "You did the lifting. I’m collecting.",
+      "I’d like one pile to show for my work."
+    ],
+    "wary": "I’ve seen the count. Move them along."
+  },
+  "Percy Burr": {
+    "friend": [
+      "Nice fit! That’s the card I wanted.",
+      "Would you look at that match? Mine.",
+      "You’ve cut yourself a key to my build."
+    ],
+    "rival": [
+      "I hate handing you the exact fit.",
+      "I’ve kept the matching card for yours.",
+      "I left my build wide open again."
+    ],
+    "wary": "I’ll check how that one fits."
+  },
+  "Mae Tong": {
+    "friend": [
+      "Ha! I’d marked those on my side.",
+      "I saved just the card for yours.",
+      "You can take the pencil too, then."
+    ],
+    "rival": [
+      "I wish I’d left those cards apart.",
+      "Cross yours out. That build’s mine.",
+      "I’d sooner mark my points than yours."
+    ],
+    "wary": "Let me change my own score."
+  },
+  "Rosa Wake": {
+    "friend": [
+      "A clean take. Welcome aboard my pile.",
+      "Your build’s coming aboard with me.",
+      "I’d have signed for that lot myself."
+    ],
+    "rival": [
+      "I wasn’t offering you my whole cargo.",
+      "I’ll sign for your build this time.",
+      "I’d hoped to bring that pile home."
+    ],
+    "wary": "I know the size of that shipment."
+  },
+  "Tim Keel": {
+    "friend": [
+      "You hauled mine in before I could blink.",
+      "My haul today, mate. Over it comes.",
+      "Good pull. Thought I’d hold that one."
+    ],
+    "rival": [
+      "You keep hauling off my best work.",
+      "I’ve got a firm grip on yours.",
+      "Lost another decent haul to your hand."
+    ],
+    "wary": "Don’t tangle those with the loose cards."
+  },
+  "Nora Hem": {
+    "friend": [
+      "That card fits my build beautifully, drat you.",
+      "Just my size. I’ll take yours.",
+      "You cut that capture rather fine."
+    ],
+    "rival": [
+      "My build fits you a little too well.",
+      "Yours is the one I can take.",
+      "Next time I’ll keep a little in reserve."
+    ],
+    "wary": "Leave that pile as I laid it."
+  },
+  "Gil Cross": {
+    "friend": [
+      "Spot on. I was a turn short.",
+      "Measured yours twice. That’s a match.",
+      "I should’ve given you less to work with."
+    ],
+    "rival": [
+      "You cut straight into my best pile.",
+      "Your build measures up to my card.",
+      "I misjudged what you could take."
+    ],
+    "wary": "Put them square so I can count."
+  },
+  "Hal Fold": {
+    "friend": [
+      "You can carry that lot yourself, pal.",
+      "I’ll carry your build away, shall I?",
+      "I stacked them up for the wrong fellow."
+    ],
+    "rival": [
+      "Must I pack your winnings for you too?",
+      "It’s my turn to carry a good stack.",
+      "My neatest pile lands in your lap."
+    ],
+    "wary": "Mind you keep all those together."
+  },
+  "Ada Press": {
+    "friend": [
+      "I had those laid nice and flat for you.",
+      "I’ll make room for yours on top.",
+      "You’ve made quick work of my neat pile."
+    ],
+    "rival": [
+      "I straighten the pile and you take it.",
+      "I’ll take the tidy lot off your hands.",
+      "Couldn’t leave mine sitting a minute, could you?"
+    ],
+    "wary": "Keep them straight while you count."
+  },
+  "Palace clerk": {
+    "friend": [
+      "That’s a good claim. I surrender the lot.",
+      "I declare a capture. Pass the build, please.",
+      "You filed that just before I could."
+    ],
+    "rival": [
+      "Another claim against my own pile.",
+      "I’ll enter your build to my credit.",
+      "I’m weary of approving your captures."
+    ],
+    "wary": "I require a clear count first."
+  },
+  "The conductor": {
+    "friend": [
+      "Right card. Through you go, build and all.",
+      "Time to collect. Hand yours over.",
+      "Couldn’t stop you with that ticket, could I?"
+    ],
+    "rival": [
+      "You always get through on my cards.",
+      "I’ve come for your build this trip.",
+      "Don’t expect another free ride from me."
+    ],
+    "wary": "Show your card before collecting."
+  },
+  "Mae Orr": {
+    "friend": [
+      "That capture’s worth a line in tonight’s wire.",
+      "Wire this one home. I’ve taken yours.",
+      "They’ll want your name for that take."
+    ],
+    "rival": [
+      "I shan’t wire quite so much about this.",
+      "My turn to send good news home.",
+      "Another capture they’ll want me to report."
+    ],
+    "wary": "You can send your own announcement."
+  },
+  "Leon Bellamy": {
+    "friend": [
+      "Oh, nicely played! I missed my entrance.",
+      "My entrance. Your build, if you please.",
+      "I gave you just enough time there."
+    ],
+    "rival": [
+      "I was a beat behind you. Again.",
+      "I caught your pause. Mine now.",
+      "Keep your encore. I’d like my build back."
+    ],
+    "wary": "There’s no need for a drumroll."
+  },
+  "Keeper": {
+    "friend": [
+      "I saw your card too late, friend.",
+      "I spied a matching build. Thank you.",
+      "My eyes were on the wrong light."
+    ],
+    "rival": [
+      "I should have seen you coming for that.",
+      "I watched yours till my turn came.",
+      "I lost another build under my own nose."
+    ],
+    "wary": "I can see whose pile it is."
+  },
+  "The purser": {
+    "friend": [
+      "Very good. I’ll sign those over to you.",
+      "I’ll take custody of your build, then.",
+      "You had the proper card to claim them."
+    ],
+    "rival": [
+      "I don’t enjoy signing away my own cards.",
+      "I’ve a claim on the lot you built.",
+      "Another transfer I’d rather not authorise."
+    ],
+    "wary": "Wait until I’ve checked the manifest."
+  },
+  "May Salter": {
+    "friend": [
+      "You landed mine! Good hands, sailor.",
+      "That’s my catch off your build.",
+      "Ha! I never hauled that quickly myself."
+    ],
+    "rival": [
+      "Leave a woman something for her trouble.",
+      "Now it’s your haul coming to me.",
+      "All that work for somebody else’s pile."
+    ],
+    "wary": "I know exactly what that catch was worth."
+  },
+  "Gallery porter": {
+    "friend": [
+      "Worth opening the doors for that capture.",
+      "Allow me to take that stack for you.",
+      "I’d have paid to watch you take mine."
+    ],
+    "rival": [
+      "You don’t need an audience every time.",
+      "The build comes through on my side.",
+      "You’re a little too free with my cards."
+    ],
+    "wary": "No crowding round the cards, please."
+  },
+  "Asylum cornet player": {
+    "friend": [
+      "Clean as a high note. Nicely taken.",
+      "Give me that build and I’ll play you in.",
+      "Good timing. You took mine between beats."
+    ],
+    "rival": [
+      "I could play a sour note for that.",
+      "I’ll take yours on the downbeat.",
+      "You’ll get no fanfare for taking mine."
+    ],
+    "wary": "You’ve got them. I saw the match."
+  },
+  "Tram schoolgirl": {
+    "friend": [
+      "Ooh! I’m putting your take in my book.",
+      "Look! I can take your whole build!",
+      "I got the sum right and lost anyway!"
+    ],
+    "rival": [
+      "I wanted to put my name beside that.",
+      "I’ve got yours! Check it if you like.",
+      "I practised builds and you still took mine."
+    ],
+    "wary": "Wait, I want to count it myself."
+  },
+  "Odette Bell": {
+    "friend": [
+      "Ha! There goes my big finish.",
+      "Let me play your build out.",
+      "You timed that take for the applause."
+    ],
+    "rival": [
+      "I’d like a curtain call of my own.",
+      "My turn for the bows and your build.",
+      "Must you steal my build and the scene?"
+    ],
+    "wary": "I’ll let the audience clap."
+  },
+  "Cellar cashier": {
+    "friend": [
+      "Well taken, pet. I’ll change the tally.",
+      "Put that build on my side, love.",
+      "You’ve earned the little tick beside your name."
+    ],
+    "rival": [
+      "I dislike paying out on my own build.",
+      "I can mark my side up for once.",
+      "Another correction, and always in your favour."
+    ],
+    "wary": "I’ll balance the slip before you pocket those."
+  }
+}
