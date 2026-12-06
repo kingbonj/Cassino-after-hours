@@ -9,7 +9,7 @@ chmod +x Cassino-After-Hours.x86_64
 ./Cassino-After-Hours.x86_64
 ```
 
-The executable includes Godot and the game data. The ZIP also contains the licence, credits and plain-text walkthrough. For a checksum, see the [release page](https://github.com/kingbonj/cassino-after-hours/releases). To update, extract the new release into a separate folder. The game keeps your saves in the same [user data directory](#saves-and-troubleshooting).
+The executable includes Godot and the game data. The ZIP also contains the README, licence, credits and the complete plain-text walkthrough at `docs/walkthrough.txt`. For a checksum, see the [release page](https://github.com/kingbonj/cassino-after-hours/releases). To update, extract the new release into a separate folder. The game keeps your saves in the same [user data directory](#saves-and-troubleshooting).
 
 ## Linux installer for the source checkout
 

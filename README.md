@@ -8,7 +8,7 @@
 
 **14 venues · 66 circuit and festival opponents · 11 campaign decks · 459 collectible items · 9 festivals · 51 puzzles**
 
-[Install](#install-and-play) · [Why I made it](#why-i-made-it) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits](#credits) · [Licence](#licence-and-third-party-material) · [Plain-text walkthrough](docs/walkthrough.txt)
+[Install](#install-and-play) · [Why I made it](#why-i-made-it) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits](#credits) · [Licence and redistribution](#licence-and-third-party-material) · [Plain-text walkthrough](docs/walkthrough.txt)
 
 ## Why I made it
 
@@ -28,7 +28,7 @@ I love Lovecraft, RPGs, pixel art and old-school adventure games. I wanted the p
 
 ## Install and play
 
-**Linux x86-64** · [Download the standalone ZIP](https://github.com/kingbonj/cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip). Extract the whole archive, open the folder and run `Cassino-After-Hours.x86_64`. The download includes the game engine and requires no installer. See [Releases](https://github.com/kingbonj/cassino-after-hours/releases) for release notes and the checksum.
+**Linux x86-64** · [Download the standalone ZIP](https://github.com/kingbonj/cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip). Extract the whole archive, open the folder and run `Cassino-After-Hours.x86_64`. The game engine is included, so you can run it directly. The ZIP also includes this README and the complete plain-text walkthrough. See [Releases](https://github.com/kingbonj/cassino-after-hours/releases) for release notes and the checksum.
 
 To run from source on Linux, clone the repository and use the installer. It uses Godot 4.7.2 stable and downloads the matching engine if needed on Linux x86-64 or ARM64. The first asset import can take a few minutes.
 
@@ -185,11 +185,16 @@ In the game, open **Settings → Audio → Audio Credits** for music and recordi
 
 ## Licence and third-party material
 
-Cassino After Hours is a free, non-commercial release from its maintainers. The original game code is under the **GNU General Public License, version 3 or later**. Here’s what that means if you want to use it.
+Cassino After Hours is a free, non-commercial release from its maintainers. The **GNU General Public License, version 3 or later, covers the original game code only**. Music, recordings, sound effects, artwork, fonts, dialogue and third-party characters or branding are outside that grant. Each work is subject to its own rights and terms. [GNU GPL](LICENSE) · [Rights, credits and project notice](NOTICE.md)
+
+**Before you re-release or sell the game, clear the rights to everything you plan to ship.** Treat both the repository and the Linux ZIP as uncleared for third-party re-release or resale. Check each asset’s terms for your intended use, including any commercial use. Secure any missing permissions or remove or replace the affected material before distributing a build, even if you plan to give it away. Credits identify sources. Permission comes from the applicable licence or rights holder. [Rights, credits and project notice](NOTICE.md)
+
+You are responsible for clearing rights and for any release or sale you make. To the extent permitted by law, I accept no responsibility for third-party redistribution, sales or resulting rights claims.
+
+### What you can do with the code
 
 - **Copy it or change it for yourself.** You can run the code, study it and make private changes. You can keep those changes private. [GNU GPL §2](https://www.gnu.org/licenses/gpl-3.0.html#section2)
 - **Share it or sell it.** You can charge for copies of the original code or a modified version. Keep the copyright and licence notices, include the GPL text, and mark and date any distributed changes. The modified work based on the GPL code must stay under the GPL, and your recipients keep the right to modify and redistribute it, including for free. [GNU GPL §§4–5 and 10](LICENSE) · [GNU FAQ on selling copies](https://www.gnu.org/licenses/gpl-faq.en.html#DoesTheGPLAllowMoney)
 - **Give people the source for the build you ship.** If you distribute a compiled build, provide the corresponding source as the GPL requires. For an online download, one way is to offer the exact source for that build alongside it at no extra charge. [GNU GPL §6](https://www.gnu.org/licenses/gpl-3.0.html#section6)
-- **Check the rights to the rest of the game.** Art, dialogue, music, fonts and third-party references have their own rights or licence terms. Check the notices for each work and get any separate permissions you need for the material you intend to redistribute or sell. [Rights, credits and project notice](NOTICE.md)
 
 If you want to make a game to sell, I’d encourage you to make something of your own. Take what you enjoy about playing cards and give it your own setting, characters, art and music. Use AI if it helps you prototype or develop original material, and ship work you have the rights to use commercially. A game you distribute using this project’s GPL code still has to follow the GPL.

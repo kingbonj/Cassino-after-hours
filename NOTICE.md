@@ -6,7 +6,7 @@ Copyright © 2026 Nebletech Industries and the respective contributors.
 
 The original Cassino After Hours game software, including the Godot scripts, shaders, project and scene files, and Linux installer, is licensed under the **GNU General Public License, version 3 or (at your option) any later version**, as published by the Free Software Foundation. The software is provided without warranty under the terms of the licence. [Full GNU GPL text](LICENSE)
 
-The GPL grant covers the original software. Artwork, audio, fonts, narrative material and third-party content have their own rights or terms as applicable. Follow the attribution and licence for each work when reusing it.
+The GPL grant covers the original software only. Music, recordings, sound effects, artwork, fonts, narrative material and third-party characters or branding are outside that grant. Follow the attribution and licence for each work when reusing it.
 
 ## Third-party credits and rights
 
@@ -22,6 +22,12 @@ Assets, recordings, typefaces, names, characters, logos and other material sourc
 | The Voermans and the Asylum | Deliberate homages to [*Vampire: The Masquerade – Bloodlines*](https://store.steampowered.com/app/2600/Vampire_The_Masquerade__Bloodlines/), developed by Troika Games and published by Activision, based on White Wolf’s *Vampire: The Masquerade*. Any applicable rights remain with their respective holders. |
 
 In-game audio credits and licence notices are available through **Settings → Audio → Audio Credits**.
+
+## Re-release and resale
+
+Treat both the full repository and the Linux ZIP as uncleared for third-party re-release or resale. Check that each asset’s terms cover your intended redistribution or commercial use. Obtain any missing permissions, or remove or replace the affected work before publishing or selling a build. Attribution identifies the source of a work. Permission comes from its licence or rights holder.
+
+Anyone who re-releases or sells a build is responsible for rights clearance and for their own distribution. To the extent permitted by law, the maintainers accept no responsibility for third-party redistribution, sales or resulting rights claims.
 
 ## Fiction and non-commercial release
 
