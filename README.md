@@ -28,13 +28,27 @@ I love Lovecraft, RPGs, pixel art and old-school adventure games. I wanted the p
 
 ## Install and play
 
-**Linux x86-64** · [Download the standalone ZIP](https://github.com/kingbonj/cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip). Extract the whole archive, open the folder and run `Cassino-After-Hours.x86_64`. The game engine is included, so you can run it directly. The ZIP also includes this README and the complete plain-text walkthrough. See [Releases](https://github.com/kingbonj/cassino-after-hours/releases) for release notes and the checksum.
+### Debian and Ubuntu x86-64
+
+[Download the v0.2 Debian installer](https://github.com/kingbonj/Cassino-after-hours/releases/download/v0.2/cassino-after-hours_0.2-1_amd64.deb). Open a terminal in your download folder and run:
+
+```sh
+sudo apt install ./cassino-after-hours_0.2-1_amd64.deb
+```
+
+After installation, open your application menu and choose **Games → Cassino After Hours**. You can also search the menu for **Cassino After Hours**.
+
+### Standalone Linux x86-64 ZIP
+
+[Download the standalone ZIP](https://github.com/kingbonj/Cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip). Extract the whole archive, open the folder and run `Cassino-After-Hours.x86_64`. The game engine is included, so you can run it directly. The ZIP also includes the installation notes and the complete plain-text walkthrough. See [Releases](https://github.com/kingbonj/Cassino-after-hours/releases) for release notes and the checksum.
+
+### Run from source
 
 To run from source on Linux, clone the repository and use the installer. It uses Godot 4.7.2 stable and downloads the matching engine if needed on Linux x86-64 or ARM64. The first asset import can take a few minutes.
 
 ```sh
-git clone https://github.com/kingbonj/cassino-after-hours.git
-cd cassino-after-hours
+git clone https://github.com/kingbonj/Cassino-after-hours.git
+cd Cassino-after-hours
 ./install.sh
 ~/.local/bin/cassino-after-hours
 ```
