@@ -23,7 +23,7 @@ After pulling an update or moving the checkout, rerun the installer from the new
 
 Open the Godot project manager, import `godot/project.godot`, let the editor finish importing the assets and press **F5**. The project uses the Compatibility renderer. This route also lets you try the project on other systems supported by the editor. The checked-in standalone export preset is for Linux x86-64.
 
-To run the source from a terminal with the matching editor installed:
+With the matching editor installed, run these commands from the repository root.
 
 ```sh
 godot --headless --path godot --editor --import --quit
@@ -32,7 +32,7 @@ godot --path godot
 
 ## Export a self-contained Linux build
 
-Install the matching export templates through **Editor → Manage Export Templates**. In the editor, use **Project → Export → Linux**. The command-line equivalent, from the repository root, is:
+Install the matching export templates through **Editor → Manage Export Templates**. In the editor, use **Project → Export → Linux**. You can also run the export from the repository root.
 
 ```sh
 mkdir -p build
