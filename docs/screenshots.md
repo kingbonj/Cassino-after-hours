@@ -32,6 +32,14 @@ The Salt Meadow Big Top is one of the circuit’s nine festivals.
 
 Outfits and rods can be paired in the loadout for fishing bonuses.
 
+![The five tiers of lockboxes in the apartment shop](screenshots/lockbox-shop.jpg)
+
+The shop shows the price, cash roll and item tier for each lockbox.
+
+![Fishing at Sunset Pier with the Catch Book and casting controls](screenshots/sunset-pier.jpg)
+
+Choose your water and bait before casting at the pier.
+
 ## Quick Play
 
 ![Quick Tournament setup with match rules and tournament format](screenshots/quick-tournament.jpg)

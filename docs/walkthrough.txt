@@ -1,0 +1,602 @@
+==============================================================================
+                          CASSINO AFTER HOURS
+                  The Open Seat / Walkthrough for v0.2
+==============================================================================
+
+Search for the section number to jump to it.
+
+  [01] The first ten minutes
+  [02] How to win at Cassino
+  [03] The championship route and the Host
+  [04] Credits, decks, drinks and lockboxes
+  [05] Festival calendar
+  [06] Sunset Pier and the Catch Book
+  [07] Quick Play and deck challenges
+  [08] The championship epilogue and hidden route (story spoilers)
+  [09] All 51 Puzzle Book solutions (puzzle spoilers)
+
+
+[01] THE FIRST TEN MINUTES
+==============================================================================
+
+Make a local profile. Choose New Campaign and give your first career a slot.
+The apartment is where you plan your next outing. You start with six credits,
+the Standard deck and free entry to the Copper Cellar.
+
+  1. Try How to Play from the main menu if you have never taken a hand.
+  2. Choose Play Next Match. Meet Nell and check Fixture Details.
+  3. Take your seat and make the opening draw. The high draw starts the play.
+  4. At a qualifier, you need outright FIRST in Cassino Standing and enough
+     points on the Campaign Target display. Check both as the deal develops.
+  5. Read Match Summary and Deal Stats after the count. Retry if you need to.
+     A loss leaves the same fixture open. Quitting a live match forfeits it.
+  6. After both Cellar heats, beat Beatrice Pike for the cup. Finish or pass
+     on Title Upgrades, then check the Gazette and plan for the Boiler Room.
+
+A career wallet, equipped gear and story decisions are kept in that career.
+The profile also records discoveries and unlocks across three regular save
+slots. Retiring a career frees the slot and preserves profile discoveries.
+
+
+[02] HOW TO WIN AT CASSINO
+==============================================================================
+
+Choose a card from your hand. Select the table cards or stacks you want it
+to work against, then choose one of the legal actions the interface shows.
+
+CAPTURE  Take a matching rank or groups that each add up to your card's
+         value. An 8 can take an 8 and a separate group of 3 + 5 together.
+BUILD    Combine cards into a stack that you can take with a later card.
+         Keep a card to redeem it. A rival holding the number can take it.
+TRAIL    Lay a card on the table for later play.
+SWEEP    Take everything on the table with a capture. It scores a sweep
+         point when the rules in use award one.
+
+CLASSIC COUNT
+  Most cards .............. 3
+  Most spades ............. 1
+  Ten of diamonds ......... 2 (Big Cassino)
+  Two of spades ........... 1 (Little Cassino)
+  Each ace ................ 1
+  Each sweep, if enabled .. 1
+
+Most cards and most spades require an outright lead at deal end. Remaining
+table cards go to the last player who captured. Take an ace or Cassino when
+you can do it without handing over a bigger capture. An uncollected build
+can be a gift to the next player. Read any different court or ace rules
+under Match Details before committing to a sum.
+
+At qualifiers, furniture and opponents change, and so can the best plan for
+reaching the target. The first Boiler Room heat rewards taking your own
+build. The next rewards taking a rival's. At the Blue Note, consecutive
+captures matter. Take enough cards and specials to win the count along the
+way. Campaign points alone cannot win a qualifier.
+
+
+[03] THE CHAMPIONSHIP ROUTE AND THE HOST
+==============================================================================
+
+Most rooms have two qualifiers and one heads-up title match. The Asylum has
+just the gallery match. Titles settle by Cassino points. There are 40 required
+ranked wins on the regular route. Membership is paid once per venue per
+career. A rematch at that venue keeps its membership.
+
+   #  Venue                  Fee   Title opponent            Deck
+  -----------------------------------------------------------------
+   1  Copper Cellar            0   Beatrice Pike             Orange
+   2  Boiler Room             12   Ambrose Flint             Yellow
+   3  Green Rail              15   Connie Reed               Green
+   4  Blind Door              18   Mara                      Blue
+   5  Paper Lantern           21   Hester Bloom              Indigo
+   6  Blue Note               24   Lionel Ash                Violet
+   7  Asylum                  27   Jeanette or Therese       -
+   8  Night Mail              30   Enid Rusk                 Black
+   9  Velvet Salon            33   June                      White
+  10  Glass Palace Floor      36   Marcel Finch              -
+  11  Observatory             39   Sylvia Crane              -
+  12  Counting Room           42   Dorian Quill              -
+  13  Scarlet Ring            45   Ida Knuckles              Red
+  14  Host's Room             48   The Host                  -
+
+Start with Standard. The deck column shows additions to your profile from
+each title. Stop at a festival when the Gazette announces one if you want
+its competition prize. The main route is always available through Play Next
+Match. Section [05] gives every closing title.
+
+THE HOST'S ROOM
+
+Put aside 48 credits for entry. The first heat brings back Marcel Finch and
+Sylvia Crane. The second seats you with Dorian Quill and Quinn. Check the
+target before each heat and use the loadout for the captures you expect to
+make. If you're short, win exhibitions at the Scarlet Ring.
+
+The Host plays you heads-up for the last cup. Go for the Cassino count.
+An expensive order that boosts qualifier scoring has no such effect in
+this title match. Review the final count, then continue through the closing
+scene and make your choices. Section [08] covers the ending branches.
+
+
+[04] CREDITS, DECKS, DRINKS AND LOCKBOXES
+==============================================================================
+
+Choose Earn Credits if the next membership is out of reach.
+The game sends you to an exhibition at the last venue where you took a
+title. Exhibitions pay on a win. Leave membership money aside when you buy
+anything at the apartment. The shop shows a shortfall in the purchase tooltip.
+
+In Loadout choose one deck, one outfit and one keepsake. Hover for the
+exact trigger.
+Start by matching an effect to the kind of capture the room rewards. Title
+Upgrades is the window to add a card print, polish a card or use an earned
+transmutation. If you want an unmodified clear, keep the same deck for every
+ranked attempt and pass on permanent changes. A fixed-deck challenge does
+the bookkeeping for you.
+
+At the bar, read the price, serving delay and duration. Reserve a drink
+before taking your seat or buy one on your turn. Spend when the boost will
+help you hit a qualifier target. There are 50 house drinks across the circuit.
+Beverage achievements use what you actually consume, including a served
+recipe. Connoisseur uses actual purchases across careers.
+
+LOCKBOX SHOP
+  Tier            Price    Cash on a cash roll
+  --------------------------------------------
+  Standard           14     3
+  Uncommon           42     6
+  Rare              110    11
+  Epic              260    28
+  Legendary         600    65
+
+Open boxes in Collection. The cash roll comes up two times in three. The
+item roll gives a keepsake from that rarity or higher, or can give an outfit
+in a Standard box. Titles can award any tier. Qualifiers and exhibitions
+award Standard. Fishing can also yield any tier. Prices are in credits.
+
+The title box rarity chances, in ascending order, are 35%, 15%, 30%,
+15% and 5%. The tier and contents are reserved when the box is awarded. You
+must open it to receive its cash or put the reward in your inventory.
+Purchased, earned and fished boxes of the same tier share their prize pool.
+
+The profile counts 407 keepsake entries and 52 wardrobe pieces, including
+fishing gear and festival prizes. The 637-entry completion tally also
+includes 14 trophies, 30 fish species, 51 puzzles and 83 achievements.
+Four Table Records are tracked separately. There are 11 campaign decks.
+The Classic Quick Play pack is an ordinary pack outside that progression.
+
+
+[05] FESTIVAL CALENDAR
+==============================================================================
+
+Read the latest Gazette when you win a title. If it carries a festival
+announcement, Visit Festival opens that event. You can also go from the
+apartment while the event is open. It closes when you win the title listed
+on the right. Finish the competition first if that prize matters to you.
+
+  Festival                   Opens after         Closes after
+  -------------------------------------------------------------------
+  Salt Meadow Big Top        Boiler Room         Green Rail
+  Floating Exchange          Green Rail          Blind Door
+  Frost Baths                Blind Door          Paper Lantern
+  Blackwater Scenic Railway  Paper Lantern       Blue Note
+  Tallow Stage               Blue Note           Asylum
+  Lantern Electric Cinema    Night Mail          Velvet Salon
+  Low Water Pavilion         Velvet Salon        Glass Palace Floor
+  Cable House                Glass Palace Floor  Observatory
+  Last Oil Festival          Observatory         Counting Room
+
+The event page shows its rules before you enter. You get up to three
+competition entries per festival. If you exit during an active entry, it
+is used up. The separate Cassino puzzle offers a souvenir and four credits
+for the first solution on site. It does not use a competition entry.
+Puzzles from closed festivals go into the apartment's Puzzle Book.
+
+QUICK REFERENCE
+  Salt Meadow Big Top       Four-to-two knockout, then a final race to 21.
+  Floating Exchange        Royal match. Add another deal if the lead is tied.
+  Frost Baths              Heads-up Diamond Cassino. Target 11.
+  Blackwater Scenic Railway Three heads-up Draw knockout rounds.
+  Tallow Stage             A league for four partnerships.
+  Lantern Electric Cinema  Heads-up groups, followed by a knock-out bracket.
+  Low Water Pavilion       Two deals in fixed partnerships, combined total.
+  Cable House              Live race to 21. Claim victory at the right time.
+  Last Oil Festival        Three head-to-head Swiss rounds.
+
+The programme puzzle also gives an outfit. A festival title prize can be
+used as a card back or equipped for its keepsake effect. The Profile
+Collection counts the same prize design once across your careers.
+
+
+[06] SUNSET PIER AND THE CATCH BOOK
+==============================================================================
+
+From the apartment choose Go Fishing. Pick a water zone and free bait. Each
+fish has a preferred spot and bait, and the tide favours different water.
+Read the Catch Book notes and switch both selections when hunting a species.
+
+Cast Line starts the wait. Without fishing attire, the first bite comes
+after 5 to 120 seconds. Reel In within the ten-second bite window to record
+and release the catch. The book keeps the number landed and best length.
+After ten successful landings in one tide, choose Next Tide to keep going.
+Sit a While hides the controls for a quiet look at the water.
+
+Ordinary catches can be fish, vouchers, keepsakes, lockboxes or junk. The
+lockbox chance is 1% per landing. Its default tier weights, from Standard to
+Legendary, are 55%, 24%, 12%, 6% and 3%. The Fishing Shop sells six matching
+attire-and-rod sets. Attire reduces the time to the bite, rods raise ordinary
+lengths up to the species maximum, and matched gear improves the draw for
+rarer fish and higher-tier boxes.
+
+The book has 30 regular species. Moby is an exceptional catch with its own
+achievement. For the separate reward at 100 recorded landings see [08].
+
+
+[07] QUICK PLAY AND DECK CHALLENGES
+==============================================================================
+
+Quick Match is a single match with a configurable points target and up to
+three AI opponents. Pick your rules, and use Advanced Settings for options
+such as changing the deck, enabling the house tab or choosing the furniture.
+
+Quick Tournament supports three formats.
+  STANDARD      2-9 matches as a league. Placement determines standing
+                points. Point margin separates players on equal points.
+  KNOCK-OUT     Four start. Last place goes out each match. A tie for last
+                goes to an extra deal. The last two play the final.
+  CHAMPIONSHIP  Four groups of four. Play three heads-up group fixtures.
+                The top two in each group reach the quarter-finals. The
+                winners progress to the semi-finals and final.
+
+Other Championship matches are simulated and shown in the results. A
+tournament fixture can use a deal limit or a points target. Resume the
+tournament between fixtures from Quick Play.
+
+RULES PRESETS
+  CLASSIC            Standard 52-card game and the count in [02].
+  ROYAL              Courts count 11, 12 and 13 for sums and builds.
+  TWENTY-ONE POINT   Live scoring and sweeps. Claim at 21. An early claim
+                     forfeits the game.
+  SPADE              Live scoring and default target 61. Each spade is
+                     worth one point and its jack is worth two.
+  DIAMOND            Remove courts. Use three-card hands, no building,
+                     and race to 11. Most cards, most diamonds, the seven
+                     of diamonds and sweeps each earn one. Four of rank
+                     ace, six or seven earn two for each complete set.
+  DRAW               Heads-up Royal. Draw one card after each play until
+                     the stock is gone. Then finish with what you hold.
+
+Deck Challenges are available from Career Slots after a regular circuit
+clear. Choose a deck you have unlocked and play the whole ladder with it.
+The deck is fixed and upgrades are disabled. Separate challenge saves leave
+your three ordinary career slots free.
+
+
+[08] THE CHAMPIONSHIP EPILOGUE AND HIDDEN ROUTE (STORY SPOILERS)
+==============================================================================
+
+AFTER BEATING THE HOST
+
+Read the Host's signed statement and choose what happens to it. Give it to
+Nell and she decides what to do with it. Give it to the Gazette and the
+story becomes public. Give it to the authorities to reopen the case.
+Settle privately to tell Nell without publishing the statement. Then pick
+the venue for the next season's open qualifier and follow the closing scene.
+
+THE STRANGER AND THE EGG
+
+If you want the hidden route, plan for it before the last title. The
+Stranger introduces himself after the Boiler Room and offers to buy
+pieces. Choose Keep the Piece for every offer. Selling even one locks this
+route for that career. You need all eight pieces in that career's inventory
+BEFORE defeating the Host. Discoveries from another save do not qualify.
+
+  Engraved copper hinge .... Win the Blind Door title.
+  Blue enamel shell ........ Win the Velvet Salon title.
+  Pierced gold aperture .... Legendary keepsake drop in a lockbox.
+  Silver winding key ....... Legendary keepsake drop in a lockbox.
+  Brass tide wheel .......... Legendary keepsake drop in a lockbox.
+  Engraved brass rim ........ Legendary keepsake drop in a lockbox.
+  Smoked lens ............... Legendary keepsake drop in a lockbox.
+  Salt-stained ivory catch .. Record 100 successful landings at Sunset Pier.
+  Star sapphire ............. The Host awards this if you brought all eight.
+
+A Legendary box guarantees a Legendary item IF it rolls an item. It can
+also roll cash. Lower tiers can roll a higher-rarity keepsake. Open your
+reserved boxes well before the final title. A piece reserved in an unopened
+box does not count as owned. You can still earn equipment after the
+championship, but finding a missing piece then will not reopen the route.
+
+The pieces combine into the assembled egg once the ninth is awarded.
+Continue through the bearing scene and choose Follow the Bearing, or later
+select Tide Observatory from the apartment while the egg is available.
+You face Cthulhu in Royal Cassino. Win by at least two Cassino points.
+A one-point lead is not enough. Watch the match count, protect the last
+capture and take special cards when the opportunity arrives.
+
+Victory unlocks the Secret deck for the profile and awards the cultist
+robes. Choose whether to bring Len home, destroy the instrument or keep
+it. Destroying it removes the egg from your inventory. The choice is filed
+in the career and changes the closing scene.
+
+
+[09] ALL 51 PUZZLE BOOK SOLUTIONS (PUZZLE SPOILERS)
+==============================================================================
+
+Search by puzzle title. Each entry gives one tested solution. These are
+your actions only. Any scheduled opponent reply happens between them.
+Rank notation uses A, 2-10, J, Q and K. Suit letters are C clubs, D diamonds,
+H hearts and S spades. Select the listed table cards together before
+pressing the action. "Build 9 [4D + 5C]" is one table stack at value 9.
+A build instruction names the value to choose if offered several.
+
+01. Copper change
+    Goal - Reach 4 puzzle points.
+    1. Play 10C to capture 10D.
+
+02. The last saucer
+    Goal - Sweep on the final play.
+    1. Play 5C to capture 2S, 3H.
+
+03. Two tram fares
+    Goal - Give away no direct points.
+    1. Play 2H to capture 2S.
+
+04. Porter's tip
+    Goal - Secure the marked card.
+    1. Play 4D to capture AH, 3C.
+
+05. Bell at closing
+    Goal - Sweep on the final play.
+    1. Play 6H to capture 6S.
+    2. Play 9C to capture 4H, 3C, 2D.
+
+06. Half a crown
+    Goal - Take your own build on the final play.
+    1. Play 5C to capture build 5 [2D + 3S].
+
+07. The short cue
+    Goal - Reach 5 puzzle points.
+    1. Play 7D to capture 7C, 3H, 4S.
+
+08. Lamp wick
+    Goal - Give away no direct points.
+    1. Trail 7S.
+
+09. Pair of boots
+    Goal - Take your own build on the final play.
+    1. Play 3C to build 7 with 4D.
+    2. Play 7H to capture build 7 [3C + 4D].
+
+10. The coat hook
+    Goal - Secure the marked card.
+    1. Play 4C to capture 2S, 2C.
+
+11. Change at the bar
+    Goal - Sweep on the final play.
+    1. Play QC to capture QD.
+    2. Play 8H to capture 4S, 3H, AD.
+
+12. Three at the rail
+    Goal - Give away no direct points.
+    1. Play 5C to build 8 with 3D.
+    2. Play 6H to capture 6C.
+
+13. The other pocket
+    Goal - Reach 7 puzzle points.
+    1. Play 6C to capture 2S, 4D, AC, 5H.
+
+14. Counterweight
+    Goal - Secure the marked card.
+    1. Play 7H to capture 4S, 3H.
+    2. Play 10C to capture 10D.
+
+15. Four coppers
+    Goal - Sweep on the final play.
+    1. Play 4D to capture AC, 3H.
+    2. Play 6H to capture 4C, 6D, 2H.
+
+16. Second helping
+    Goal - Reach 7 puzzle points.
+    1. Play 3S to build 9 with 6C.
+    2. Play 9C to capture 9S, build 9 [3S + 6C].
+
+17. A clean cuff
+    Goal - Take your own build on the final play.
+    1. Play 2C to build 8 with 6C.
+    2. Play 8H to capture build 8 [2C + 6C].
+
+18. Ferry token
+    Goal - Give away no direct points.
+    1. Play AH to build 6 with 5H.
+    2. Play 6D to capture build 6 [AH + 5H].
+
+19. The foreman's clock
+    Goal - Take your own build on the final play.
+    1. Play 2D to build 9 with build 7 [4D + 3C].
+    2. Play 9H to capture build 9 [2D + 4D + 3C].
+
+20. An extra place
+    Goal - Reach 4 puzzle points.
+    1. Play JC to capture JD.
+    2. Play 8H to capture 8C.
+
+21. Blue envelope
+    Goal - Secure the marked card.
+    1. Play 2H to capture 2D.
+    2. Play 7D to capture 5C, 2S.
+
+22. Freight in bond
+    Goal - Take your own build on the final play.
+    1. Play 2C to build 10 with 3S, 5C.
+    2. Play 10S to capture 10D, build 10 [2C + 3S + 5C].
+
+23. Six o'clock boat
+    Goal - Sweep on the final play.
+    1. Trail 5H.
+    2. Play 9D to capture 2C, 4D, 7H, 5H.
+
+24. The ivory stop
+    Goal - Give away no direct points.
+    1. Trail 5H.
+    2. Play 7H to build 9 with 2S.
+
+25. The long whistle
+    Goal - Reach 12 puzzle points.
+    1. Play 8C to build 10 with 2S.
+    2. Play 10C to capture 10D, 6H, 4C, build 10 [8C + 2S].
+
+26. Twin fares
+    Goal - Reach 11 puzzle points.
+    1. Play 4S to build 8 with 2S, 2H.
+    2. Play 8D to capture build 8 [3D + 5C + 8H], build 8 [4S + 2S + 2H].
+
+27. A folded bill
+    Goal - Secure the marked card.
+    1. Trail AS.
+    2. Play 5D to capture 4C, AS.
+
+28. Double booking
+    Goal - Take your own build on the final play.
+    1. Play AH to build 7 with 6C.
+    2. Play 7C to capture build 7 [4D + 3S], build 7 [AH + 6C].
+
+29. The ash drawer
+    Goal - Secure the marked card.
+    1. Play 3S to build 10 with 7C.
+    2. Play 10D to capture build 10 [3S + 7C].
+
+30. Last car home
+    Goal - Sweep on the final play.
+    1. Play 7H to capture 7C.
+    2. Play 8S to capture 5S, 3D.
+
+31. No small print
+    Goal - Sweep on the final play.
+    1. Play 2H to build 9 with 7S.
+    2. Play 9D to capture 4C, 5H, build 9 [2H + 7S].
+    3. Play 8S to capture 8D, 6C, 2S.
+
+32. The second ledger
+    Goal - Give away no direct points.
+    1. Play 3H to build 5 with AD, AS.
+    2. Play 5C to capture build 5 [3H + AD + AS].
+    3. Trail 4C.
+
+33. Coins on velvet
+    Goal - Reach 12 puzzle points.
+    1. Play 3H to build 9 with 6H.
+    2. Play 6S to build 9 with 3S.
+    3. Play 9C to capture 9D, build 9 [3H + 6H], build 9 [6S + 3S].
+
+34. The blue pencil
+    Goal - Take your own build on the final play.
+    1. Play 2H to build 3 with AC.
+    2. Play 3C to build 6 with build 3 [2H + AC].
+    3. Play 6D to capture 2S, 4S, build 6 [3C + 2H + AC].
+
+35. A seat by the grille
+    Goal - Give away no direct points.
+    1. Trail 7S.
+    2. Trail JS.
+    3. Trail AC.
+
+36. The stair landing
+    Goal - Take your own build on the final play.
+    1. Play 2H to build 9 with 7C.
+    2. Play 4C to build 9 with 5H.
+    3. Play 9D to capture build 9 [2H + 7C], build 9 [4C + 5H].
+
+37. Split shift
+    Goal - Reach 12 puzzle points.
+    1. Play AH to build 7 with 6H.
+    2. Play 7C to capture 7S, build 7 [AH + 6H].
+    3. Play 10S to capture 10D.
+
+38. The last carbon
+    Goal - Reach 13 puzzle points.
+    1. Play 3D to capture 2S, AH.
+    2. Play JC to capture JS.
+    3. Play 9H to capture build 9 [4C + 5H + 9S], 9D.
+
+39. Tide book
+    Goal - Secure the marked card.
+    1. Trail 8H.
+    2. Trail 6D.
+    3. Play 4C to capture 3D, AC.
+
+40. A dry signature
+    Goal - Sweep on the final play.
+    1. Play 3D to build 6 with 3S, 6D.
+    2. Play 7C to capture 7H.
+    3. Play 6S to capture 4C, build 6 [3D + 3S + 6D], 2H.
+
+41. A claim in brass
+    Goal - Take your own build on the final play.
+    1. Play 4D to build 10 with build 6 [AC + 5D].
+    2. Play 2H to build 10 with 8H.
+    3. Play 10C to capture 10D, build 10 [4D + AC + 5D], build 10 [2H + 8H].
+
+42. The silent partner
+    Goal - Give away no direct points.
+    1. Play 10C to capture 10S.
+    2. Trail AD.
+    3. Play 4D to build 7 with 2C, AD.
+
+43. Winter weighing
+    Goal - Reach 16 puzzle points.
+    1. Play AS to build 6 with AC, 4H.
+    2. Play 6H to capture build 6 [2D + 4C + 6S], build 6 [AS + AC + 4H].
+    3. Play 10C to capture 10D.
+
+44. Under the blotter
+    Goal - Secure the marked card.
+    1. Play 8D to capture build 8 [6S + 2S].
+    2. Play 2D to build 5 with 3D.
+    3. Play 10C to capture 10D.
+
+45. The sealed grille
+    Goal - Sweep on the final play.
+    1. Play 10C to capture AD, 4H, 9C, 6D.
+    2. Play 3H to build 5 with 2H.
+    3. Play 5S to capture build 5 [3H + 2H].
+
+46. Two addresses
+    Goal - Reach 17 puzzle points.
+    1. Play AC to build 7 with 6C.
+    2. Play 5S to build 7 with 2S.
+    3. Play 7H to capture 4C, 7S, 3D, build 7 [AC + 6C], build 7 [5S + 2S].
+
+47. The wrong column
+    Goal - Give away no direct points.
+    1. Play 10H to capture build 10 [6S + 4D], 10D.
+    2. Trail AS.
+    3. Play AC to capture AS.
+
+48. A witness in ink
+    Goal - Sweep on the final play.
+    1. Play 8H to capture build 8 [3D + 5C + 8D].
+    2. Trail AD.
+    3. Play 10C to capture 10D, 9H, AD.
+
+49. Countersignature
+    Goal - Secure the marked card.
+    1. Play 7D to capture 7C.
+    2. Play 4C to capture 4D.
+    3. Play 8C to capture 2S, 6H.
+
+50. The Antwerp packet
+    Goal - Reach 10 puzzle points.
+    1. Play 2H to build 10 with 8S.
+    2. Play 10C to capture 10D, build 10 [2H + 8S].
+
+51. The ninth chair
+    Goal - Reach 19 puzzle points.
+    1. Play AS to build 10 with 8H, AC.
+    2. Play 5D to build 10 with 3D, 2S.
+    3. Play 10S to capture 10D, build 10 [AS + 8H + AC], build 10 [5D + 3D +
+       2S].
+
+==============================================================================
+  Cassino After Hours / Nebletech Industries
+  Project and installation
+  https://github.com/kingbonj/cassino-after-hours
+==============================================================================

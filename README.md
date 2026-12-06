@@ -6,7 +6,9 @@
 
 **Cassino After Hours** is a single-player card game set in a fictional harbour town in 1927. Its campaign, **The Open Seat**, follows your climb through Cloverleaf’s Cassino championship. You start at a cellar table with six credits and an invitation from Nell. As the Gazette starts printing your name, people you meet on the circuit let slip pieces of a story about an earlier championship. By the time you reach the Host’s Room, you’ll have more than the trophy to think about.
 
-[Install](#install-and-play) · [Campaign and features](#the-open-seat) · [Learn Cassino](#learn-cassino) · [Quick Play](#quick-play) · [Screenshots](#screenshots) · [Credits](#credits)
+**14 venues · 66 circuit and festival opponents · 11 campaign decks · 459 collectible items · 9 festivals · 51 puzzles**
+
+[Install](#install-and-play) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits](#credits) · [Plain-text walkthrough](docs/walkthrough.txt)
 
 ## Install and play
 
@@ -25,15 +27,12 @@ Keep the checkout where you installed it. The launcher reads the game files from
 
 Play your way through **14 venues**, from the Copper Cellar and its working crowd to the private tables of the Host’s Room. Most venues have two qualifiers and a title match. At the Asylum, the gallery cup is decided in a heads-up Royal Cassino match. The people you meet give each room its own rules, rivalries and conversations.
 
-| Feature | What you can do |
-| --- | --- |
-| **The championship ladder** | Check your opponents and house rules, win qualifiers and title matches, and collect trophies and prizes. Use exhibitions to earn credits when a membership fee is out of reach. |
-| **Decks and equipment** | Start with Standard and earn access to more of the game’s 11 decks. Equip one outfit and one keepsake, match equipment for set bonuses and apply permanent card upgrades after a title. |
-| **Life between matches** | Use your apartment to prepare for the next table, read letters and the Harbour Gazette, listen to the wireless or look through your trophy cabinet. The Gazette records title results and carries notices for upcoming festivals. |
-| **Bars and lockboxes** | Buy drinks with different effects and serving times. Spend credits on lockboxes or earn them through play and fishing. Open them for cash, keepsakes or attire. |
-| **Festivals and puzzles** | Visit nine festivals with their own competitions and prizes. Solve a festival puzzle or work through 51 hands in the Puzzle Book, including puzzles you missed during the season. |
-| **Sunset Pier** | Fish for your Catch Book, recover keepsakes and lockboxes, and pair fishing attire with a matching rod. |
-| **Profiles and challenges** | Keep a local record of discoveries, achievements and unlocks across three career slots. Finish a regular career to open fixed-deck challenges for unlocked decks. |
+### What changes from table to table
+
+- **A qualifier has two scores to beat.** At the Boiler Room, one qualifier rewards taking back your own builds and the next rewards taking a rival’s. You still need to win the Cassino count. At a public title table, the count itself decides the winner. A good loadout can make a particular capture worth much more towards a qualifier target, so think about the room you’re playing in when you prepare.
+- **Rivals return in different roles.** There are 38 named opponents in the ranked circuit, and the festivals add 28 more. You can meet the same player at another venue or face a champion from an earlier room again at the final stop. The Host first seats you against Marcel Finch and Sylvia Crane, then Dorian Quill and Quinn. Beat both heats and the Host takes the opposite chair himself.
+- **The town reacts to your results.** The Harbour Gazette reports the actual title result. Your apartment has a trophy cabinet, letters and a wireless. Visits and decisions in Cloverleaf lead to different conversations and epilogues, and an unusual collection can open a further table after the championship.
+- **Music responds to scoring.** The game arranges the pit orchestra as you score. The Audio menu lets you audition eight arrangements alongside the period recordings used around town.
 
 ![Nell greets the player at the Copper Cellar](docs/screenshots/copper-cellar.jpg)
 
@@ -44,6 +43,40 @@ Play your way through **14 venues**, from the Copper Cellar and its working crow
 3. **Take your seat and watch both score displays.** In a qualifier, finish outright first in **Cassino Standing** and reach your **Campaign Target**. The target measures campaign scoring from captures, including relevant deck and equipment bonuses. Public title matches are decided by the Cassino count.
 4. **Read Match Summary.** Open **Deal Stats** for the scoring breakdown. If you lose, you can reseat at the same fixture or return to the apartment and prepare again. Quitting a live match counts as a forfeit.
 5. **Prepare for the next room.** Check your wallet before buying lockboxes or drinks. Hover over items in **Loadout** to see when their bonuses apply. If you need more credits, select **Earn Credits** to play an exhibition at the last venue whose title you won.
+
+## Decks and collection
+
+There are **11 illustrated campaign decks**. The Standard deck comes with a new career. Title prizes unlock most of the others, and one deck is hidden. Each has its own campaign trait. At a Quick Play table you can use the ordinary Classic pack or choose a campaign deck you’ve unlocked.
+
+| Deck | Campaign trait |
+| --- | --- |
+| Standard | The first capture of a single loose card of the same rank pays a campaign bonus each deal. |
+| Red | Every third capture adds a credit to the purse paid on a win, up to the purse limit. |
+| Orange | Taking three or more table cards loads a bonus for your next capture. Trailing drops it. |
+| Yellow | Leave one card, then sweep before a rival captures to earn a bonus. |
+| Green | Once a deal you can trail during a capture streak and preserve it. |
+| Blue | Your first build to be captured pays a bonus. You get more for taking it yourself. |
+| Indigo | Alternate number cards and courts on successive captures to reveal a rival’s card. |
+| Violet | Collect an ace and a two to earn a bonus, then start the pair again. |
+| Black | Capture Big and Little Cassino in the same deal to earn a bonus. |
+| White | Capture with a card of each suit to complete a scoring set. |
+| Secret | Discover it through the campaign. Its unlock is explained in the walkthrough. |
+
+There are **459 collectible items in the profile catalogue**, made up of **407 keepsake-category entries** and **52 wardrobe pieces**. The keepsake count includes festival prizes, fishing rods and story finds. Equip one deck, one outfit and one keepsake. After a title, you can add a special print, polish cards or use an earned transmutation before leaving the workshop.
+
+The profile completion total is **637 entries**. It counts those items, **14 trophies**, **30 fish species**, **51 puzzles** and **83 achievements**. Four separate Table Records track exceptional Cassino scores. Your wallet and equipment belong to a career, while discoveries and deck unlocks carry across the profile’s three regular save slots.
+
+### Bars, lockboxes and the pier
+
+The circuit offers **50 house drinks**. A bar menu shows each drink’s effect, price, serving delay and duration. Drinks can boost qualifier scoring when served, so timing the order can matter as much as choosing it.
+
+Earn **lockboxes** from matches or fishing, or buy one in the apartment shop. Open it in **Collection**. The five tiers cost 14, 42, 110, 260 and 600 credits, from Standard through Legendary. Each has a two-in-three chance of paying its cash prize. The remaining chance gives a keepsake of at least the listed rarity, or possibly attire from Standard. Winning titles can award any tier.
+
+At **Sunset Pier**, choose your water and bait, watch the float, and reel in when it dips. The Catch Book tracks species and best lengths. You can also land vouchers, keepsakes and lockboxes. The Fishing Shop sells six sets of attire and rods. Attire shortens the wait for bites, rods improve ordinary length rolls, and matching pieces improve your draw for rarer finds. After ten recorded catches at a tide, select **Next Tide** to keep fishing.
+
+### Festivals and the Puzzle Book
+
+The Gazette tells you when each of the **nine festivals** opens and which title closes it. Enter the competition, try its separate puzzle and collect venue-specific prizes. Formats include a three-round Draw Cassino bracket at the Blackwater Scenic Railway, a Diamond Cassino challenge at Frost Baths and a points-claim event at Cable House. Puzzles you miss at festivals become available in the apartment’s Puzzle Book after the festival closes. The walkthrough lists the competition windows and one solution to each of the 51 puzzles. [Plain-text walkthrough](docs/walkthrough.txt)
 
 ## Learn Cassino
 
@@ -62,11 +95,32 @@ The house rules determine which plays and bonuses apply. Check **Match Details**
 
 ![A Copper Cellar qualifier showing the player’s hand, the felt and both score displays](docs/screenshots/table.jpg)
 
-## Quick Play
+## Play modes
 
-Choose **Quick Match** for one game or **Quick Tournament** for a series. The **Standard** tournament is a league, **Knock-out** starts with four players and eliminates one after each match, and **Championship** sends 16 players through groups and knock-outs. You can resume a tournament between fixtures.
+| Mode | How it plays |
+| --- | --- |
+| **The Open Seat** | A scripted campaign with qualifiers, title matches, venue fees, equipment and story decisions. Win all 14 titles to finish the circuit. |
+| **Deck Challenges** | Replay the ranked circuit with one unlocked campaign deck. The deck is fixed and permanent upgrades are disabled. |
+| **Quick Match** | Play a single match to a configurable point target against one to three AI opponents, subject to the ruleset. |
+| **Quick Tournament · Standard** | Play 2–9 league matches with the same field. Earn standings points each match. Score margin separates players level on points. |
+| **Quick Tournament · Knock-out** | Start at a four-player table. The lowest scorer goes out after each match. An extra deal resolves a tie for last place. The last two meet in the final. |
+| **Quick Tournament · Championship** | Sixteen entrants start in four groups of four. You play three heads-up group fixtures. The top two from each group advance to the quarter-finals, then the semi-finals and final. Other fixtures are simulated and recorded in the bracket. |
+| **How to Play and Puzzle Book** | Try guided hands or solve fixed positions with objectives such as a sweep, a protected card or a build you must reclaim. |
 
-Quick Play offers Classic, Royal, Twenty-one Point, Spade, Diamond and Draw Cassino presets. **Advanced Settings** lets you change match length, detailed rules, deck, drinks and the table appearance. Preview a venue with different furniture and felt, or let your tournament follow the circuit.
+You can resume a Quick Tournament between fixtures. Set the number of deals or a point target for its matches. Standard leagues also support partnerships with four seats.
+
+### Supported Cassino variants
+
+| Preset | How the rules change |
+| --- | --- |
+| **Classic** | The 52-card game. Number cards take matches and sums. Courts normally take one court of the same rank. Most cards, most spades, aces and the two Cassinos score at deal end. |
+| **Royal** | Courts capture and build at 11, 12 and 13. High aces, when enabled, can also play as 14. |
+| **Twenty-one Point** | A race to 21 with live scoring and sweeps. You must claim victory. An early claim forfeits the game. |
+| **Spade** | A race to 61 with live scoring. Each spade earns a point and the jack of spades earns two. The spade-majority bonus is replaced by these individual points. |
+| **Diamond** | A 40-card deck with three-card hands, sweeps and no building in the preset. Most cards, most diamonds and the seven of diamonds score one point each. Taking all four aces, sixes or sevens scores two per set. The starting target is 11. |
+| **Draw** | Heads-up Royal Cassino. After each play, draw one card until the stock runs out, then finish with the remaining cards in hand. |
+
+Use **Advanced Settings → Customise Rules** for court rules, building, high aces, hand size, deal style, scoring and partnerships. You can also preview a venue with different furniture and felt, or let the venue rotate as a tournament follows the circuit. The four-seat Knock-out format uses batch dealing.
 
 ![Quick Tournament setup showing a Royal Cassino championship](docs/screenshots/quick-tournament.jpg)
 
@@ -84,6 +138,10 @@ Quick Play offers Classic, Royal, Twenty-one Point, Spade, Diamond and Draw Cass
 | ![The apartment with access to the next fixture, loadout and radio](docs/screenshots/apartment.jpg) | ![The Harbour Gazette reports a Copper Cellar title win](docs/screenshots/gazette.jpg) |
 | **The Salt Meadow Big Top** | **The Fishing Shop** |
 | ![A Cassino fixture inside the festival’s striped tent](docs/screenshots/festival.jpg) | ![Fishing outfits and rods arranged by rarity](docs/screenshots/fishing-shop.jpg) |
+
+| The Lockbox Shop | Sunset Pier |
+| --- | --- |
+| ![The five lockbox rarities and their prices in the apartment shop](docs/screenshots/lockbox-shop.jpg) | ![Sunset Pier with water, bait and casting controls](docs/screenshots/sunset-pier.jpg) |
 
 [Full screenshot gallery](docs/screenshots.md)
 
