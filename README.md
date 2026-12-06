@@ -12,7 +12,9 @@
 
 ## Install and play
 
-On Linux, clone the repository and run the installer. It uses Godot 4.7.2 stable and downloads the matching engine if needed on Linux x86-64 or ARM64. The first asset import can take a few minutes.
+**Linux x86-64** · [Download the standalone ZIP](https://github.com/kingbonj/cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip). Extract the whole archive, open the folder and run `Cassino-After-Hours.x86_64`. The download includes the game engine and requires no installer. See [Releases](https://github.com/kingbonj/cassino-after-hours/releases) for release notes and the checksum.
+
+To run from source on Linux, clone the repository and use the installer. It uses Godot 4.7.2 stable and downloads the matching engine if needed on Linux x86-64 or ARM64. The first asset import can take a few minutes.
 
 ```sh
 git clone https://github.com/kingbonj/cassino-after-hours.git
@@ -21,7 +23,7 @@ cd cassino-after-hours
 ~/.local/bin/cassino-after-hours
 ```
 
-Keep the checkout where you installed it. The launcher reads the game files from that folder. You can also extract a ZIP and run `bash install.sh`, or open `godot/project.godot` in Godot and press **F5**. The build guide covers engine downloads, updates, save locations and standalone Linux exports. [Installation and build guide](docs/install.md)
+Keep the checkout where you installed it. The launcher reads the game files from that folder. You can also extract GitHub’s source archive and run `bash install.sh`, or open `godot/project.godot` in Godot and press **F5**. The build guide covers engine downloads, updates, save locations and standalone Linux exports. [Installation and build guide](docs/install.md)
 
 ## The Open Seat
 

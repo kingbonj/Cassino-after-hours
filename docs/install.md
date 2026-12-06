@@ -1,6 +1,17 @@
 # Install and build
 
-## Linux installer
+## Play the Linux release
+
+[Download the standalone ZIP](https://github.com/kingbonj/cassino-after-hours/releases/latest/download/Cassino-After-Hours-Linux-x86_64.zip) on Linux x86-64. Extract it to a folder you can write to and run **Cassino-After-Hours.x86_64**. To launch from a terminal in that folder, use these commands. The first restores executable permission if your ZIP extractor dropped it.
+
+```sh
+chmod +x Cassino-After-Hours.x86_64
+./Cassino-After-Hours.x86_64
+```
+
+The executable includes Godot and the game data. The ZIP also contains the licence, credits and plain-text walkthrough. For a checksum, see the [release page](https://github.com/kingbonj/cassino-after-hours/releases). To update, extract the new release into a separate folder. The game keeps your saves in the same [user data directory](#saves-and-troubleshooting).
+
+## Linux installer for the source checkout
 
 The installer uses Godot **4.7.2 stable**. It can reuse a matching `godot4` or `godot` on your path, or you can set `GODOT_BIN` to a specific executable. Automatic downloads support Linux x86-64 and ARM64 and use `curl`, `unzip` and `sha256sum`. The download comes from the Godot release and is checked against its pinned SHA-256 digest.
 
