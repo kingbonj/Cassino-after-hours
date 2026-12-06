@@ -25,7 +25,8 @@ the Standard deck and free entry to the Copper Cellar.
 
   1. Try How to Play from the main menu if you have never taken a hand.
   2. Choose Play Next Match. Meet Nell and check Fixture Details.
-  3. Take your seat and make the opening draw. The high draw starts the play.
+  3. Take your seat and draw for first play. Aces are high, Big Cassino
+     beats everything and players tied for the high card draw again.
   4. At a qualifier, you need outright FIRST in Cassino Standing and enough
      points on the Campaign Target display. Check both as the deal develops.
   5. Read Match Summary and Deal Stats after the count. Retry if you need to.
@@ -36,6 +37,22 @@ the Standard deck and free entry to the Copper Cellar.
 A career wallet, equipped gear and story decisions are kept in that career.
 The profile also records discoveries and unlocks across three regular save
 slots. Retiring a career frees the slot and preserves profile discoveries.
+Find the combined tally under Collection > Profile Collection. Entries
+appear as you discover them. Achievements, View Decks and Highscores are
+also in the main menu's Collection. Delete a profile from the profile menu
+only if you intend to remove its careers and its profile records as well.
+
+BETWEEN MATCHES
+
+The Gazette covers the latest title win and keeps earlier editions. Post
+holds private letters. The wireless plays period recordings and the trophy
+cabinet holds your venue cups. The apartment Shop has a Lockbox page and
+a Fishing Shop page. Open the box itself from Collection.
+
+Click or drag to select cards. Esc goes back or pauses the table. Use the
+skip icon when dialogue allows it. With a controller, the direction pad
+or left stick moves focus, the main face button selects, and the right
+stick scrolls. See Settings > Controls to review your bindings.
 
 
 [02] HOW TO WIN AT CASSINO
@@ -103,6 +120,13 @@ each title. Stop at a festival when the Gazette announces one if you want
 its competition prize. The main route is always available through Play Next
 Match. Section [05] gives every closing title.
 
+THE ASYLUM
+
+The game draws Jeanette or Therese when you begin. A retry can draw the same
+opponent or the other one. Each has a different prize. The title awards the
+one you beat on that career. The after-hours invitation is a separate
+choice. For its outcome see [08].
+
 THE HOST'S ROOM
 
 Put aside 48 credits for entry. The first heat brings back Marcel Finch and
@@ -131,6 +155,12 @@ Upgrades is the window to add a card print, polish a card or use an earned
 transmutation. If you want an unmodified clear, keep the same deck for every
 ranked attempt and pass on permanent changes. A fixed-deck challenge does
 the bookkeeping for you.
+
+You can form a preparation set with a deck, outfit, keepsake and drink.
+Two matching pieces activate the bonus. Three boost the first qualifying
+capture. Four expand the trigger. A drink counts while it is served.
+Boiler Shift rewards your own builds, After the Encore rewards capture
+streaks and Counting House rewards capturing cards of different suits.
 
 At the bar, read the price, serving delay and duration. Reserve a drink
 before taking your seat or buy one on your turn. Spend when the boost will
@@ -201,9 +231,10 @@ QUICK REFERENCE
   Cable House              Live race to 21. Claim victory at the right time.
   Last Oil Festival        Three head-to-head Swiss rounds.
 
-The programme puzzle also gives an outfit. A festival title prize can be
-used as a card back or equipped for its keepsake effect. The Profile
-Collection counts the same prize design once across your careers.
+The programme's attendance reward is an outfit. The puzzle also grants
+attendance if you have yet to claim it. A festival title prize can be
+used as a card back or equipped for its keepsake effect. Profile Collection
+counts the same prize design once across your careers.
 
 
 [06] SUNSET PIER AND THE CATCH BOOK
@@ -269,9 +300,24 @@ clear. Choose a deck you have unlocked and play the whole ladder with it.
 The deck is fixed and upgrades are disabled. Separate challenge saves leave
 your three ordinary career slots free.
 
+Finish the current match before leaving. Quitting during a live Quick Match
+forfeits it. In a tournament it withdraws you from the series. Save between
+fixtures to resume from Quick Play. Starting a replacement prompts you
+before it clears your previous unfinished game of that type.
+
 
 [08] THE CHAMPIONSHIP EPILOGUE AND HIDDEN ROUTE (STORY SPOILERS)
 ==============================================================================
+
+AFTER HOURS AT THE ASYLUM
+
+After the gallery match, follow the title opponent's closing conversation
+and the invitation to stay. If a returning career receives a private letter
+instead, open Post and choose Visit the Asylum. In the current story,
+choose Stay the Night and then Accept the Turning to gain Vampire Sight.
+A warning mark by a move means it would give the next opponent a chance
+to sweep. Choose Go Home if you want this career to remain human. Either
+choice lets you continue to the Night Mail.
 
 AFTER BEATING THE HOST
 

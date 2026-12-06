@@ -8,7 +8,7 @@
 
 **14 venues · 66 circuit and festival opponents · 11 campaign decks · 459 collectible items · 9 festivals · 51 puzzles**
 
-[Install](#install-and-play) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits](#credits) · [Plain-text walkthrough](docs/walkthrough.txt)
+[Install](#install-and-play) · [Campaign](#the-open-seat) · [Decks and collection](#decks-and-collection) · [Modes and variants](#play-modes) · [Screenshots](#screenshots) · [Credits and licence](#credits) · [Plain-text walkthrough](docs/walkthrough.txt)
 
 ## Install and play
 
@@ -25,13 +25,14 @@ Keep the checkout where you installed it. The launcher reads the game files from
 
 ## The Open Seat
 
-Play your way through **14 venues**, from the Copper Cellar and its working crowd to the private tables of the Host’s Room. Most venues have two qualifiers and a title match. At the Asylum, the gallery cup is decided in a heads-up Royal Cassino match. The people you meet give each room its own rules, rivalries and conversations.
+Play your way through **14 venues and 40 required wins**, from the Copper Cellar and its working crowd to the private tables of the Host’s Room. Most venues have two qualifiers and a title match. After the Blue Note, the Asylum interrupts that pattern with a single heads-up Royal Cassino match against either Jeanette or Therese Voerman. Each offers a different title prize. The main fixture order is fixed, with optional festivals and story decisions along the way.
 
 ### What changes from table to table
 
 - **A qualifier has two scores to beat.** At the Boiler Room, one qualifier rewards taking back your own builds and the next rewards taking a rival’s. You still need to win the Cassino count. At a public title table, the count itself decides the winner. A good loadout can make a particular capture worth much more towards a qualifier target, so think about the room you’re playing in when you prepare.
 - **Rivals return in different roles.** There are 38 named opponents in the ranked circuit, and the festivals add 28 more. You can meet the same player at another venue or face a champion from an earlier room again at the final stop. The Host first seats you against Marcel Finch and Sylvia Crane, then Dorian Quill and Quinn. Beat both heats and the Host takes the opposite chair himself.
-- **The town reacts to your results.** The Harbour Gazette reports the actual title result. Your apartment has a trophy cabinet, letters and a wireless. Visits and decisions in Cloverleaf lead to different conversations and epilogues, and an unusual collection can open a further table after the championship.
+- **The Gazette reports the match you actually played.** After a title win, read the strongest hand, the plays worth writing about and the final breakdown. Early results start in the small-room column. Later in the season the paper follows your run. Between matches you can check post, tune the wireless, review your trophy cabinet or head to the pier.
+- **The mystery follows the same circuit.** Nell’s brother disappeared after winning a previous championship. The people you meet remember different parts of that season, and winning a seat with the Host gives you the chance to hear what he knows. Decisions change which closing scenes you see, and an unusual collection can open a further table after the championship.
 - **Music responds to scoring.** The game arranges the pit orchestra as you score. The Audio menu lets you audition eight arrangements alongside the period recordings used around town.
 
 ![Nell greets the player at the Copper Cellar](docs/screenshots/copper-cellar.jpg)
@@ -64,11 +65,11 @@ There are **11 illustrated campaign decks**. The Standard deck comes with a new 
 
 There are **459 collectible items in the profile catalogue**, made up of **407 keepsake-category entries** and **52 wardrobe pieces**. The keepsake count includes festival prizes, fishing rods and story finds. Equip one deck, one outfit and one keepsake. After a title, you can add a special print, polish cards or use an earned transmutation before leaving the workshop.
 
-The profile completion total is **637 entries**. It counts those items, **14 trophies**, **30 fish species**, **51 puzzles** and **83 achievements**. Four separate Table Records track exceptional Cassino scores. Your wallet and equipment belong to a career, while discoveries and deck unlocks carry across the profile’s three regular save slots.
+The profile completion total is **637 entries**. It counts those items, **14 trophies**, **30 fish species**, **51 puzzles** and **83 achievements**. Four separate Table Records track exceptional Cassino scores. Your wallet and equipment belong to a career. Discoveries, achievements and unlocked decks are shared across the profile’s three regular save slots. **Profile Collection** shows totals and reveals individual discoveries as you earn them.
 
 ### Bars, lockboxes and the pier
 
-The circuit offers **50 house drinks**. A bar menu shows each drink’s effect, price, serving delay and duration. Drinks can boost qualifier scoring when served, so timing the order can matter as much as choosing it.
+The circuit offers **50 house drinks**. A bar menu shows each drink’s effect, price, serving delay and duration. Drinks can boost qualifier scoring when served, so timing the order can matter as much as choosing it. Some drinks also complete a themed set with your deck, outfit and keepsake. The Loadout tooltips explain what each matching piece adds. [Preparation and set bonuses](docs/playing.md#prepare-your-loadout)
 
 Earn **lockboxes** from matches or fishing, or buy one in the apartment shop. Open it in **Collection**. The five tiers cost 14, 42, 110, 260 and 600 credits, from Standard through Legendary. Each has a two-in-three chance of paying its cash prize. The remaining chance gives a keepsake of at least the listed rarity, or possibly attire from Standard. Winning titles can award any tier.
 
@@ -89,7 +90,7 @@ Cassino is about taking cards from a shared table. Select a card from your hand,
 | **Trail** | Lay one card on the table for later play and pass the turn. |
 | **Sweep** | Clear the entire table with a capture. It earns a point when the house uses sweep scoring. |
 
-In Classic scoring, **most cards** earns 3 points and **most spades** earns 1. The **ten of diamonds** earns 2 as Big Cassino, the **two of spades** earns 1 as Little Cassino, and each **ace** earns 1. Watch the special cards as well as the size of your pile. Royal Cassino gives jacks, queens and kings the values 11, 12 and 13, creating more ways to build and capture.
+In Classic scoring, **most cards** earns 3 points and **most spades** earns 1. The **ten of diamonds** earns 2 as Big Cassino, the **two of spades** earns 1 as Little Cassino, and each **ace** earns 1. A tie for either majority awards no points for that majority. The last player to capture takes any cards left on the table. Royal Cassino gives jacks, queens and kings the values 11, 12 and 13, creating more ways to build and capture.
 
 The house rules determine which plays and bonuses apply. Check **Match Details** at your table, or see the [player guide and scoring reference](docs/playing.md).
 
@@ -107,7 +108,7 @@ The house rules determine which plays and bonuses apply. Check **Match Details**
 | **Quick Tournament · Championship** | Sixteen entrants start in four groups of four. You play three heads-up group fixtures. The top two from each group advance to the quarter-finals, then the semi-finals and final. Other fixtures are simulated and recorded in the bracket. |
 | **How to Play and Puzzle Book** | Try guided hands or solve fixed positions with objectives such as a sweep, a protected card or a build you must reclaim. |
 
-You can resume a Quick Tournament between fixtures. Set the number of deals or a point target for its matches. Standard leagues also support partnerships with four seats.
+You can resume a Quick Tournament between fixtures. Set the number of deals or a point target for its matches. Standard leagues also support partnerships with four seats. Leaving a live Quick Match forfeits it, and leaving a live tournament fixture withdraws you from the tournament.
 
 ### Supported Cassino variants
 
@@ -129,7 +130,7 @@ Use **Advanced Settings → Customise Rules** for court rules, building, high ac
 - **Mouse and keyboard.** Click or drag to select cards. Use **Esc** to go back, pause a table or skip eligible dialogue.
 - **Controller.** Use the direction pad or left stick to move focus, the main face button to select, the shoulders to reach additional controls and the right stick to scroll. Prompts and bindings are under **Settings → Controls**.
 - **Display and sound.** **Display & Reading** gives you window sizing, larger text, reduced motion and subtitle timing. **Audio** has separate volume and ambience options and lets you preview the scoring jazz arrangements.
-- **Local saves.** Use the profile name on the main menu to switch profiles. Wallets, items and story choices belong to each career. Discoveries, achievements and deck unlocks stay with the profile when you retire a career. The installation guide lists the save folder for manual backups. [Save locations](docs/install.md#saves-and-troubleshooting)
+- **Local saves.** Use the profile name on the main menu to switch profiles. Wallets, items and story choices belong to each career. Discoveries, achievements and deck unlocks stay with the profile when you retire a career. Delete a profile from the profile menu after confirming the warning. The installation guide lists the save folder for manual backups. [Save locations](docs/install.md#saves-and-troubleshooting)
 
 ## Screenshots
 
@@ -161,3 +162,7 @@ The repository contains the playable **v0.2** Godot project, with game logic, di
 | **Typography** | The project includes notices for Pixelify Sans and DejaVu. [Pixelify Sans](godot/assets/art/PixelifySans-OFL.txt) · [DejaVu](godot/assets/art/DejaVu-LICENSE.txt) |
 
 In the game, open **Settings → Audio → Audio Credits** for music and recording attributions. The engine and font licences are available from the same screen.
+
+## Licence and third-party material
+
+The original game source code is released under the **GNU General Public License, version 3 or later**. Cassino After Hours is distributed free of charge as a non-commercial project. Third-party assets and references remain subject to their respective rights holders’ terms. [GNU GPL](LICENSE) · [Rights, credits and project notice](NOTICE.md)

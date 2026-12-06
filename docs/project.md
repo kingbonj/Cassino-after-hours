@@ -10,7 +10,7 @@ Open `godot/project.godot` with Godot 4.7.2 stable. The public source runs the s
 | `godot/data/` | Fixtures, dialogue, cards, venues, festivals, puzzles, items and audio credits |
 | `godot/assets/` | Decks, rooms, portraits, illustrations, typefaces, sound and Godot import settings |
 | `godot/shaders/` | Card, table, weather and lighting effects |
-| `docs/` | Installation instructions, player guide and screenshots |
+| `docs/` | Installation instructions, player guide, plain-text walkthrough and screenshots |
 
 The table uses `rules.gd` for legal moves and Cassino scoring. `ladder.gd` and `ladder.json` define campaign fixtures, purses, memberships and lockboxes. `ladder_story.gd` and `open_seat.json` load the campaign dialogue. Lower the risk of breaking a save by keeping established IDs for venues, decks, outfits, keepsakes and awards.
 
@@ -20,4 +20,4 @@ The [build guide](install.md#export-a-self-contained-linux-build) covers clean i
 
 ## Credits and third-party notices
 
-The engine, typeface and sample-library notices are included under `godot/assets/`. The full music and sound attribution catalogue is in [`godot/data/audio_credits.json`](../godot/data/audio_credits.json). In-game credits are available through **Settings → Audio → Audio Credits**. The engine and font licences can be opened from there.
+The original software is available under the GNU GPL, version 3 or later. Read the [licence](../LICENSE) and [project notice](../NOTICE.md) for the scope and third-party terms. The engine, typeface and sample-library notices are included under `godot/assets/`. The full music and sound attribution catalogue is in [`godot/data/audio_credits.json`](../godot/data/audio_credits.json). In-game credits are available through **Settings → Audio → Audio Credits**. The engine and font licences can be opened from there.
